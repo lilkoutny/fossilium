@@ -1,9 +1,22 @@
 {
   "version": 1,
-  "updated": "2026-11-28T13:49:20.148105+00:00",
+  "updated": "2026-11-29T13:55:50.318480+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "4725ddb5bfdf45cdc0d339336dd09a88",
+      "url": "https://phys.org/news/2026-10-armored-amphibian-sea-million-years.html",
+      "title": "Marine Amphibie aus dem Meer vor 237 Millionen Jahren",
+      "state": "failed",
+      "stage": "research",
+      "reason": "technical_error",
+      "updated": "2026-11-29T13:55:50.316450+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "c8d44fb9725ae48be8fcf712e769a165",
       "url": "https://www.sciencedaily.com/releases/2026/09/260918024807.htm",
@@ -383,19 +396,6 @@
       "stage": "research",
       "reason": "api_not_enabled",
       "updated": "2026-11-04T12:44:47.165021+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "4725ddb5bfdf45cdc0d339336dd09a88",
-      "url": "https://phys.org/news/2026-10-armored-amphibian-sea-million-years.html",
-      "title": "Marine Amphibie aus dem Meer vor 237 Millionen Jahren",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-03T16:40:26.079715+00:00",
       "sources": [],
       "score": null,
       "script": null,
