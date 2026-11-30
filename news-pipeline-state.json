@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 34,
+      "attempts": 35,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-11-29",
+      "last_attempt": "2026-11-30",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 26,
+      "attempts": 27,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-11-29",
+      "last_attempt": "2026-11-30",
       "error": "article:HTTPError"
     },
     {
@@ -8350,7 +8350,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8358,7 +8358,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-11-29",
+      "last_attempt": "2026-11-30",
       "error": "article:HTTPError"
     },
     {
@@ -9457,10 +9457,10 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/news/meteore-im-dezember-2026-guenstige-bedingungen-fuer-den-geminiden-strom/2335136",
@@ -9472,10 +9472,10 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/news/warum-darmkrebs-bei-jungen-menschen-zunimmt/2297022",
@@ -9487,10 +9487,10 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/video/leuchttuerme/2356433",
@@ -9502,10 +9502,10 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/kolumne/thomas-nagel-ueber-ki-bewusstsein-und-funktionalismus/2356447",
@@ -9517,10 +9517,10 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/video/nutzen-der-raumfahrt-und-gedraenge-im-orbit-die-macht-der-satellitenne/2356425",
@@ -9532,10 +9532,10 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/podcast/die-hellen-und-dunklen-halos-der-galaxien/2356422",
@@ -9547,10 +9547,10 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/podcast/ueber-lichtjahre-und-krawall-im-all/2356419",
@@ -9562,10 +9562,10 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/podcast/spektrum-podcast-so-wichtig-sind-alte-tiere-fuer-ihre-art/2356417",
@@ -9577,10 +9577,10 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/kolumne/mathematik-woher-wissen-wir-dass-ki-beweise-korrekt-sind/2356105",
@@ -9592,10 +9592,10 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/news/veraenderliche-sterne-mira-spuckt-gewaltige-mengen-an-materie-ins-all/2356121",
@@ -9607,10 +9607,10 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/kolumne/evolvente-die-mathematik-hinter-leichtathletik-laufbahnen/2356494",
@@ -9622,10 +9622,10 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/news/kleinplaneten-im-dezember-2026-vier-begegnungen-an-einem-tag/2335132",
@@ -9637,10 +9637,10 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/news/gibt-es-gott-dieser-astrophysiker-hat-eine-antwort/2299148",
@@ -9652,10 +9652,10 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
     },
     {
       "url": "https://www.spektrum.de/frage/warum-sich-23-grad-im-winter-anders-anfuehlen-als-im-sommer/2355668",
@@ -9667,16 +9667,211 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
-      "last_attempt": "2026-11-29"
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+        "text": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+        "news_datum": "2026-11-29"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Geheime Durchbrüche der KI-Firmen: KI könnte die Sicherheit des Internets bedrohen",
+        "url": "https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682",
+        "text": "Geheime Forschungsergebnisse versetzen Kryptografen weltweit in Alarmbereitschaft. Zwar ist noch keine Verschlüsselung nachweislich durch KI gebrochen, doch die Gefahr ist real.",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/lichtverschmutzung-kunstlicht-veraendert-gene-von-fledermaeusen/2356683",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Lichtverschmutzung: Künstliche Beleuchtung verändert Genaktivität von Fledermäusen",
+        "url": "https://www.spektrum.de/news/lichtverschmutzung-kunstlicht-veraendert-gene-von-fledermaeusen/2356683",
+        "text": "Lichtverschmutzung beeinträchtigt das Verhalten von Fledermäusen. Dabei stresst sie die nachtaktiven Tiere nicht nur, sondern beeinflusst sogar die Aktivität ihrer Gene.",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/planetenlauf-im-dezember-2026-viel-los-bei-jupiter/2335131",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Planetenlauf im Dezember 2026: Viel los bei Jupiter",
+        "url": "https://www.spektrum.de/news/planetenlauf-im-dezember-2026-viel-los-bei-jupiter/2335131",
+        "text": "Anfang Dezember sind noch alle sieben Planeten zu sehen. Vor allem Jupiter zieht mit seiner günstigen Position und den Schauspielen seiner vier großen Monde die Blicke auf sich.",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/demenz-hilft-eine-operation-gegen-alzheimer/2339430",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Demenz: Hilft eine Operation gegen Alzheimer?",
+        "url": "https://www.spektrum.de/news/demenz-hilft-eine-operation-gegen-alzheimer/2339430",
+        "text": "Ein Eingriff, der den Abfluss von Schadstoffen aus dem Gehirn erleichtern soll, hat in China Hoffnungen auf eine wirksame Alzheimer-Therapie geweckt. Doch Fachleute sind skeptisch.",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/beobachtungstipp-sternbedeckungen-durch-den-mond-im-dezember-2026/2335129",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Beobachtungstipp: Sternbedeckungen durch den Mond im Dezember 2026",
+        "url": "https://www.spektrum.de/news/beobachtungstipp-sternbedeckungen-durch-den-mond-im-dezember-2026/2335129",
+        "text": "Ein besonderes Schauspiel erwartet Beobachter in der Nacht auf den 22. Dezember: Der Mond zieht erneut durch den Sternhaufen der Plejaden und lässt mehrere Sterne verschwinden.",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/alias/bilder-der-woche/rekonstruktion-ein-neuer-look-fuer-oetzi/2340808",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Bilder der Woche: Ein neuer Look für Ötzi",
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/rekonstruktion-ein-neuer-look-fuer-oetzi/2340808",
+        "text": "Dank moderner Genomsequenzierung nimmt das Gesicht des »Manns aus dem Eis« immer klarere Formen an. Eine Rekonstruktion zeigt ihn nun mit dunkler Hautfarbe und kahlem Kopf.",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/physiker-verschicken-nachricht-durch-schwerkraft-mit-einem-aufzug/2356645",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Skurriles Gravitationsexperiment: Physiker verschicken Nachricht per Schwerkraft – mit einem Aufzug",
+        "url": "https://www.spektrum.de/news/physiker-verschicken-nachricht-durch-schwerkraft-mit-einem-aufzug/2356645",
+        "text": "Ein 1,8 Tonnen schweres Gegengewicht, ein Gravimeter und ein Waschraum: Mit diesem ungewöhnlichen Aufbau haben Physiker eine Nachricht über das Schwerefeld verschickt.",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-blase-und-ekstase/2356631",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Urologie und das »Pipi-Patriarchat«",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-blase-und-ekstase/2356631",
+        "text": "Maria Sprinz macht klar: Urologen sind nicht nur für Männer da. Sie thematisiert vor allem die weiblichen Harnwege und sagt dem »Pipi-Patriarchat« den Kampf an. Eine Rezension",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/rastertunnelmikroskop-als-atome-greifbar-wurden/2307322",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Rückblende: Als Atome greifbar wurden",
+        "url": "https://www.spektrum.de/kolumne/rastertunnelmikroskop-als-atome-greifbar-wurden/2307322",
+        "text": "Das Rastertunnelmikroskop ermöglichte es nicht nur, die kleinsten Bausteine der Welt darzustellen. Mit seiner Hilfe ließen sie sich sogar anfassen und bewegen wie Spielzeug.",
+        "news_datum": "2026-11-30"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/video/christian-spannagel-leuchttuerme/2356433",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Leuchttürme",
+        "url": "https://www.spektrum.de/video/christian-spannagel-leuchttuerme/2356433",
+        "text": "Heutiges Thema im »Christian Spannagel«-Video: Teilbarkeit.",
+        "news_datum": "2026-11-28"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-nutzen-der-raumfahrt/2356425",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Nutzen der Raumfahrt & Gedränge im Orbit?",
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-nutzen-der-raumfahrt/2356425",
+        "text": "Warum nimmt die Raumfahrt 2026 so viel Fahrt auf? Matti Häberlein zeigt den Nutzen von Satelliten und das Problem mit dem Weltraumschrott.",
+        "news_datum": "2026-11-28"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/sternengeschichten-die-hellen-und-dunklen-halos-der-galaxien/2356422",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die hellen und dunklen Halos der Galaxien",
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-die-hellen-und-dunklen-halos-der-galaxien/2356422",
+        "text": "Eine Galaxie ist groß, aber noch größer ist das, was sie umgibt: ihr Halo, und der ist gleichzeitig auch ihr Ursprung. 🎙️",
+        "news_datum": "2026-11-28"
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-11-30",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-11-30"
     }
   ],
   "last_run": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "ready": 0,
     "excluded": 0,
-    "pending": 18
+    "pending": 31
   }
 }
