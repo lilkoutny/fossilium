@@ -80,6 +80,14 @@ def validate_decisions(data, candidates):
         raise ValueError("Klassifikation unvollständig")
     return decisions
 
+def classify_with_retry(classifier, candidates):
+    """Retry one transient HTTP classification failure once, then propagate."""
+    try:
+        return classifier(candidates)
+    except requests.HTTPError:
+        time.sleep(1)
+        return classifier(candidates)
+
 class SourceParser(HTMLParser):
     """Keep article paragraphs, excluding scripts, navigation and related stories."""
     def __init__(self):
@@ -334,10 +342,16 @@ def run(candidates, *, root=Path("."), classifier=None, fetcher=None, article_wr
         if time.monotonic() >= deadline: break
         print(f"Themenprüfung: {offset+1} bis {offset+len(batch)} von {len(to_classify)}", flush=True)
         try:
-            decisions = validate_decisions(classifier(batch), batch)
+            decisions = validate_decisions(classify_with_retry(classifier, batch), batch)
             for url, d in decisions.items(): records[url]["decision"] = d
-        except Exception as exc:
-            for c in batch: records[c["url"]]["error"] = "classification:" + type(exc).__name__
+        except Exception:
+            for c in batch:
+                try:
+                    decision = validate_decisions(classify_with_retry(classifier, [c]), [c])[c["url"]]
+                    records[c["url"]]["decision"] = decision
+                    records[c["url"]].pop("error", None)
+                except Exception as item_exc:
+                    records[c["url"]]["error"] = "classification:" + type(item_exc).__name__
     ready, excluded, pending, attempted = [], 0, 0, 0
     for url, c in sorted(work.items(), key=lambda item: item[1].get("journal_abstract") is not True):
         if url in awaiting_abstract:
@@ -430,10 +444,9 @@ def run(candidates, *, root=Path("."), classifier=None, fetcher=None, article_wr
             record["candidate"] = {**candidate, "text": candidate["titel"]}
     state["items"] = list(records.values()); state["last_run"] = {"date": today, "ready": len(ready), "excluded": excluded, "pending": pending}
     files = {state_path: dumps(state), archive_path: dumps(archive), pub_path: dumps(publications), root/"publikationen/index.json": dumps(manifest)}
-    if ready:
-        merged = {normalized_url(m["url"]): m for m in current["meldungen"] if m.get("relevant") is not False}
-        merged.update(updates)
-        files[news_path] = dumps({"stand": today, "meldungen": sorted(merged.values(), key=lambda m: m["datum"], reverse=True)})
+    merged = {normalized_url(m["url"]): m for m in current["meldungen"] if m.get("relevant") is not False}
+    merged.update(updates)
+    files[news_path] = dumps({"stand": today, "meldungen": sorted(merged.values(), key=lambda m: m["datum"], reverse=True)})
     for a in publications["artikel"]: files[root/"publikationen"/a["slug"]/"index.html"] = publication.render(a)
     publication.validate(publications)
     stage_and_write(files)
