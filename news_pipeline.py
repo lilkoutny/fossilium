@@ -80,6 +80,16 @@ def validate_decisions(data, candidates):
         raise ValueError("Klassifikation unvollständig")
     return decisions
 
+def classify_journal_locally(candidate):
+    """Conservative fast gate for Crossref abstracts when the classifier is unavailable."""
+    title = candidate.get("titel", "").lower()
+    terms = ("dinosaur", "hadrosaur", "tyrannosaur", "sauropod", "theropod", "ceratops", "oviraptor", "ornithisch")
+    if any(term in title for term in terms):
+        return {"url": candidate["url"], "relevant": True, "category": "dinosaur",
+                "reason": "Fachjournal-Titel nennt unmittelbar eine Dinosauriergruppe; redaktionelle Quellenprüfung folgt."}
+    return {"url": candidate["url"], "relevant": False, "category": "excluded",
+            "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."}
+
 def classify_with_retry(classifier, candidates):
     """Retry one transient HTTP classification failure once, then propagate."""
     try:
@@ -337,6 +347,10 @@ def run(candidates, *, root=Path("."), classifier=None, fetcher=None, article_wr
         records.setdefault(url, {"url": url, "candidate": c, "status": "pending", "attempts": 0, "first_seen": today})
     awaiting_abstract = {url for url, c in work.items() if c.get("journal_abstract") is True and url not in available_abstracts}
     to_classify = [c for url, c in work.items() if url not in awaiting_abstract and not records[url].get("decision") and not (url in articles and old.get(url, {}).get("relevant") is True)]
+    journal_local = [c for c in to_classify if c.get("journal_abstract") is True]
+    for c in journal_local:
+        records[c["url"]]["decision"] = classify_journal_locally(c)
+    to_classify = [c for c in to_classify if c.get("journal_abstract") is not True]
     for offset in range(0, len(to_classify), 20):
         batch = to_classify[offset:offset+20]
         if time.monotonic() >= deadline: break
