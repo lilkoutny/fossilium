@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-01T21:40:13.230495+00:00",
+  "updated": "2026-12-01T21:42:41.236676+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "6e78da06d16b31265091e32a3f528aa3",
+      "url": "https://doi.org/10.1093/zoolinnean/zlag190",
+      "title": "Krankhafter Knochen: Zahnfehlstellungen und Frakturen bei Mosasaurus hoffmannii",
+      "state": "failed",
+      "stage": "research",
+      "reason": "technical_error",
+      "updated": "2026-12-01T21:42:41.233668+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "c36b41e645d53c10c39d4317fad31e34",
+      "url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
+      "title": "Schnabelrätsel gelöst: Italiens Entenschnabel-Dinosaurier hatte einen vogelartigen Hornschnabel",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-01T21:42:40.822820+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "dc17afb5d1d9a421a2cbbbb2d766d2c2",
       "url": "https://www.sciencedaily.com/releases/2026/10/261012185013.htm",
@@ -524,19 +550,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-11-17T14:03:39.831849+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "6e78da06d16b31265091e32a3f528aa3",
-      "url": "https://doi.org/10.1093/zoolinnean/zlag190",
-      "title": "Krankhafter Knochen: Zahnfehlstellungen und Frakturen bei Mosasaurus hoffmannii",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-11-17T14:03:39.255680+00:00",
       "sources": [],
       "score": null,
       "script": null,
