@@ -60,3 +60,5 @@ jobs:
 # trigger: broad journal intake validation
 
 # trigger: local journal gate
+
+# trigger: journal DOI source fetch
