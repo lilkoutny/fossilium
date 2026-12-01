@@ -9,6 +9,7 @@ Benötigt:  pip install requests feedparser
 Umgebung:  ANTHROPIC_API_KEY muss gesetzt sein (bei GitHub als Secret).
 """
 
+import calendar
 import json
 import os
 import re
@@ -29,14 +30,21 @@ import news_pipeline
 FEEDS = [
     ("ScienceDaily", "https://www.sciencedaily.com/rss/fossils_ruins/dinosaurs.xml"),
     ("ScienceDaily", "https://www.sciencedaily.com/rss/fossils_ruins/paleontology.xml"),
-    ("Phys.org", "https://phys.org/rss-feed/biology-news/paleontology/"),
+    ("Phys.org", "https://phys.org/rss-feed/archaeology-news/paleontology/"),
     ("scinexx", "http://feeds.feedburner.com/scinexx"),
     ("Spektrum der Wissenschaft", "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406"),
 ]
 MAX_ALTER_TAGE = 3      # Überlappung bei regulären täglichen Abrufen
 AUSGABE = "news.json"
 ARCHIV = "news-archiv.json"
-CROSSREF_API = "https://api.crossref.org/journals/1096-3642/works"
+JOURNALS = {
+    "1096-3642": "Zoological Journal of the Linnean Society",
+    "2193-0074": "Fossil Record",
+    "1937-2809": "Journal of Vertebrate Paleontology",
+    "1937-2337": "Journal of Paleontology",
+}
+SOURCE_HEADERS = {"User-Agent": "FossiliumNews/1.0 (+https://fossilium.org)"}
+
 
 def normalisiere_url(url):
     """Stabile URL für Archiv-Deduplizierung (Tracking-Parameter entfernt)."""
@@ -99,12 +107,34 @@ def _crossref_date(item):
     return None
 
 
+def _crossref_get(url, params=None):
+    """Retry a throttled public-registry request without overrunning Retry-After."""
+    for attempt in range(3):
+        response = requests.get(url, params=params, headers=SOURCE_HEADERS, timeout=(10, 30))
+        if getattr(response, "status_code", None) not in (429, 502, 503, 504) or attempt == 2:
+            break
+        wait = response.headers.get("Retry-After", "")
+        if wait and (not wait.isdecimal() or int(wait) > 20):
+            break
+        time.sleep(max(1, int(wait)) if wait else 2 ** (attempt + 1))
+    response.raise_for_status()
+    return response
+
+
+def _publication_month(item):
+    for key in ("published-online", "published", "issued"):
+        try:
+            year, month = item[key]["date-parts"][0]
+            return date(year, month, 1)
+        except (KeyError, TypeError, IndexError, ValueError):
+            continue
+    return None
+
+
 def _doi_metadata(doi):
     """Best-effort official DOI metadata lookup; never invents an abstract."""
     try:
-        response = requests.get("https://api.crossref.org/works/" + doi,
-                                headers={"User-Agent": "FossiliumNews/1.0"}, timeout=(10, 30))
-        response.raise_for_status()
+        response = _crossref_get("https://api.crossref.org/works/" + doi)
         message = response.json().get("message", {})
         return message if isinstance(message, dict) and normalisiere_doi(message.get("DOI")) == doi else {}
     except (requests.RequestException, ValueError, TypeError, KeyError):
@@ -134,8 +164,8 @@ def refresh_journal_candidate(candidate):
         result["journal_metadata"] = True
     return result
 
-def hole_journal_kandidaten(today=None):
-    """Fetch recent Zoological Journal of the Linnean Society works from Crossref."""
+def hole_journal_kandidaten(today=None, *, issn="1096-3642"):
+    """Read the actual journal contents, including titles with unfamiliar taxon names."""
     now = date.fromisoformat(today) if today else datetime.now(timezone.utc).date()
     start = now - timedelta(days=29)
     params = {"filter": f"from-pub-date:{start},until-pub-date:{now.isoformat()},type:journal-article",
@@ -144,8 +174,7 @@ def hole_journal_kandidaten(today=None):
     try:
         for _ in range(3):
             params["cursor"] = cursor
-            response = requests.get(CROSSREF_API, params=params, headers={"User-Agent": "FossiliumNews/1.0"}, timeout=(10, 30))
-            response.raise_for_status()
+            response = _crossref_get(f"https://api.crossref.org/journals/{issn}/works", params)
             message = response.json()["message"]
             items = message["items"]
             if not isinstance(items, list):
@@ -158,20 +187,11 @@ def hole_journal_kandidaten(today=None):
                 titles = item.get("title")
                 if not isinstance(titles, list):
                     continue
-                title = next((x.strip() for x in titles if isinstance(x, str) and x.strip()), "")
-                online_date = None
-                for key in ("published-online", "published", "issued"):
-                    field = item.get(key)
-                    if not isinstance(field, dict):
-                        continue
-                    try:
-                        online_date = date(*field["date-parts"][0])
-                    except (KeyError, IndexError, TypeError, ValueError):
-                        continue
-                    break
+                title = next((_plain_abstract(x) for x in titles if isinstance(x, str) and x.strip()), "")
+                online_date = _crossref_date(item)
                 if doi and title and len(abstract.split()) >= 20 and online_date and start <= online_date <= now:
                     study_date = online_date.isoformat()
-                    candidates.setdefault(doi, {"quelle": _journal_name(item) or "Zoological Journal of the Linnean Society",
+                    candidates.setdefault(doi, {"quelle": _journal_name(item) or JOURNALS[issn],
                         "titel": title, "url": "https://doi.org/" + doi, "text": abstract,
                         "news_datum": study_date, "study_datum": study_date, "doi": doi,
                         "journal_abstract": True})
@@ -179,7 +199,7 @@ def hole_journal_kandidaten(today=None):
             if not cursor or len(items) < params["rows"]:
                 break
     except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
-        print(f"::warning::Crossref-Journal konnte nicht gelesen werden: {type(exc).__name__}")
+        print(f"::warning::Crossref-Journal {issn} konnte nicht gelesen werden: {exc}")
     return list(candidates.values())
 
 def hole_breite_fachpublikationen(today=None):
@@ -189,11 +209,9 @@ def hole_breite_fachpublikationen(today=None):
     candidates, metadata_cache = {}, {}
     for query in ("dinosaur", "theropod", "pterosaur", "hadrosaur", "sauropodomorph", "mosasaur"):
         try:
-            response = requests.get("https://api.crossref.org/works", params={"query.title": query,
-                "filter": f"from-pub-date:{start},until-pub-date:{now.isoformat()},type:journal-article",
-                "rows": 100, "select": "DOI,title,abstract,published,published-online,container-title"},
-                headers={"User-Agent": "FossiliumNews/1.0"}, timeout=(10, 30))
-            response.raise_for_status()
+            response = _crossref_get("https://api.crossref.org/works", params={"query.title": query,
+                "filter": f"from-pub-date:{start.replace(day=1)},until-pub-date:{now.isoformat()},type:journal-article",
+                "rows": 100, "select": "DOI,title,abstract,published,published-online,container-title"})
             for item in response.json().get("message", {}).get("items", []):
                 if not isinstance(item, dict): continue
                 doi = normalisiere_doi(item.get("DOI", ""))
@@ -201,8 +219,13 @@ def hole_breite_fachpublikationen(today=None):
                 abstract = _plain_abstract(item.get("abstract", ""))
                 date_value = _crossref_date(item)
                 searchable = " ".join((title, abstract))
-                if not (doi and title and _JOURNAL_TERMS.search(searchable)
-                        and date_value and start <= date_value <= now):
+                if not (doi and title and _JOURNAL_TERMS.search(searchable)):
+                    continue
+                month = _publication_month(item) if date_value is None else None
+                if date_value:
+                    if not start <= date_value <= now:
+                        continue
+                elif month is None or month < start.replace(day=1) or month > now:
                     continue
                 detail = item
                 # Only a clearly dinosaur/paleontology-specific title gets a DOI fallback.
@@ -214,15 +237,21 @@ def hole_breite_fachpublikationen(today=None):
                 journal = _journal_name(detail) or _journal_name(item) or "Fachjournal (Crossref)"
                 candidate = {"quelle": journal, "titel": title,
                     "url": "https://doi.org/" + doi,
-                    "news_datum": date_value.isoformat(), "study_datum": date_value.isoformat(),
                     "doi": doi}
-                if len(abstract.split()) >= 20:
+                date_value = date_value or _crossref_date(detail)
+                if date_value:
+                    if not start <= date_value <= now:
+                        continue
+                    candidate.update(news_datum=date_value.isoformat(), study_datum=date_value.isoformat())
+                elif month:
+                    candidate["study_period"] = month.strftime("%Y-%m")
+                if date_value and len(abstract.split()) >= 20:
                     candidate.update(text=abstract, journal_abstract=True)
                 else:
                     candidate["journal_metadata"] = True
                 candidates.setdefault(doi, candidate)
         except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
-            print(f"::warning::Crossref-Fachpublikationen ({query}) nicht gelesen: {type(exc).__name__}")
+            print(f"::warning::Crossref-Fachpublikationen ({query}) nicht gelesen: {exc}")
     return list(candidates.values())
 
 
@@ -301,13 +330,12 @@ def rss_lookback(today, state_file=Path("news-pipeline-state.json")):
 
 def hole_kandidaten():
     """Every fresh feed entry is reviewed semantically, regardless of source."""
-    import calendar
     now = time.time()
     lookback = rss_lookback(datetime.fromtimestamp(now, timezone.utc).date())
     candidates = {}
     for source, url in FEEDS:
         try:
-            response = requests.get(url, timeout=(10, 30))
+            response = requests.get(url, headers=SOURCE_HEADERS, timeout=(10, 30))
             response.raise_for_status()
             if len(response.content) > 4_000_000:
                 raise ValueError("Feed zu groß")
@@ -317,9 +345,11 @@ def hole_kandidaten():
         except Exception as exc:
             print(f"::warning::Feed {source}: {type(exc).__name__}")
             continue
+        source_days = max(lookback, 21) if source == "Phys.org" else lookback
+        print(f"RSS {source}: {len(feed.entries)} Einträge", flush=True)
         for entry in feed.entries:
             stamp = entry.get("published_parsed") or entry.get("updated_parsed")
-            if stamp and now - calendar.timegm(stamp) > lookback * 86400:
+            if stamp and now - calendar.timegm(stamp) > source_days * 86400:
                 continue
             title = entry.get("title", "").strip()
             link = normalisiere_url(entry.get("link", ""))
@@ -336,7 +366,8 @@ def main():
         sys.exit("Fehler: ANTHROPIC_API_KEY ist nicht gesetzt.")
     candidates = hole_kandidaten()
     if os.environ.get("NEWS_JOURNAL_PILOT") == "1":
-        candidates.extend(hole_journal_kandidaten())
+        for issn in JOURNALS:
+            candidates.extend(hole_journal_kandidaten(issn=issn))
         candidates.extend(hole_breite_fachpublikationen())
     print(f"{len(candidates)} frische Meldungen; zusätzlich werden offene Artikel erneut bearbeitet.")
     limit = int(os.environ.get("NEWS_MAX_ARTICLES", "0"))

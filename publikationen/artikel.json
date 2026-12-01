@@ -1853,6 +1853,48 @@
       "bilder": [],
       "doi": "10.5710/peapa.30.07.2026.583",
       "mindestwoerter": 110
+    },
+    {
+      "slug": "argentinien-dinosaurierfaehrten-unter-der-trittflaeche",
+      "titel": "Warum eine Dinosaurierspur unter der Trittfläche schärfer sein kann",
+      "untertitel": "Im Nordwesten Argentiniens fanden Forschende mindestens 36 dreizehige Fußabdrücke. Manche zeichneten sich in der Schicht unter dem betretenen Boden deutlicher ab als an der Oberfläche. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "datum": "2026-12-01",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-11-03",
+      "doi": "10.1007/s12549-026-00736-y",
+      "original_url": "https://doi.org/10.1007/s12549-026-00736-y",
+      "original_quelle": "Palaeobiodiversity and Palaeoenvironments",
+      "lesestand": "Öffentliches Verlagsabstract geprüft.",
+      "mindestwoerter": 110,
+      "bilder": [],
+      "abschnitte": [
+        {
+          "titel": "Sieben Lagen auf rund 1,2 Metern",
+          "absatz": [
+            "Gabriel R. López-Isla und sein Team untersuchten ein 33 Meter mächtiges Gesteinsprofil an der Fundstelle Huichaira in der Yacoraite-Formation.[[S1]] Die Spuren häufen sich an seiner Basis. In einem rund 1,2 Meter mächtigen Abschnitt fanden die Forschenden sieben übereinanderliegende Kalksteinlagen mit Trittsiegeln.[[S1]] Mit Fotogrammetrie erfassten sie die Form der Abdrücke und untersuchten das Gestein der eigentlichen Trittfläche im Detail.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Wie der Tritt in die Tiefe wirkt",
+          "absatz": [
+            "Besonders aufschlussreich war der Vergleich zweier benachbarter Lagen. Ein Fuß trat auf die dritte Lage von unten. Der Druck verformte auch das Material in der zweiten Lage.[[S1]] Dort waren einzelne Konturen schärfer erkennbar als an der Stelle, die der Fuß berührt hatte.[[S1]] Das Team führt diesen Unterschied darauf zurück, wie fest die wassergesättigten Sedimente jeweils zusammenhielten.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Welche Tiere dort liefen",
+          "absatz": [
+            "Eine Spurform ordnet die Studie Hadrosauropodus zu. Sie liefert einen weiteren Hinweis auf Entenschnabeldinosaurier in der jüngsten Kreidezeit Nordwestargentiniens.[[S1]] Andere Abdrücke ähneln den Fußspuren von Theropoden. Bei einem Teil der dreizehigen Spuren bleibt die Zuordnung offen.[[S1]]"
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://link.springer.com/article/10.1007/s12549-026-00736-y",
+          "titel": "López-Isla et al. (2026), Palaeobiodiversity and Palaeoenvironments",
+          "umfang": "Öffentliches Abstract auf der Verlagsseite, 3. November 2026"
+        }
+      ]
     }
   ]
 }
