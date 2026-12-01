@@ -1,5 +1,4 @@
 name: Paläo-News aktualisieren
-# manueller Trigger nach Pipeline-Reparatur
 
 on:
   schedule:
@@ -17,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: fossilium-news
@@ -42,33 +42,37 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NEWS_JOURNAL_PILOT: '1'
-          NEWS_MAX_ARTICLES: ${{ inputs.max_articles || '0' }}
+          NEWS_MAX_ARTICLES: ${{ github.event_name == 'push' && '2' || inputs.max_articles || '0' }}
         run: python -u hole_news.py
 
       - name: Publikationsseiten prüfen
         run: python publikationen/render.py --check
 
       - name: Veröffentlichungsdaten und Status einchecken
+        id: save
         run: |
           git config user.name "fossilium-bot"
           git config user.email "actions@users.noreply.github.com"
           git add news.json news-archiv.json publikationen/ news-pipeline-state.json
+          if ! git diff --cached --quiet -- news.json news-archiv.json publikationen/; then
+            echo "public_changed=true" >> "$GITHUB_OUTPUT"
+          fi
           git diff --cached --quiet || git commit -m "Paläo-News vom $(date -u +%Y-%m-%d)"
           git pull --rebase origin main
           git push
 
-# trigger: broad journal intake validation
+      - name: Änderungen auf fossilium.org ausliefern
+        if: steps.save.outputs.public_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
 
-# trigger: local journal gate
-
-# trigger: journal DOI source fetch
-
-# trigger: include Crossref titles without abstracts
-
-# trigger: retry existing journal DOIs
-
-# trigger: Pensoft direct retrieval
-
-# trigger: metadata abstract fallback
-
-# trigger: robust meta extraction
+      - name: Zugang zum Nachrichtenanbieter prüfen
+        run: |
+          python - <<'PY'
+          import json, sys
+          with open("news-pipeline-state.json", encoding="utf-8") as file:
+              error = json.load(file)["last_run"].get("provider_error")
+          if error:
+              sys.exit(f"Nachrichtenanbieter nicht verfügbar: {error}. Offene Meldungen sind gespeichert.")
+          PY

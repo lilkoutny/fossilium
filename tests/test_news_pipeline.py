@@ -169,6 +169,54 @@ class PipelineIntegration(unittest.TestCase):
         never.assert_not_called()
         self.assertEqual(p.run([candidate], root=self.root, classifier=self.classifier, article_writer=self.short_writer)['ready'], 1)
 
+    def test_provider_auth_error_preserves_entire_queue_and_stops_calls(self):
+        response = Mock(status_code=401)
+        with patch.dict(p.os.environ, {"ANTHROPIC_API_KEY": "test"}), patch.object(p.requests, "post", return_value=response) as post:
+            result = p.run(self.candidates(23), root=self.root, fetcher=self.fetch, article_writer=self.writer)
+        post.assert_called_once()
+        self.assertEqual((result["provider_error"], result["pending"]), ("provider_http_401", 23))
+        state = json.loads((self.root / "news-pipeline-state.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(state["items"]), 23)
+        self.assertTrue(all(r["status"] == "pending" for r in state["items"]))
+
+    def test_provider_failure_during_writing_keeps_already_finished_page(self):
+        candidates = self.candidates(3)
+        writer = Mock(side_effect=[self.writer(candidates[0], self.fetch(candidates[0])), p.ProviderUnavailable(403)])
+        result = p.run(candidates, root=self.root, classifier=self.classifier, fetcher=self.fetch, article_writer=writer)
+        self.assertEqual((writer.call_count, result["ready"], result["pending"], result["provider_error"]), (2, 1, 2, "provider_http_403"))
+        feed = json.loads((self.root / "news.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(feed["meldungen"]), 1)
+
+    def test_title_only_waits_then_is_rehydrated_by_doi(self):
+        doi = "10.1000/fossil"
+        candidate = {"url": "https://doi.org/"+doi, "doi": doi, "titel": "Azhdarchidae", "quelle": "Test Journal", "journal_metadata": True}
+        never = Mock(side_effect=AssertionError("Title was taken for a source"))
+        empty = p.run([candidate], root=self.root, classifier=never, article_writer=never)
+        self.assertEqual(empty["pending"], 1)
+        never.assert_not_called()
+        detail = {**candidate, "journal_abstract": True, "text": "publisher-abstract " * 35, "study_datum": "2026-11-25"}
+        refresh = Mock(return_value=detail)
+        full = p.run([], root=self.root, journal_refresher=refresh, classifier=self.classifier, article_writer=self.short_writer)
+        refresh.assert_called_once()
+        self.assertEqual(self.calls, [1])
+        self.assertEqual(full["ready"], 1)
+        self.assertNotIn("publisher-abstract", (self.root / "news-pipeline-state.json").read_text(encoding="utf-8"))
+        self.assertEqual(json.loads((self.root / "news.json").read_text(encoding="utf-8"))["meldungen"][0]["study_datum"], "2026-11-25")
+
+    def test_old_title_exclusions_get_a_full_review_and_do_not_override_editorial_decisions(self):
+        reasons = ["Fachjournal-Titel enthält keinen direkten Dinosaurierbezug.", "Geprüft: heutige Vögel ohne Fossilbezug"]
+        rows = []
+        candidates = []
+        for i, reason in enumerate(reasons):
+            doi = f"10.1000/taxon-{i}"
+            candidate = {"url": "https://doi.org/"+doi, "doi": doi, "titel": "An unfamiliar taxon", "quelle": "Journal", "study_datum": "2026-11-20", "journal_abstract": True, "text": "abstract " * 35}
+            candidates.append(candidate)
+            rows.append({"url": candidate["url"], "candidate": candidate, "status": "excluded", "attempts": 1,
+                         "decision": {"url": candidate["url"], "relevant": False, "category": "excluded", "reason": reason}})
+        (self.root / "news-pipeline-state.json").write_text(json.dumps({"version": 1, "items": rows}), encoding="utf-8")
+        result = p.run(candidates, root=self.root, classifier=self.classifier, article_writer=self.short_writer)
+        self.assertEqual((self.calls, result["ready"]), ([1], 1))
+
     def test_news_source_requires_unambiguous_study_link(self):
         doi = '10.1093/zoolinnean/zlag162'
         reference = '<a href="https://doi.org/10.1000/other">Other study</a>'

@@ -1642,13 +1642,26 @@
           "url": "https://www.globaltimes.cn/page/202612/1375424.shtml",
           "titel": "Zhao Yusha, Global Times, 1. Dezember 2026",
           "umfang": "Bericht mit Angaben der beteiligten Forschenden; Fundumstände, Maße und Interpretation"
+        },
+        {
+          "id": "S3",
+          "url": "https://doi.org/10.1038/s41598-019-38633-4",
+          "titel": "Kim et al. (2019), Scientific Reports 9, 2039",
+          "umfang": "Vergleichsstudie zu Minisauripus-Fährten aus Südkorea"
+        },
+        {
+          "id": "S4",
+          "url": "https://doi.org/10.1038/srep21138",
+          "titel": "Xing et al. (2016), Scientific Reports 6, 21138",
+          "umfang": "Vergleichsstudie zur Erhaltung von Sauropodenspuren bei Yanguoxia"
         }
       ],
       "abschnitte": [
         {
           "titel": "Drei Gruppen auf engem Raum",
           "absatz": [
-            "Die Platten stammen aus der Gegend von Yanguoxia im Kreis Yongjing. Dort sind Spuren aus der frühen Kreide überliefert.[[S1]][[S2]] Sieben der 130 Abdrücke ordnet das Team theropoden Dinosauriern außerhalb der Vögel zu, 63 stammen von Vögeln und 60 von Flugsauriern.[[S2]] Gezählt wurden dabei einzelne Abdrücke. Schon ein einziges Tier kann auf seinem Weg mehrere hinterlassen.[[S2]]"
+            "Die Platten stammen aus der Gegend von Yanguoxia im Kreis Yongjing. Dort sind Spuren aus der frühen Kreide überliefert.[[S1]][[S2]] Sieben der 130 Abdrücke ordnet das Team theropoden Dinosauriern außerhalb der Vögel zu, 63 stammen von Vögeln und 60 von Flugsauriern.[[S2]] Gezählt wurden dabei einzelne Abdrücke. Schon ein einziges Tier kann auf seinem Weg mehrere hinterlassen.[[S2]]",
+            "Die Verteilung fällt erst auf, wenn man die 63 Vogelabdrücke und die 60 Abdrücke der Flugsaurier zusammenzählt. Von den 130 Spuren bleiben dann nur sieben für die übrigen Dinosaurier.[[S2]] Für eine Bestandsaufnahme der Tiere am See eignen sich diese Anteile kaum. Die sechs Schritte der kleinen Dinosaurierfährte machen das anschaulich: Ein Tier allein wäre für fast die gesamte dritte Gruppe von Abdrücken verantwortlich.[[S2]]"
           ]
         },
         {
@@ -1660,7 +1673,20 @@
         {
           "titel": "Was die Nähe der Spuren verrät",
           "absatz": [
-            "Die Forschenden schlagen ein Seeufer als Schauplatz vor. Als der Wasserstand sank, könnte für kleine Tiere vorübergehend ein Platz zur Nahrungssuche frei geworden sein.[[S2]] Die Verteilung der Abdrücke passt zu dieser Erklärung. Ob Vögel, Flugsaurier und kleine Dinosaurier tatsächlich gleichzeitig fraßen, bleibt offen.[[S2]]"
+            "Die Forschenden schlagen ein Seeufer als Schauplatz vor. Als der Wasserstand sank, könnte für kleine Tiere vorübergehend ein Platz zur Nahrungssuche frei geworden sein.[[S2]] Die Verteilung der Abdrücke passt zu dieser Erklärung. Ob Vögel, Flugsaurier und kleine Dinosaurier tatsächlich gleichzeitig fraßen, bleibt offen.[[S2]]",
+            "Auch im Gestein neben den Fußspuren suchte das Team nach Hinweisen. Dort erkannte es Wellenrippeln und Spuren von Wirbellosen.[[S2]] Solche Beobachtungen stützen die Vorstellung eines zeitweise erreichbaren Futterplatzes. Was ein einzelnes Tier dort fraß oder welches von zweien zuerst kam, verraten sie nicht.[[S2]]"
+          ]
+        },
+        {
+          "titel": "Was sich an einem winzigen Fußabdruck ablesen lässt",
+          "absatz": [
+            "Einen Vergleich bieten Fährten der gleichen Spurengattung aus der südkoreanischen Jinju-Formation. Kyung Soo Kim und sein Team beschrieben dort sogar den Abdruck der Haut unter den Füßen. Die einzelnen Felder des Hautmusters maßen weniger als einen halben Millimeter.[[S3]] Das Muster war über die ganze Auftrittsfläche und in jedem Tritt einer Spurfolge zu sehen.[[S3]] Ein günstiger Untergrund konnte bei einem so kleinen Tier also Details festhalten, die weit feiner waren als die Umrisse der drei Zehen.[[S3]] Für Gansu ist die Frage eine andere. Dort interessiert, wie die Tritte verschiedener Gruppen auf einer kleinen Fläche zueinander liegen.[[S1]][[S2]]"
+          ]
+        },
+        {
+          "titel": "Der Boden schreibt an der Fährte mit",
+          "absatz": [
+            "Wie stark der Untergrund das Ergebnis verändert, zeigt ein älterer Fund aus derselben Gegend in Gansu. Bei großen langhalsigen Dinosauriern waren stellenweise nur die Krallenspitzen der Hinterfüße im Sand erhalten.[[S4]] Das Team erklärte das mit zwei Schichten. Die Tiere liefen auf weichem Schlamm und Schluff. Ihre Krallen drangen beim Auftreten bis in den Sand darunter vor. In dieser tieferen Lage hinterließ also nur ein Teil jedes Fußes seine Spur.[[S4]] Für die neun neuen Platten lohnt sich derselbe genaue Blick. Messbar sind Zahl, Form und Anordnung der Abdrücke. Der Schritt von diesen Beobachtungen zu einem gemeinsam genutzten Futterplatz bleibt eine Deutung.[[S2]][[S4]]"
           ]
         }
       ]
