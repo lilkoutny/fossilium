@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 47,
+      "attempts": 48,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 39,
+      "attempts": 40,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 20,
+      "attempts": 21,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8341,7 +8341,7 @@
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
       "last_attempt": "2026-12-01",
-      "error": "deferred:manual_run_limit"
+      "error": "article:HTTPError"
     },
     {
       "url": "https://www.spektrum.de/news/merkursonde-bepicolombo-erreicht-ihr-ziel/2355564",
@@ -12910,8 +12910,8 @@
     },
     {
       "url": "https://phys.org/news/2026-11-neutrons-death-metal-tiny-prehistoric.html",
-      "status": "pending",
-      "attempts": 1,
+      "status": "excluded",
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "candidate": {
         "quelle": "Phys.org",
@@ -12922,9 +12922,9 @@
       },
       "decision": {
         "url": "https://phys.org/news/2026-11-neutrons-death-metal-tiny-prehistoric.html",
-        "relevant": true,
-        "category": "dinosaur",
-        "reason": "Behandelt ein fossiles Reptil-Taxon aus dem Jura (156 Millionen Jahre alt) aus Wyoming. Die Beschreibung deutet auf ein unbekanntes Reptil-Taxon hin, das systematisch als Dinosaurier oder Dinosaurerverwandter einzuordnen ist."
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Meilynodraco amonamarthi ist ein Choristodere, eine ausgestorbene Reptiliengruppe, die weder zu den Dinosauriern noch zu den in der Policy definierten Gruppen (Flugsaurier, marine Reptilien wie Ichthyosaurier/Plesiosaurier/Mosasaurier/marine Krokodile, frühe Vögel mit Dinosaurierbezug) gehört. Choristoderes sind eine separate Reptilienlinie ohne direkten Dinosaurierbezug."
       },
       "last_attempt": "2026-12-01",
       "error": "deferred:manual_run_limit"
@@ -12952,7 +12952,7 @@
     {
       "url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "candidate": {
         "quelle": "Phys.org",
@@ -13073,7 +13073,7 @@
     {
       "url": "https://phys.org/news/2026-11-newly-south-african-dinosaur-heavyweight.html",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "candidate": {
         "quelle": "Phys.org",
@@ -13338,8 +13338,8 @@
     },
     {
       "url": "https://doi.org/10.3390/d18110716",
-      "status": "pending",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "candidate": {
         "quelle": "Diversity",
@@ -13354,10 +13354,10 @@
         "url": "https://doi.org/10.3390/d18110716",
         "relevant": true,
         "category": "dinosaur",
-        "reason": "Erste sauropodomorphe Ichniten (Fußabdrücke) aus dem späten Trias von Südostasien – zentral ist die Verbreitung und Diversifizierung früher Sauropodomorphen Dinosaurier."
+        "reason": "Behandelt Late Triassic Sauropodomorph-Fährten aus Thailand. Sauropodomorphen sind frühe Dinosaurier und gehören damit zum zentralen Thema von Fossilium. Die Studie untersucht ihre Verbreitung und Evolution auf Pangea im unmittelbaren Dinosaurier-Kontext."
       },
       "last_attempt": "2026-12-01",
-      "error": "deferred:manual_run_limit"
+      "publication": "/publikationen/erste-sauropodomorpha-spuren-der-sp-ten-trias-aus-s-dostasien-0ad4dc728b/"
     },
     {
       "url": "https://doi.org/10.1016/j.cub.2026.09.036",
@@ -13377,9 +13377,9 @@
   ],
   "last_run": {
     "date": "2026-12-01",
-    "ready": 2,
-    "excluded": 30,
-    "pending": 17
+    "ready": 1,
+    "excluded": 1,
+    "pending": 15
   },
   "last_successful_review": "2026-12-01"
 }

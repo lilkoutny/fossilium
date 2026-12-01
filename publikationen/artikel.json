@@ -1967,6 +1967,42 @@
       "bilder": [],
       "doi": "10.1111/pala.70096",
       "mindestwoerter": 450
+    },
+    {
+      "slug": "erste-sauropodomorpha-spuren-der-sp-ten-trias-aus-s-dostasien-0ad4dc728b",
+      "titel": "Erste Sauropodomorpha-Spuren der Späten Trias aus Südostasien",
+      "untertitel": "Forscher beschreiben Dinosaurierspuren aus dem nordöstlichen Thailand, die als älteste bekannte Sauropodomorpha-Fährten Südostasiens gelten. Der Fund stammt aus fluvialen bis lakustrinen Ablagerungen des Noriums und liefert neue Hinweise auf die frühe geografische Ausbreitung dieser Dinosauriergruppe über den Superkontinent Pangea. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Beschreibung der Fundstätte und des Materials",
+          "absatz": [
+            "Die sogenannte Tad-Yai-Assemblage umfasst 49 einzelne Spuren, die drei in situ erhaltene Fährten bilden, darunter 15 Manus-Pes-Paare.[[S1]] Die Fußabdrücke zeigen lang-ovale Pes-Eindrücke sowie gerundete bis schwach halbmondförmige Manus-Eindrücke, die anteromedial zur Pes-Position liegen.[[S1]] Einzelne Zehenabdrücke sind nicht erhalten; die Fährtenkonfiguration weist eine breite Spurweite und moderate Heteropodität auf.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einordnung und Bedeutung",
+          "absatz": [
+            "Aufgrund der konsistenten Manus-Pes-Beziehung und der Fährtengeometrie ordnen die Autoren das Material einer basalen Sauropodomorpha-Gruppe zu, ohne eine Gattung benennen zu können.[[S1]] Ein globaler Vergleich mit gleichaltrigen Fährten aus Gondwana und Laurasia zeigt, dass die Tad-Yai-Spuren eine ungewöhnliche Kombination aus breiter Spurweite und moderater Heteropodität aufweisen.[[S1]] Der Fund erweitert die bekannte Verbreitung quadrupeder Sauropodomorpha auf den Indochina-Block und gilt laut Abstract als Beleg für eine frühe Ausbreitung dieser Dinosaurier über Ostpangea.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-01",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-11-19",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Diversity",
+      "original_url": "https://doi.org/10.3390/d18110716",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.3390/d18110716",
+          "titel": "The First Late Triassic Sauropodomorph Tracks from Southeast Asia and Their Implications for Early Sauropodomorph Dispersal Across Pangea",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.3390/d18110716",
+      "mindestwoerter": 110
     }
   ]
 }
