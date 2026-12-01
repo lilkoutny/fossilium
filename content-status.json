@@ -1,9 +1,26 @@
 {
   "version": 1,
-  "updated": "2026-12-01T19:09:40.601240+00:00",
+  "updated": "2026-12-01T19:11:15.573078+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "f4af5b1661847f17f1b08f7f5c078656",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261106174535.htm",
+      "title": "Kolumbianische Fossilien zeigen Koexistenz alter und neuer Tiergruppen im Frühen Kreide-Ozean",
+      "state": "blocked",
+      "stage": "scoring",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-01T19:11:15.571170+00:00",
+      "sources": [
+        {
+          "url": "http://dx.doi.org/10.3389/fevo.2026.1848892"
+        }
+      ],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "68b90cd4d1213024de49f58aaf268dfa",
       "url": "https://phys.org/news/2026-10-dinosaur-fossil-mini-rex-sold.html",
@@ -383,19 +400,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-11-09T13:33:59.009995+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "f4af5b1661847f17f1b08f7f5c078656",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261106174535.htm",
-      "title": "Kolumbianische Fossilien zeigen Koexistenz alter und neuer Tiergruppen im Frühen Kreide-Ozean",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-11-09T13:33:58.576873+00:00",
       "sources": [],
       "score": null,
       "script": null,
