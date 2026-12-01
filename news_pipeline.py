@@ -148,7 +148,11 @@ def clean_source_html(raw, minimum=180, *, parser=None):
 
 def fetch_source(candidate):
     started = time.monotonic()
-    with requests.get(candidate["url"], headers={"User-Agent": "FossiliumNews/1.0 (+https://fossilium.org)"}, timeout=(10, 30), stream=True) as response:
+    source_url = candidate["url"]
+    match = re.fullmatch(r"https://doi\\.org/10\\.3897/fr\\.29\\.(\\d+)", source_url)
+    if match:
+        source_url = "https://fr.pensoft.net/article/" + match.group(1) + "/"
+    with requests.get(source_url, headers={"User-Agent": "FossiliumNews/1.0 (+https://fossilium.org)"}, timeout=(10, 30), stream=True) as response:
         response.raise_for_status()
         if "html" not in response.headers.get("content-type", "").lower(): raise ValueError("Keine HTML-Quelle")
         chunks, size = [], 0
