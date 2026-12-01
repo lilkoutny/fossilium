@@ -1,9 +1,22 @@
 {
   "version": 1,
-  "updated": "2026-12-01T19:11:15.573078+00:00",
+  "updated": "2026-12-01T19:12:54.403040+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "ba5ec6a20f35cc43710e1fec3bd2f744",
+      "url": "https://phys.org/news/2026-10-ancient-alberta-fish-fossils-reveal.html",
+      "title": "Urzeitliche Fische aus Alberta enthüllen Dinosaurier-Zeitalter in Nordamerika",
+      "state": "failed",
+      "stage": "research",
+      "reason": "technical_error",
+      "updated": "2026-12-01T19:12:54.400830+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "f4af5b1661847f17f1b08f7f5c078656",
       "url": "https://www.sciencedaily.com/releases/2026/11/261106174535.htm",
@@ -387,19 +400,6 @@
       "stage": "research",
       "reason": "",
       "updated": "2026-11-10T13:13:19.433952+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "ba5ec6a20f35cc43710e1fec3bd2f744",
-      "url": "https://phys.org/news/2026-10-ancient-alberta-fish-fossils-reveal.html",
-      "title": "Urzeitliche Fische aus Alberta enthüllen Dinosaurier-Zeitalter in Nordamerika",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-09T13:33:59.009995+00:00",
       "sources": [],
       "score": null,
       "script": null,
