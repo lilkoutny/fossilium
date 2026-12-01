@@ -458,6 +458,12 @@
           "url": "https://doi.org/10.1073/pnas.2614248123",
           "titel": "Heme signatures in mineralized red blood cells within vascular canals of a 115-million-year-old dinosaur bone",
           "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        },
+        {
+          "id": "S5",
+          "url": "https://phys.org/news/2026-11-blood-bone.html",
+          "titel": "Phys.org / Particle, 24. November 2026",
+          "umfang": "Weiterer Bericht über denselben untersuchten Knochen von Aratasaurus."
         }
       ],
       "bilder": [],
@@ -1961,66 +1967,6 @@
       "bilder": [],
       "doi": "10.1111/pala.70096",
       "mindestwoerter": 450
-    },
-    {
-      "slug": "h-moglobin-spuren-in-115-millionen-jahre-altem-dinosaurierknochen-353d26f754",
-      "titel": "Hämoglobin-Spuren in 115 Millionen Jahre altem Dinosaurierknochen entdeckt",
-      "untertitel": "Forschende haben in einem fossilen Knochen des brasilianischen Dinosauriers Aratasaurus museunacionali Moleküle nachgewiesen, die vom Blutfarbstoff Häm abstammen. Dies gilt laut Nachrichtenbericht als bisher einzigartige Entdeckung. Die zugrunde liegende Studie wurde im Volltext nicht geprüft.",
-      "abschnitte": [
-        {
-          "titel": "Der Dinosaurier aus Brasilien",
-          "absatz": [
-            "Aratasaurus museunacionali war ein Theropode, der auf zwei Beinen lief und zur selben Großgruppe wie Velociraptoren, Tyrannosaurier und moderne Vögel zählte.[[S1]] Das Tier lebte in der Frühen Kreidezeit in dem Gebiet, das heute Brasilien ist, vor etwa 115 Millionen Jahren.[[S1]] Der wissenschaftliche Name bezieht sich auf ein besonderes Kapitel der Fundgeschichte des Fossils.[[S1]]"
-          ]
-        },
-        {
-          "titel": "Eine ungewöhnliche Erhaltungsgeschichte",
-          "absatz": [
-            "Das fossile rechte Hinterbein wurde in einer Gipsmine entdeckt, nachdem es mehrere Sprengungen im Rahmen des Bergbaus überstanden hatte.[[S1]] Anschließend überlebte der Fund den Brand des Nationalmuseums von Brasilien im Jahr 2018, bei dem fast 20 Millionen Objekte vernichtet wurden, weil das Fossil in einem separaten Nebengebäude untergebracht war, das vom Feuer verschont blieb.[[S1]] Der Artname des Dinosauriers erinnert ausdrücklich an diesen Umstand.[[S1]]"
-          ]
-        },
-        {
-          "titel": "Erhaltungsbedingungen als Hypothese",
-          "absatz": [
-            "Das Forschungsteam nimmt an, dass die Überreste des Tieres rasch in Sediment eingebettet wurden, in einer Umgebung mit wenig Sauerstoff, aber hoher mikrobieller Aktivität.[[S1]] Laut einer im Bericht zitierten Aussage von Kliti Grice hätten mikrobielle Gemeinschaften einen Biofilm um den Knochen gebildet und diesen so vor Zersetzung geschützt.[[S1]] Es handelt sich dabei um eine Hypothese des Teams, keine gesicherte Feststellung.[[S1]]"
-          ]
-        },
-        {
-          "titel": "Häm im Knochen – der chemische Befund",
-          "absatz": [
-            "Die Forschenden untersuchten den fossilen Knochen mit Elektronenmikroskopie und stellten dabei kleine ovale Strukturen in den Gefäßkanälen des Knochens fest, wo sich ehemals Blutgefäße befanden.[[S1]] Die chemische Analyse ergab, dass diese Strukturen Moleküle enthalten, die von Häm abstammen – einem Molekül, das im menschlichen und tierischen Blut Bestandteil des Sauerstofftransportproteins Hämoglobin ist.[[S1]] Häm besitzt ein Eisenatom im Zentrum eines Ringes aus weiteren Atomen und bindet Sauerstoff.[[S1]]"
-          ]
-        },
-        {
-          "titel": "Interpretation und Grenzen",
-          "absatz": [
-            "Das Team interpretierte die ovalen Strukturen als möglicherweise mineralisch erhaltene rote Blutkörperchen, deren Form konserviert wurde.[[S1]] Diese Interpretation ist ausdrücklich nicht bestätigt; die Identität der Strukturen bleibt ungeklärt.[[S1]] Laut Nachrichtenbericht bezeichnete Grice den Nachweis intakter Häm-abgeleiteter Moleküle in einem 115 Millionen Jahre alten Fossil als bemerkenswerten Fund, ohne dass die Meldung diese Einschätzung weiter belegt.[[S1]]"
-          ]
-        },
-        {
-          "titel": "Einordnung des Befunds",
-          "absatz": [
-            "Der Bericht beschreibt den Nachweis häm-abgeleiteter Moleküle in diesem Fossil als bisher einmalig.[[S1]] Aussagen über das Verhalten, die Ernährung oder weitere biologische Eigenschaften von Aratasaurus museunacionali lassen sich aus dem Befund nicht ableiten und sind in der Quelle nicht enthalten.[[S1]]"
-          ]
-        }
-      ],
-      "datum": "2026-12-01",
-      "news_datum": "2026-11-24",
-      "study_datum": "Nicht unabhängig geprüft",
-      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
-      "original_quelle": "Phys.org",
-      "original_url": "https://phys.org/news/2026-11-blood-bone.html",
-      "quellen": [
-        {
-          "id": "S1",
-          "url": "https://phys.org/news/2026-11-blood-bone.html",
-          "titel": "Getting blood out of bone",
-          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
-        }
-      ],
-      "bilder": [],
-      "doi": "10.1093/ahr/rhz177",
-      "mindestwoerter": 300
     }
   ]
 }

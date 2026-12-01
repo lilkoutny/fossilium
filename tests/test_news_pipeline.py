@@ -230,4 +230,9 @@ class PipelineIntegration(unittest.TestCase):
                     request.return_value.__enter__.return_value = response
                     source = p.fetch_source(self.candidates(1)[0])
                 self.assertEqual(source['study_doi'], expected)
+
+    def test_incidental_museum_fire_link_does_not_identify_a_dinosaur_study(self):
+        parser = p.SourceParser()
+        parser.feed('<article><p>Beim Museumsbrand wurden <a href="https://doi.org/10.1093/ahr/rhz177">Millionen Objekte zerstört</a>.</p></article>')
+        self.assertEqual(parser.doi_links, set())
 if __name__=='__main__': unittest.main()

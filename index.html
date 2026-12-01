@@ -806,7 +806,7 @@ function newsAdresse(value){
 function sammleNews(archiv,aktuell){
   const alle = new Map();
   const gesperrt=new Set([archiv,aktuell].flatMap(d=>Array.isArray(d?.meldungen)?d.meldungen:[])
-    .filter(m=>m?.relevant===false).map(m=>newsAdresse(m.url)));
+    .filter(m=>m?.relevant===false || m?.duplikat_von).map(m=>newsAdresse(m.url)));
   [archiv,aktuell].forEach(daten=>{
     (Array.isArray(daten?.meldungen) ? daten.meldungen : []).forEach(m=>{
       if(!m || typeof m.titel!=="string" || !m.titel.trim() || typeof m.zusammenfassung!=="string") return;

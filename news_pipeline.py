@@ -122,6 +122,7 @@ class SourceParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.stack, self.article, self.primary, self.body, self.date = [], [], [], [], ""
         self.doi_links = set()
+        self.link_doi, self.link_text = "", []
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "meta" and a.get("property", a.get("name", "")) in ("article:published_time", "citation_publication_date", "date"):
@@ -135,17 +136,22 @@ class SourceParser(HTMLParser):
         article = parent[2] or tag == "article" or primary
         paragraph = parent[3] or tag in ("p", "h1", "h2", "h3", "li", "blockquote")
         href = a.get("href") or ""
-        if tag == "a" and not blocked and (article or paragraph) and re.match(r"https?://(?:dx\.)?doi\.org/", href, re.I):
-            doi = normalized_doi(href)
-            if doi:
-                self.doi_links.add(doi)
+        if tag == "a" and not blocked and (article or paragraph):
+            self.link_doi, self.link_text = normalized_doi(href), []
         self.stack.append((tag, blocked, article, paragraph, primary))
     def handle_endtag(self, tag):
+        if tag == "a" and self.link_doi:
+            label = " ".join(self.link_text).strip()
+            if normalized_doi(label) == self.link_doi or re.search(r"\b(?:study|paper|publication|doi|studie)\b", label, re.I):
+                self.doi_links.add(self.link_doi)
+            self.link_doi, self.link_text = "", []
         for i in range(len(self.stack)-1, -1, -1):
             if self.stack[i][0] == tag:
                 del self.stack[i:]
                 break
     def handle_data(self, text):
+        if self.link_doi:
+            self.link_text.append(text)
         if self.stack and not self.stack[-1][1] and self.stack[-1][3]:
             self.body.append(text)
             if self.stack[-1][2]: self.article.append(text)
