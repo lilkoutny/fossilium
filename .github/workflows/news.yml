@@ -6,7 +6,7 @@ on:
     - cron: "0 5 * * *"   # jeden Tag um 5:00 UTC (7:00 deutscher Sommerzeit)
   push:
     branches: [main]
-    paths: [".github/workflows/news.yml"]
+    paths: [".github/workflows/news.yml", "hole_news.py", "news_pipeline.py"]
   workflow_dispatch:
     inputs:
       max_articles:
