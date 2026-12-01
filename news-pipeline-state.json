@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 39,
+      "attempts": 40,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 31,
+      "attempts": 32,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -8350,7 +8350,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 12,
+      "attempts": 13,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -9457,7 +9457,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9472,7 +9472,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9487,7 +9487,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9502,7 +9502,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9517,7 +9517,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9532,7 +9532,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9547,7 +9547,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9562,7 +9562,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9577,7 +9577,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9592,7 +9592,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9607,7 +9607,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9622,7 +9622,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9637,7 +9637,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9652,7 +9652,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9667,7 +9667,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9682,7 +9682,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9697,7 +9697,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9712,7 +9712,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9727,7 +9727,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9742,7 +9742,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9757,7 +9757,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9772,7 +9772,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9787,7 +9787,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9802,7 +9802,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9817,7 +9817,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9832,7 +9832,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9847,7 +9847,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9862,7 +9862,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9877,7 +9877,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9892,7 +9892,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9907,7 +9907,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9922,7 +9922,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9937,7 +9937,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9952,7 +9952,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9967,7 +9967,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9982,7 +9982,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9997,7 +9997,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10012,7 +10012,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10027,7 +10027,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10042,7 +10042,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10057,7 +10057,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10072,7 +10072,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10087,7 +10087,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10102,7 +10102,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10117,7 +10117,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10132,7 +10132,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10149,11 +10149,16 @@
         "doi": "10.1093/zoolinnean/zlag191",
         "journal_abstract": true
       },
-      "status": "pending",
-      "attempts": 3,
+      "status": "excluded",
+      "attempts": 4,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag191",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+      }
     },
     {
       "url": "https://doi.org/10.1093/zoolinnean/zlag195",
@@ -10167,11 +10172,16 @@
         "doi": "10.1093/zoolinnean/zlag195",
         "journal_abstract": true
       },
-      "status": "pending",
-      "attempts": 3,
+      "status": "excluded",
+      "attempts": 4,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag195",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+      }
     },
     {
       "url": "https://doi.org/10.3897/fr.29.208273",
@@ -10188,7 +10198,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10206,7 +10216,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10224,7 +10234,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10242,7 +10252,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10260,7 +10270,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10278,7 +10288,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10296,7 +10306,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10314,7 +10324,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10332,7 +10342,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10350,7 +10360,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10368,7 +10378,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10386,7 +10396,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10404,7 +10414,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10422,7 +10432,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10440,7 +10450,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10458,7 +10468,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10476,7 +10486,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10494,7 +10504,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10512,7 +10522,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10530,7 +10540,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10548,7 +10558,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10566,7 +10576,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10584,7 +10594,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10602,7 +10612,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10620,7 +10630,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10638,7 +10648,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10656,7 +10666,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10674,7 +10684,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10692,7 +10702,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10710,7 +10720,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10728,7 +10738,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10746,7 +10756,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10764,7 +10774,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10782,7 +10792,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10800,7 +10810,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10818,7 +10828,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10836,7 +10846,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10854,7 +10864,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10872,7 +10882,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10890,7 +10900,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10908,7 +10918,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10926,7 +10936,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10944,7 +10954,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10962,7 +10972,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10980,7 +10990,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -10998,7 +11008,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11016,7 +11026,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11034,7 +11044,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11052,7 +11062,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11070,7 +11080,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11088,7 +11098,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11106,7 +11116,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11124,7 +11134,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11142,7 +11152,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11160,7 +11170,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11178,7 +11188,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11196,7 +11206,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11214,7 +11224,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11232,7 +11242,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11250,7 +11260,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11268,7 +11278,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11286,7 +11296,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11304,7 +11314,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11322,7 +11332,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11340,7 +11350,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11358,7 +11368,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11376,7 +11386,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11394,7 +11404,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11412,7 +11422,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11430,7 +11440,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11448,7 +11458,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11466,7 +11476,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11484,7 +11494,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11502,7 +11512,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11520,7 +11530,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11538,7 +11548,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11556,7 +11566,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11574,7 +11584,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11592,7 +11602,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11610,7 +11620,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11628,7 +11638,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11646,7 +11656,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11664,7 +11674,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11682,7 +11692,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11700,7 +11710,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11718,7 +11728,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11736,7 +11746,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11754,7 +11764,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11772,7 +11782,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11790,7 +11800,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11808,7 +11818,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11826,7 +11836,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11844,7 +11854,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11862,7 +11872,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11880,7 +11890,7 @@
       "status": "pending",
       "attempts": 2,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11898,7 +11908,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11916,7 +11926,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11934,7 +11944,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11952,7 +11962,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11970,7 +11980,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -11988,7 +11998,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -12006,7 +12016,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -12024,7 +12034,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -12042,7 +12052,7 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     },
     {
@@ -12060,14 +12070,14 @@
       "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
+      "error": "deferred:journal_abstract_unavailable",
       "last_attempt": "2026-12-01"
     }
   ],
   "last_run": {
     "date": "2026-12-01",
     "ready": 0,
-    "excluded": 0,
-    "pending": 156
+    "excluded": 2,
+    "pending": 154
   }
 }
