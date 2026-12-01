@@ -68,3 +68,5 @@ jobs:
 # trigger: retry existing journal DOIs
 
 # trigger: Pensoft direct retrieval
+
+# trigger: metadata abstract fallback
