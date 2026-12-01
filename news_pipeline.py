@@ -163,7 +163,14 @@ def fetch_source(candidate):
         encoding = response.encoding if "charset=" in response.headers.get("content-type", "").lower() else "utf-8"
         raw = b"".join(chunks).decode(encoding or "utf-8", errors="replace")
     parser = SourceParser()
-    text, date = clean_source_html(raw, parser=parser)
+    try:
+        text, date = clean_source_html(raw, parser=parser)
+    except ValueError:
+        meta = re.search(r'<meta[^>]+(?:name|property)=["\\'](?:description|og:description)["\\'][^>]+content=["\\'](.*?)["\\']', raw, re.I | re.S)
+        if not meta: raise
+        text = html.unescape(re.sub(r"\\s+", " ", meta.group(1))).strip()
+        if len(text.split()) < 20: raise
+        date = parser.date
     dois = parser.doi_links
     for raw_doi in re.findall(r"(?:\bdoi\s*:\s*|https?://(?:dx\.)?doi\.org/)(10\.\d{4,9}/[-._;()/:a-z0-9]+)", text, re.I):
         doi = normalized_doi(raw_doi)
