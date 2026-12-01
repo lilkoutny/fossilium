@@ -1,9 +1,61 @@
 {
   "version": 1,
-  "updated": "2026-12-01T21:29:58.638145+00:00",
+  "updated": "2026-12-01T21:36:24.119231+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "991e1d4b5a41def235a60eb902d6e65a",
+      "url": "https://www.sciencedaily.com/releases/2026/10/261014015457.htm",
+      "title": "Jahrzehnte im Museumsdepot: Neues Fossil belegt europäische Megaraptoren",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-01T21:36:24.027446+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "29f678a36e066b07b54743c29b4b88e8",
+      "url": "https://doi.org/10.1007/s12549-026-00736-y",
+      "title": "Warum eine Dinosaurierspur unter der Trittfläche schärfer sein kann",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-01T21:36:23.365921+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "353d26f75486e4f4165298bdada52814",
+      "url": "https://phys.org/news/2026-11-blood-bone.html",
+      "title": "Hämoglobin-Spuren in 115 Millionen Jahre altem Dinosaurierknochen entdeckt",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-01T21:36:23.100301+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "c2b854f17bf6cc19518fff15ca7ef5df",
+      "url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
+      "title": "Fleischreißen wie Adler: Experiment zeigt, wie Theropoden fraßen",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-01T21:36:23.097237+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "06c161ac8d6feb2ddefa4a0422cf7526",
       "url": "https://www.sciencedaily.com/releases/2026/11/261112230502.htm",
@@ -473,19 +525,6 @@
           "url": "https://www.nature.com/articles/2271339a0"
         }
       ],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "991e1d4b5a41def235a60eb902d6e65a",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261014015457.htm",
-      "title": "Jahrzehnte im Museumsdepot: Neues Fossil belegt europäische Megaraptoren",
-      "state": "blocked",
-      "stage": "research",
-      "reason": "api_not_enabled",
-      "updated": "2026-11-15T12:27:35.433209+00:00",
-      "sources": [],
       "score": null,
       "script": null,
       "review": null
