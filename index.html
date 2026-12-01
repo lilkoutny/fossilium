@@ -814,7 +814,7 @@ function sammleNews(archiv,aktuell){
       const alt=alle.get(url);
       alle.set(url,{titel:m.titel.trim(),zusammenfassung:m.zusammenfassung,
         quelle:typeof m.quelle==="string" ? m.quelle : new URL(url).hostname,url,
-        datum:newsDatum(m.news_datum) || alt?.datum || newsDatum(m.datum), relevant:true,
+        datum:newsDatum(m.news_datum) || newsDatum(m.study_datum) || alt?.datum || newsDatum(m.datum), relevant:true,
         relevanz_kategorie:m.relevanz_kategorie || alt?.relevanz_kategorie || "ungeprüft",
         relevanz_begruendung:m.relevanz_begruendung || alt?.relevanz_begruendung || ""});
     });
@@ -874,8 +874,8 @@ async function ladeNews(){
     const daten=aktuell.status==="fulfilled" ? aktuell.value : null;
     const bestand=archiv.status==="fulfilled" ? archiv.value : null;
     if(!daten && !bestand) throw new Error("News nicht erreichbar");
-    const alle=sammleNews(bestand,daten),stand=newsDatum(daten?.stand)||newsDatum(bestand?.stand);
-    document.getElementById("newsStand").textContent=stand ? "Stand: "+newsDatumText(stand) : "";
+    const alle=sammleNews(bestand,daten);
+    document.getElementById("newsStand").textContent=alle[0]?.datum ? "Neueste Meldung vom "+newsDatumText(alle[0].datum) : "";
     zeichneNews(alle,Boolean(bestand));
     if(!alle.length){
       hinweis.textContent = "Für den aktuellen Stand liegen keine passenden Paläo-Meldungen vor. Die News werden täglich aktualisiert.";

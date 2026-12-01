@@ -1575,6 +1575,95 @@
       "bilder": [],
       "doi": "10.1093/zoolinnean/zlag190",
       "mindestwoerter": 110
+    },
+    {
+      "slug": "kieferfund-erlian-becken-hadrosauroid",
+      "titel": "Ein Kiefer schließt eine Lücke im Fossilbericht der Inneren Mongolei",
+      "untertitel": "Im Erlian-Becken waren aus der späten Kreide viele Dinosaurier bekannt. Nun lässt sich auch für die frühe Kreide ein Verwandter der Entenschnabeldinosaurier nachweisen. Den Ausschlag geben sein Unterkiefer und die Form seiner Zähne.",
+      "datum": "2026-12-01",
+      "news_datum": "2026-11-19",
+      "study_datum": "2026-11-19",
+      "original_url": "https://doi.org/10.3897/fr.29.208273",
+      "original_quelle": "Fossil Record",
+      "lesestand": "Primärstudie, Abschnitte Geological setting, Computed tomography imaging, Systematic palaeontology und Conclusions überprüft.",
+      "bilder": [],
+      "abschnitte": [
+        {
+          "titel": "Die Lücke lag im Alter der Gesteine",
+          "absatz": [
+            "Aus der Unterkreide Ostasiens kennt man frühe Vertreter der Hadrosauroiden, einer Gruppe pflanzenfressender Dinosaurier.[[S1]] Im Erlian-Becken der Inneren Mongolei fehlte ausgerechnet für diesen Zeitabschnitt ein solcher Nachweis, obwohl jüngere Schichten der Region viele Dinosaurierfossilien geliefert haben.[[S1]] Das von Weilesi Guo und seinem Team beschriebene Teilskelett stammt aus der Baiyanhua-Formation und schließt diese regionale Lücke.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Was an den Zähnen auffällt",
+          "absatz": [
+            "Das Team untersuchte den linken Unterkiefer mit einem Computertomografen.[[S1]] Die Zahnkronen im Unterkiefer sind kurz und breit.[[S1]] An den Zähnen des Oberkiefers verläuft eine markante Leiste fast genau in der Mitte der Krone.[[S1]] Auf beiden Seiten sitzen zusätzliche Leisten.[[S1]] Diese Kombination ist aufschlussreich: Die Nebenleisten kennt man von frühen Vertretern der Gruppe, während die mittig liegende Hauptleiste bei den späteren Hadrosauriden häufig ist.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Warum der Dinosaurier noch keinen Artnamen trägt",
+          "absatz": [
+            "Die ungewöhnliche Merkmalskombination spricht nach Einschätzung der Forschenden für einen bislang unbekannten Vertreter der Hadrosauroiden außerhalb der engeren Familie der Hadrosauriden.[[S1]] Das einzige bekannte Exemplar mit der Inventarnummer IMMNH-pv03119 ist allerdings nur in Teilen erhalten.[[S1]] Die Studie lässt Gattung und Art offen.[[S1]] Vollständigere Funde aus denselben Schichten könnten zeigen, wo das Tier im Stammbaum steht.[[S1]]"
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.3897/fr.29.208273",
+          "titel": "Guo et al. (2026), Fossil Record",
+          "umfang": "Primärstudie; Geological setting, Computed tomography imaging, Systematic palaeontology und Conclusions überprüft"
+        }
+      ],
+      "doi": "10.3897/fr.29.208273",
+      "mindestwoerter": 180
+    },
+    {
+      "slug": "gansu-fussspuren-dinosaurier-voegel-flugsaurier",
+      "titel": "130 Fußspuren auf neun Steinplatten: Wer lief am Seeufer von Gansu?",
+      "untertitel": "In der chinesischen Provinz Gansu liegen winzige Dinosaurierfährten neben Abdrücken von Vögeln und Flugsauriern. Das Team zählt 130 Spuren auf nur 3,2 Quadratmetern. Ob die Tiere zur selben Zeit dort waren, ist eine andere Frage.",
+      "datum": "2026-12-01",
+      "news_datum": "2026-12-01",
+      "study_datum": "2026-11-24",
+      "original_quelle": "Journal of Palaeogeography",
+      "original_url": "https://doi.org/10.1016/j.jop.2026.100448",
+      "doi": "10.1016/j.jop.2026.100448",
+      "lesestand": "Bibliografische Angaben beim Fachverlag geprüft. Die Zahlen und die Deutung stammen aus dem Bericht mit Angaben der beteiligten Forschenden.",
+      "bilder": [],
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1016/j.jop.2026.100448",
+          "titel": "Xing et al. (2026), Journal of Palaeogeography",
+          "umfang": "Fachpublikation; Titel, Autorenschaft und Online-Datum beim Verlag geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://www.globaltimes.cn/page/202612/1375424.shtml",
+          "titel": "Zhao Yusha, Global Times, 1. Dezember 2026",
+          "umfang": "Bericht mit Angaben der beteiligten Forschenden; Fundumstände, Maße und Interpretation"
+        }
+      ],
+      "abschnitte": [
+        {
+          "titel": "Drei Gruppen auf engem Raum",
+          "absatz": [
+            "Die Platten stammen aus der Gegend von Yanguoxia im Kreis Yongjing. Dort sind Spuren aus der frühen Kreide überliefert.[[S1]][[S2]] Sieben der 130 Abdrücke ordnet das Team theropoden Dinosauriern außerhalb der Vögel zu, 63 stammen von Vögeln und 60 von Flugsauriern.[[S2]] Gezählt wurden dabei einzelne Abdrücke. Schon ein einziges Tier kann auf seinem Weg mehrere hinterlassen.[[S2]]"
+          ]
+        },
+        {
+          "titel": "Ein Fuß war kürzer als drei Zentimeter",
+          "absatz": [
+            "Besonders gut lässt sich das an sechs aufeinanderfolgenden Tritten erkennen. Jeder misst nur 2,3 bis 2,8 Zentimeter.[[S2]] Das Team ordnet diese dreizehige Spur der Fährtengattung Minisauripus zu.[[S2]] Der Name beschreibt die Spurform. Welche biologische Dinosaurierart hier über den Boden lief, lässt sich an diesen Abdrücken allein nicht ablesen.[[S2]]"
+          ]
+        },
+        {
+          "titel": "Was die Nähe der Spuren verrät",
+          "absatz": [
+            "Die Forschenden schlagen ein Seeufer als Schauplatz vor. Als der Wasserstand sank, könnte für kleine Tiere vorübergehend ein Platz zur Nahrungssuche frei geworden sein.[[S2]] Die Verteilung der Abdrücke passt zu dieser Erklärung. Ob Vögel, Flugsaurier und kleine Dinosaurier tatsächlich gleichzeitig fraßen, bleibt offen.[[S2]]"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -2,6 +2,34 @@
   "stand": "2026-12-01",
   "meldungen": [
     {
+      "titel": "130 Fußspuren auf neun Steinplatten: Wer lief am Seeufer von Gansu?",
+      "zusammenfassung": "In der chinesischen Provinz Gansu liegen winzige Dinosaurierfährten neben Abdrücken von Vögeln und Flugsauriern. Das Team zählt 130 Spuren auf nur 3,2 Quadratmetern. Ob die Tiere zur selben Zeit dort waren, ist eine andere Frage.",
+      "quelle": "Journal of Palaeogeography",
+      "url": "https://doi.org/10.1016/j.jop.2026.100448",
+      "datum": "2026-12-01",
+      "erstmals_angezeigt": "2026-12-01",
+      "news_datum": "2026-12-01",
+      "study_datum": "2026-11-24",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Die Fährten der Hekou-Gruppe belegen das Vorkommen kleiner Theropoden, Vögel und Flugsaurier an derselben Fundstelle.",
+      "publikation": "/publikationen/gansu-fussspuren-dinosaurier-voegel-flugsaurier/"
+    },
+    {
+      "titel": "Ein Kiefer schließt eine Lücke im Fossilbericht der Inneren Mongolei",
+      "zusammenfassung": "Ein Teilskelett aus der Baiyanhua-Formation belegt einen frühen Hadrosauroiden im Erlian-Becken. Unterkiefer und Zahnleisten schließen eine regionale Fossillücke, ohne bereits einen Artnamen zu rechtfertigen.",
+      "quelle": "Fossil Record",
+      "url": "https://doi.org/10.3897/fr.29.208273",
+      "datum": "2026-11-19",
+      "erstmals_angezeigt": "2026-12-01",
+      "news_datum": "2026-11-19",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Ein Unterkiefer und die Zahnmerkmale eines frühen Hadrosauroiden belegen die Gruppe erstmals in der Unterkreide des Erlian-Beckens.",
+      "publikation": "/publikationen/kieferfund-erlian-becken-hadrosauroid/",
+      "study_datum": "2026-11-19"
+    },
+    {
       "titel": "Krankhafter Knochen: Zahnfehlstellungen und Frakturen bei Mosasaurus hoffmannii",
       "zusammenfassung": "Zwei Schädel des Riesenmosasauriers Mosasaurus hoffmannii aus der belgischen Maastricht-Formation zeigen schwere pathologische Veränderungen, die mit modernen Bildgebungsverfahren neu bewertet wurden. Die Befunde geben Einblick in Verletzungen und Heilungsprozesse eines der bekanntesten Meeresreptilien der Kreidezeit. Grundlage ist das veröffentlichte Abstract der Studie.",
       "quelle": "Zoological Journal of the Linnean Society",
