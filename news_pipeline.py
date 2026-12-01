@@ -168,7 +168,7 @@ def fetch_source(candidate):
     except ValueError:
         meta = re.search(r"<meta[^>]+(?:name|property)=([\"\'])(?:description|og:description)\\1[^>]+content=([\"\'])(.*?)\\2", raw, re.I | re.S) or re.search(r"<meta[^>]+content=([\"\'])(.*?)\\1[^>]+(?:name|property)=([\"\'])(?:description|og:description)\\3", raw, re.I | re.S)
         if not meta: raise
-        text = html.unescape(re.sub(r"\\s+", " ", meta.group(1))).strip()
+        text = html.unescape(re.sub(r"\\s+", " ", meta.group(3) if meta.lastindex == 3 else meta.group(2))).strip()
         if len(text.split()) < 20: raise
         date = parser.date
     dois = parser.doi_links
