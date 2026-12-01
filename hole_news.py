@@ -141,7 +141,7 @@ def hole_breite_fachpublikationen(today=None):
                 for key in ("published-online", "published"):
                     try: date_value = date(*item[key]["date-parts"][0]); break
                     except (KeyError, IndexError, TypeError, ValueError): pass
-                if doi and title and len(abstract.split()) >= 20 and date_value and start <= date_value <= now:
+                if doi and title and date_value and start <= date_value <= now:
                     candidates.setdefault(doi, {"quelle": "Fachjournal (Crossref)", "titel": title,
                         "url": "https://doi.org/" + doi, "text": abstract,
                         "news_datum": date_value.isoformat(), "study_datum": date_value.isoformat(),
