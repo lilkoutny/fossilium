@@ -345,6 +345,8 @@ def run(candidates, *, root=Path("."), classifier=None, fetcher=None, article_wr
     for url, c in work.items():
         if c.get("url") != url or any(not isinstance(c.get(k), str) or not c[k].strip() for k in ("titel", "quelle", "text")): raise ValueError("Unvollständiger Retry-Kandidat")
         records.setdefault(url, {"url": url, "candidate": c, "status": "pending", "attempts": 0, "first_seen": today})
+    for c in work.values():
+        if c.get("quelle") == "Fachjournal (Crossref)": c.pop("journal_abstract", None)
     awaiting_abstract = {url for url, c in work.items() if c.get("journal_abstract") is True and url not in available_abstracts}
     to_classify = [c for url, c in work.items() if url not in awaiting_abstract and not records[url].get("decision") and not (url in articles and old.get(url, {}).get("relevant") is True)]
     journal_local = [c for c in to_classify if c.get("journal_abstract") is True or c.get("quelle") == "Fachjournal (Crossref)"]
