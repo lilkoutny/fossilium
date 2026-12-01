@@ -70,3 +70,5 @@ jobs:
 # trigger: Pensoft direct retrieval
 
 # trigger: metadata abstract fallback
+
+# trigger: robust meta extraction
