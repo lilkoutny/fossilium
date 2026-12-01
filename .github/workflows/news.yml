@@ -66,3 +66,5 @@ jobs:
 # trigger: include Crossref titles without abstracts
 
 # trigger: retry existing journal DOIs
+
+# trigger: Pensoft direct retrieval
