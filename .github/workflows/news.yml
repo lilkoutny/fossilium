@@ -62,3 +62,5 @@ jobs:
 # trigger: local journal gate
 
 # trigger: journal DOI source fetch
+
+# trigger: include Crossref titles without abstracts
