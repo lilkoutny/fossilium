@@ -120,6 +120,37 @@ def hole_journal_kandidaten(today=None):
         print(f"::warning::Crossref-Journal konnte nicht gelesen werden: {type(exc).__name__}")
     return list(candidates.values())
 
+def hole_breite_fachpublikationen(today=None):
+    """Fetch recent Crossref records for dinosaur/paleontology terms across journals."""
+    now = date.fromisoformat(today) if today else datetime.now(timezone.utc).date()
+    start = now - timedelta(days=29)
+    candidates = {}
+    for query in ("dinosaur fossil", "dinosaur species", "paleontology dinosaur"):
+        try:
+            response = requests.get("https://api.crossref.org/works", params={"query.bibliographic": query,
+                "filter": f"from-pub-date:{start},until-pub-date:{now.isoformat()},type:journal-article",
+                "rows": 100, "select": "DOI,title,abstract,published,published-online,container-title"},
+                headers={"User-Agent": "FossiliumNews/1.0"}, timeout=(10, 30))
+            response.raise_for_status()
+            for item in response.json().get("message", {}).get("items", []):
+                if not isinstance(item, dict): continue
+                doi = normalisiere_doi(item.get("DOI", ""))
+                title = next((x.strip() for x in item.get("title", []) if isinstance(x, str) and x.strip()), "")
+                abstract = _plain_abstract(item.get("abstract", ""))
+                date_value = None
+                for key in ("published-online", "published"):
+                    try: date_value = date(*item[key]["date-parts"][0]); break
+                    except (KeyError, IndexError, TypeError, ValueError): pass
+                if doi and title and len(abstract.split()) >= 20 and date_value and start <= date_value <= now:
+                    candidates.setdefault(doi, {"quelle": "Fachjournal (Crossref)", "titel": title,
+                        "url": "https://doi.org/" + doi, "text": abstract,
+                        "news_datum": date_value.isoformat(), "study_datum": date_value.isoformat(),
+                        "doi": doi, "journal_abstract": True})
+        except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+            print(f"::warning::Crossref-Fachpublikationen ({query}) nicht gelesen: {type(exc).__name__}")
+    return list(candidates.values())
+
+
 def _valid_news(items):
     fields = ("titel", "zusammenfassung", "quelle", "url", "datum")
     return [dict(item) for item in (items or []) if isinstance(item, dict)
@@ -220,6 +251,7 @@ def main():
     candidates = hole_kandidaten()
     if os.environ.get("NEWS_JOURNAL_PILOT") == "1":
         candidates.extend(hole_journal_kandidaten())
+        candidates.extend(hole_breite_fachpublikationen())
     print(f"{len(candidates)} frische Meldungen; zusätzlich werden offene Artikel erneut bearbeitet.")
     limit = int(os.environ.get("NEWS_MAX_ARTICLES", "0"))
     if limit < 0: raise ValueError("NEWS_MAX_ARTICLES muss mindestens 0 sein")
