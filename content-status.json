@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-01T21:42:41.236676+00:00",
+  "updated": "2026-12-01T23:25:19.132426+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "a87d49d65872c6759910b07aae36d838",
+      "url": "https://phys.org/news/2026-10-fossil-evidence-small-raptor-apex.html",
+      "title": "Kleiner Raubdinosaurier fraß offenbar an einem Apex-Räuber – oder ein Kannibalismus-Fall erschüttert das Bild der Urzeit",
+      "state": "failed",
+      "stage": "research",
+      "reason": "technical_error",
+      "updated": "2026-12-01T23:25:19.130270+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "4bca6c665126dc979e91ef3f4691711e",
+      "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+      "title": "Spurenfossilien aus Colorado beleuchten die Erholung nach dem Massenaussterben",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-01T23:25:18.539000+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "6e78da06d16b31265091e32a3f528aa3",
       "url": "https://doi.org/10.1093/zoolinnean/zlag190",
@@ -537,19 +563,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-11-18T13:38:07.962190+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "a87d49d65872c6759910b07aae36d838",
-      "url": "https://phys.org/news/2026-10-fossil-evidence-small-raptor-apex.html",
-      "title": "Kleiner Raubdinosaurier fraß offenbar an einem Apex-Räuber – oder ein Kannibalismus-Fall erschüttert das Bild der Urzeit",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-17T14:03:39.831849+00:00",
       "sources": [],
       "score": null,
       "script": null,
