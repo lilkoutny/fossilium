@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 46,
+      "attempts": 47,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -837,7 +837,7 @@
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
       "last_attempt": "2026-12-01",
-      "error": "article:HTTPError"
+      "error": "deferred:manual_run_limit"
     },
     {
       "url": "https://www.spektrum.de/kolumne/schlichting-die-kugel-fest-im-griff/2342507",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 38,
+      "attempts": 39,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1658,7 +1658,7 @@
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
       "last_attempt": "2026-12-01",
-      "error": "article:HTTPError"
+      "error": "deferred:manual_run_limit"
     },
     {
       "url": "https://www.spektrum.de/news/silber-gegen-die-superkeime/2340302",
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 19,
+      "attempts": 20,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8341,7 +8341,7 @@
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
       "last_attempt": "2026-12-01",
-      "error": "article:HTTPError"
+      "error": "deferred:manual_run_limit"
     },
     {
       "url": "https://www.spektrum.de/news/merkursonde-bepicolombo-erreicht-ihr-ziel/2355564",
@@ -10985,22 +10985,23 @@
     {
       "url": "https://doi.org/10.3897/fr.29.214023",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Fossil Record",
         "titel": "Behind the missing skull: A unique fin configuration redefines the Jurassic shark † Palaeoscyllium formosum Wagner, 1857 (Neoselachii, Galeomorphi)",
         "url": "https://doi.org/10.3897/fr.29.214023",
         "news_datum": "2026-11-10",
         "study_datum": "2026-11-10",
-        "doi": "10.3897/fr.29.214023"
+        "doi": "10.3897/fr.29.214023",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.3897/fr.29.214023",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Jurassic shark Palaeoscyllium formosum – Fische sind ausgeschlossen."
       }
     },
     {
@@ -11090,22 +11091,23 @@
     {
       "url": "https://doi.org/10.3897/fr.29.206804",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Fossil Record",
         "titel": "Accurately assigning coprolites to vertebrate spiral intestine types: A case study from the Kem Kem beds (Morocco, Cretaceous)",
         "url": "https://doi.org/10.3897/fr.29.206804",
         "news_datum": "2026-11-16",
         "study_datum": "2026-11-16",
-        "doi": "10.3897/fr.29.206804"
+        "doi": "10.3897/fr.29.206804",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.3897/fr.29.206804",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Analyse von Koproliten aus dem Kem Kem Beds; obwohl möglicherweise von Dinosauriern stammend, ist das zentrale Thema Faeces-Morphologie und intestinale Strukturen, nicht die Dinosaurier selbst."
       }
     },
     {
@@ -11132,22 +11134,23 @@
     {
       "url": "https://doi.org/10.3897/fr.29.208330",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Fossil Record",
         "titel": "The earliest representative of the Megaviverra– Civettictis lineage (Mammalia, Carnivora, Viverridae) from the Arabian Peninsula documents Late Miocene dispersal between Asia and Africa",
         "url": "https://doi.org/10.3897/fr.29.208330",
         "news_datum": "2026-11-10",
         "study_datum": "2026-11-10",
-        "doi": "10.3897/fr.29.208330"
+        "doi": "10.3897/fr.29.208330",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.3897/fr.29.208330",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Handelt sich um Viverridae (Carnivora, Mammalia) aus dem Miozän – Säugetiere sind ausgeschlossen."
       }
     },
     {
@@ -12434,106 +12437,111 @@
     {
       "url": "https://doi.org/10.1017/jpa.2026.10311",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Journal of Paleontology",
         "titel": "First records of Leptochoeridae (Artiodactyla) from the John Day Formation of Oregon",
         "url": "https://doi.org/10.1017/jpa.2026.10311",
         "news_datum": "2026-11-24",
         "study_datum": "2026-11-24",
-        "doi": "10.1017/jpa.2026.10311"
+        "doi": "10.1017/jpa.2026.10311",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1017/jpa.2026.10311",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Leptochoerids (Artiodactyla, Mammalia) aus der John Day Formation – Säugetiere sind ausgeschlossen."
       }
     },
     {
       "url": "https://doi.org/10.1017/jpa.2026.10309",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Journal of Paleontology",
         "titel": "Upper Cambrian (Paibian, Steptoean) trilobites from the Shallow Bay Formation, western Newfoundland",
         "url": "https://doi.org/10.1017/jpa.2026.10309",
         "news_datum": "2026-11-06",
         "study_datum": "2026-11-06",
-        "doi": "10.1017/jpa.2026.10309"
+        "doi": "10.1017/jpa.2026.10309",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1017/jpa.2026.10309",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Trilobiten aus dem Oberkambrium – Trilobiten sind allgemeine Fossilien und ausgeschlossen."
       }
     },
     {
       "url": "https://doi.org/10.1017/jpa.2026.10291",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
-        "titel": "Divergent mandibular morphology in American mink (\n                    <i>Neogale vison</i>\n                    ) fossils suggests novel role in past environments",
+        "quelle": "Journal of Paleontology",
+        "titel": "Divergent mandibular morphology in American mink ( Neogale vison ) fossils suggests novel role in past environments",
         "url": "https://doi.org/10.1017/jpa.2026.10291",
         "news_datum": "2026-11-03",
         "study_datum": "2026-11-03",
-        "doi": "10.1017/jpa.2026.10291"
+        "doi": "10.1017/jpa.2026.10291",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1017/jpa.2026.10291",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Handelt sich um Neogale vison (American mink, Carnivora, Mammalia) – Säugetiere sind ausgeschlossen."
       }
     },
     {
       "url": "https://doi.org/10.1017/jpa.2026.10289",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Journal of Paleontology",
         "titel": "Nerineoids (Gastropoda, Heterobranchia) from the Upper Jurassic–Lower Cretaceous of the Andes of Argentina, Chile, and Peru",
         "url": "https://doi.org/10.1017/jpa.2026.10289",
         "news_datum": "2026-11-27",
         "study_datum": "2026-11-27",
-        "doi": "10.1017/jpa.2026.10289"
+        "doi": "10.1017/jpa.2026.10289",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1017/jpa.2026.10289",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Nerineoid-Gastropoden aus dem Oberjura bis Unterkreide – Mollusken sind allgemeine Fossilien und ausgeschlossen."
       }
     },
     {
       "url": "https://doi.org/10.1017/jpa.2026.10319",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
-        "titel": "A new bradoriid\n                    <i>Huoella longispina</i>\n                    from the early Cambrian Chengjiang biota, South China",
+        "quelle": "Journal of Paleontology",
+        "titel": "A new bradoriid Huoella longispina from the early Cambrian Chengjiang biota, South China",
         "url": "https://doi.org/10.1017/jpa.2026.10319",
         "news_datum": "2026-11-24",
         "study_datum": "2026-11-24",
-        "doi": "10.1017/jpa.2026.10319"
+        "doi": "10.1017/jpa.2026.10319",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1017/jpa.2026.10319",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Bradoriid Huoella longispina aus dem frühen Kambrium – Bradoriida sind allgemeine Fossilien und ausgeschlossen."
       }
     },
     {
@@ -12563,22 +12571,23 @@
     {
       "url": "https://doi.org/10.1017/jpa.2026.10252",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
-        "titel": "New species of\n                    <i>Eucystis</i>\n                    (Blastozoa: Echinodermata) from Laurentia: implications for morphological and biogeographical patterns in the Paleozoic",
+        "quelle": "Journal of Paleontology",
+        "titel": "New species of Eucystis (Blastozoa: Echinodermata) from Laurentia: implications for morphological and biogeographical patterns in the Paleozoic",
         "url": "https://doi.org/10.1017/jpa.2026.10252",
         "news_datum": "2026-11-05",
         "study_datum": "2026-11-05",
-        "doi": "10.1017/jpa.2026.10252"
+        "doi": "10.1017/jpa.2026.10252",
+        "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1017/jpa.2026.10252",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Eucystis (Blastozoa, Echinodermata) aus dem Silur – Stachelhäuter sind allgemeine Fossilien und ausgeschlossen."
       }
     },
     {
@@ -12613,25 +12622,754 @@
         "quelle": "The Quarterly Review of Biology",
         "titel": "The Story of Birds: A New History from Their Dinosaur Origins to Present",
         "url": "https://doi.org/10.1086/743832",
+        "doi": "10.1086/743832",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
-        "doi": "10.1086/743832",
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
     },
     {
       "url": "https://doi.org/10.1007/s12549-026-00736-y",
-      "status": "pending",
-      "attempts": 0,
+      "status": "ready",
+      "attempts": 1,
       "first_seen": "2026-12-01",
       "candidate": {
         "quelle": "Palaeobiodiversity and Palaeoenvironments",
         "titel": "Dinosaur track-bearing succession on Gondwanan Upper Cretaceous peritidal flats of the Yacoraite Formation, Argentina",
         "url": "https://doi.org/10.1007/s12549-026-00736-y",
+        "doi": "10.1007/s12549-026-00736-y",
         "news_datum": "2026-11-03",
         "study_datum": "2026-11-03",
-        "doi": "10.1007/s12549-026-00736-y",
+        "journal_metadata": true
+      },
+      "last_attempt": "2026-12-01",
+      "publication": "/publikationen/argentinien-dinosaurierfaehrten-unter-der-trittflaeche/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-madagascar-extinct-dwarf-hippos-evolutionary.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Madagascar's extinct dwarf hippos may hold an evolutionary surprise",
+        "url": "https://phys.org/news/2026-12-madagascar-extinct-dwarf-hippos-evolutionary.html",
+        "text": "Separated from the continental landmasses for tens of millions of years, Madagascar is unanimously recognized as one of the world's major biodiversity hotspots, with 80%–90% of its animal and plant species occurring only on this island. Until as recently as about 1,000 years ago, the island also housed a highly diverse fauna of large-bodied species, including giant lemurs, elephant birds, horned crocodiles and giant tortoises.",
+        "news_datum": "2026-12-01"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-madagascar-extinct-dwarf-hippos-evolutionary.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von ausgestorbenen Zwerghippopotamen und anderen Megafauna Madagaskars (Lemuren, Elefantenvögel, Riesenschildkröten). Dies sind Säugetiere und moderne Vögel, nicht die abgedeckten Gruppen. Beiläufige Erwähnung von Krokodilen reicht nicht für Relevanz."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-fossil-skull-india-species-ancient.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Fossil skull from India identified as new species of ancient side-necked turtle",
+        "url": "https://phys.org/news/2026-11-fossil-skull-india-species-ancient.html",
+        "text": "Around 66 million years ago, a dozen or so turtles likely tried to escape a drought by hiding away in an ever-dwindling waterhole. However, as the water dried up, the turtles died. Then a sudden, catastrophic rainfall buried the turtles' remains a short distance away.",
+        "news_datum": "2026-11-30"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-fossil-skull-india-species-ancient.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt fossile Schildkröten (Testudines), die weder Dinosaurier noch ausgestorbene Meeresreptilien (Ichthyosaurier, Plesiosaurier, Mosasaurier, marine Krokodile) sind. Schildkröten gehören nicht zur Fossilium-Politik."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-mammals-zigzagged-modern-posture.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "How mammals zigzagged their way to modern posture",
+        "url": "https://phys.org/news/2026-11-mammals-zigzagged-modern-posture.html",
+        "text": "This is the story of how mammals came to dominate the Earth—and the crooked evolutionary path they trod en route. Early mammals and their ancestors left behind fossilized bones, footprints and lots of questions about how they moved. One key element of their evolutionary saga involved how these four-legged creatures shifted from what researchers call a \"sprawled\" stance, with limbs splayed like lizards, to more \"erect\" postures, with limbs directly beneath the body, that allowed for more speed and agility.",
+        "news_datum": "2026-11-27"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-mammals-zigzagged-modern-posture.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt die Evolutionsgeschichte von Säugetieren und deren frühen Vorfahren. Säugetiere und allgemeine Paläontologie sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-ancient-skull-reveals-early-largest.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Ancient skull reveals an early relative of the largest bone-cracking hyena",
+        "url": "https://phys.org/news/2026-11-ancient-skull-reveals-early-largest.html",
+        "text": "A newly identified prehistoric hyena from the northeastern edge of the Tibetan Plateau aids in the quest to trace the origin of a lion-sized bone crusher. Its partial skull also records a remarkable recovery: The animal lost a canine tooth and survived long enough for bone to fill the socket.",
+        "news_datum": "2026-11-27"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-ancient-skull-reveals-early-largest.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von prähistorischen Hyänen. Säugetiere sind ausgeschlossen, nicht Teil der Fossilium-Politik."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Dinosaurs likely tore meat like birds of prey",
+        "url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
+        "text": "Meat-eating dinosaurs probably fed by dragging their teeth backward through flesh like a saw rather than biting straight down like a dagger, new experiments suggest.",
+        "news_datum": "2026-11-26"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale Thematik: Experimentelle Paläontologie zur Fütterungsmechanik von Theropoden-Dinosauriern (Allosaurus, Velociraptor) basierend auf Zahnmorphologie und biomechanischen Tests. Das Thema behandelt direkt die Ernährungsweise ausgestorbener Dinosaurier."
+      },
+      "last_attempt": "2026-12-01",
+      "publication": "/publikationen/fleischrei-en-wie-adler-experiment-zeigt-wie-theropoden-fra-en-c2b854f17b/"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-amber-fossils-reveal-grasshoppers-million.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Amber fossils reveal how grasshoppers may have walked on water 100 million years ago",
+        "url": "https://phys.org/news/2026-11-amber-fossils-reveal-grasshoppers-million.html",
+        "text": "Walking on water represents one of the most striking modes of locomotion in the natural world and plays a crucial role in animals' colonization of ecological niches at the water surface. However, insects specialized for this locomotion (obligate surface dwellers) belong to only two groups: the living Gerromorpha (Hemiptera) and extinct Chresmodidae (stem group of Polyneoptera). Elucidating how extinct insects moved on the water surface has proven highly challenging, and the adaptive evolution of different insect lineages to ecological niches at the water surface remains poorly understood.",
+        "news_datum": "2026-11-25"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-amber-fossils-reveal-grasshoppers-million.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von fossilen Insekten (Heuschrecken) aus dem Bernstein aus der Kreidezeit. Insekten sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-blood-bone.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Getting blood out of bone",
+        "url": "https://phys.org/news/2026-11-blood-bone.html",
+        "text": "\"Jurassic Park\" gave us a mosquito in amber, dinosaur DNA and a fantastic argument against opening a theme park. No mosquitoes were needed for this recent discovery, because the dinosaur fossil preserved its own bloody evidence of a land before time.",
+        "news_datum": "2026-11-24"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-blood-bone.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Meldung behandelt zentral die Analyse von fossilen Knochenstrukturen des Theropoden Aratasaurus museunacionali aus der Frühen Kreidezeit (115 Millionen Jahre). Die Entdeckung von Hämoglobin-Molekülen in einem Dinosaurierknochen ist direkt auf die Dinosaurierpaläontologie bezogen und nicht nur beiläufig erwähnt."
+      },
+      "last_attempt": "2026-12-01",
+      "publication": "/publikationen/h-moglobin-spuren-in-115-millionen-jahre-altem-dinosaurierknochen-353d26f754/"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "A nearly 100-million-year-old hairy snail pays tribute to the Prodigy's lead singer",
+        "url": "https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
+        "text": "Myanmar amber (more commonly known as \"burmite\") is one of the most important sources of information about biodiversity during the Mesozoic Era. This amber dates back to the age of the dinosaurs and is approximately 99 million years old. Burmite preserves numerous now-extinct organisms (animals, plants, fungi, etc.) as inclusions, often in astonishing detail. This is because amber can preserve even soft tissues, which would otherwise decompose rapidly, and do so in three dimensions.",
+        "news_datum": "2026-11-23"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-million-year-hairy-snail-pays.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von fossilen Schnecken in Bernstein aus der Kreidezeit. Mollusken sind nicht in den abgedeckten Gruppen enthalten. Beiläufige Erwähnung des Dinosaurier-Zeitalters reicht nicht aus."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-million-year-fossil-reveals-scorpion.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "310 million-year-old fossil reveals scorpion that looked much like modern relatives",
+        "url": "https://phys.org/news/2026-11-million-year-fossil-reveals-scorpion.html",
+        "text": "As the month of Scorpio rolls over, Flinders University researchers have been taking a close look at a rare prehistoric scorpion.",
+        "news_datum": "2026-11-23"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-million-year-fossil-reveals-scorpion.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt prähistorische Skorpione. Arthropoden/Insekten sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-hidden-million-years-rays-reveal.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Hidden for 100 million years: X-rays reveal an ancient flower from the age of dinosaurs",
+        "url": "https://phys.org/news/2026-11-hidden-million-years-rays-reveal.html",
+        "text": "In a new paper published in the American Journal of Botany, a team of scientists from the U.S. and UK reveal an incredible fossil from the mid-Cretaceous period (around 100 million years ago), opening up a new window into the early evolutionary history of modern-day plants.",
+        "news_datum": "2026-11-23"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-hidden-million-years-rays-reveal.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von fossilen Blüten aus der Kreidezeit. Pflanzen sind ausgeschlossen. Beiläufige Erwähnung des Dinosaurier-Zeitalters erfüllt nicht die Anforderung eines zentralen Themenbezugs."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-avian-champions-distance-migration-scientists.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "The avian champions of long-distance migration keep surprising scientists",
+        "url": "https://phys.org/news/2026-11-avian-champions-distance-migration-scientists.html",
+        "text": "\"The whole story began with an extinct bird from Hispaniola,\" said Min Zhao, a former postdoctoral associate at the Florida Museum of Natural History (now a postdoctoral researcher at Uppsala University).",
+        "news_datum": "2026-11-21"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-avian-champions-distance-migration-scientists.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt ausgestorbene und moderne Vögel sowie Migration. Moderne Vögel sind ausgeschlossen. Der Bezug zu frühen fossilen Vögeln mit Dinosaurierbezug ist unklar und beiläufig."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-caribbean-corals-crisis-fossil-reefs.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Caribbean corals are in crisis. Fossil reefs can help point to where corals may persist",
+        "url": "https://phys.org/news/2026-11-caribbean-corals-crisis-fossil-reefs.html",
+        "text": "The fossilized remains of ancient coral reefs often sit just meters from living corals in the Caribbean, where reefs have declined sharply over the past 70 years. Those fossils could help show where corals might survive a warming future. In two new papers, researchers at The University of Texas at Austin identify which coral species dominated ancient reefs in northeastern Jamaica and suggest how that record could guide reef rehabilitation.",
+        "news_datum": "2026-11-20"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-caribbean-corals-crisis-fossil-reefs.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von fossilen Korallenriffen. Korallen sind allgemeine Fossilien und nicht in den abgedeckten Gruppen enthalten."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-killer-whales-fearsome-predators-scientists.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Killer whales became fearsome predators long before scientists thought",
+        "url": "https://phys.org/news/2026-11-killer-whales-fearsome-predators-scientists.html",
+        "text": "Killer whales, or orcas, are among the ocean's most formidable predators, hunting everything from fish and seals to other whales. But how and when these members of the dolphin family evolved into such effective hunters has long been something of a mystery.",
+        "news_datum": "2026-11-20"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-killer-whales-fearsome-predators-scientists.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt die Evolution von Killerwalen (Meeressäugetiere). Säugetiere sind ausgeschlossen, nicht Meeresreptilien."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-neutrons-death-metal-tiny-prehistoric.html",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Neutrons, death metal and a tiny prehistoric dragon: Scans reveal new horned reptile species from 156 million years ago",
+        "url": "https://phys.org/news/2026-11-neutrons-death-metal-tiny-prehistoric.html",
+        "text": "An unassuming fossil discovery in Wyoming caused quite a stir: Was it a baby dinosaur, a prehistoric snake or perhaps an entirely new species? Neutron imaging at the Paul Scherrer Institute PSI and the trained eye of a paleontologist eventually provided the answer: the 156-million-year-old fossil is that of a previously unknown species of reptile.",
+        "news_datum": "2026-11-19"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-neutrons-death-metal-tiny-prehistoric.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Behandelt ein fossiles Reptil-Taxon aus dem Jura (156 Millionen Jahre alt) aus Wyoming. Die Beschreibung deutet auf ein unbekanntes Reptil-Taxon hin, das systematisch als Dinosaurier oder Dinosaurerverwandter einzuordnen ist."
+      },
+      "last_attempt": "2026-12-01",
+      "error": "deferred:manual_run_limit"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-black-gobies-larger-climate.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Black gobies are growing larger despite climate change",
+        "url": "https://phys.org/news/2026-11-black-gobies-larger-climate.html",
+        "text": "Researchers at the Department of Paleontology at the University of Vienna compared fossil and modern ear stones of the black goby (Gobius niger) from the northern Adriatic Sea to reconstruct its growth history over the past 8,000 years. The surprising result: while body size remained remarkably stable in the past, today's black gobies grow faster and reach larger sizes—even as the Adriatic Sea is warming rapidly. The study is now published in Proceedings of the Royal Society B.",
+        "news_datum": "2026-11-19"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-black-gobies-larger-climate.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von Fischen (Meeräschen/Groppen) und ihrer Größenentwicklung über 8000 Jahre. Fische sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Duck-billed dinosaur discovered in Italy had a birdlike beak hidden among its bizarre 'spikes'",
+        "url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
+        "text": "For more than 15 years, the Italian duck-billed dinosaur Tethyshadros insularis has been reconstructed with one of the most unusual mouth structures among hadrosauroids. The tip of its upper jaw featured three forward-pointing bony projections on each side, long interpreted as exposed \"spikes\" or toothlike beak ornaments. However, a new study published in Royal Society Open Science reveals that this interpretation was incorrect.",
+        "news_datum": "2026-11-19"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale Thema ist der enten-schnäblige Dinosaurier Tethyshadros insularis aus Italien und die Rekonstruktion seines Kiefer-/Schnabelbaus. Dies ist direkt auf Dinosaurier fokussiert."
+      },
+      "last_attempt": "2026-12-01",
+      "error": "deferred:manual_run_limit"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-prehistoric-ecosystems-clues-future-wildfires.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Prehistoric ecosystems could hold clues to preventing future wildfires",
+        "url": "https://phys.org/news/2026-11-prehistoric-ecosystems-clues-future-wildfires.html",
+        "text": "Could bringing back large herbivores help preserve Europe's rural landscapes and reduce wildfire risk? This is one of the key questions explored by an international study involving the University of Zaragoza, recently published in the journal Ecosystem Services.",
+        "news_datum": "2026-11-19"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-prehistoric-ecosystems-clues-future-wildfires.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt prähistorische Ökosysteme und die Rolle großer Herbivoren für die Landschaftsgestaltung. Dies ist allgemeine Paläoökologie, nicht fokussiert auf Dinosaurier oder die abgedeckten Gruppen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-millionyearold-algae-rebellion-portugal-sea.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "A 115 million‑year‑old 'algae rebellion' in Portugal's sea cliffs pushes back evolutionary timeline",
+        "url": "https://phys.org/news/2026-11-millionyearold-algae-rebellion-portugal-sea.html",
+        "text": "Quite a few scientific discoveries are a product of chance. You set out looking for one thing, but often end up finding something totally unexpected. In micropaleontology, the study of microscopic fossils, this is especially common. You never know what you're going to find until you start examining the samples under the microscope.",
+        "news_datum": "2026-11-19"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-millionyearold-algae-rebellion-portugal-sea.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von fossilen Algen aus der Kreidezeit Portugals. Pflanzen/Algen sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-miniaturization-amphibians-ecological-territory.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Miniaturization found at the origin of amphibians opens new ecological territory",
+        "url": "https://phys.org/news/2026-11-miniaturization-amphibians-ecological-territory.html",
+        "text": "Frogs, salamanders and caecilians—the three groups of living amphibians—together number more than 9,000 species. On average, they are the smallest of all four-limbed vertebrates, and some are extremely small: Brachycephalus toads measure less than 7 millimeters (0.28 inches) from snout to vent. Their ancient relatives were very different animals. Most temnospondyls, the extinct group from which modern amphibians (lissamphibians) arose, were aquatic or semiaquatic predators 1 to 5 meters (3.3 to 16.4 feet) long.",
+        "news_datum": "2026-11-18"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-miniaturization-amphibians-ecological-territory.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt die Evolution von Amphibien und Temnospondylen. Amphibien sind ausgeschlossen, auch marine Amphibien wie Gerrothorax."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-woodcocks-evolved-weird-cousins-family.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "How woodcocks evolved to be the weird cousins of their family",
+        "url": "https://phys.org/news/2026-11-woodcocks-evolved-weird-cousins-family.html",
+        "text": "A woodcock is an odd little bird with a long, skinny bill and a plump, chunky body that's shaped like an American football. It mostly hangs out near the ground, but it does a mating display in which it makes a buzzy, tweeting call and then takes off zigzagging across the sky. The woodcock stands out from most of the members of its family, the sandpipers. The majority of sandpiper species are champion migrators that traverse thousands of miles every year, but many woodcock species and their closest cousins, the snipes, have evolved to migrate shorter distances. Some island-dwelling species of woodcocks and snipes don't migrate at all.",
+        "news_datum": "2026-11-16"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-woodcocks-evolved-weird-cousins-family.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von modernen Vögeln (Waldschnepfen, Schnepfen, Strandläufer). Moderne Vögel sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-giant-prehistoric-rodent-fossils-southern.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Giant, prehistoric rodent fossils discovered in southern Thailand",
+        "url": "https://phys.org/news/2026-11-giant-prehistoric-rodent-fossils-southern.html",
+        "text": "An international team of paleontologists, including researchers from McGill University, has discovered \"remarkably large\" rodent fossils in the pit of a mine in southern Thailand. The finding, published in Scientific Reports, provides a new perspective on the early manifestation of rodent gigantism—the process by which animals evolve to become larger—demonstrating that the evolutionary history of large-bodied rodents is considerably older and more geographically widespread than previously recognized, the researchers said.",
+        "news_datum": "2026-11-15"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-giant-prehistoric-rodent-fossils-southern.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt sich um prähistorische Nagetiere (Rodentia, Mammalia), nicht um Dinosaurier oder die in der Policy definierten ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-newly-south-african-dinosaur-heavyweight.html",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "A newly discovered South African dinosaur was a heavyweight even as a youngster",
+        "url": "https://phys.org/news/2026-11-newly-south-african-dinosaur-heavyweight.html",
+        "text": "It probably walked on two legs and weighed about 400 kilograms (880 pounds), despite still being a youngster. Meet Nyana rooiwalensis, a newly identified dinosaur species that lived more than 200 million years ago in what is now South Africa.",
+        "news_datum": "2026-11-13"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-newly-south-african-dinosaur-heavyweight.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Behandelt Nyana rooiwalensis, eine neu identifizierte Dinosaurierart aus dem Obertriasium Südafrikas – zentrales Thema ist der Dinosaurier selbst."
+      },
+      "last_attempt": "2026-12-01",
+      "error": "deferred:manual_run_limit"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-tropics-werent-diverse-marine-environments.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "The tropics weren't always the most diverse marine environments, study finds",
+        "url": "https://phys.org/news/2026-11-tropics-werent-diverse-marine-environments.html",
+        "text": "Today, tropical waters typically host a wider range of marine animals than polar waters. This decline in marine biodiversity from the equator toward the North and South poles is known as the latitudinal diversity gradient.",
+        "news_datum": "2026-11-12"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-tropics-werent-diverse-marine-environments.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine marine Biodiversität und Latitudinal Diversity Gradient – kein Bezug zu ausgestorbenen Meeresreptilien oder Dinosauriern."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-dinosaurs-attention-dont.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Why some dinosaurs get all the attention and others don't",
+        "url": "https://phys.org/news/2026-11-dinosaurs-attention-dont.html",
+        "text": "If you ask anyone to name a dinosaur, there's a good chance they'll say Tyrannosaurus rex, that fearsome prehistoric predator with its enormous jaws and razor-sharp teeth. But what about a lesser-known dinosaur such as Iguanodon or Plateosaurus? Probably not.",
+        "news_datum": "2026-11-11"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-dinosaurs-attention-dont.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Popularitätsdiskussion über Dinosaurier (Tyrannosaurus rex, Iguanodon, Plateosaurus), keine wissenschaftliche Analyse oder Forschung zu diesen Taxa – beiläufige Erwähnungen reichen nicht aus."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/fr.29.209105",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Fossil Record",
+        "titel": "Enamel–dentin differentiation alters modeled stress transfer in a Maastrichtian crocodyliform tooth",
+        "url": "https://doi.org/10.3897/fr.29.209105",
+        "news_datum": "2026-11-02",
+        "study_datum": "2026-11-02",
+        "doi": "10.3897/fr.29.209105",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.3897/fr.29.209105",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Krokodyliformer Zahn aus der Maastricht-Formation – Krokodile sind ausgeschlossen laut Policy, selbst wenn sie aus der Dinosaurierzeit stammen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/fr.29.217019",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Fossil Record",
+        "titel": "First occurrence of † Palaeocnopus (Coleoptera, Tenebrionoidea, Aderidae) in the lowermost Eocene Oise amber (France), with notes on beetle genera shared with the uppermost Eocene Baltic-related ambers",
+        "url": "https://doi.org/10.3897/fr.29.217019",
+        "news_datum": "2026-11-24",
+        "study_datum": "2026-11-24",
+        "doi": "10.3897/fr.29.217019",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.3897/fr.29.217019",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Beschreibung fossiler Käfer (Coleoptera, Aderidae) aus dem Eozän – Insekten sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1016/s0262-4079(26)01797-5",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "New Scientist",
+        "titel": "Oldest-known dinosaur red blood cells discovered",
+        "url": "https://doi.org/10.1016/s0262-4079(26)01797-5",
+        "doi": "10.1016/s0262-4079(26)01797-5",
+        "study_period": "2026-11",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.4103/neurol-india.neurol-india-d-26-00199",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Neurology India",
+        "titel": "“Dinosaur Tail Sign” for Cerebrospinal Fluid Leakage",
+        "url": "https://doi.org/10.4103/neurol-india.neurol-india-d-26-00199",
+        "doi": "10.4103/neurol-india.neurol-india-d-26-00199",
+        "news_datum": "2026-11-03",
+        "study_datum": "2026-11-03",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jecp.2026.106582",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Journal of Experimental Child Psychology",
+        "titel": "Memory for a dinosaur exhibit: retrieval-based practice vs. restudy",
+        "url": "https://doi.org/10.1016/j.jecp.2026.106582",
+        "doi": "10.1016/j.jecp.2026.106582",
+        "study_period": "2026-11",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cretres.2026.106522",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Cretaceous Research",
+        "titel": "Radiometric age constraint for the first dinosaur bones discovered in Hong Kong",
+        "url": "https://doi.org/10.1016/j.cretres.2026.106522",
+        "doi": "10.1016/j.cretres.2026.106522",
+        "study_period": "2026-11",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.palwor.2026.201158",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Palaeoworld",
+        "titel": "Stratigraphy, sedimentology, and palaeoenvironment of dinosaur-bearing Upper Cretaceous Zhengyang Formation in Zhengyang Basin, Chongqing, Southwest China",
+        "url": "https://doi.org/10.1016/j.palwor.2026.201158",
+        "doi": "10.1016/j.palwor.2026.201158",
+        "study_period": "2026-12",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cretres.2026.106456",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Cretaceous Research",
+        "titel": "Lower Cretaceous sauropod, theropod, and ornithopod dinosaur track assemblages from Yunnan Province, southwestern China: Ichnotaxonomy and paleoecology",
+        "url": "https://doi.org/10.1016/j.cretres.2026.106456",
+        "doi": "10.1016/j.cretres.2026.106456",
+        "study_period": "2026-12",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.3724/dcxzz-20260057",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Journal of Stratigraphy",
+        "titel": "ANALYSIS OF DINOSAUR EGG AND TRACE FOSSIL TYPES AND THEIR SEDIMENTARY ENVIRONMENT OF THE UPPER CRETACEOUS GAOGOU FORMATION IN THE XIXIA BASIN",
+        "url": "https://doi.org/10.3724/dcxzz-20260057",
+        "doi": "10.3724/dcxzz-20260057",
+        "news_datum": "2026-11-26",
+        "study_datum": "2026-11-26",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1111/pala.70096",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Palaeontology",
+        "titel": "Recurved teeth of theropod dinosaurs are more efficient at diagonal pull‐cutting than vertical puncturing",
+        "url": "https://doi.org/10.1111/pala.70096",
+        "doi": "10.1111/pala.70096",
+        "news_datum": "2026-11-25",
+        "study_datum": "2026-11-25",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1111/pala.70096",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Biomechanische Studie zu Zahnmorphologie und Schneideffizienzen theropoder Dinosaurier – zentrales Thema ist die Paläoökologie und Ernährung von Theropoden."
+      },
+      "last_attempt": "2026-12-01",
+      "publication": "/publikationen/fleischrei-en-wie-adler-experiment-zeigt-wie-theropoden-fra-en-c2b854f17b/"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jop.2026.100448",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Journal of Palaeogeography",
+        "titel": "Exceptional associations of small-sized theropod, bird, and pterosaur footprints from the Early Cretaceous Hekou Group, China",
+        "url": "https://doi.org/10.1016/j.jop.2026.100448",
+        "doi": "10.1016/j.jop.2026.100448",
+        "study_period": "2026-11",
+        "journal_metadata": true
+      },
+      "last_attempt": "2026-12-01",
+      "publication": "/publikationen/gansu-fussspuren-dinosaurier-voegel-flugsaurier/"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114323",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+        "titel": "U-Pb calibrating the evolution of the tyrannosauroid theropod Sinotyrannus kazuoensis , with a review on the spatiotemporal distribution of the late Jehol Biota in western Liaoning, China",
+        "url": "https://doi.org/10.1016/j.palaeo.2026.114323",
+        "doi": "10.1016/j.palaeo.2026.114323",
+        "study_period": "2026-12",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.3390/d18110716",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Diversity",
+        "titel": "The First Late Triassic Sauropodomorph Tracks from Southeast Asia and Their Implications for Early Sauropodomorph Dispersal Across Pangea",
+        "url": "https://doi.org/10.3390/d18110716",
+        "doi": "10.3390/d18110716",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.3390/d18110716",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Erste sauropodomorphe Ichniten (Fußabdrücke) aus dem späten Trias von Südostasien – zentral ist die Verbreitung und Diversifizierung früher Sauropodomorphen Dinosaurier."
+      },
+      "last_attempt": "2026-12-01",
+      "error": "deferred:manual_run_limit"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cub.2026.09.036",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Current Biology",
+        "titel": "Mosasaur tail morphology reveals burst swimming performance and ecological diversity",
+        "url": "https://doi.org/10.1016/j.cub.2026.09.036",
+        "doi": "10.1016/j.cub.2026.09.036",
+        "study_period": "2026-11",
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
@@ -12640,8 +13378,8 @@
   "last_run": {
     "date": "2026-12-01",
     "ready": 2,
-    "excluded": 0,
-    "pending": 5
+    "excluded": 30,
+    "pending": 17
   },
   "last_successful_review": "2026-12-01"
 }

@@ -1895,6 +1895,132 @@
           "umfang": "Öffentliches Abstract auf der Verlagsseite, 3. November 2026"
         }
       ]
+    },
+    {
+      "slug": "fleischrei-en-wie-adler-experiment-zeigt-wie-theropoden-fra-en-c2b854f17b",
+      "titel": "Fleischreißen wie Adler: Experiment zeigt, wie Theropoden fraßen",
+      "untertitel": "Forschende der University of Reading und der University of Illinois Urbana-Champaign haben mit einer eigens gebauten Maschine untersucht, wie die Zähne fleischfressender Dinosaurier beim Fressen wirkten. Ihre Experimente legen nahe, dass ein diagonales Rückwärtsziehen der Zähne durch Fleisch deutlich effizienter war als ein senkrechter Biss. Die Studie erschien am 26. November 2026 in der Fachzeitschrift Palaeontology.",
+      "abschnitte": [
+        {
+          "titel": "Steak-Messer-Zähne als Forschungsgegenstand",
+          "absatz": [
+            "Theropoden sind jene Dinosauriergruppe, zu der unter anderem Allosaurus und Velociraptor gehören, aber auch lebende Vögel zählen.[[S1]] Viele dieser Tiere besaßen flache, nach hinten gekrümmte Zähne mit gesägten Vorder- und Hinterkanten, die in ihrer Form einem Steakmesser ähneln.[[S1]] Obwohl diese charakteristischen Zähne lange bekannt sind, wurde ihre Schneidleistung bislang nicht physisch getestet – die veröffentlichte Studie stellt laut der Nachrichtenmeldung den ersten derartigen Versuch dar.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Die DinoSAW-Maschine",
+          "absatz": [
+            "Um die Frage experimentell zu untersuchen, konstruierte das Team eine neue Apparatur namens DinoSAW.[[S1]] Das Gerät drückte einen Nachbau eines Allosaurus-Zahns entweder senkrecht nach unten oder in einem diagonalen Rückwinkel in ballistisches Gel, ein Material, das häufig zur Simulation von Fleisch verwendet wird.[[S1]] Sensoren maßen dabei die auftretenden Kräfte, und die Reaktionen des Gels wurden unter polarisiertem Licht gefilmt, sodass innere Spannungsverläufe sichtbar wurden.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Messergebnisse: Ziehen erfordert weniger Kraft",
+          "absatz": [
+            "Die Messungen zeigten einen deutlichen Unterschied zwischen beiden Bewegungsrichtungen. Beim diagonalen Rückwärtsziehen betrug die durchschnittliche Spitzenkraft etwa 14 Newton, beim senkrechten Biss hingegen rund 21,4 Newton – das entspricht einer Kraftersparnis von etwa einem Drittel.[[S1]] Außerdem verteilte das Rückwärtsziehen die Spannung im Gel gleichmäßiger, während der vertikale Biss helle, konzentrierte Spannungsblitze erzeugte.[[S1]] Die Forschenden führen diesen Unterschied auf die Zahngeometrie zurück: Ein senkrechter Biss nutzt nur die vordere Zahnkante, während das Rückwärtsziehen der Krümmung des Zahns folgt und beide gesägten Kanten gleichzeitig einsetzt.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Vergleich mit lebenden Tieren und fossilen Spuren",
+          "absatz": [
+            "Die Ergebnisse werden von den Forschenden in Bezug zu Beobachtungen an lebenden Tieren gestellt. Greifvögel als lebende Theropoden sowie Komodowarane, die einzigen lebenden Reptilien mit ähnlich geformten Zähnen, fressen auf vergleichbare Weise.[[S1]] Zudem zeigen fossile Bissspuren an Dinosaurierknochen häufig rillenartige Züge, die darauf hindeuten, dass Zähne über die Oberfläche gezogen wurden.[[S1]] Diese Befunde zusammen stellen eine frühere Hypothese infrage, wonach Theropoden zuerst senkrecht zubissen und danach zogen; das neue Experiment legt nahe, dass das Ziehen wahrscheinlich sowohl das Einstechen als auch den Schnitt bewirkte.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Grenzen der Interpretation",
+          "absatz": [
+            "Die Forschenden selbst betonen, dass das Verhalten ausgestorbener Tiere nicht direkt beobachtet werden kann.[[S1]] Physikalische und ingenieurwissenschaftliche Methoden erlauben es zwar, effizientere von weniger effizienten Verhaltensweisen zu unterscheiden und so wahrscheinlichere Szenarien zu benennen, doch bleiben die Schlussfolgerungen interpretativ.[[S1]] Die vorliegende Meldung basiert auf der veröffentlichten Nachricht; der vollständige Studientext wurde nicht im Rahmen dieses Artikels geprüft.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Ausblick",
+          "absatz": [
+            "Das Team plant, die DinoSAW-Apparatur künftig für weitere Zahn- und Bewegungstypen zu nutzen, darunter etwa die messerartigen Incisiven ausgestorbener Säbelzahnkatzen.[[S1]] Die Studie wurde von Manabu Sakamoto von der University of Reading geleitet; Philip Anderson von der University of Illinois Urbana-Champaign war als Koautor beteiligt.[[S1]] Die Ergebnisse erschienen unter dem DOI 10.1111/pala.70096 in Palaeontology.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-01",
+      "news_datum": "2026-11-25",
+      "study_datum": "2026-11-25",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "Phys.org",
+      "original_url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
+          "titel": "Dinosaurs likely tore meat like birds of prey",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://doi.org/10.1111/pala.70096",
+          "titel": "Recurved teeth of theropod dinosaurs are more efficient at diagonal pull‐cutting than vertical puncturing",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1111/pala.70096",
+      "mindestwoerter": 450
+    },
+    {
+      "slug": "h-moglobin-spuren-in-115-millionen-jahre-altem-dinosaurierknochen-353d26f754",
+      "titel": "Hämoglobin-Spuren in 115 Millionen Jahre altem Dinosaurierknochen entdeckt",
+      "untertitel": "Forschende haben in einem fossilen Knochen des brasilianischen Dinosauriers Aratasaurus museunacionali Moleküle nachgewiesen, die vom Blutfarbstoff Häm abstammen. Dies gilt laut Nachrichtenbericht als bisher einzigartige Entdeckung. Die zugrunde liegende Studie wurde im Volltext nicht geprüft.",
+      "abschnitte": [
+        {
+          "titel": "Der Dinosaurier aus Brasilien",
+          "absatz": [
+            "Aratasaurus museunacionali war ein Theropode, der auf zwei Beinen lief und zur selben Großgruppe wie Velociraptoren, Tyrannosaurier und moderne Vögel zählte.[[S1]] Das Tier lebte in der Frühen Kreidezeit in dem Gebiet, das heute Brasilien ist, vor etwa 115 Millionen Jahren.[[S1]] Der wissenschaftliche Name bezieht sich auf ein besonderes Kapitel der Fundgeschichte des Fossils.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Eine ungewöhnliche Erhaltungsgeschichte",
+          "absatz": [
+            "Das fossile rechte Hinterbein wurde in einer Gipsmine entdeckt, nachdem es mehrere Sprengungen im Rahmen des Bergbaus überstanden hatte.[[S1]] Anschließend überlebte der Fund den Brand des Nationalmuseums von Brasilien im Jahr 2018, bei dem fast 20 Millionen Objekte vernichtet wurden, weil das Fossil in einem separaten Nebengebäude untergebracht war, das vom Feuer verschont blieb.[[S1]] Der Artname des Dinosauriers erinnert ausdrücklich an diesen Umstand.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Erhaltungsbedingungen als Hypothese",
+          "absatz": [
+            "Das Forschungsteam nimmt an, dass die Überreste des Tieres rasch in Sediment eingebettet wurden, in einer Umgebung mit wenig Sauerstoff, aber hoher mikrobieller Aktivität.[[S1]] Laut einer im Bericht zitierten Aussage von Kliti Grice hätten mikrobielle Gemeinschaften einen Biofilm um den Knochen gebildet und diesen so vor Zersetzung geschützt.[[S1]] Es handelt sich dabei um eine Hypothese des Teams, keine gesicherte Feststellung.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Häm im Knochen – der chemische Befund",
+          "absatz": [
+            "Die Forschenden untersuchten den fossilen Knochen mit Elektronenmikroskopie und stellten dabei kleine ovale Strukturen in den Gefäßkanälen des Knochens fest, wo sich ehemals Blutgefäße befanden.[[S1]] Die chemische Analyse ergab, dass diese Strukturen Moleküle enthalten, die von Häm abstammen – einem Molekül, das im menschlichen und tierischen Blut Bestandteil des Sauerstofftransportproteins Hämoglobin ist.[[S1]] Häm besitzt ein Eisenatom im Zentrum eines Ringes aus weiteren Atomen und bindet Sauerstoff.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Interpretation und Grenzen",
+          "absatz": [
+            "Das Team interpretierte die ovalen Strukturen als möglicherweise mineralisch erhaltene rote Blutkörperchen, deren Form konserviert wurde.[[S1]] Diese Interpretation ist ausdrücklich nicht bestätigt; die Identität der Strukturen bleibt ungeklärt.[[S1]] Laut Nachrichtenbericht bezeichnete Grice den Nachweis intakter Häm-abgeleiteter Moleküle in einem 115 Millionen Jahre alten Fossil als bemerkenswerten Fund, ohne dass die Meldung diese Einschätzung weiter belegt.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einordnung des Befunds",
+          "absatz": [
+            "Der Bericht beschreibt den Nachweis häm-abgeleiteter Moleküle in diesem Fossil als bisher einmalig.[[S1]] Aussagen über das Verhalten, die Ernährung oder weitere biologische Eigenschaften von Aratasaurus museunacionali lassen sich aus dem Befund nicht ableiten und sind in der Quelle nicht enthalten.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-01",
+      "news_datum": "2026-11-24",
+      "study_datum": "Nicht unabhängig geprüft",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "Phys.org",
+      "original_url": "https://phys.org/news/2026-11-blood-bone.html",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://phys.org/news/2026-11-blood-bone.html",
+          "titel": "Getting blood out of bone",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1093/ahr/rhz177",
+      "mindestwoerter": 300
     }
   ]
 }
