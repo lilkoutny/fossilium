@@ -145,7 +145,7 @@ def hole_breite_fachpublikationen(today=None):
                     candidates.setdefault(doi, {"quelle": "Fachjournal (Crossref)", "titel": title,
                         "url": "https://doi.org/" + doi, "text": abstract,
                         "news_datum": date_value.isoformat(), "study_datum": date_value.isoformat(),
-                        "doi": doi, "journal_abstract": True})
+                        "doi": doi})
         except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
             print(f"::warning::Crossref-Fachpublikationen ({query}) nicht gelesen: {type(exc).__name__}")
     return list(candidates.values())
