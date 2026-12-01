@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 37,
+      "attempts": 38,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 29,
+      "attempts": 30,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -8350,7 +8350,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 10,
+      "attempts": 11,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -9457,7 +9457,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9472,7 +9472,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9487,7 +9487,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9502,7 +9502,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9517,7 +9517,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9532,7 +9532,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9547,7 +9547,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9562,7 +9562,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9577,7 +9577,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9592,7 +9592,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9607,7 +9607,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9622,7 +9622,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9637,7 +9637,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9652,7 +9652,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9667,7 +9667,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9682,7 +9682,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9697,7 +9697,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9712,7 +9712,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9727,7 +9727,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9742,7 +9742,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9757,7 +9757,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9772,7 +9772,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9787,7 +9787,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9802,7 +9802,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9817,7 +9817,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9832,7 +9832,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9847,7 +9847,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9862,7 +9862,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9877,7 +9877,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9892,7 +9892,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9907,7 +9907,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9922,7 +9922,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9937,7 +9937,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9952,7 +9952,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9967,7 +9967,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9982,7 +9982,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9997,7 +9997,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10012,7 +10012,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10027,7 +10027,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10042,7 +10042,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10057,7 +10057,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10072,7 +10072,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10087,7 +10087,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10102,7 +10102,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10117,7 +10117,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10132,7 +10132,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10150,7 +10150,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10168,6 +10168,1716 @@
         "journal_abstract": true
       },
       "status": "pending",
+      "attempts": 2,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/fr.29.208273",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "The first hadrosauroid dinosaur from the Lower Cretaceous of the Erlian Basin, Inner Mongolia, China",
+        "url": "https://doi.org/10.3897/fr.29.208273",
+        "text": "The first hadrosauroid dinosaur from the Lower Cretaceous of the Erlian Basin, Inner Mongolia, China",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.3897/fr.29.208273",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/fossils4040031",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Fossil Tales Across Time and Space: Mythogenesis and Taphonomic Contexts from Greece to Magna Graecia",
+        "url": "https://doi.org/10.3390/fossils4040031",
+        "text": "Fossil Tales Across Time and Space: Mythogenesis and Taphonomic Contexts from Greece to Magna Graecia",
+        "news_datum": "2026-11-02",
+        "study_datum": "2026-11-02",
+        "doi": "10.3390/fossils4040031",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/fossils4040033",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Asthenopodichnium from the Latest Maastrichtian of Colorado: Implications for Reports of Freshwater and Fluvial Teredolites",
+        "url": "https://doi.org/10.3390/fossils4040033",
+        "text": "Asthenopodichnium from the Latest Maastrichtian of Colorado: Implications for Reports of Freshwater and Fluvial Teredolites",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.3390/fossils4040033",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.54923/researchreview.v5i2.680",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Perlocutionary Acts in \"The Good Dinosaur\" Movie",
+        "url": "https://doi.org/10.54923/researchreview.v5i2.680",
+        "text": "Perlocutionary Acts in \"The Good Dinosaur\" Movie",
+        "news_datum": "2026-11-02",
+        "study_datum": "2026-11-02",
+        "doi": "10.54923/researchreview.v5i2.680",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/fossils4040034",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "An Old World Record of Nahmavis (Aves: Charadriiformes) from the Early Eocene Danish Fur Formation with Outstanding Soft Tissue Preservation of the Foot",
+        "url": "https://doi.org/10.3390/fossils4040034",
+        "text": "An Old World Record of Nahmavis (Aves: Charadriiformes) from the Early Eocene Danish Fur Formation with Outstanding Soft Tissue Preservation of the Foot",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.3390/fossils4040034",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/fossils4040032",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "First Record of Penelope sp. (Aves, Cracidae) in the Late Pleistocene of Northern Uruguay",
+        "url": "https://doi.org/10.3390/fossils4040032",
+        "text": "First Record of Penelope sp. (Aves, Cracidae) in the Late Pleistocene of Northern Uruguay",
+        "news_datum": "2026-11-06",
+        "study_datum": "2026-11-06",
+        "doi": "10.3390/fossils4040032",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/zookeys.1297.210120",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "First fossil species of puppet beetles (Coleoptera, Tenebrionoidea, Aderidae) from the lowermost Eocene Oise amber (France), with a review of the fossil record of Aderidae",
+        "url": "https://doi.org/10.3897/zookeys.1297.210120",
+        "text": "First fossil species of puppet beetles (Coleoptera, Tenebrionoidea, Aderidae) from the lowermost Eocene Oise amber (France), with a review of the fossil record of Aderidae",
+        "news_datum": "2026-11-09",
+        "study_datum": "2026-11-09",
+        "doi": "10.3897/zookeys.1297.210120",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/en19235665",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Fossil Fuel Subsidy Reforms: Lessons from the Canadian Experience",
+        "url": "https://doi.org/10.3390/en19235665",
+        "text": "Fossil Fuel Subsidy Reforms: Lessons from the Canadian Experience",
+        "news_datum": "2026-11-23",
+        "study_datum": "2026-11-23",
+        "doi": "10.3390/en19235665",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/geosciences16110482",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "New Discovery of Middle Jurassic Dinosaur Tracks in Chaya County, Eastern Tibet, China",
+        "url": "https://doi.org/10.3390/geosciences16110482",
+        "text": "New Discovery of Middle Jurassic Dinosaur Tracks in Chaya County, Eastern Tibet, China",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.3390/geosciences16110482",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.5710/peapa.30.07.2026.583",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "GIANTS UNDER A MICROSCOPE: REVEALING SAUROPODOMORPH DINOSAUR PALEOBIOLOGY THROUGH THE BONE AND TOOTH MICROSTRUCTURE",
+        "url": "https://doi.org/10.5710/peapa.30.07.2026.583",
+        "text": "GIANTS UNDER A MICROSCOPE: REVEALING SAUROPODOMORPH DINOSAUR PALEOBIOLOGY THROUGH THE BONE AND TOOTH MICROSTRUCTURE",
+        "news_datum": "2026-11-02",
+        "study_datum": "2026-11-02",
+        "doi": "10.5710/peapa.30.07.2026.583",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1002/brv.70221",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Rethinking arthropod haematophagy: evolution, classification, and fossil evidence",
+        "url": "https://doi.org/10.1002/brv.70221",
+        "text": "Rethinking arthropod haematophagy: evolution, classification, and fossil evidence",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.1002/brv.70221",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s10784-026-09740-1",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Climate justice, fossil fuel lock-ins and opportunities",
+        "url": "https://doi.org/10.1007/s10784-026-09740-1",
+        "text": "Climate justice, fossil fuel lock-ins and opportunities",
+        "news_datum": "2026-11-06",
+        "study_datum": "2026-11-06",
+        "doi": "10.1007/s10784-026-09740-1",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/su182311936",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Inequality or Integration? Reassessing Cross-Regional Fossil Energy Consumption Convergence Under Sustainable Governance",
+        "url": "https://doi.org/10.3390/su182311936",
+        "text": "Inequality or Integration? Reassessing Cross-Regional Fossil Energy Consumption Convergence Under Sustainable Governance",
+        "news_datum": "2026-11-24",
+        "study_datum": "2026-11-24",
+        "doi": "10.3390/su182311936",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1098/rsos.261002",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "<i>Nyana rooiwalensis</i>\n                    : South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
+        "url": "https://doi.org/10.1098/rsos.261002",
+        "text": "<i>Nyana rooiwalensis</i>\n                    : South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
+        "news_datum": "2026-11-11",
+        "study_datum": "2026-11-11",
+        "doi": "10.1098/rsos.261002",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.66967/netzero.2026.v2i203",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Decarbonization through the Substitution of Fossil-Fuel-Powered Devices with Electromagnetic Devices: Exploring Exposure Effects on Public Health and Biodiversity",
+        "url": "https://doi.org/10.66967/netzero.2026.v2i203",
+        "text": "Decarbonization through the Substitution of Fossil-Fuel-Powered Devices with Electromagnetic Devices: Exploring Exposure Effects on Public Health and Biodiversity",
+        "news_datum": "2026-11-04",
+        "study_datum": "2026-11-04",
+        "doi": "10.66967/netzero.2026.v2i203",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1371/journal.pone.0353734",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Transition from fossil fuels to nuclear and renewable energy: Evidence from Japan",
+        "url": "https://doi.org/10.1371/journal.pone.0353734",
+        "text": "Transition from fossil fuels to nuclear and renewable energy: Evidence from Japan",
+        "news_datum": "2026-11-13",
+        "study_datum": "2026-11-13",
+        "doi": "10.1371/journal.pone.0353734",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.7717/peerj.21992",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Ventral keeling in the lumbar vertebrae of extant apes: intraspecific variation and its implications for studies of fossil primates",
+        "url": "https://doi.org/10.7717/peerj.21992",
+        "text": "Ventral keeling in the lumbar vertebrae of extant apes: intraspecific variation and its implications for studies of fossil primates",
+        "news_datum": "2026-11-22",
+        "study_datum": "2026-11-22",
+        "doi": "10.7717/peerj.21992",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/risks14110260",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Differential Spillovers from Trade Policy and Energy Transport Uncertainty in Clean and Fossil Fuel Energy Markets",
+        "url": "https://doi.org/10.3390/risks14110260",
+        "text": "Differential Spillovers from Trade Policy and Energy Transport Uncertainty in Clean and Fossil Fuel Energy Markets",
+        "news_datum": "2026-11-10",
+        "study_datum": "2026-11-10",
+        "doi": "10.3390/risks14110260",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1177/00225266261508460",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Governing air routes: Empire, aviation, and fossil fuel in the interwar Middle East",
+        "url": "https://doi.org/10.1177/00225266261508460",
+        "text": "Governing air routes: Empire, aviation, and fossil fuel in the interwar Middle East",
+        "news_datum": "2026-11-21",
+        "study_datum": "2026-11-21",
+        "doi": "10.1177/00225266261508460",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.46557/001c.173553",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Trade Wars, Energy Security, and the Direction of Decarbonization: A Threshold of Fossil Dependence and Critical-Mineral Exposure",
+        "url": "https://doi.org/10.46557/001c.173553",
+        "text": "Trade Wars, Energy Security, and the Direction of Decarbonization: A Threshold of Fossil Dependence and Critical-Mineral Exposure",
+        "news_datum": "2026-11-25",
+        "study_datum": "2026-11-25",
+        "doi": "10.46557/001c.173553",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.5194/essd-18-8003-2026",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Monthly-updated territorial fossil CO\n                    <sub>2</sub>\n                     emissions estimates for Japan",
+        "url": "https://doi.org/10.5194/essd-18-8003-2026",
+        "text": "Monthly-updated territorial fossil CO\n                    <sub>2</sub>\n                     emissions estimates for Japan",
+        "news_datum": "2026-11-03",
+        "study_datum": "2026-11-03",
+        "doi": "10.5194/essd-18-8003-2026",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.20896/s5542946",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Broken Consensus at COP31: Fossil-Fuel Politics, Climate Justice and the Humanitarian Stakes of El Niño 2026–27",
+        "url": "https://doi.org/10.20896/s5542946",
+        "text": "Broken Consensus at COP31: Fossil-Fuel Politics, Climate Justice and the Humanitarian Stakes of El Niño 2026–27",
+        "news_datum": "2026-11-27",
+        "study_datum": "2026-11-27",
+        "doi": "10.20896/s5542946",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1017/pab.2026.10126",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Beyond the traditional three: a comprehensive model-fit assessment of phenotypic evolution in the fossil record",
+        "url": "https://doi.org/10.1017/pab.2026.10126",
+        "text": "Beyond the traditional three: a comprehensive model-fit assessment of phenotypic evolution in the fossil record",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.1017/pab.2026.10126",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s12542-026-00800-0",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "The Öhningen Fossil-Lagerstätte: multi-proxy insights into the preservation of a unique window of Miocene biodiversity",
+        "url": "https://doi.org/10.1007/s12542-026-00800-0",
+        "text": "The Öhningen Fossil-Lagerstätte: multi-proxy insights into the preservation of a unique window of Miocene biodiversity",
+        "news_datum": "2026-11-10",
+        "study_datum": "2026-11-10",
+        "doi": "10.1007/s12542-026-00800-0",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.30574/gscarr.2026.29.2.0333",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "HYDROLOGICAL CONNECTIVITY IN AN UNGAUGED SAHELIAN FOSSIL VALLEY: THE GOULBI N'KABA SUB-BASIN (NIGER)",
+        "url": "https://doi.org/10.30574/gscarr.2026.29.2.0333",
+        "text": "HYDROLOGICAL CONNECTIVITY IN AN UNGAUGED SAHELIAN FOSSIL VALLEY: THE GOULBI N'KABA SUB-BASIN (NIGER)",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.30574/gscarr.2026.29.2.0333",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s10784-026-09741-0",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Debt, data, and decarbonisation: a research agenda for a fossil fuel phase-out bond index project",
+        "url": "https://doi.org/10.1007/s10784-026-09741-0",
+        "text": "Debt, data, and decarbonisation: a research agenda for a fossil fuel phase-out bond index project",
+        "news_datum": "2026-11-09",
+        "study_datum": "2026-11-09",
+        "doi": "10.1007/s10784-026-09741-0",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11646/zootaxa.5897.5.11",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Eocontosceles gen. nov., the first fossil of Thaumastodinae from mid-Cretaceous Kachin amber (Coleoptera: Limnichidae)",
+        "url": "https://doi.org/10.11646/zootaxa.5897.5.11",
+        "text": "Eocontosceles gen. nov., the first fossil of Thaumastodinae from mid-Cretaceous Kachin amber (Coleoptera: Limnichidae)",
+        "news_datum": "2026-11-04",
+        "study_datum": "2026-11-04",
+        "doi": "10.11646/zootaxa.5897.5.11",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.37229/fee.v1i1.003",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Mining Fossil Water: A Review of Groundwater Depletion, Recharge and Sustainable Management of the Nubian Sandstone Aquifer System",
+        "url": "https://doi.org/10.37229/fee.v1i1.003",
+        "text": "Mining Fossil Water: A Review of Groundwater Depletion, Recharge and Sustainable Management of the Nubian Sandstone Aquifer System",
+        "news_datum": "2026-11-07",
+        "study_datum": "2026-11-07",
+        "doi": "10.37229/fee.v1i1.003",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/fr.29.214023",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Behind the missing skull: A unique fin configuration redefines the Jurassic shark † Palaeoscyllium formosum Wagner, 1857 (Neoselachii, Galeomorphi)",
+        "url": "https://doi.org/10.3897/fr.29.214023",
+        "text": "Behind the missing skull: A unique fin configuration redefines the Jurassic shark † Palaeoscyllium formosum Wagner, 1857 (Neoselachii, Galeomorphi)",
+        "news_datum": "2026-11-10",
+        "study_datum": "2026-11-10",
+        "doi": "10.3897/fr.29.214023",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1139/cjz-2026-0046",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Estimating divergence and migration times of sticklebacks (Gasterosteidae): a fossil-based analysis using the Adaptive Beta method",
+        "url": "https://doi.org/10.1139/cjz-2026-0046",
+        "text": "Estimating divergence and migration times of sticklebacks (Gasterosteidae): a fossil-based analysis using the Adaptive Beta method",
+        "news_datum": "2026-11-07",
+        "study_datum": "2026-11-07",
+        "doi": "10.1139/cjz-2026-0046",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1002/nzb2.70196",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A Fossil\n                    <i>Carpodetus</i>\n                    ‐Like (Rousseaceae) Seed From the Oligocene of Otago, New Zealand",
+        "url": "https://doi.org/10.1002/nzb2.70196",
+        "text": "A Fossil\n                    <i>Carpodetus</i>\n                    ‐Like (Rousseaceae) Seed From the Oligocene of Otago, New Zealand",
+        "news_datum": "2026-11-14",
+        "study_datum": "2026-11-14",
+        "doi": "10.1002/nzb2.70196",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.4202/app.01364.2026",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "First fossil tanaocerid orthopteran insect from the mid-Cretaceous Kachin amber and its palaeogeographic significance",
+        "url": "https://doi.org/10.4202/app.01364.2026",
+        "text": "First fossil tanaocerid orthopteran insect from the mid-Cretaceous Kachin amber and its palaeogeographic significance",
+        "news_datum": "2026-11-06",
+        "study_datum": "2026-11-06",
+        "doi": "10.4202/app.01364.2026",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3847/2041-8213/aebf67",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Binary Mass Transfer Fossil in the Ancient GD-1 Stellar Stream",
+        "url": "https://doi.org/10.3847/2041-8213/aebf67",
+        "text": "Binary Mass Transfer Fossil in the Ancient GD-1 Stellar Stream",
+        "news_datum": "2026-11-25",
+        "study_datum": "2026-11-25",
+        "doi": "10.3847/2041-8213/aebf67",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/fr.29.206804",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Accurately assigning coprolites to vertebrate spiral intestine types: A case study from the Kem Kem beds (Morocco, Cretaceous)",
+        "url": "https://doi.org/10.3897/fr.29.206804",
+        "text": "Accurately assigning coprolites to vertebrate spiral intestine types: A case study from the Kem Kem beds (Morocco, Cretaceous)",
+        "news_datum": "2026-11-16",
+        "study_datum": "2026-11-16",
+        "doi": "10.3897/fr.29.206804",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/land15122335",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A Review of Anacolosidites (Olacaceae) Fossil Records: Implications for Its Climatic Niche Evolution and Megathermal Forest Dynamics Since the Late Cretaceous",
+        "url": "https://doi.org/10.3390/land15122335",
+        "text": "A Review of Anacolosidites (Olacaceae) Fossil Records: Implications for Its Climatic Niche Evolution and Megathermal Forest Dynamics Since the Late Cretaceous",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.3390/land15122335",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/fr.29.208330",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "The earliest representative of the Megaviverra– Civettictis lineage (Mammalia, Carnivora, Viverridae) from the Arabian Peninsula documents Late Miocene dispersal between Asia and Africa",
+        "url": "https://doi.org/10.3897/fr.29.208330",
+        "text": "The earliest representative of the Megaviverra– Civettictis lineage (Mammalia, Carnivora, Viverridae) from the Arabian Peninsula documents Late Miocene dispersal between Asia and Africa",
+        "news_datum": "2026-11-10",
+        "study_datum": "2026-11-10",
+        "doi": "10.3897/fr.29.208330",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.37394/23207.2026.23.171",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Dynamics of Economic Growth in BRICS Countries: The Relationship Between Non-Fossil Energy Consumption, Agricultural Exports, and Technological Innovation",
+        "url": "https://doi.org/10.37394/23207.2026.23.171",
+        "text": "Dynamics of Economic Growth in BRICS Countries: The Relationship Between Non-Fossil Energy Consumption, Agricultural Exports, and Technological Innovation",
+        "news_datum": "2026-11-26",
+        "study_datum": "2026-11-26",
+        "doi": "10.37394/23207.2026.23.171",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1093/botlinnean/boag105",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Taphonomic importance of biodeterioration caused by the lichens on fossil trunk remains of a gymnosperm from the Danian of Argentine Patagonia",
+        "url": "https://doi.org/10.1093/botlinnean/boag105",
+        "text": "Taphonomic importance of biodeterioration caused by the lichens on fossil trunk remains of a gymnosperm from the Danian of Argentine Patagonia",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.1093/botlinnean/boag105",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.18475/cjos.v56i2.a14",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Fossil Leaf Impression of Cecropia (Urticaceae) from Cenozoic Travertines at Presa Damují, Cienfuegos, Cuba",
+        "url": "https://doi.org/10.18475/cjos.v56i2.a14",
+        "text": "Fossil Leaf Impression of Cecropia (Urticaceae) from Cenozoic Travertines at Presa Damují, Cienfuegos, Cuba",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.18475/cjos.v56i2.a14",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1002/ar.70384",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Marsupial fossil tracks reveal Eocene arboreal life in Antarctica",
+        "url": "https://doi.org/10.1002/ar.70384",
+        "text": "Marsupial fossil tracks reveal Eocene arboreal life in Antarctica",
+        "news_datum": "2026-11-13",
+        "study_datum": "2026-11-13",
+        "doi": "10.1002/ar.70384",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1144/gslspecpub2025-30",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "The role of coupled redox fluctuation and fossil mineralization in the exceptional preservation of the Jehol Biota in the Aptian Jiufotang Formation, northeastern China",
+        "url": "https://doi.org/10.1144/gslspecpub2025-30",
+        "text": "The role of coupled redox fluctuation and fossil mineralization in the exceptional preservation of the Jehol Biota in the Aptian Jiufotang Formation, northeastern China",
+        "news_datum": "2026-11-13",
+        "study_datum": "2026-11-13",
+        "doi": "10.1144/gslspecpub2025-30",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.66264/07spfr69",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Trait-based risk of lost species of the Indo-Australasian Archipelago",
+        "url": "https://doi.org/10.66264/07spfr69",
+        "text": "Trait-based risk of lost species of the Indo-Australasian Archipelago",
+        "news_datum": "2026-11-20",
+        "study_datum": "2026-11-20",
+        "doi": "10.66264/07spfr69",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/zookeys.1298.212825",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Two new species and six newly recorded species of genus Phytoliriomyza (Diptera, Agromyzidae) from China",
+        "url": "https://doi.org/10.3897/zookeys.1298.212825",
+        "text": "Two new species and six newly recorded species of genus Phytoliriomyza (Diptera, Agromyzidae) from China",
+        "news_datum": "2026-11-23",
+        "study_datum": "2026-11-23",
+        "doi": "10.3897/zookeys.1298.212825",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/plants15233651",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Species-Specific Metabolite Profiling of Artemisia Species Using UHPLC-MS-Based Molecular Networking",
+        "url": "https://doi.org/10.3390/plants15233651",
+        "text": "Species-Specific Metabolite Profiling of Artemisia Species Using UHPLC-MS-Based Molecular Networking",
+        "news_datum": "2026-11-21",
+        "study_datum": "2026-11-21",
+        "doi": "10.3390/plants15233651",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11646/zootaxa.5910.4.4",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Three species of Anthessius (Copepoda: Cyclopoida: Anthessiidae) from southern Japan, with description of a new species",
+        "url": "https://doi.org/10.11646/zootaxa.5910.4.4",
+        "text": "Three species of Anthessius (Copepoda: Cyclopoida: Anthessiidae) from southern Japan, with description of a new species",
+        "news_datum": "2026-11-30",
+        "study_datum": "2026-11-30",
+        "doi": "10.11646/zootaxa.5910.4.4",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11646/zootaxa.5910.1.10",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A new species of Dendrothrips (Thysanoptera, Thripidae) in Japan, with a revised key to Japanese species",
+        "url": "https://doi.org/10.11646/zootaxa.5910.1.10",
+        "text": "A new species of Dendrothrips (Thysanoptera, Thripidae) in Japan, with a revised key to Japanese species",
+        "news_datum": "2026-11-25",
+        "study_datum": "2026-11-25",
+        "doi": "10.11646/zootaxa.5910.1.10",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.70590/ice.2026.02.76",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Revision of the Scolia decorata Burmeister, 1854 species-group and related confused species (Hymenoptera: Scoliidae: Scoliini)",
+        "url": "https://doi.org/10.70590/ice.2026.02.76",
+        "text": "Revision of the Scolia decorata Burmeister, 1854 species-group and related confused species (Hymenoptera: Scoliidae: Scoliini)",
+        "news_datum": "2026-11-13",
+        "study_datum": "2026-11-13",
+        "doi": "10.70590/ice.2026.02.76",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/insects17111163",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Taxonomy of the Coenosia flavimana and C. tigrina Species Groups (Diptera, Muscidae) in Korea, with Descriptions of Two New Species",
+        "url": "https://doi.org/10.3390/insects17111163",
+        "text": "Taxonomy of the Coenosia flavimana and C. tigrina Species Groups (Diptera, Muscidae) in Korea, with Descriptions of Two New Species",
+        "news_datum": "2026-11-09",
+        "study_datum": "2026-11-09",
+        "doi": "10.3390/insects17111163",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.18406/2316-1817v18nunico20262102",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Germination and development of native species under the effect of allelopathic exudates of a superdominant species",
+        "url": "https://doi.org/10.18406/2316-1817v18nunico20262102",
+        "text": "Germination and development of native species under the effect of allelopathic exudates of a superdominant species",
+        "news_datum": "2026-11-09",
+        "study_datum": "2026-11-09",
+        "doi": "10.18406/2316-1817v18nunico20262102",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/insects17121227",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Descriptions of Four New Species of the Genus Minotocyphus Banks (Hymenoptera, Pompilidae) from China, with a Key to the World Species",
+        "url": "https://doi.org/10.3390/insects17121227",
+        "text": "Descriptions of Four New Species of the Genus Minotocyphus Banks (Hymenoptera, Pompilidae) from China, with a Key to the World Species",
+        "news_datum": "2026-11-24",
+        "study_datum": "2026-11-24",
+        "doi": "10.3390/insects17121227",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.5852/ejt.2026.1118.3353",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Two new species of the Rhinella margaritifera species group (Anura: Bufonidae) from the Eastern Guiana Shield",
+        "url": "https://doi.org/10.5852/ejt.2026.1118.3353",
+        "text": "Two new species of the Rhinella margaritifera species group (Anura: Bufonidae) from the Eastern Guiana Shield",
+        "news_datum": "2026-11-06",
+        "study_datum": "2026-11-06",
+        "doi": "10.5852/ejt.2026.1118.3353",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11646/zootaxa.5909.1.3",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A new species of Delia Robineau-Desvoidy (Diptera: Anthomyiidae) from Colombia, with a key to Neotropical species",
+        "url": "https://doi.org/10.11646/zootaxa.5909.1.3",
+        "text": "A new species of Delia Robineau-Desvoidy (Diptera: Anthomyiidae) from Colombia, with a key to Neotropical species",
+        "news_datum": "2026-11-18",
+        "study_datum": "2026-11-18",
+        "doi": "10.11646/zootaxa.5909.1.3",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/imafungus.17.193013",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Species diversity of edible mushrooms V: Species diversity of Termitomyces (Agaricales, Basidiomycota)",
+        "url": "https://doi.org/10.3897/imafungus.17.193013",
+        "text": "Species diversity of edible mushrooms V: Species diversity of Termitomyces (Agaricales, Basidiomycota)",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.3897/imafungus.17.193013",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s00267-026-02644-5",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Assessment of Species Conservation Action Plans for Wildlife Crime Control and CITES Implementation for Four Flagship Faunal Species in Nepal",
+        "url": "https://doi.org/10.1007/s00267-026-02644-5",
+        "text": "Assessment of Species Conservation Action Plans for Wildlife Crime Control and CITES Implementation for Four Flagship Faunal Species in Nepal",
+        "news_datum": "2026-11-20",
+        "study_datum": "2026-11-20",
+        "doi": "10.1007/s00267-026-02644-5",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11609/jott.10906.18.11.30085-30094",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Four spider species (Arachnida: Araneae) newly recorded from Algeria, including two species new to Africa",
+        "url": "https://doi.org/10.11609/jott.10906.18.11.30085-30094",
+        "text": "Four spider species (Arachnida: Araneae) newly recorded from Algeria, including two species new to Africa",
+        "news_datum": "2026-11-26",
+        "study_datum": "2026-11-26",
+        "doi": "10.11609/jott.10906.18.11.30085-30094",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1128/spectrum.02819-26",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Species and strain-specific phenotypes shape performance and output of a five-species yeast consortium",
+        "url": "https://doi.org/10.1128/spectrum.02819-26",
+        "text": "Species and strain-specific phenotypes shape performance and output of a five-species yeast consortium",
+        "news_datum": "2026-11-03",
+        "study_datum": "2026-11-03",
+        "doi": "10.1128/spectrum.02819-26",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/insects17111191",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Descriptions of Two New Species of the chrysomphali Species Group of Genus Aphytis (Hymenoptera: Aphelinidae) from China Based on Morphological and Molecular Evidence",
+        "url": "https://doi.org/10.3390/insects17111191",
+        "text": "Descriptions of Two New Species of the chrysomphali Species Group of Genus Aphytis (Hymenoptera: Aphelinidae) from China Based on Morphological and Molecular Evidence",
+        "news_datum": "2026-11-14",
+        "study_datum": "2026-11-14",
+        "doi": "10.3390/insects17111191",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3354/esr01551",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Counting the whales: the gap between scientific studies and user knowledge",
+        "url": "https://doi.org/10.3354/esr01551",
+        "text": "Counting the whales: the gap between scientific studies and user knowledge",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.3354/esr01551",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.12976/jib/2026.91.1.2",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Review of Chaetocnema concinnipennis species group with a description of a new species (Coleoptera, Chrysomelidae, Galerucinae, Alticitae)",
+        "url": "https://doi.org/10.12976/jib/2026.91.1.2",
+        "text": "Review of Chaetocnema concinnipennis species group with a description of a new species (Coleoptera, Chrysomelidae, Galerucinae, Alticitae)",
+        "news_datum": "2026-11-11",
+        "study_datum": "2026-11-11",
+        "doi": "10.12976/jib/2026.91.1.2",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.24349/wn7k-6oiq",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "The first Neotropical species of Trombella Berlese, 1887 (Trombidiformes: Trombellidae): a new larval species from Brazil",
+        "url": "https://doi.org/10.24349/wn7k-6oiq",
+        "text": "The first Neotropical species of Trombella Berlese, 1887 (Trombidiformes: Trombellidae): a new larval species from Brazil",
+        "news_datum": "2026-11-25",
+        "study_datum": "2026-11-25",
+        "doi": "10.24349/wn7k-6oiq",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s11557-026-02192-6",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A revision of Peronospora species diversity on Geraniaceae suggests high host specificity, but reveals one species with two phylogenetically distant hosts",
+        "url": "https://doi.org/10.1007/s11557-026-02192-6",
+        "text": "A revision of Peronospora species diversity on Geraniaceae suggests high host specificity, but reveals one species with two phylogenetically distant hosts",
+        "news_datum": "2026-11-28",
+        "study_datum": "2026-11-28",
+        "doi": "10.1007/s11557-026-02192-6",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.7717/peerj.21913",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Species composition in the\n                    <i>Balanophora laxiflora</i>\n                    species complex (Balanophoraceae): molecular and morphological evidence",
+        "url": "https://doi.org/10.7717/peerj.21913",
+        "text": "Species composition in the\n                    <i>Balanophora laxiflora</i>\n                    species complex (Balanophoraceae): molecular and morphological evidence",
+        "news_datum": "2026-11-02",
+        "study_datum": "2026-11-02",
+        "doi": "10.7717/peerj.21913",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1556/1777.2026.00166",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Two new species of Agenioideus Ashmead, 1902 and Evagetes Lepeletier de Saint-Fargeau, 1845 from Türkiye (Hymenoptera, Pompilidae), and first annotated checklist of Turkish species of these genera",
+        "url": "https://doi.org/10.1556/1777.2026.00166",
+        "text": "Two new species of Agenioideus Ashmead, 1902 and Evagetes Lepeletier de Saint-Fargeau, 1845 from Türkiye (Hymenoptera, Pompilidae), and first annotated checklist of Turkish species of these genera",
+        "news_datum": "2026-11-20",
+        "study_datum": "2026-11-20",
+        "doi": "10.1556/1777.2026.00166",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/jhr.99.210992",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A review of the genus Platydialepis Haupt (Hymenoptera, Pompilidae) of China, with description of four new species and key to the species",
+        "url": "https://doi.org/10.3897/jhr.99.210992",
+        "text": "A review of the genus Platydialepis Haupt (Hymenoptera, Pompilidae) of China, with description of four new species and key to the species",
+        "news_datum": "2026-11-02",
+        "study_datum": "2026-11-02",
+        "doi": "10.3897/jhr.99.210992",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11646/zootaxa.5897.5.5",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "On New World Phasgonophora Westwood, 1832 (Hymenoptera, Chalcididae): a new species from Mexico, an updated checklist of species, and a key to females",
+        "url": "https://doi.org/10.11646/zootaxa.5897.5.5",
+        "text": "On New World Phasgonophora Westwood, 1832 (Hymenoptera, Chalcididae): a new species from Mexico, an updated checklist of species, and a key to females",
+        "news_datum": "2026-11-04",
+        "study_datum": "2026-11-04",
+        "doi": "10.11646/zootaxa.5897.5.5",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1111/aje.70248",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Can Disturbance‐Generated Deadwood Biomass Influence Abundance, Species Richness, and Species Composition of Carabid Beetles (Coleoptera: Carabidae)? Insight From an Afromontane Tropical Forest",
+        "url": "https://doi.org/10.1111/aje.70248",
+        "text": "Can Disturbance‐Generated Deadwood Biomass Influence Abundance, Species Richness, and Species Composition of Carabid Beetles (Coleoptera: Carabidae)? Insight From an Afromontane Tropical Forest",
+        "news_datum": "2026-11-28",
+        "study_datum": "2026-11-28",
+        "doi": "10.1111/aje.70248",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11646/zootaxa.5910.1.5",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A new species of Carmenta Hy. Edwards (Lepidoptera: Sesiidae) and Osminia (Aegeria) candescens (Edwards, 1882) reinstated as a valid species from Arizona",
+        "url": "https://doi.org/10.11646/zootaxa.5910.1.5",
+        "text": "A new species of Carmenta Hy. Edwards (Lepidoptera: Sesiidae) and Osminia (Aegeria) candescens (Edwards, 1882) reinstated as a valid species from Arizona",
+        "news_datum": "2026-11-25",
+        "study_datum": "2026-11-25",
+        "doi": "10.11646/zootaxa.5910.1.5",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/ani16213539",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "The Use of a Detection Dog to Discriminate Between Moss Species to Increase Coverage for Reporting the Presence of a Cryptic Species",
+        "url": "https://doi.org/10.3390/ani16213539",
+        "text": "The Use of a Detection Dog to Discriminate Between Moss Species to Increase Coverage for Reporting the Presence of a Cryptic Species",
+        "news_datum": "2026-11-09",
+        "study_datum": "2026-11-09",
+        "doi": "10.3390/ani16213539",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/mycokeys.144.214481",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Unveiling species diversity within early-diverging fungi from China XVII: three new species of Cunninghamellaceae (Mucorales)",
+        "url": "https://doi.org/10.3897/mycokeys.144.214481",
+        "text": "Unveiling species diversity within early-diverging fungi from China XVII: three new species of Cunninghamellaceae (Mucorales)",
+        "news_datum": "2026-11-27",
+        "study_datum": "2026-11-27",
+        "doi": "10.3897/mycokeys.144.214481",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3354/esr01556",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A shifting activity budget in an endangered killer whale population across a 46-year time period",
+        "url": "https://doi.org/10.3354/esr01556",
+        "text": "A shifting activity budget in an endangered killer whale population across a 46-year time period",
+        "news_datum": "2026-11-19",
+        "study_datum": "2026-11-19",
+        "doi": "10.3354/esr01556",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/microorganisms14122712",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Bacterial Species-Specific Computational Optimization of Primer/ProbE Sets (B-SCOPE): A Snakemake-Based Pipeline for Predicting qPCR Reagents for Sensitive and Species-Specific Detection of Bacterial Pathogens",
+        "url": "https://doi.org/10.3390/microorganisms14122712",
+        "text": "Bacterial Species-Specific Computational Optimization of Primer/ProbE Sets (B-SCOPE): A Snakemake-Based Pipeline for Predicting qPCR Reagents for Sensitive and Species-Specific Detection of Bacterial Pathogens",
+        "news_datum": "2026-11-21",
+        "study_datum": "2026-11-21",
+        "doi": "10.3390/microorganisms14122712",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/zookeys.1296.201582",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A new inland centre for Dicranomyia (Erostrata) (Diptera, Limoniidae): first record of the subgenus in mainland China, with three species including one new species",
+        "url": "https://doi.org/10.3897/zookeys.1296.201582",
+        "text": "A new inland centre for Dicranomyia (Erostrata) (Diptera, Limoniidae): first record of the subgenus in mainland China, with three species including one new species",
+        "news_datum": "2026-11-06",
+        "study_datum": "2026-11-06",
+        "doi": "10.3897/zookeys.1296.201582",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11646/zootaxa.5911.1.7",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Description of two new species of the genus Simalura Gebien, 1914 (Coleoptera: Tenebrionidae) from India, with checklist of all known species of the genus",
+        "url": "https://doi.org/10.11646/zootaxa.5911.1.7",
+        "text": "Description of two new species of the genus Simalura Gebien, 1914 (Coleoptera: Tenebrionidae) from India, with checklist of all known species of the genus",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.11646/zootaxa.5911.1.7",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/zookeys.1297.196375",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Integrative taxonomy of Tenumembrana Luo &amp;amp; Wang, 2025 (Blattodea, Blattidae), with clarification of its type species and descriptions of two new species",
+        "url": "https://doi.org/10.3897/zookeys.1297.196375",
+        "text": "Integrative taxonomy of Tenumembrana Luo &amp;amp; Wang, 2025 (Blattodea, Blattidae), with clarification of its type species and descriptions of two new species",
+        "news_datum": "2026-11-16",
+        "study_datum": "2026-11-16",
+        "doi": "10.3897/zookeys.1297.196375",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3897/natureconservation.66.209306",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Climate-driven habitat suitability dynamics and species-specific conservation implications for three montane Osmanthus Lour. (Lamiales, Oleaceae) species in Southwest China",
+        "url": "https://doi.org/10.3897/natureconservation.66.209306",
+        "text": "Climate-driven habitat suitability dynamics and species-specific conservation implications for three montane Osmanthus Lour. (Lamiales, Oleaceae) species in Southwest China",
+        "news_datum": "2026-11-09",
+        "study_datum": "2026-11-09",
+        "doi": "10.3897/natureconservation.66.209306",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.4038/cjs.v55i4.9568",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "DNA barcoding of freshwater fish species from Upper Lake: A Ramsar site, Bhopal, India: Implications for species authentication and reference barcode database development",
+        "url": "https://doi.org/10.4038/cjs.v55i4.9568",
+        "text": "DNA barcoding of freshwater fish species from Upper Lake: A Ramsar site, Bhopal, India: Implications for species authentication and reference barcode database development",
+        "news_datum": "2026-11-06",
+        "study_datum": "2026-11-06",
+        "doi": "10.4038/cjs.v55i4.9568",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s40858-026-00860-2",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Five species of the Fusarium solani species complex cause sudden death syndrome and root rot of soybean in Brazil",
+        "url": "https://doi.org/10.1007/s40858-026-00860-2",
+        "text": "Five species of the Fusarium solani species complex cause sudden death syndrome and root rot of soybean in Brazil",
+        "news_datum": "2026-11-10",
+        "study_datum": "2026-11-10",
+        "doi": "10.1007/s40858-026-00860-2",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1002/ame2.70297",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Blood coagulation of different animal species assessed with rotational thromboelastometry—Are there differences related to species, sex or age?",
+        "url": "https://doi.org/10.1002/ame2.70297",
+        "text": "Blood coagulation of different animal species assessed with rotational thromboelastometry—Are there differences related to species, sex or age?",
+        "news_datum": "2026-11-16",
+        "study_datum": "2026-11-16",
+        "doi": "10.1002/ame2.70297",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s13744-026-01443-1",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A New Species of Neoparaphytoseius (Acari: Phytoseiidae: Kampimodromini) from the Atlantic Forest of Brazil, with an Updated Key to All Known Species and Insights into Host Plant Associations",
+        "url": "https://doi.org/10.1007/s13744-026-01443-1",
+        "text": "A New Species of Neoparaphytoseius (Acari: Phytoseiidae: Kampimodromini) from the Atlantic Forest of Brazil, with an Updated Key to All Known Species and Insights into Host Plant Associations",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.1007/s13744-026-01443-1",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/land15112194",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Evaluating Species Introductions: Is Red Maple a Potential Climate-Adaptive Tree Species for Hemiboreal Forestry?",
+        "url": "https://doi.org/10.3390/land15112194",
+        "text": "Evaluating Species Introductions: Is Red Maple a Potential Climate-Adaptive Tree Species for Hemiboreal Forestry?",
+        "news_datum": "2026-11-16",
+        "study_datum": "2026-11-16",
+        "doi": "10.3390/land15112194",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s40415-026-01175-x",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Does light modulate the success of the invasive species Cryptostegia madagascariensis Bojer ex Decne. over native species in the early stages of growth?",
+        "url": "https://doi.org/10.1007/s40415-026-01175-x",
+        "text": "Does light modulate the success of the invasive species Cryptostegia madagascariensis Bojer ex Decne. over native species in the early stages of growth?",
+        "news_datum": "2026-11-02",
+        "study_datum": "2026-11-02",
+        "doi": "10.1007/s40415-026-01175-x",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.5209/mbot.109383",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Conservation of Mediterranean Plant Species in Stable Forests",
+        "url": "https://doi.org/10.5209/mbot.109383",
+        "text": "Conservation of Mediterranean Plant Species in Stable Forests",
+        "news_datum": "2026-11-27",
+        "study_datum": "2026-11-27",
+        "doi": "10.5209/mbot.109383",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1007/s10344-026-02174-9",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Studying invasive species by non-invasive methods: Real-time qPCR successfully detects protected vertebrate species in raccoon scats",
+        "url": "https://doi.org/10.1007/s10344-026-02174-9",
+        "text": "Studying invasive species by non-invasive methods: Real-time qPCR successfully detects protected vertebrate species in raccoon scats",
+        "news_datum": "2026-11-11",
+        "study_datum": "2026-11-11",
+        "doi": "10.1007/s10344-026-02174-9",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3391/ai.2026.21.4.218006",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "The nonnative species biomass problem: despite lower numbers, the biomass of nonnative fish and snails equals that of native species in a Florida spring",
+        "url": "https://doi.org/10.3391/ai.2026.21.4.218006",
+        "text": "The nonnative species biomass problem: despite lower numbers, the biomass of nonnative fish and snails equals that of native species in a Florida spring",
+        "news_datum": "2026-11-24",
+        "study_datum": "2026-11-24",
+        "doi": "10.3391/ai.2026.21.4.218006",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.21468/scipostphyscore.9.4.078",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Higher curvature inflation and the species scale",
+        "url": "https://doi.org/10.21468/scipostphyscore.9.4.078",
+        "text": "Higher curvature inflation and the species scale",
+        "news_datum": "2026-11-30",
+        "study_datum": "2026-11-30",
+        "doi": "10.21468/scipostphyscore.9.4.078",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.5423/ppj.oa.07.2026.0101",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Development of a Genus- and Species-Specific PCR Diagnostic System for the Detection and Identification of Phytophthora Species in Plant and Soil Samples",
+        "url": "https://doi.org/10.5423/ppj.oa.07.2026.0101",
+        "text": "Development of a Genus- and Species-Specific PCR Diagnostic System for the Detection and Identification of Phytophthora Species in Plant and Soil Samples",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.5423/ppj.oa.07.2026.0101",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1111/pce.71054",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Cross‐Species Comparative Genome and Transcriptome Analysis Uncovers Salt Tolerance Mechanisms in the Wild Grass Species\n                    <i>Chloris virgata</i>",
+        "url": "https://doi.org/10.1111/pce.71054",
+        "text": "Cross‐Species Comparative Genome and Transcriptome Analysis Uncovers Salt Tolerance Mechanisms in the Wild Grass Species\n                    <i>Chloris virgata</i>",
+        "news_datum": "2026-11-17",
+        "study_datum": "2026-11-17",
+        "doi": "10.1111/pce.71054",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.59265/mycoasia.2026-03",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Reconsidering the use of the species-to-genus ratio as a diversity metric in myxomycetes",
+        "url": "https://doi.org/10.59265/mycoasia.2026-03",
+        "text": "Reconsidering the use of the species-to-genus ratio as a diversity metric in myxomycetes",
+        "news_datum": "2026-11-24",
+        "study_datum": "2026-11-24",
+        "doi": "10.59265/mycoasia.2026-03",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1177/07352751261504973",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Species-Being and Praxis: Toward a Planetary Theory of Society",
+        "url": "https://doi.org/10.1177/07352751261504973",
+        "text": "Species-Being and Praxis: Toward a Planetary Theory of Society",
+        "news_datum": "2026-11-25",
+        "study_datum": "2026-11-25",
+        "doi": "10.1177/07352751261504973",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.5423/ppj.oa.08.2026.0115",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "The Fusarium incarnatum-equiseti, F. tricinctum, and F. nisikadoi Species Complexes in Korea: Taxonomy, Species Diversity, and Host/Substrate Records",
+        "url": "https://doi.org/10.5423/ppj.oa.08.2026.0115",
+        "text": "The Fusarium incarnatum-equiseti, F. tricinctum, and F. nisikadoi Species Complexes in Korea: Taxonomy, Species Diversity, and Host/Substrate Records",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.5423/ppj.oa.08.2026.0115",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1093/lambio/ovag103",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Yeast Products: Application Effects and Species-Specific Host Physiological Responses in Animal Production",
+        "url": "https://doi.org/10.1093/lambio/ovag103",
+        "text": "Yeast Products: Application Effects and Species-Specific Host Physiological Responses in Animal Production",
+        "news_datum": "2026-11-20",
+        "study_datum": "2026-11-20",
+        "doi": "10.1093/lambio/ovag103",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1002/njz2.70081",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A New Species of\n                    <i>Dendroseius</i>\n                    (Mesostigmata, Digamasellidae) From Vineyard Soils in Southern France, With an Identification Key to the World Species",
+        "url": "https://doi.org/10.1002/njz2.70081",
+        "text": "A New Species of\n                    <i>Dendroseius</i>\n                    (Mesostigmata, Digamasellidae) From Vineyard Soils in Southern France, With an Identification Key to the World Species",
+        "news_datum": "2026-11-17",
+        "study_datum": "2026-11-17",
+        "doi": "10.1002/njz2.70081",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.11646/zootaxa.5910.1.6",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Five new species of caddisflies from the Philippines (Insecta, Trichoptera)",
+        "url": "https://doi.org/10.11646/zootaxa.5910.1.6",
+        "text": "Five new species of caddisflies from the Philippines (Insecta, Trichoptera)",
+        "news_datum": "2026-11-25",
+        "study_datum": "2026-11-25",
+        "doi": "10.11646/zootaxa.5910.1.6",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/plants15223540",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Host Species Identity Overrides Environmental Perturbation in Structuring Phyllosphere Microbial Communities",
+        "url": "https://doi.org/10.3390/plants15223540",
+        "text": "Host Species Identity Overrides Environmental Perturbation in Structuring Phyllosphere Microbial Communities",
+        "news_datum": "2026-11-12",
+        "study_datum": "2026-11-12",
+        "doi": "10.3390/plants15223540",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1002/ecog.08712",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Partitioning the variance of species–area relation into sampling‐ versus scale‐dependent components",
+        "url": "https://doi.org/10.1002/ecog.08712",
+        "text": "Partitioning the variance of species–area relation into sampling‐ versus scale‐dependent components",
+        "news_datum": "2026-11-16",
+        "study_datum": "2026-11-16",
+        "doi": "10.1002/ecog.08712",
+        "journal_abstract": true
+      },
+      "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
@@ -10178,6 +11888,6 @@
     "date": "2026-12-01",
     "ready": 0,
     "excluded": 0,
-    "pending": 51
+    "pending": 146
   }
 }
