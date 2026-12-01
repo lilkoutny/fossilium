@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 38,
+      "attempts": 39,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 30,
+      "attempts": 31,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -8350,7 +8350,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 11,
+      "attempts": 12,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -9457,7 +9457,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9472,7 +9472,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9487,7 +9487,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9502,7 +9502,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9517,7 +9517,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9532,7 +9532,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9547,7 +9547,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9562,7 +9562,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9577,7 +9577,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9592,7 +9592,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9607,7 +9607,7 @@
         "news_datum": "2026-11-27"
       },
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-11-28",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9622,7 +9622,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9637,7 +9637,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9652,7 +9652,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9667,7 +9667,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-11-29",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9682,7 +9682,7 @@
         "news_datum": "2026-11-29"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9697,7 +9697,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9712,7 +9712,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9727,7 +9727,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9742,7 +9742,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9757,7 +9757,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9772,7 +9772,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9787,7 +9787,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9802,7 +9802,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9817,7 +9817,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9832,7 +9832,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9847,7 +9847,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9862,7 +9862,7 @@
         "news_datum": "2026-11-28"
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9877,7 +9877,7 @@
         "news_datum": "2026-11-30"
       },
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-11-30",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9892,7 +9892,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9907,7 +9907,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9922,7 +9922,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9937,7 +9937,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9952,7 +9952,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9967,7 +9967,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9982,7 +9982,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -9997,7 +9997,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10012,7 +10012,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10027,7 +10027,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10042,7 +10042,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10057,7 +10057,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10072,7 +10072,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10087,7 +10087,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10102,7 +10102,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10117,7 +10117,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10132,7 +10132,7 @@
         "news_datum": "2026-12-01"
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10150,7 +10150,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10168,7 +10168,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10186,7 +10186,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10204,7 +10204,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10222,7 +10222,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10240,7 +10240,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10258,7 +10258,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10276,7 +10276,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10294,7 +10294,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10312,7 +10312,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10330,7 +10330,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10348,7 +10348,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10366,7 +10366,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10384,7 +10384,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10402,7 +10402,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10420,7 +10420,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10438,7 +10438,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10456,7 +10456,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10474,7 +10474,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10492,7 +10492,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10510,7 +10510,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10528,7 +10528,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10546,7 +10546,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10564,7 +10564,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10582,7 +10582,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10600,7 +10600,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10618,7 +10618,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10636,7 +10636,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10654,7 +10654,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10672,7 +10672,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10690,7 +10690,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10708,7 +10708,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10726,7 +10726,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10744,7 +10744,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10762,7 +10762,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10780,7 +10780,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10798,7 +10798,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10816,7 +10816,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10834,7 +10834,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10852,7 +10852,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10870,7 +10870,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10888,7 +10888,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10906,7 +10906,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10924,7 +10924,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10942,7 +10942,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10960,7 +10960,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10978,7 +10978,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -10996,7 +10996,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11014,7 +11014,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11032,7 +11032,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11050,7 +11050,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11068,7 +11068,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11086,7 +11086,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11104,7 +11104,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11122,7 +11122,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11140,7 +11140,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11158,7 +11158,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11176,7 +11176,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11194,7 +11194,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11212,7 +11212,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11230,7 +11230,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11248,7 +11248,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11266,7 +11266,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11284,7 +11284,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11302,7 +11302,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11320,7 +11320,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11338,7 +11338,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11356,7 +11356,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11374,7 +11374,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11392,7 +11392,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11410,7 +11410,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11428,7 +11428,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11446,7 +11446,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11464,7 +11464,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11482,7 +11482,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11500,7 +11500,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11518,7 +11518,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11536,7 +11536,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11554,7 +11554,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11572,7 +11572,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11590,7 +11590,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11608,7 +11608,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11626,7 +11626,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11644,7 +11644,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11662,7 +11662,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11680,7 +11680,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11698,7 +11698,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11716,7 +11716,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11734,7 +11734,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11752,7 +11752,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11770,7 +11770,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11788,7 +11788,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11806,7 +11806,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11824,7 +11824,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11842,7 +11842,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11860,7 +11860,7 @@
         "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
       "last_attempt": "2026-12-01"
@@ -11878,6 +11878,186 @@
         "journal_abstract": true
       },
       "status": "pending",
+      "attempts": 2,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.2108/zs260017",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A New Species and a Re-Validated Species of the Massive Coral Dipsastraea (Scleractinia: Merulinidae) Characterized by Groove-And-Tube Structures",
+        "url": "https://doi.org/10.2108/zs260017",
+        "text": "A New Species and a Re-Validated Species of the Massive Coral Dipsastraea (Scleractinia: Merulinidae) Characterized by Groove-And-Tube Structures",
+        "news_datum": "2026-11-26",
+        "study_datum": "2026-11-26",
+        "doi": "10.2108/zs260017",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.3390/geosciences16110471",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Quaternary Palm Fossils from Coastal Florida, USA: A 2016 Hurricane as a Tool for Paleontology Research",
+        "url": "https://doi.org/10.3390/geosciences16110471",
+        "text": "Quaternary Palm Fossils from Coastal Florida, USA: A 2016 Hurricane as a Tool for Paleontology Research",
+        "news_datum": "2026-11-10",
+        "study_datum": "2026-11-10",
+        "doi": "10.3390/geosciences16110471",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10311",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "First records of Leptochoeridae (Artiodactyla) from the John Day Formation of Oregon",
+        "url": "https://doi.org/10.1017/jpa.2026.10311",
+        "text": "First records of Leptochoeridae (Artiodactyla) from the John Day Formation of Oregon",
+        "news_datum": "2026-11-24",
+        "study_datum": "2026-11-24",
+        "doi": "10.1017/jpa.2026.10311",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10309",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Upper Cambrian (Paibian, Steptoean) trilobites from the Shallow Bay Formation, western Newfoundland",
+        "url": "https://doi.org/10.1017/jpa.2026.10309",
+        "text": "Upper Cambrian (Paibian, Steptoean) trilobites from the Shallow Bay Formation, western Newfoundland",
+        "news_datum": "2026-11-06",
+        "study_datum": "2026-11-06",
+        "doi": "10.1017/jpa.2026.10309",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10291",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Divergent mandibular morphology in American mink (\n                    <i>Neogale vison</i>\n                    ) fossils suggests novel role in past environments",
+        "url": "https://doi.org/10.1017/jpa.2026.10291",
+        "text": "Divergent mandibular morphology in American mink (\n                    <i>Neogale vison</i>\n                    ) fossils suggests novel role in past environments",
+        "news_datum": "2026-11-03",
+        "study_datum": "2026-11-03",
+        "doi": "10.1017/jpa.2026.10291",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10289",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Nerineoids (Gastropoda, Heterobranchia) from the Upper Jurassic–Lower Cretaceous of the Andes of Argentina, Chile, and Peru",
+        "url": "https://doi.org/10.1017/jpa.2026.10289",
+        "text": "Nerineoids (Gastropoda, Heterobranchia) from the Upper Jurassic–Lower Cretaceous of the Andes of Argentina, Chile, and Peru",
+        "news_datum": "2026-11-27",
+        "study_datum": "2026-11-27",
+        "doi": "10.1017/jpa.2026.10289",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10319",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "A new bradoriid\n                    <i>Huoella longispina</i>\n                    from the early Cambrian Chengjiang biota, South China",
+        "url": "https://doi.org/10.1017/jpa.2026.10319",
+        "text": "A new bradoriid\n                    <i>Huoella longispina</i>\n                    from the early Cambrian Chengjiang biota, South China",
+        "news_datum": "2026-11-24",
+        "study_datum": "2026-11-24",
+        "doi": "10.1017/jpa.2026.10319",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10254",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Survey of tooth-marked hadrosaurid (Dinosauria, Ornithischia) jugals from the Late Cretaceous of Alberta: implications for feeding behavior",
+        "url": "https://doi.org/10.1017/jpa.2026.10254",
+        "text": "Survey of tooth-marked hadrosaurid (Dinosauria, Ornithischia) jugals from the Late Cretaceous of Alberta: implications for feeding behavior",
+        "news_datum": "2026-11-06",
+        "study_datum": "2026-11-06",
+        "doi": "10.1017/jpa.2026.10254",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10252",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "New species of\n                    <i>Eucystis</i>\n                    (Blastozoa: Echinodermata) from Laurentia: implications for morphological and biogeographical patterns in the Paleozoic",
+        "url": "https://doi.org/10.1017/jpa.2026.10252",
+        "text": "New species of\n                    <i>Eucystis</i>\n                    (Blastozoa: Echinodermata) from Laurentia: implications for morphological and biogeographical patterns in the Paleozoic",
+        "news_datum": "2026-11-05",
+        "study_datum": "2026-11-05",
+        "doi": "10.1017/jpa.2026.10252",
+        "journal_abstract": true
+      },
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "error": "classification:HTTPError",
+      "last_attempt": "2026-12-01"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2614248123",
+      "candidate": {
+        "quelle": "Fachjournal (Crossref)",
+        "titel": "Heme signatures in mineralized red blood cells within vascular canals of a 115-million-year-old dinosaur bone",
+        "url": "https://doi.org/10.1073/pnas.2614248123",
+        "text": "Heme signatures in mineralized red blood cells within vascular canals of a 115-million-year-old dinosaur bone",
+        "news_datum": "2026-11-02",
+        "study_datum": "2026-11-02",
+        "doi": "10.1073/pnas.2614248123",
+        "journal_abstract": true
+      },
+      "status": "pending",
       "attempts": 1,
       "first_seen": "2026-12-01",
       "error": "classification:HTTPError",
@@ -11888,6 +12068,6 @@
     "date": "2026-12-01",
     "ready": 0,
     "excluded": 0,
-    "pending": 146
+    "pending": 156
   }
 }
