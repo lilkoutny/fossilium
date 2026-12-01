@@ -1,9 +1,22 @@
 {
   "version": 1,
-  "updated": "2026-12-01T19:14:26.051880+00:00",
+  "updated": "2026-12-01T19:15:50.680300+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "7eddf31ebfc913e5167162841e1d9475",
+      "url": "https://phys.org/news/2026-10-fossils-brickworks-reveal-dinosaur-species.html",
+      "title": "Neue Dinosaurierart aus englischen Ziegeleien identifiziert",
+      "state": "failed",
+      "stage": "research",
+      "reason": "technical_error",
+      "updated": "2026-12-01T19:15:50.677942+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "250044e1d3e3696e2c6332d2b7964c73",
       "url": "https://www.scinexx.de/news/geowissen/erdbahnzyklen-haben-das-klima-nach-dem-dinosauriersterben-gepraegt",
@@ -387,19 +400,6 @@
       "stage": "research",
       "reason": "api_not_enabled",
       "updated": "2026-11-11T12:21:33.656916+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "7eddf31ebfc913e5167162841e1d9475",
-      "url": "https://phys.org/news/2026-10-fossils-brickworks-reveal-dinosaur-species.html",
-      "title": "Neue Dinosaurierart aus englischen Ziegeleien identifiziert",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-10T13:13:19.571217+00:00",
       "sources": [],
       "score": null,
       "script": null,
