@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 44,
+      "attempts": 45,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -837,7 +837,7 @@
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
       "last_attempt": "2026-12-01",
-      "error": "article:HTTPError"
+      "error": "deferred:manual_run_limit"
     },
     {
       "url": "https://www.spektrum.de/kolumne/schlichting-die-kugel-fest-im-griff/2342507",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 36,
+      "attempts": 37,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1658,7 +1658,7 @@
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
       "last_attempt": "2026-12-01",
-      "error": "article:HTTPError"
+      "error": "deferred:manual_run_limit"
     },
     {
       "url": "https://www.spektrum.de/news/silber-gegen-die-superkeime/2340302",
@@ -4809,7 +4809,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "A tapejarid pterosaur from the Cambridge Greensand (Cretaceous of England), with comments on its neuroanatomy and the biogeography of the group",
         "url": "https://doi.org/10.1093/zoolinnean/zlag162",
-        "text": "A tapejarid pterosaur from the Cambridge Greensand (Cretaceous of England), with comments on its neuroanatomy and the biogeography of the group",
         "news_datum": "2026-11-01",
         "study_datum": "2026-11-01",
         "doi": "10.1093/zoolinnean/zlag162",
@@ -5073,7 +5072,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Hidden in moss, lichen, and soil: taxonomy and ecology of tardigrades in South Africa, with the erection of\n                    <i>Bartelscon</i>\n                    gen. nov. (Eutardigrada: Itaquasconinae)",
         "url": "https://doi.org/10.1093/zoolinnean/zlag132",
-        "text": "Hidden in moss, lichen, and soil: taxonomy and ecology of tardigrades in South Africa, with the erection of\n                    <i>Bartelscon</i>\n                    gen. nov. (Eutardigrada: Itaquasconinae)",
         "news_datum": "2026-10-29",
         "study_datum": "2026-10-29",
         "doi": "10.1093/zoolinnean/zlag132",
@@ -5096,7 +5094,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Disassembly of actin and microtubules differentially affects mortality and anhydrobiosis recovery in the eutardigrade\n                    <i>Paramacrobiotus gadabouti</i>\n                    (Macrobiotidae)",
         "url": "https://doi.org/10.1093/zoolinnean/zlag133",
-        "text": "Disassembly of actin and microtubules differentially affects mortality and anhydrobiosis recovery in the eutardigrade\n                    <i>Paramacrobiotus gadabouti</i>\n                    (Macrobiotidae)",
         "news_datum": "2026-10-28",
         "study_datum": "2026-10-28",
         "doi": "10.1093/zoolinnean/zlag133",
@@ -5119,7 +5116,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Genus-level taxonomic inflation in Asian horned frogs (Amphibia: Megophryidae:\n                    <i>Megophrys</i>\n                    ): a critical re-evaluation of recent proposals to split one genus into ten",
         "url": "https://doi.org/10.1093/zoolinnean/zlag131",
-        "text": "Genus-level taxonomic inflation in Asian horned frogs (Amphibia: Megophryidae:\n                    <i>Megophrys</i>\n                    ): a critical re-evaluation of recent proposals to split one genus into ten",
         "news_datum": "2026-11-05",
         "study_datum": "2026-11-05",
         "doi": "10.1093/zoolinnean/zlag131",
@@ -5142,7 +5138,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Toxicity of zinc(II), cadmium(II), and mercury(II) salts in the tardigrade\n                    <i>Hypsibius exemplaris</i>\n                    assessed by automated imaging and deep neural networks",
         "url": "https://doi.org/10.1093/zoolinnean/zlag146",
-        "text": "Toxicity of zinc(II), cadmium(II), and mercury(II) salts in the tardigrade\n                    <i>Hypsibius exemplaris</i>\n                    assessed by automated imaging and deep neural networks",
         "news_datum": "2026-10-22",
         "study_datum": "2026-10-22",
         "doi": "10.1093/zoolinnean/zlag146",
@@ -5165,7 +5160,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Ancient endemism in a global biodiversity hotspot: an integrative revision of Tyrannochthoniini pseudoscorpions (Pseudoscorpiones: Chthoniidae) from the Western Ghats of India",
         "url": "https://doi.org/10.1093/zoolinnean/zlag165",
-        "text": "Ancient endemism in a global biodiversity hotspot: an integrative revision of Tyrannochthoniini pseudoscorpions (Pseudoscorpiones: Chthoniidae) from the Western Ghats of India",
         "news_datum": "2026-11-04",
         "study_datum": "2026-11-04",
         "doi": "10.1093/zoolinnean/zlag165",
@@ -5188,7 +5182,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Cranial osteology and ontogenetic assessment of a partially articulated sub-adult\n                    <i>Malpolon</i>\n                    cf\n                    <i>. monspessulanus</i>\n                    (Serpentes: Psammophiidae) from the Early Pleistocene of Quibas (SE Spain)",
         "url": "https://doi.org/10.1093/zoolinnean/zlag164",
-        "text": "Cranial osteology and ontogenetic assessment of a partially articulated sub-adult\n                    <i>Malpolon</i>\n                    cf\n                    <i>. monspessulanus</i>\n                    (Serpentes: Psammophiidae) from the Early Pleistocene of Quibas (SE Spain)",
         "news_datum": "2026-10-31",
         "study_datum": "2026-10-31",
         "doi": "10.1093/zoolinnean/zlag164",
@@ -5211,7 +5204,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Integrative taxonomy reveals three new\n                    <i>Novibipalium</i>\n                    species (Tricladida: Geoplanidae) from South Korea, with notes on morphological variation and parasitism",
         "url": "https://doi.org/10.1093/zoolinnean/zlag169",
-        "text": "Integrative taxonomy reveals three new\n                    <i>Novibipalium</i>\n                    species (Tricladida: Geoplanidae) from South Korea, with notes on morphological variation and parasitism",
         "news_datum": "2026-11-04",
         "study_datum": "2026-11-04",
         "doi": "10.1093/zoolinnean/zlag169",
@@ -5234,7 +5226,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "The clitellum’s deception: phylogenetic and morphological insights into the\n                    <i>Allolobophora molleri–moebii</i>\n                    (Crassiclitellata: Lumbricidae) earthworm species complex",
         "url": "https://doi.org/10.1093/zoolinnean/zlag171",
-        "text": "The clitellum’s deception: phylogenetic and morphological insights into the\n                    <i>Allolobophora molleri–moebii</i>\n                    (Crassiclitellata: Lumbricidae) earthworm species complex",
         "news_datum": "2026-11-13",
         "study_datum": "2026-11-13",
         "doi": "10.1093/zoolinnean/zlag171",
@@ -5257,7 +5248,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Lost in the sands, found in the genes: the systematic placement and ecology of the unique Central Asian winter moth\n                    <i>Cheimoptena pennigera</i>\n                    Danilevsky, 1969 (Lepidoptera: Geometridae)",
         "url": "https://doi.org/10.1093/zoolinnean/zlag182",
-        "text": "Lost in the sands, found in the genes: the systematic placement and ecology of the unique Central Asian winter moth\n                    <i>Cheimoptena pennigera</i>\n                    Danilevsky, 1969 (Lepidoptera: Geometridae)",
         "news_datum": "2026-11-12",
         "study_datum": "2026-11-12",
         "doi": "10.1093/zoolinnean/zlag182",
@@ -5280,7 +5270,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Acoustic space variation and phylogenetic-allometric patterns in baleen whale vocalizations",
         "url": "https://doi.org/10.1093/zoolinnean/zlag185",
-        "text": "Acoustic space variation and phylogenetic-allometric patterns in baleen whale vocalizations",
         "news_datum": "2026-11-08",
         "study_datum": "2026-11-08",
         "doi": "10.1093/zoolinnean/zlag185",
@@ -5303,7 +5292,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Continental-scale adaptive radiation in bandicoots and bilbies (Marsupialia: Peramelemorphia) revealed by cranial shape",
         "url": "https://doi.org/10.1093/zoolinnean/zlag172",
-        "text": "Continental-scale adaptive radiation in bandicoots and bilbies (Marsupialia: Peramelemorphia) revealed by cranial shape",
         "news_datum": "2026-11-02",
         "study_datum": "2026-11-02",
         "doi": "10.1093/zoolinnean/zlag172",
@@ -5326,7 +5314,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Octopus diversity in the East China Sea: a new species of\n                    <i>Enteroctopus</i>\n                    and reassignment of ‘\n                    <i>Octopus</i>\n                    ’\n                    <i>hongkongensis</i>\n                    (Hoyle, 1885) to Enteroctopodidae (Cephalopoda: Enteroctopodidae)",
         "url": "https://doi.org/10.1093/zoolinnean/zlag176",
-        "text": "Octopus diversity in the East China Sea: a new species of\n                    <i>Enteroctopus</i>\n                    and reassignment of ‘\n                    <i>Octopus</i>\n                    ’\n                    <i>hongkongensis</i>\n                    (Hoyle, 1885) to Enteroctopodidae (Cephalopoda: Enteroctopodidae)",
         "news_datum": "2026-11-03",
         "study_datum": "2026-11-03",
         "doi": "10.1093/zoolinnean/zlag176",
@@ -5870,7 +5857,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "An atlas of widow spiders (Araneae: Theridiidae:\n                    <i>Latrodectus</i>\n                    Walckenaer, 1805): phylogeny, biogeography, and integrated taxonomy",
         "url": "https://doi.org/10.1093/zoolinnean/zlag145",
-        "text": "An atlas of widow spiders (Araneae: Theridiidae:\n                    <i>Latrodectus</i>\n                    Walckenaer, 1805): phylogeny, biogeography, and integrated taxonomy",
         "news_datum": "2026-11-14",
         "study_datum": "2026-11-14",
         "doi": "10.1093/zoolinnean/zlag145",
@@ -6653,7 +6639,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Convergent evolutionary adaptations in wing morphology enable flight among miniaturized bark beetles",
         "url": "https://doi.org/10.1093/zoolinnean/zlag175",
-        "text": "Convergent evolutionary adaptations in wing morphology enable flight among miniaturized bark beetles",
         "news_datum": "2026-11-16",
         "study_datum": "2026-11-16",
         "doi": "10.1093/zoolinnean/zlag175",
@@ -6676,7 +6661,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Orodental pathology in\n                    <i>Mosasaurus hoffmannii</i>\n                    (Reptilia: Squamata)",
         "url": "https://doi.org/10.1093/zoolinnean/zlag190",
-        "text": "Orodental pathology in\n                    <i>Mosasaurus hoffmannii</i>\n                    (Reptilia: Squamata)",
         "news_datum": "2026-11-16",
         "study_datum": "2026-11-16",
         "doi": "10.1093/zoolinnean/zlag190",
@@ -7600,7 +7584,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "A new bi-polar deep-sea genus of Isopoda\n                    <i>Bathyjaera</i>\n                    gen. nov. (Asellota: Janiridae), including the description of a new species from the Jøtul vent field in the Arctic Ocean",
         "url": "https://doi.org/10.1093/zoolinnean/zlag181",
-        "text": "A new bi-polar deep-sea genus of Isopoda\n                    <i>Bathyjaera</i>\n                    gen. nov. (Asellota: Janiridae), including the description of a new species from the Jøtul vent field in the Arctic Ocean",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.1093/zoolinnean/zlag181",
@@ -7863,7 +7846,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Big time: synchronous convergent evolution of giant body size in European earthworms (Crassiclitellata: Lumbricidae, Hormogastridae) and putative evolutionary pressures",
         "url": "https://doi.org/10.1093/zoolinnean/zlag186",
-        "text": "Big time: synchronous convergent evolution of giant body size in European earthworms (Crassiclitellata: Lumbricidae, Hormogastridae) and putative evolutionary pressures",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.1093/zoolinnean/zlag186",
@@ -8350,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 17,
+      "attempts": 18,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8967,7 +8949,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Total-evidence phylogeny and morphological character performance in tube-snouted electric fishes (Gymnotiformes:\n                    <i>Sternarchorhynchus</i>\n                    ): systematics and historical biogeography of the Guianas",
         "url": "https://doi.org/10.1093/zoolinnean/zlag144",
-        "text": "Total-evidence phylogeny and morphological character performance in tube-snouted electric fishes (Gymnotiformes:\n                    <i>Sternarchorhynchus</i>\n                    ): systematics and historical biogeography of the Guianas",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.1093/zoolinnean/zlag144",
@@ -9230,7 +9211,6 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "African\n                    <i>Milnesium</i>\n                    (Eutardigrada: Apochela) with descriptions of 15 new species from a southern biodiversity hotspot",
         "url": "https://doi.org/10.1093/zoolinnean/zlag107",
-        "text": "African\n                    <i>Milnesium</i>\n                    (Eutardigrada: Apochela) with descriptions of 15 new species from a southern biodiversity hotspot",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.1093/zoolinnean/zlag107",
@@ -9456,11 +9436,16 @@
         "text": "Jeden Tag verschwinden in Deutschland 30 Fußballfelder Fläche unter Asphalt und Beton. Ökologisch ist das eine Katastrophe. Dabei gibt es Instrumente, die das verhindern könnten.",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/flaechenfrass-wie-kann-deutschland-entsiegelt-werden/2349369",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Thema ist Flächenversiegelung und Urbanisierung, kein Bezug zu Dinosauriern, fossilen Vögeln, Flugsauriern oder Meeresreptilien."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/meteore-im-dezember-2026-guenstige-bedingungen-fuer-den-geminiden-strom/2335136",
@@ -9471,11 +9456,16 @@
         "text": "Im Dezember versprechen besonders die Geminiden ein eindrucksvolles Schauspiel. Doch auch schwächere Ströme wie die Ursiden lohnen einen Blick an den winterlichen Nachthimmel.",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/meteore-im-dezember-2026-guenstige-bedingungen-fuer-den-geminiden-strom/2335136",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Meteore, kein Bezug zu Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/warum-darmkrebs-bei-jungen-menschen-zunimmt/2297022",
@@ -9486,11 +9476,16 @@
         "text": "Seit Jahren rätseln Fachleute, warum Darmkrebs bei jungen Menschen immer häufiger wird. Nun zeichnet sich ab, dass das Molekül Colibactin der verbindende Faktor sein könnte.",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/warum-darmkrebs-bei-jungen-menschen-zunimmt/2297022",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Forschung zu modernem Darmkrebs, kein Bezug zu fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/video/leuchttuerme/2356433",
@@ -9501,11 +9496,16 @@
         "text": "🧑‍🏫Heutiges Thema: Teilbarkeit",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/video/leuchttuerme/2356433",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik-Video, kein Bezug zu Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/kolumne/thomas-nagel-ueber-ki-bewusstsein-und-funktionalismus/2356447",
@@ -9516,11 +9516,16 @@
         "text": "Kann eine KI Bewusstsein entwickeln? Die Antwort des Philosophen Thomas Nagel rührt an einer der zentralen Fragen der modernen Philosophie des Geistes. Eine Kolumne.",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/thomas-nagel-ueber-ki-bewusstsein-und-funktionalismus/2356447",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Philosophie der KI und des Bewusstseins, kein Bezug zu fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/video/nutzen-der-raumfahrt-und-gedraenge-im-orbit-die-macht-der-satellitenne/2356425",
@@ -9531,11 +9536,16 @@
         "text": "Warum nimmt die Raumfahrt 2026 so viel Fahrt auf? Matti Häberlein zeichnet den Weg vom Space Shuttle zu wiederverwendbaren Raketen und großen Satellitennetzen n",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/video/nutzen-der-raumfahrt-und-gedraenge-im-orbit-die-macht-der-satellitenne/2356425",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrttechnologie und Satelliten, kein Bezug zu Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/podcast/die-hellen-und-dunklen-halos-der-galaxien/2356422",
@@ -9546,11 +9556,16 @@
         "text": "STERNENGESCHICHTEN LIVE TOUR in D und Ö: Tickets unter https://sternengeschichten.live\n 🎙️",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/die-hellen-und-dunklen-halos-der-galaxien/2356422",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Galaxien, kein Bezug zu fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/podcast/ueber-lichtjahre-und-krawall-im-all/2356419",
@@ -9561,11 +9576,16 @@
         "text": "Es geht heute viel ums Weltall – teils zum Guten und teils zum Schlechten. Zunächst feiern unsere Nerds, dass eine der Voyager-Sonden aktuell einen Rekord aufgestellt hat; selbst wenn der vielleicht etwas willkürlich ist. Viel spannender ist natürlich die Frage, wie viele Rubik-Würfel dieses Objekt jetzt von uns entfernt ist, und wie die legendäre Mathermatikerin Grace Hopper das am liebsten visualisiert hat. Überhaupt ist es spannend, darüber nachzudenken, ob wir Menschen eigentlich eher groß oder eher klein sind im Vergleich zu… allem, was es in der Physik gibt. Und dann wird noch etwas angesprochen, das plötzlich in aller Munde ist: Eine Studie dazu, wie und warum eine Atomexplosion im Weltall nahezu alle Satelliten im Orbit ausschalten würde. Jens beschwert sich noch darüber, dass sich niemand über diese Möglichkeit unterhält – denn die Folge wurde aufgezeichnet, bevor ein Bericht über ein Vorhaben des russischen Präsidenten Wladimir Putin dieses Thema ins Scheinwerferlicht gebracht hat. Quellen:\nBuchempfehl 🎙️",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/ueber-lichtjahre-und-krawall-im-all/2356419",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie, Raumfahrt und Physik, kein Bezug zu Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/podcast/spektrum-podcast-so-wichtig-sind-alte-tiere-fuer-ihre-art/2356417",
@@ -9576,11 +9596,16 @@
         "text": "Ob Elefant, Wal, Löwe oder Fisch: Alte Tiere können für eine Population besonders wertvoll sein – warum der Naturschutz deshalb umdenken muss. 🎙️",
         "news_datum": "2026-11-27"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/spektrum-podcast-so-wichtig-sind-alte-tiere-fuer-ihre-art/2356417",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Tierpopulationsdynamik (Elefanten, Wale, Löwen), keine fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/kolumne/mathematik-woher-wissen-wir-dass-ki-beweise-korrekt-sind/2356105",
@@ -9591,11 +9616,16 @@
         "text": "KI-Sprachmodelle liefern Beweise, die mitunter Millionen Zeilen umfassen. Dennoch lässt sich ihre Korrektheit prüfen, selbst wenn ihr Inhalt teilweise unverstanden bleibt.",
         "news_datum": "2026-11-27"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/mathematik-woher-wissen-wir-dass-ki-beweise-korrekt-sind/2356105",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und KI, kein Bezug zu Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/veraenderliche-sterne-mira-spuckt-gewaltige-mengen-an-materie-ins-all/2356121",
@@ -9606,11 +9636,16 @@
         "text": "Ein Materieausbruch auf dem Roten Riesen Mira hat eine Gasschleife von der Größe der Saturnbahn hinterlassen. Starke Magnetfelder treiben die dahinterliegenden Sternwinde an.",
         "news_datum": "2026-11-27"
       },
-      "status": "pending",
-      "attempts": 12,
+      "status": "excluded",
+      "attempts": 13,
       "first_seen": "2026-11-28",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/veraenderliche-sterne-mira-spuckt-gewaltige-mengen-an-materie-ins-all/2356121",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Sternentwicklung, kein Bezug zu fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/kolumne/evolvente-die-mathematik-hinter-leichtathletik-laufbahnen/2356494",
@@ -9621,11 +9656,16 @@
         "text": "In der Leichtathletik muss man schnell und fit sein – Mathematik spielt da eher keine Rolle. Wenn die Wettkämpfe aber auch fair ablaufen sollen, kommt man ohne Formeln nicht aus.",
         "news_datum": "2026-11-29"
       },
-      "status": "pending",
-      "attempts": 11,
+      "status": "excluded",
+      "attempts": 12,
       "first_seen": "2026-11-29",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/evolvente-die-mathematik-hinter-leichtathletik-laufbahnen/2356494",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Sport, kein Bezug zu Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/kleinplaneten-im-dezember-2026-vier-begegnungen-an-einem-tag/2335132",
@@ -9636,11 +9676,16 @@
         "text": "Ceres, Vesta und Athamantis stehen im Dezember besonders günstig. Zudem kommen mehrere Kleinplaneten helleren Sternen und Euterpe Jupiter bis auf knapp 20 Bogenminuten nahe.",
         "news_datum": "2026-11-29"
       },
-      "status": "pending",
-      "attempts": 11,
+      "status": "excluded",
+      "attempts": 12,
       "first_seen": "2026-11-29",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/kleinplaneten-im-dezember-2026-vier-begegnungen-an-einem-tag/2335132",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Kleinplaneten, kein Bezug zu fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/gibt-es-gott-dieser-astrophysiker-hat-eine-antwort/2299148",
@@ -9651,11 +9696,16 @@
         "text": "Mit dem ersten Bild eines Schwarzen Lochs schrieb der Astrophysiker Geschichte. Im Interview verrät er, warum er glaubt, dass hinter dem Urknall mehr steckt als Physik.",
         "news_datum": "2026-11-29"
       },
-      "status": "pending",
-      "attempts": 11,
+      "status": "excluded",
+      "attempts": 12,
       "first_seen": "2026-11-29",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/gibt-es-gott-dieser-astrophysiker-hat-eine-antwort/2299148",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Philosophie und Astrophysik, kein Bezug zu Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/frage/warum-sich-23-grad-im-winter-anders-anfuehlen-als-im-sommer/2355668",
@@ -9666,11 +9716,16 @@
         "text": "Während die einen frösteln, ist es den anderen zu heiß. Wie wir eine Raumtemperatur empfinden, hängt von weit mehr ab als von der Zahl auf dem Thermometer.",
         "news_datum": "2026-11-29"
       },
-      "status": "pending",
-      "attempts": 11,
+      "status": "excluded",
+      "attempts": 12,
       "first_seen": "2026-11-29",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/frage/warum-sich-23-grad-im-winter-anders-anfuehlen-als-im-sommer/2355668",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Thermische Wahrnehmung und Physiologie, kein Bezug zu fossilen Organismen."
+      }
     },
     {
       "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
@@ -9681,11 +9736,16 @@
         "text": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
         "news_datum": "2026-11-29"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Prähistorische menschliche Verhaltensforschung, kein Bezug zu Dinosauriern oder anderen Zielorganismen von Fossilium."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682",
@@ -9696,11 +9756,16 @@
         "text": "Geheime Forschungsergebnisse versetzen Kryptografen weltweit in Alarmbereitschaft. Zwar ist noch keine Verschlüsselung nachweislich durch KI gebrochen, doch die Gefahr ist real.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kryptographie und Cybersicherheit, kein Bezug zu Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/lichtverschmutzung-kunstlicht-veraendert-gene-von-fledermaeusen/2356683",
@@ -9711,11 +9776,16 @@
         "text": "Lichtverschmutzung beeinträchtigt das Verhalten von Fledermäusen. Dabei stresst sie die nachtaktiven Tiere nicht nur, sondern beeinflusst sogar die Aktivität ihrer Gene.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/lichtverschmutzung-kunstlicht-veraendert-gene-von-fledermaeusen/2356683",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Fledermaus-Ökologie und Genetik, kein Bezug zu fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/planetenlauf-im-dezember-2026-viel-los-bei-jupiter/2335131",
@@ -9726,11 +9796,16 @@
         "text": "Anfang Dezember sind noch alle sieben Planeten zu sehen. Vor allem Jupiter zieht mit seiner günstigen Position und den Schauspielen seiner vier großen Monde die Blicke auf sich.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/planetenlauf-im-dezember-2026-viel-los-bei-jupiter/2335131",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Planetenbewegungen, kein Bezug zu Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/demenz-hilft-eine-operation-gegen-alzheimer/2339430",
@@ -9741,11 +9816,16 @@
         "text": "Ein Eingriff, der den Abfluss von Schadstoffen aus dem Gehirn erleichtern soll, hat in China Hoffnungen auf eine wirksame Alzheimer-Therapie geweckt. Doch Fachleute sind skeptisch.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/demenz-hilft-eine-operation-gegen-alzheimer/2339430",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne medizinische Forschung zu Alzheimer, kein Bezug zu fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/beobachtungstipp-sternbedeckungen-durch-den-mond-im-dezember-2026/2335129",
@@ -9756,11 +9836,16 @@
         "text": "Ein besonderes Schauspiel erwartet Beobachter in der Nacht auf den 22. Dezember: Der Mond zieht erneut durch den Sternhaufen der Plejaden und lässt mehrere Sterne verschwinden.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/beobachtungstipp-sternbedeckungen-durch-den-mond-im-dezember-2026/2335129",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Himmelsereignisse ohne Bezug zu Dinosauriern, fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      }
     },
     {
       "url": "https://www.spektrum.de/alias/bilder-der-woche/rekonstruktion-ein-neuer-look-fuer-oetzi/2340808",
@@ -9771,11 +9856,16 @@
         "text": "Dank moderner Genomsequenzierung nimmt das Gesicht des »Manns aus dem Eis« immer klarere Formen an. Eine Rekonstruktion zeigt ihn nun mit dunkler Hautfarbe und kahlem Kopf.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/rekonstruktion-ein-neuer-look-fuer-oetzi/2340808",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Anthropologie und menschliche Prähistorie; kein Bezug zu den relevanten Fossilgruppen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/physiker-verschicken-nachricht-durch-schwerkraft-mit-einem-aufzug/2356645",
@@ -9786,11 +9876,16 @@
         "text": "Ein 1,8 Tonnen schweres Gegengewicht, ein Gravimeter und ein Waschraum: Mit diesem ungewöhnlichen Aufbau haben Physiker eine Nachricht über das Schwerefeld verschickt.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/physiker-verschicken-nachricht-durch-schwerkraft-mit-einem-aufzug/2356645",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physik und Gravitation; kein Bezug zur Paläontologie oder den relevanten fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/rezension/buchkritik-zu-blase-und-ekstase/2356631",
@@ -9801,11 +9896,16 @@
         "text": "Maria Sprinz macht klar: Urologen sind nicht nur für Männer da. Sie thematisiert vor allem die weiblichen Harnwege und sagt dem »Pipi-Patriarchat« den Kampf an. Eine Rezension",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-blase-und-ekstase/2356631",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizin und Urologie; kein Bezug zu den relevanten Fossilgruppen."
+      }
     },
     {
       "url": "https://www.spektrum.de/kolumne/rastertunnelmikroskop-als-atome-greifbar-wurden/2307322",
@@ -9816,11 +9916,16 @@
         "text": "Das Rastertunnelmikroskop ermöglichte es nicht nur, die kleinsten Bausteine der Welt darzustellen. Mit seiner Hilfe ließen sie sich sogar anfassen und bewegen wie Spielzeug.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/rastertunnelmikroskop-als-atome-greifbar-wurden/2307322",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mikroskopie und Physik; kein Bezug zur Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/video/christian-spannagel-leuchttuerme/2356433",
@@ -9831,11 +9936,16 @@
         "text": "Heutiges Thema im »Christian Spannagel«-Video: Teilbarkeit.",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/video/christian-spannagel-leuchttuerme/2356433",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik (Teilbarkeit); kein Bezug zu den relevanten Fossilgruppen."
+      }
     },
     {
       "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-nutzen-der-raumfahrt/2356425",
@@ -9846,11 +9956,16 @@
         "text": "Warum nimmt die Raumfahrt 2026 so viel Fahrt auf? Matti Häberlein zeigt den Nutzen von Satelliten und das Problem mit dem Weltraumschrott.",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-nutzen-der-raumfahrt/2356425",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrt und Weltraumtechnologie; kein Bezug zur Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/podcast/sternengeschichten-die-hellen-und-dunklen-halos-der-galaxien/2356422",
@@ -9861,11 +9976,16 @@
         "text": "Eine Galaxie ist groß, aber noch größer ist das, was sie umgibt: ihr Halo, und der ist gleichzeitig auch ihr Ursprung. 🎙️",
         "news_datum": "2026-11-28"
       },
-      "status": "pending",
-      "attempts": 10,
+      "status": "excluded",
+      "attempts": 11,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-die-hellen-und-dunklen-halos-der-galaxien/2356422",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Galaxien; kein Bezug zu den relevanten Fossilgruppen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/rettung-fuer-pumas-weltgroesste-wildbruecke-wird-eroeffnet/2356650",
@@ -9876,11 +9996,16 @@
         "text": "Es ist ein Projekt der Superlative: Bei Los Angeles wird eine gigantische Wildbrücke eröffnet. Sie soll vor allem Pumas helfen, eine zehnspurige Autobahn zu queren.",
         "news_datum": "2026-11-30"
       },
-      "status": "pending",
-      "attempts": 9,
+      "status": "excluded",
+      "attempts": 10,
       "first_seen": "2026-11-30",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/rettung-fuer-pumas-weltgroesste-wildbruecke-wird-eroeffnet/2356650",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Tierschutzmaßnahmen und rezente Säugetiere; kein Bezug zu fossilen Organismengruppen."
+      }
     },
     {
       "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
@@ -9891,11 +10016,16 @@
         "text": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Menschliche Evolution und paläoanthropologische Schädelanalyse; nicht Teil der relevanten Fossilgruppen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/fast-optimale-faerbung-neuer-durchbruch-beim-vier-farben-satz/2356907",
@@ -9906,11 +10036,16 @@
         "text": "Vier Farben genügen, um eine Karte zu färben. Doch es war erstaunlich aufwändig, eine konkrete Färbung zu finden. Nun haben Forschende einen fast optimalen Algorithmus entwickelt.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/fast-optimale-faerbung-neuer-durchbruch-beim-vier-farben-satz/2356907",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Algorithmik; kein Bezug zur Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/hatten-neandertaler-maenner-eine-vorliebe-fuer-homo-sapiens-frauen/2311925",
@@ -9921,11 +10056,16 @@
         "text": "Gendaten scheinen ein Faible männlicher Neandertaler zu verraten: Sie bevorzugten offenbar Frauen aus Gruppen anatomisch moderner Menschen, wie Paläogenetiker berechneten.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/hatten-neandertaler-maenner-eine-vorliebe-fuer-homo-sapiens-frauen/2311925",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Menschliche Evolution und Paläogenetik; nicht Teil der relevanten Fossilgruppen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/hautkrebs-apps-keine-ueberzeugt-bei-der-melanom-erkennung/2356755",
@@ -9936,11 +10076,16 @@
         "text": "Vorsicht vor KI-basierten Hautkrebs-Apps ohne ärztliche Kontrolle: Alle zehn getesteten Anwendungen fielen in einer Studie durch.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/hautkrebs-apps-keine-ueberzeugt-bei-der-melanom-erkennung/2356755",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Technologie und Hautkrebserkennung; kein Bezug zur Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/anthropic-pr-der-angriff-auf-unsere-verschluesselung-bleibt-aus/2356827",
@@ -9951,11 +10096,16 @@
         "text": "Andeutungen nährten den Verdacht, Anthropic könne die Sicherheit des Internets bedrohen. Aber: Das Ergebnis ist für reale Angriffe unbrauchbar. Die Fachwelt reagiert mit Ärger.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/anthropic-pr-der-angriff-auf-unsere-verschluesselung-bleibt-aus/2356827",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kryptographie und IT-Sicherheit; kein Bezug zu den relevanten Fossilgruppen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/aktuelles-am-himmel-dezember-2026/2333396",
@@ -9966,11 +10116,16 @@
         "text": "Im letzten Monat des Jahres zeigen sich Mars und Jupiter gleichzeitig über dem Osthorizont. Zudem lohnt es sich, nach den Meteoren der Geminiden Ausschau zu halten.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/aktuelles-am-himmel-dezember-2026/2333396",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Himmelsereignisse; kein Bezug zur Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/amateurastronomen-und-ki-entdecken-einen-moeglichen-zwergplaneten/2356638",
@@ -9981,11 +10136,16 @@
         "text": "Amateurastronomen spürten mit KI einen möglichen Zwergplaneten auf – ein interessanter Hinweis auf verborgene Schätze im äußeren Sonnensystem.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/amateurastronomen-und-ki-entdecken-einen-moeglichen-zwergplaneten/2356638",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Planetologie; kein Bezug zur Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/video/doktor-whatson-der-fast-perfekte-mord/2356677",
@@ -9996,11 +10156,16 @@
         "text": "Eine halb volle Tasse kalter Tee in einer Londoner Hotelbar – drei Wochen später ist Alexander Litwinenko tot. Die Ärzte tappen im Dunkeln.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/video/doktor-whatson-der-fast-perfekte-mord/2356677",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kriminologie und Toxikologie; kein Bezug zu den relevanten Fossilgruppen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/auf-die-farbe-kommt-es-an-das-geheimnis-der-roten-quasare/2327057",
@@ -10011,11 +10176,16 @@
         "text": "Einst als optische Kuriositäten abgetan, stehen die »roten Quasare« heute im Fokus der Wissenschaft: Markieren sie einen besonderen Moment im Leben einer Galaxie?",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/auf-die-farbe-kommt-es-an-das-geheimnis-der-roten-quasare/2327057",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Astrophysik; kein Bezug zur Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/ki-entziffert-kurt-goedels-notizen-und-legt-erstaunliches-offen/2356711",
@@ -10026,11 +10196,16 @@
         "text": "Hunderte Theoreme verbargen sich in den Arbeitsheften des Logikers. Eine KI legt nun nahe: Gödel war einem bahnbrechenden Beweis Jahrzehnte früher auf der Spur als bislang bekannt.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/ki-entziffert-kurt-goedels-notizen-und-legt-erstaunliches-offen/2356711",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematische Logik und Philosophie; kein Bezug zur Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/raumfahrt-2027-heizt-sich-das-rennen-zum-mond-weiter-auf/2356799",
@@ -10041,11 +10216,16 @@
         "text": "Erstmals seit mehr als 50 Jahren waren in diesem Jahr wieder Menschen in der Nähe des Mondes. Wie geht der Wettlauf der Nationen zum Mond weiter?",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/raumfahrt-2027-heizt-sich-das-rennen-zum-mond-weiter-auf/2356799",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrt und Weltraumerkundung; kein Bezug zur Paläontologie oder fossilen Organismen."
+      }
     },
     {
       "url": "https://www.spektrum.de/rezension/buchkritik-zu-unsere-zukunft-wird-gut-sehr-wahrscheinlich/2356680",
@@ -10056,11 +10236,16 @@
         "text": "Thomas Unnerstall blickt hoffnungsvoll in die Zukunft und sieht in der Geschichte vor allem den Fortschritt. Ein sympathischer Ansatz mit methodischen Schwächen. Eine Rezension",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-unsere-zukunft-wird-gut-sehr-wahrscheinlich/2356680",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Zukunftsprognose und Geschichtsphilosophie ohne Bezug zu Dinosauriern oder Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-bellsche-ungleichung/2356666",
@@ -10071,11 +10256,16 @@
         "text": "Warum sich die Realität der Quantenphysik nicht mit Einsteins lokalem, realistischem Weltbild vereinbaren lässt, zeigt das Video von »Urknall, Weltall und das Leben«.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-bellsche-ungleichung/2356666",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Quantenphysik und theoretische Physik, kein Bezug zu Dinosauriern oder Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/podcast/hoergang-essstoerungen-im-kindes-und-jugendalter/2356663",
@@ -10086,11 +10276,16 @@
         "text": "Warum frühes Hinschauen zählt und Angehörige mit Sorge, Klarheit und professioneller Hilfe viel bewirken können, erfahren Sie in der Folge des Podcasts »Hörgang«. 🎙️",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/hoergang-essstoerungen-im-kindes-und-jugendalter/2356663",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Thematik zu Essstörungen bei Menschen, nicht paläontologierelevant."
+      }
     },
     {
       "url": "https://www.spektrum.de/podcast/sprind-kuenstliches-holz/2356657",
@@ -10101,11 +10296,16 @@
         "text": "Was ist künstliches Holz? Warum lässt es sich relativ leicht herstellen? Und wann werden wir damit Häuser bauen oder es für Wasserflaschen nutzen? 🎙️",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/sprind-kuenstliches-holz/2356657",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Materialwissenschaft und synthetische Stoffe, kein Bezug zur Paläontologie."
+      }
     },
     {
       "url": "https://www.spektrum.de/podcast/behind-science-sofja-kowalewskaja-matheformeln-im-kinderzimmer/2356653",
@@ -10116,11 +10316,16 @@
         "text": "Über Sofja Kowalewskaja, die ein mathematisches Problem löst, an dem sich einige der bedeutendsten Mathematikerinnen und Mathematiker schon versucht haben. 🎙️",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/behind-science-sofja-kowalewskaja-matheformeln-im-kinderzimmer/2356653",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Biographische Darstellung einer Mathematikerin, keine paläontologische Relevanz."
+      }
     },
     {
       "url": "https://www.spektrum.de/news/eine-prise-advent-jeden-tag-eine-schokolade/2347200",
@@ -10131,11 +10336,16 @@
         "text": "Schokoladen in Papier-Adventskalendern kamen einst wegen Mineralöl-Rückständen in Verruf. Unser 1. Adventskalender-Türchen verrät, ob Sie sich deshalb Gedanken machen müssen.",
         "news_datum": "2026-12-01"
       },
-      "status": "pending",
-      "attempts": 8,
+      "status": "excluded",
+      "attempts": 9,
       "first_seen": "2026-12-01",
-      "error": "classification:HTTPError",
-      "last_attempt": "2026-12-01"
+      "last_attempt": "2026-12-01",
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-jeden-tag-eine-schokolade/2347200",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Lebensmittelchemie zu Mineralöl in Schokolade, kein Bezug zur Paläontologie."
+      }
     },
     {
       "url": "https://doi.org/10.1093/zoolinnean/zlag191",
@@ -10143,21 +10353,20 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "Recommendations for ethical and good scientific practice in etymological studies of zoological nomenclature: the case of Yoshimura (2026)",
         "url": "https://doi.org/10.1093/zoolinnean/zlag191",
-        "text": "Recommendations for ethical and good scientific practice in etymological studies of zoological nomenclature: the case of Yoshimura (2026)",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.1093/zoolinnean/zlag191",
         "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1093/zoolinnean/zlag191",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Etymologische Kritik zur Molluskennomenklatur; kein Bezug zu Dinosauriern oder Paläontologie."
       }
     },
     {
@@ -10166,45 +10375,38 @@
         "quelle": "Zoological Journal of the Linnean Society",
         "titel": "A hypothesis of snake axial repatterning: implications for convergent elongate neck evolution in amniotes",
         "url": "https://doi.org/10.1093/zoolinnean/zlag195",
-        "text": "A hypothesis of snake axial repatterning: implications for convergent elongate neck evolution in amniotes",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.1093/zoolinnean/zlag195",
         "journal_abstract": true
       },
       "status": "excluded",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-01",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1093/zoolinnean/zlag195",
         "relevant": false,
         "category": "excluded",
-        "reason": "Fachjournal-Titel enthält keinen direkten Dinosaurierbezug."
+        "reason": "Herpetologische Studie zu Schlangen-Morphologie und Achsenrepatterning; keine Dinosaurier oder ausgestorbenen Reptilien mit zentralem Thema."
       }
     },
     {
       "url": "https://doi.org/10.3897/fr.29.208273",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Fossil Record",
         "titel": "The first hadrosauroid dinosaur from the Lower Cretaceous of the Erlian Basin, Inner Mongolia, China",
         "url": "https://doi.org/10.3897/fr.29.208273",
-        "text": "The first hadrosauroid dinosaur from the Lower Cretaceous of the Erlian Basin, Inner Mongolia, China",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
-        "doi": "10.3897/fr.29.208273"
+        "doi": "10.3897/fr.29.208273",
+        "journal_abstract": true
       },
-      "status": "pending",
-      "attempts": 5,
+      "status": "ready",
+      "attempts": 6,
       "first_seen": "2026-12-01",
-      "error": "article:ValueError:Quelle zu kurz oder gesperrt",
       "last_attempt": "2026-12-01",
-      "decision": {
-        "url": "https://doi.org/10.3897/fr.29.208273",
-        "relevant": true,
-        "category": "dinosaur",
-        "reason": "Fachjournal-Titel nennt unmittelbar eine Dinosauriergruppe; redaktionelle Quellenprüfung folgt."
-      }
+      "publication": "/publikationen/kieferfund-erlian-becken-hadrosauroid/"
     },
     {
       "url": "https://doi.org/10.3390/fossils4040031",
@@ -10212,7 +10414,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Fossil Tales Across Time and Space: Mythogenesis and Taphonomic Contexts from Greece to Magna Graecia",
         "url": "https://doi.org/10.3390/fossils4040031",
-        "text": "Fossil Tales Across Time and Space: Mythogenesis and Taphonomic Contexts from Greece to Magna Graecia",
         "news_datum": "2026-11-02",
         "study_datum": "2026-11-02",
         "doi": "10.3390/fossils4040031"
@@ -10234,7 +10435,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Asthenopodichnium from the Latest Maastrichtian of Colorado: Implications for Reports of Freshwater and Fluvial Teredolites",
         "url": "https://doi.org/10.3390/fossils4040033",
-        "text": "Asthenopodichnium from the Latest Maastrichtian of Colorado: Implications for Reports of Freshwater and Fluvial Teredolites",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.3390/fossils4040033"
@@ -10253,24 +10453,23 @@
     {
       "url": "https://doi.org/10.54923/researchreview.v5i2.680",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Research Review: Jurnal Ilmiah Multidisiplin",
         "titel": "Perlocutionary Acts in \"The Good Dinosaur\" Movie",
         "url": "https://doi.org/10.54923/researchreview.v5i2.680",
-        "text": "Perlocutionary Acts in \"The Good Dinosaur\" Movie",
         "news_datum": "2026-11-02",
         "study_datum": "2026-11-02",
-        "doi": "10.54923/researchreview.v5i2.680"
+        "doi": "10.54923/researchreview.v5i2.680",
+        "journal_abstract": true
       },
-      "status": "pending",
-      "attempts": 5,
+      "status": "excluded",
+      "attempts": 6,
       "first_seen": "2026-12-01",
-      "error": "article:HTTPError",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.54923/researchreview.v5i2.680",
-        "relevant": true,
-        "category": "dinosaur",
-        "reason": "Fachjournal-Titel nennt unmittelbar eine Dinosauriergruppe; redaktionelle Quellenprüfung folgt."
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Linguistische Analyse eines Kinderfilms über fiktive Dinosaurier; keine paläontologische oder paleobiologische Forschung."
       }
     },
     {
@@ -10279,7 +10478,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "An Old World Record of Nahmavis (Aves: Charadriiformes) from the Early Eocene Danish Fur Formation with Outstanding Soft Tissue Preservation of the Foot",
         "url": "https://doi.org/10.3390/fossils4040034",
-        "text": "An Old World Record of Nahmavis (Aves: Charadriiformes) from the Early Eocene Danish Fur Formation with Outstanding Soft Tissue Preservation of the Foot",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.3390/fossils4040034"
@@ -10301,7 +10499,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "First Record of Penelope sp. (Aves, Cracidae) in the Late Pleistocene of Northern Uruguay",
         "url": "https://doi.org/10.3390/fossils4040032",
-        "text": "First Record of Penelope sp. (Aves, Cracidae) in the Late Pleistocene of Northern Uruguay",
         "news_datum": "2026-11-06",
         "study_datum": "2026-11-06",
         "doi": "10.3390/fossils4040032"
@@ -10323,7 +10520,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "First fossil species of puppet beetles (Coleoptera, Tenebrionoidea, Aderidae) from the lowermost Eocene Oise amber (France), with a review of the fossil record of Aderidae",
         "url": "https://doi.org/10.3897/zookeys.1297.210120",
-        "text": "First fossil species of puppet beetles (Coleoptera, Tenebrionoidea, Aderidae) from the lowermost Eocene Oise amber (France), with a review of the fossil record of Aderidae",
         "news_datum": "2026-11-09",
         "study_datum": "2026-11-09",
         "doi": "10.3897/zookeys.1297.210120"
@@ -10345,7 +10541,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Fossil Fuel Subsidy Reforms: Lessons from the Canadian Experience",
         "url": "https://doi.org/10.3390/en19235665",
-        "text": "Fossil Fuel Subsidy Reforms: Lessons from the Canadian Experience",
         "news_datum": "2026-11-23",
         "study_datum": "2026-11-23",
         "doi": "10.3390/en19235665"
@@ -10364,47 +10559,47 @@
     {
       "url": "https://doi.org/10.3390/geosciences16110482",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Geosciences",
         "titel": "New Discovery of Middle Jurassic Dinosaur Tracks in Chaya County, Eastern Tibet, China",
         "url": "https://doi.org/10.3390/geosciences16110482",
-        "text": "New Discovery of Middle Jurassic Dinosaur Tracks in Chaya County, Eastern Tibet, China",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
-        "doi": "10.3390/geosciences16110482"
+        "doi": "10.3390/geosciences16110482",
+        "journal_abstract": true
       },
-      "status": "pending",
-      "attempts": 5,
+      "status": "ready",
+      "attempts": 6,
       "first_seen": "2026-12-01",
-      "error": "article:HTTPError",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.3390/geosciences16110482",
         "relevant": true,
         "category": "dinosaur",
-        "reason": "Fachjournal-Titel nennt unmittelbar eine Dinosauriergruppe; redaktionelle Quellenprüfung folgt."
-      }
+        "reason": "Die Studie behandelt mitteljurassische Dinosaurierfährten aus der Dabuka-Formation in Tibet, mit detaillierter Analyse von Theropoden- und Sauropodenfährten, deren Trackmaker (Gasosaurus, Shunosaurus–Mamenchisaurus-Fauna) und paläobiogeographischen Implikationen. Dinosaurier sind das zentrale Thema."
+      },
+      "publication": "/publikationen/dinosaurierspuren-aus-dem-mittleren-jura-im-stlichen-tibet-entdec-938a3edf2b/"
     },
     {
       "url": "https://doi.org/10.5710/peapa.30.07.2026.583",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Publicación Electrónica de la Asociación Paleontológica Argentina",
         "titel": "GIANTS UNDER A MICROSCOPE: REVEALING SAUROPODOMORPH DINOSAUR PALEOBIOLOGY THROUGH THE BONE AND TOOTH MICROSTRUCTURE",
         "url": "https://doi.org/10.5710/peapa.30.07.2026.583",
-        "text": "GIANTS UNDER A MICROSCOPE: REVEALING SAUROPODOMORPH DINOSAUR PALEOBIOLOGY THROUGH THE BONE AND TOOTH MICROSTRUCTURE",
         "news_datum": "2026-11-02",
         "study_datum": "2026-11-02",
-        "doi": "10.5710/peapa.30.07.2026.583"
+        "doi": "10.5710/peapa.30.07.2026.583",
+        "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-12-01",
-      "error": "article:HTTPError",
+      "error": "deferred:manual_run_limit",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.5710/peapa.30.07.2026.583",
         "relevant": true,
         "category": "dinosaur",
-        "reason": "Fachjournal-Titel nennt unmittelbar eine Dinosauriergruppe; redaktionelle Quellenprüfung folgt."
+        "reason": "Umfassende Synthese zur Paläobiologie von Sauropodomorpha-Dinosauriern mittels Knochen- und Zahnmikrostruktur; zentrale Thematik zu Dinosaurier-Paleontologie."
       }
     },
     {
@@ -10413,7 +10608,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Rethinking arthropod haematophagy: evolution, classification, and fossil evidence",
         "url": "https://doi.org/10.1002/brv.70221",
-        "text": "Rethinking arthropod haematophagy: evolution, classification, and fossil evidence",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.1002/brv.70221"
@@ -10435,7 +10629,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Climate justice, fossil fuel lock-ins and opportunities",
         "url": "https://doi.org/10.1007/s10784-026-09740-1",
-        "text": "Climate justice, fossil fuel lock-ins and opportunities",
         "news_datum": "2026-11-06",
         "study_datum": "2026-11-06",
         "doi": "10.1007/s10784-026-09740-1"
@@ -10457,7 +10650,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Inequality or Integration? Reassessing Cross-Regional Fossil Energy Consumption Convergence Under Sustainable Governance",
         "url": "https://doi.org/10.3390/su182311936",
-        "text": "Inequality or Integration? Reassessing Cross-Regional Fossil Energy Consumption Convergence Under Sustainable Governance",
         "news_datum": "2026-11-24",
         "study_datum": "2026-11-24",
         "doi": "10.3390/su182311936"
@@ -10476,25 +10668,25 @@
     {
       "url": "https://doi.org/10.1098/rsos.261002",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
-        "titel": "<i>Nyana rooiwalensis</i>\n                    : South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
+        "quelle": "Royal Society Open Science",
+        "titel": "Nyana rooiwalensis : South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
         "url": "https://doi.org/10.1098/rsos.261002",
-        "text": "<i>Nyana rooiwalensis</i>\n                    : South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
         "news_datum": "2026-11-11",
         "study_datum": "2026-11-11",
-        "doi": "10.1098/rsos.261002"
+        "doi": "10.1098/rsos.261002",
+        "journal_abstract": true
       },
-      "status": "pending",
-      "attempts": 5,
+      "status": "ready",
+      "attempts": 6,
       "first_seen": "2026-12-01",
-      "error": "article:HTTPError",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1098/rsos.261002",
         "relevant": true,
         "category": "dinosaur",
-        "reason": "Fachjournal-Titel nennt unmittelbar eine Dinosauriergruppe; redaktionelle Quellenprüfung folgt."
-      }
+        "reason": "Nyana rooiwalensis ist ein früher Sauropodomorph-Dinosaurier aus der Oberen Trias Südafrikas. Die Studie behandelt zentral die Schädelentwicklung, Wachstumsdynamiken und frühe Evolution von Sauropodomorpha - ein Kernthema der Dinosaurierforschung. Dies ist nicht beiläufig, sondern das Hauptthema der Publikation."
+      },
+      "publication": "/publikationen/nyana-rooiwalensis-fr-her-sauropodomorpher-mit-gut-erhaltenem-sch-4458f74389/"
     },
     {
       "url": "https://doi.org/10.66967/netzero.2026.v2i203",
@@ -10502,7 +10694,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Decarbonization through the Substitution of Fossil-Fuel-Powered Devices with Electromagnetic Devices: Exploring Exposure Effects on Public Health and Biodiversity",
         "url": "https://doi.org/10.66967/netzero.2026.v2i203",
-        "text": "Decarbonization through the Substitution of Fossil-Fuel-Powered Devices with Electromagnetic Devices: Exploring Exposure Effects on Public Health and Biodiversity",
         "news_datum": "2026-11-04",
         "study_datum": "2026-11-04",
         "doi": "10.66967/netzero.2026.v2i203"
@@ -10524,7 +10715,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Transition from fossil fuels to nuclear and renewable energy: Evidence from Japan",
         "url": "https://doi.org/10.1371/journal.pone.0353734",
-        "text": "Transition from fossil fuels to nuclear and renewable energy: Evidence from Japan",
         "news_datum": "2026-11-13",
         "study_datum": "2026-11-13",
         "doi": "10.1371/journal.pone.0353734"
@@ -10546,7 +10736,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Ventral keeling in the lumbar vertebrae of extant apes: intraspecific variation and its implications for studies of fossil primates",
         "url": "https://doi.org/10.7717/peerj.21992",
-        "text": "Ventral keeling in the lumbar vertebrae of extant apes: intraspecific variation and its implications for studies of fossil primates",
         "news_datum": "2026-11-22",
         "study_datum": "2026-11-22",
         "doi": "10.7717/peerj.21992"
@@ -10568,7 +10757,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Differential Spillovers from Trade Policy and Energy Transport Uncertainty in Clean and Fossil Fuel Energy Markets",
         "url": "https://doi.org/10.3390/risks14110260",
-        "text": "Differential Spillovers from Trade Policy and Energy Transport Uncertainty in Clean and Fossil Fuel Energy Markets",
         "news_datum": "2026-11-10",
         "study_datum": "2026-11-10",
         "doi": "10.3390/risks14110260"
@@ -10590,7 +10778,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Governing air routes: Empire, aviation, and fossil fuel in the interwar Middle East",
         "url": "https://doi.org/10.1177/00225266261508460",
-        "text": "Governing air routes: Empire, aviation, and fossil fuel in the interwar Middle East",
         "news_datum": "2026-11-21",
         "study_datum": "2026-11-21",
         "doi": "10.1177/00225266261508460"
@@ -10612,7 +10799,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Trade Wars, Energy Security, and the Direction of Decarbonization: A Threshold of Fossil Dependence and Critical-Mineral Exposure",
         "url": "https://doi.org/10.46557/001c.173553",
-        "text": "Trade Wars, Energy Security, and the Direction of Decarbonization: A Threshold of Fossil Dependence and Critical-Mineral Exposure",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.46557/001c.173553"
@@ -10634,7 +10820,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Monthly-updated territorial fossil CO\n                    <sub>2</sub>\n                     emissions estimates for Japan",
         "url": "https://doi.org/10.5194/essd-18-8003-2026",
-        "text": "Monthly-updated territorial fossil CO\n                    <sub>2</sub>\n                     emissions estimates for Japan",
         "news_datum": "2026-11-03",
         "study_datum": "2026-11-03",
         "doi": "10.5194/essd-18-8003-2026"
@@ -10656,7 +10841,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Broken Consensus at COP31: Fossil-Fuel Politics, Climate Justice and the Humanitarian Stakes of El Niño 2026–27",
         "url": "https://doi.org/10.20896/s5542946",
-        "text": "Broken Consensus at COP31: Fossil-Fuel Politics, Climate Justice and the Humanitarian Stakes of El Niño 2026–27",
         "news_datum": "2026-11-27",
         "study_datum": "2026-11-27",
         "doi": "10.20896/s5542946"
@@ -10678,7 +10862,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Beyond the traditional three: a comprehensive model-fit assessment of phenotypic evolution in the fossil record",
         "url": "https://doi.org/10.1017/pab.2026.10126",
-        "text": "Beyond the traditional three: a comprehensive model-fit assessment of phenotypic evolution in the fossil record",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.1017/pab.2026.10126"
@@ -10700,7 +10883,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "The Öhningen Fossil-Lagerstätte: multi-proxy insights into the preservation of a unique window of Miocene biodiversity",
         "url": "https://doi.org/10.1007/s12542-026-00800-0",
-        "text": "The Öhningen Fossil-Lagerstätte: multi-proxy insights into the preservation of a unique window of Miocene biodiversity",
         "news_datum": "2026-11-10",
         "study_datum": "2026-11-10",
         "doi": "10.1007/s12542-026-00800-0"
@@ -10722,7 +10904,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "HYDROLOGICAL CONNECTIVITY IN AN UNGAUGED SAHELIAN FOSSIL VALLEY: THE GOULBI N'KABA SUB-BASIN (NIGER)",
         "url": "https://doi.org/10.30574/gscarr.2026.29.2.0333",
-        "text": "HYDROLOGICAL CONNECTIVITY IN AN UNGAUGED SAHELIAN FOSSIL VALLEY: THE GOULBI N'KABA SUB-BASIN (NIGER)",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.30574/gscarr.2026.29.2.0333"
@@ -10744,7 +10925,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Debt, data, and decarbonisation: a research agenda for a fossil fuel phase-out bond index project",
         "url": "https://doi.org/10.1007/s10784-026-09741-0",
-        "text": "Debt, data, and decarbonisation: a research agenda for a fossil fuel phase-out bond index project",
         "news_datum": "2026-11-09",
         "study_datum": "2026-11-09",
         "doi": "10.1007/s10784-026-09741-0"
@@ -10766,7 +10946,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Eocontosceles gen. nov., the first fossil of Thaumastodinae from mid-Cretaceous Kachin amber (Coleoptera: Limnichidae)",
         "url": "https://doi.org/10.11646/zootaxa.5897.5.11",
-        "text": "Eocontosceles gen. nov., the first fossil of Thaumastodinae from mid-Cretaceous Kachin amber (Coleoptera: Limnichidae)",
         "news_datum": "2026-11-04",
         "study_datum": "2026-11-04",
         "doi": "10.11646/zootaxa.5897.5.11"
@@ -10788,7 +10967,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Mining Fossil Water: A Review of Groundwater Depletion, Recharge and Sustainable Management of the Nubian Sandstone Aquifer System",
         "url": "https://doi.org/10.37229/fee.v1i1.003",
-        "text": "Mining Fossil Water: A Review of Groundwater Depletion, Recharge and Sustainable Management of the Nubian Sandstone Aquifer System",
         "news_datum": "2026-11-07",
         "study_datum": "2026-11-07",
         "doi": "10.37229/fee.v1i1.003"
@@ -10810,7 +10988,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Behind the missing skull: A unique fin configuration redefines the Jurassic shark † Palaeoscyllium formosum Wagner, 1857 (Neoselachii, Galeomorphi)",
         "url": "https://doi.org/10.3897/fr.29.214023",
-        "text": "Behind the missing skull: A unique fin configuration redefines the Jurassic shark † Palaeoscyllium formosum Wagner, 1857 (Neoselachii, Galeomorphi)",
         "news_datum": "2026-11-10",
         "study_datum": "2026-11-10",
         "doi": "10.3897/fr.29.214023"
@@ -10832,7 +11009,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Estimating divergence and migration times of sticklebacks (Gasterosteidae): a fossil-based analysis using the Adaptive Beta method",
         "url": "https://doi.org/10.1139/cjz-2026-0046",
-        "text": "Estimating divergence and migration times of sticklebacks (Gasterosteidae): a fossil-based analysis using the Adaptive Beta method",
         "news_datum": "2026-11-07",
         "study_datum": "2026-11-07",
         "doi": "10.1139/cjz-2026-0046"
@@ -10854,7 +11030,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A Fossil\n                    <i>Carpodetus</i>\n                    ‐Like (Rousseaceae) Seed From the Oligocene of Otago, New Zealand",
         "url": "https://doi.org/10.1002/nzb2.70196",
-        "text": "A Fossil\n                    <i>Carpodetus</i>\n                    ‐Like (Rousseaceae) Seed From the Oligocene of Otago, New Zealand",
         "news_datum": "2026-11-14",
         "study_datum": "2026-11-14",
         "doi": "10.1002/nzb2.70196"
@@ -10876,7 +11051,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "First fossil tanaocerid orthopteran insect from the mid-Cretaceous Kachin amber and its palaeogeographic significance",
         "url": "https://doi.org/10.4202/app.01364.2026",
-        "text": "First fossil tanaocerid orthopteran insect from the mid-Cretaceous Kachin amber and its palaeogeographic significance",
         "news_datum": "2026-11-06",
         "study_datum": "2026-11-06",
         "doi": "10.4202/app.01364.2026"
@@ -10898,7 +11072,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Binary Mass Transfer Fossil in the Ancient GD-1 Stellar Stream",
         "url": "https://doi.org/10.3847/2041-8213/aebf67",
-        "text": "Binary Mass Transfer Fossil in the Ancient GD-1 Stellar Stream",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.3847/2041-8213/aebf67"
@@ -10920,7 +11093,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Accurately assigning coprolites to vertebrate spiral intestine types: A case study from the Kem Kem beds (Morocco, Cretaceous)",
         "url": "https://doi.org/10.3897/fr.29.206804",
-        "text": "Accurately assigning coprolites to vertebrate spiral intestine types: A case study from the Kem Kem beds (Morocco, Cretaceous)",
         "news_datum": "2026-11-16",
         "study_datum": "2026-11-16",
         "doi": "10.3897/fr.29.206804"
@@ -10942,7 +11114,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A Review of Anacolosidites (Olacaceae) Fossil Records: Implications for Its Climatic Niche Evolution and Megathermal Forest Dynamics Since the Late Cretaceous",
         "url": "https://doi.org/10.3390/land15122335",
-        "text": "A Review of Anacolosidites (Olacaceae) Fossil Records: Implications for Its Climatic Niche Evolution and Megathermal Forest Dynamics Since the Late Cretaceous",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.3390/land15122335"
@@ -10964,7 +11135,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "The earliest representative of the Megaviverra– Civettictis lineage (Mammalia, Carnivora, Viverridae) from the Arabian Peninsula documents Late Miocene dispersal between Asia and Africa",
         "url": "https://doi.org/10.3897/fr.29.208330",
-        "text": "The earliest representative of the Megaviverra– Civettictis lineage (Mammalia, Carnivora, Viverridae) from the Arabian Peninsula documents Late Miocene dispersal between Asia and Africa",
         "news_datum": "2026-11-10",
         "study_datum": "2026-11-10",
         "doi": "10.3897/fr.29.208330"
@@ -10986,7 +11156,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Dynamics of Economic Growth in BRICS Countries: The Relationship Between Non-Fossil Energy Consumption, Agricultural Exports, and Technological Innovation",
         "url": "https://doi.org/10.37394/23207.2026.23.171",
-        "text": "Dynamics of Economic Growth in BRICS Countries: The Relationship Between Non-Fossil Energy Consumption, Agricultural Exports, and Technological Innovation",
         "news_datum": "2026-11-26",
         "study_datum": "2026-11-26",
         "doi": "10.37394/23207.2026.23.171"
@@ -11008,7 +11177,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Taphonomic importance of biodeterioration caused by the lichens on fossil trunk remains of a gymnosperm from the Danian of Argentine Patagonia",
         "url": "https://doi.org/10.1093/botlinnean/boag105",
-        "text": "Taphonomic importance of biodeterioration caused by the lichens on fossil trunk remains of a gymnosperm from the Danian of Argentine Patagonia",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.1093/botlinnean/boag105"
@@ -11030,7 +11198,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Fossil Leaf Impression of Cecropia (Urticaceae) from Cenozoic Travertines at Presa Damují, Cienfuegos, Cuba",
         "url": "https://doi.org/10.18475/cjos.v56i2.a14",
-        "text": "Fossil Leaf Impression of Cecropia (Urticaceae) from Cenozoic Travertines at Presa Damují, Cienfuegos, Cuba",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.18475/cjos.v56i2.a14"
@@ -11052,7 +11219,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Marsupial fossil tracks reveal Eocene arboreal life in Antarctica",
         "url": "https://doi.org/10.1002/ar.70384",
-        "text": "Marsupial fossil tracks reveal Eocene arboreal life in Antarctica",
         "news_datum": "2026-11-13",
         "study_datum": "2026-11-13",
         "doi": "10.1002/ar.70384"
@@ -11074,7 +11240,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "The role of coupled redox fluctuation and fossil mineralization in the exceptional preservation of the Jehol Biota in the Aptian Jiufotang Formation, northeastern China",
         "url": "https://doi.org/10.1144/gslspecpub2025-30",
-        "text": "The role of coupled redox fluctuation and fossil mineralization in the exceptional preservation of the Jehol Biota in the Aptian Jiufotang Formation, northeastern China",
         "news_datum": "2026-11-13",
         "study_datum": "2026-11-13",
         "doi": "10.1144/gslspecpub2025-30"
@@ -11096,7 +11261,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Trait-based risk of lost species of the Indo-Australasian Archipelago",
         "url": "https://doi.org/10.66264/07spfr69",
-        "text": "Trait-based risk of lost species of the Indo-Australasian Archipelago",
         "news_datum": "2026-11-20",
         "study_datum": "2026-11-20",
         "doi": "10.66264/07spfr69"
@@ -11118,7 +11282,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Two new species and six newly recorded species of genus Phytoliriomyza (Diptera, Agromyzidae) from China",
         "url": "https://doi.org/10.3897/zookeys.1298.212825",
-        "text": "Two new species and six newly recorded species of genus Phytoliriomyza (Diptera, Agromyzidae) from China",
         "news_datum": "2026-11-23",
         "study_datum": "2026-11-23",
         "doi": "10.3897/zookeys.1298.212825"
@@ -11140,7 +11303,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Species-Specific Metabolite Profiling of Artemisia Species Using UHPLC-MS-Based Molecular Networking",
         "url": "https://doi.org/10.3390/plants15233651",
-        "text": "Species-Specific Metabolite Profiling of Artemisia Species Using UHPLC-MS-Based Molecular Networking",
         "news_datum": "2026-11-21",
         "study_datum": "2026-11-21",
         "doi": "10.3390/plants15233651"
@@ -11162,7 +11324,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Three species of Anthessius (Copepoda: Cyclopoida: Anthessiidae) from southern Japan, with description of a new species",
         "url": "https://doi.org/10.11646/zootaxa.5910.4.4",
-        "text": "Three species of Anthessius (Copepoda: Cyclopoida: Anthessiidae) from southern Japan, with description of a new species",
         "news_datum": "2026-11-30",
         "study_datum": "2026-11-30",
         "doi": "10.11646/zootaxa.5910.4.4"
@@ -11184,7 +11345,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A new species of Dendrothrips (Thysanoptera, Thripidae) in Japan, with a revised key to Japanese species",
         "url": "https://doi.org/10.11646/zootaxa.5910.1.10",
-        "text": "A new species of Dendrothrips (Thysanoptera, Thripidae) in Japan, with a revised key to Japanese species",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.11646/zootaxa.5910.1.10"
@@ -11206,7 +11366,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Revision of the Scolia decorata Burmeister, 1854 species-group and related confused species (Hymenoptera: Scoliidae: Scoliini)",
         "url": "https://doi.org/10.70590/ice.2026.02.76",
-        "text": "Revision of the Scolia decorata Burmeister, 1854 species-group and related confused species (Hymenoptera: Scoliidae: Scoliini)",
         "news_datum": "2026-11-13",
         "study_datum": "2026-11-13",
         "doi": "10.70590/ice.2026.02.76"
@@ -11228,7 +11387,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Taxonomy of the Coenosia flavimana and C. tigrina Species Groups (Diptera, Muscidae) in Korea, with Descriptions of Two New Species",
         "url": "https://doi.org/10.3390/insects17111163",
-        "text": "Taxonomy of the Coenosia flavimana and C. tigrina Species Groups (Diptera, Muscidae) in Korea, with Descriptions of Two New Species",
         "news_datum": "2026-11-09",
         "study_datum": "2026-11-09",
         "doi": "10.3390/insects17111163"
@@ -11250,7 +11408,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Germination and development of native species under the effect of allelopathic exudates of a superdominant species",
         "url": "https://doi.org/10.18406/2316-1817v18nunico20262102",
-        "text": "Germination and development of native species under the effect of allelopathic exudates of a superdominant species",
         "news_datum": "2026-11-09",
         "study_datum": "2026-11-09",
         "doi": "10.18406/2316-1817v18nunico20262102"
@@ -11272,7 +11429,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Descriptions of Four New Species of the Genus Minotocyphus Banks (Hymenoptera, Pompilidae) from China, with a Key to the World Species",
         "url": "https://doi.org/10.3390/insects17121227",
-        "text": "Descriptions of Four New Species of the Genus Minotocyphus Banks (Hymenoptera, Pompilidae) from China, with a Key to the World Species",
         "news_datum": "2026-11-24",
         "study_datum": "2026-11-24",
         "doi": "10.3390/insects17121227"
@@ -11294,7 +11450,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Two new species of the Rhinella margaritifera species group (Anura: Bufonidae) from the Eastern Guiana Shield",
         "url": "https://doi.org/10.5852/ejt.2026.1118.3353",
-        "text": "Two new species of the Rhinella margaritifera species group (Anura: Bufonidae) from the Eastern Guiana Shield",
         "news_datum": "2026-11-06",
         "study_datum": "2026-11-06",
         "doi": "10.5852/ejt.2026.1118.3353"
@@ -11316,7 +11471,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A new species of Delia Robineau-Desvoidy (Diptera: Anthomyiidae) from Colombia, with a key to Neotropical species",
         "url": "https://doi.org/10.11646/zootaxa.5909.1.3",
-        "text": "A new species of Delia Robineau-Desvoidy (Diptera: Anthomyiidae) from Colombia, with a key to Neotropical species",
         "news_datum": "2026-11-18",
         "study_datum": "2026-11-18",
         "doi": "10.11646/zootaxa.5909.1.3"
@@ -11338,7 +11492,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Species diversity of edible mushrooms V: Species diversity of Termitomyces (Agaricales, Basidiomycota)",
         "url": "https://doi.org/10.3897/imafungus.17.193013",
-        "text": "Species diversity of edible mushrooms V: Species diversity of Termitomyces (Agaricales, Basidiomycota)",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.3897/imafungus.17.193013"
@@ -11360,7 +11513,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Assessment of Species Conservation Action Plans for Wildlife Crime Control and CITES Implementation for Four Flagship Faunal Species in Nepal",
         "url": "https://doi.org/10.1007/s00267-026-02644-5",
-        "text": "Assessment of Species Conservation Action Plans for Wildlife Crime Control and CITES Implementation for Four Flagship Faunal Species in Nepal",
         "news_datum": "2026-11-20",
         "study_datum": "2026-11-20",
         "doi": "10.1007/s00267-026-02644-5"
@@ -11382,7 +11534,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Four spider species (Arachnida: Araneae) newly recorded from Algeria, including two species new to Africa",
         "url": "https://doi.org/10.11609/jott.10906.18.11.30085-30094",
-        "text": "Four spider species (Arachnida: Araneae) newly recorded from Algeria, including two species new to Africa",
         "news_datum": "2026-11-26",
         "study_datum": "2026-11-26",
         "doi": "10.11609/jott.10906.18.11.30085-30094"
@@ -11404,7 +11555,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Species and strain-specific phenotypes shape performance and output of a five-species yeast consortium",
         "url": "https://doi.org/10.1128/spectrum.02819-26",
-        "text": "Species and strain-specific phenotypes shape performance and output of a five-species yeast consortium",
         "news_datum": "2026-11-03",
         "study_datum": "2026-11-03",
         "doi": "10.1128/spectrum.02819-26"
@@ -11426,7 +11576,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Descriptions of Two New Species of the chrysomphali Species Group of Genus Aphytis (Hymenoptera: Aphelinidae) from China Based on Morphological and Molecular Evidence",
         "url": "https://doi.org/10.3390/insects17111191",
-        "text": "Descriptions of Two New Species of the chrysomphali Species Group of Genus Aphytis (Hymenoptera: Aphelinidae) from China Based on Morphological and Molecular Evidence",
         "news_datum": "2026-11-14",
         "study_datum": "2026-11-14",
         "doi": "10.3390/insects17111191"
@@ -11448,7 +11597,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Counting the whales: the gap between scientific studies and user knowledge",
         "url": "https://doi.org/10.3354/esr01551",
-        "text": "Counting the whales: the gap between scientific studies and user knowledge",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.3354/esr01551"
@@ -11470,7 +11618,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Review of Chaetocnema concinnipennis species group with a description of a new species (Coleoptera, Chrysomelidae, Galerucinae, Alticitae)",
         "url": "https://doi.org/10.12976/jib/2026.91.1.2",
-        "text": "Review of Chaetocnema concinnipennis species group with a description of a new species (Coleoptera, Chrysomelidae, Galerucinae, Alticitae)",
         "news_datum": "2026-11-11",
         "study_datum": "2026-11-11",
         "doi": "10.12976/jib/2026.91.1.2"
@@ -11492,7 +11639,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "The first Neotropical species of Trombella Berlese, 1887 (Trombidiformes: Trombellidae): a new larval species from Brazil",
         "url": "https://doi.org/10.24349/wn7k-6oiq",
-        "text": "The first Neotropical species of Trombella Berlese, 1887 (Trombidiformes: Trombellidae): a new larval species from Brazil",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.24349/wn7k-6oiq"
@@ -11514,7 +11660,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A revision of Peronospora species diversity on Geraniaceae suggests high host specificity, but reveals one species with two phylogenetically distant hosts",
         "url": "https://doi.org/10.1007/s11557-026-02192-6",
-        "text": "A revision of Peronospora species diversity on Geraniaceae suggests high host specificity, but reveals one species with two phylogenetically distant hosts",
         "news_datum": "2026-11-28",
         "study_datum": "2026-11-28",
         "doi": "10.1007/s11557-026-02192-6"
@@ -11536,7 +11681,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Species composition in the\n                    <i>Balanophora laxiflora</i>\n                    species complex (Balanophoraceae): molecular and morphological evidence",
         "url": "https://doi.org/10.7717/peerj.21913",
-        "text": "Species composition in the\n                    <i>Balanophora laxiflora</i>\n                    species complex (Balanophoraceae): molecular and morphological evidence",
         "news_datum": "2026-11-02",
         "study_datum": "2026-11-02",
         "doi": "10.7717/peerj.21913"
@@ -11558,7 +11702,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Two new species of Agenioideus Ashmead, 1902 and Evagetes Lepeletier de Saint-Fargeau, 1845 from Türkiye (Hymenoptera, Pompilidae), and first annotated checklist of Turkish species of these genera",
         "url": "https://doi.org/10.1556/1777.2026.00166",
-        "text": "Two new species of Agenioideus Ashmead, 1902 and Evagetes Lepeletier de Saint-Fargeau, 1845 from Türkiye (Hymenoptera, Pompilidae), and first annotated checklist of Turkish species of these genera",
         "news_datum": "2026-11-20",
         "study_datum": "2026-11-20",
         "doi": "10.1556/1777.2026.00166"
@@ -11580,7 +11723,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A review of the genus Platydialepis Haupt (Hymenoptera, Pompilidae) of China, with description of four new species and key to the species",
         "url": "https://doi.org/10.3897/jhr.99.210992",
-        "text": "A review of the genus Platydialepis Haupt (Hymenoptera, Pompilidae) of China, with description of four new species and key to the species",
         "news_datum": "2026-11-02",
         "study_datum": "2026-11-02",
         "doi": "10.3897/jhr.99.210992"
@@ -11602,7 +11744,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "On New World Phasgonophora Westwood, 1832 (Hymenoptera, Chalcididae): a new species from Mexico, an updated checklist of species, and a key to females",
         "url": "https://doi.org/10.11646/zootaxa.5897.5.5",
-        "text": "On New World Phasgonophora Westwood, 1832 (Hymenoptera, Chalcididae): a new species from Mexico, an updated checklist of species, and a key to females",
         "news_datum": "2026-11-04",
         "study_datum": "2026-11-04",
         "doi": "10.11646/zootaxa.5897.5.5"
@@ -11624,7 +11765,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Can Disturbance‐Generated Deadwood Biomass Influence Abundance, Species Richness, and Species Composition of Carabid Beetles (Coleoptera: Carabidae)? Insight From an Afromontane Tropical Forest",
         "url": "https://doi.org/10.1111/aje.70248",
-        "text": "Can Disturbance‐Generated Deadwood Biomass Influence Abundance, Species Richness, and Species Composition of Carabid Beetles (Coleoptera: Carabidae)? Insight From an Afromontane Tropical Forest",
         "news_datum": "2026-11-28",
         "study_datum": "2026-11-28",
         "doi": "10.1111/aje.70248"
@@ -11646,7 +11786,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A new species of Carmenta Hy. Edwards (Lepidoptera: Sesiidae) and Osminia (Aegeria) candescens (Edwards, 1882) reinstated as a valid species from Arizona",
         "url": "https://doi.org/10.11646/zootaxa.5910.1.5",
-        "text": "A new species of Carmenta Hy. Edwards (Lepidoptera: Sesiidae) and Osminia (Aegeria) candescens (Edwards, 1882) reinstated as a valid species from Arizona",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.11646/zootaxa.5910.1.5"
@@ -11668,7 +11807,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "The Use of a Detection Dog to Discriminate Between Moss Species to Increase Coverage for Reporting the Presence of a Cryptic Species",
         "url": "https://doi.org/10.3390/ani16213539",
-        "text": "The Use of a Detection Dog to Discriminate Between Moss Species to Increase Coverage for Reporting the Presence of a Cryptic Species",
         "news_datum": "2026-11-09",
         "study_datum": "2026-11-09",
         "doi": "10.3390/ani16213539"
@@ -11690,7 +11828,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Unveiling species diversity within early-diverging fungi from China XVII: three new species of Cunninghamellaceae (Mucorales)",
         "url": "https://doi.org/10.3897/mycokeys.144.214481",
-        "text": "Unveiling species diversity within early-diverging fungi from China XVII: three new species of Cunninghamellaceae (Mucorales)",
         "news_datum": "2026-11-27",
         "study_datum": "2026-11-27",
         "doi": "10.3897/mycokeys.144.214481"
@@ -11712,7 +11849,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A shifting activity budget in an endangered killer whale population across a 46-year time period",
         "url": "https://doi.org/10.3354/esr01556",
-        "text": "A shifting activity budget in an endangered killer whale population across a 46-year time period",
         "news_datum": "2026-11-19",
         "study_datum": "2026-11-19",
         "doi": "10.3354/esr01556"
@@ -11734,7 +11870,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Bacterial Species-Specific Computational Optimization of Primer/ProbE Sets (B-SCOPE): A Snakemake-Based Pipeline for Predicting qPCR Reagents for Sensitive and Species-Specific Detection of Bacterial Pathogens",
         "url": "https://doi.org/10.3390/microorganisms14122712",
-        "text": "Bacterial Species-Specific Computational Optimization of Primer/ProbE Sets (B-SCOPE): A Snakemake-Based Pipeline for Predicting qPCR Reagents for Sensitive and Species-Specific Detection of Bacterial Pathogens",
         "news_datum": "2026-11-21",
         "study_datum": "2026-11-21",
         "doi": "10.3390/microorganisms14122712"
@@ -11756,7 +11891,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A new inland centre for Dicranomyia (Erostrata) (Diptera, Limoniidae): first record of the subgenus in mainland China, with three species including one new species",
         "url": "https://doi.org/10.3897/zookeys.1296.201582",
-        "text": "A new inland centre for Dicranomyia (Erostrata) (Diptera, Limoniidae): first record of the subgenus in mainland China, with three species including one new species",
         "news_datum": "2026-11-06",
         "study_datum": "2026-11-06",
         "doi": "10.3897/zookeys.1296.201582"
@@ -11778,7 +11912,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Description of two new species of the genus Simalura Gebien, 1914 (Coleoptera: Tenebrionidae) from India, with checklist of all known species of the genus",
         "url": "https://doi.org/10.11646/zootaxa.5911.1.7",
-        "text": "Description of two new species of the genus Simalura Gebien, 1914 (Coleoptera: Tenebrionidae) from India, with checklist of all known species of the genus",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.11646/zootaxa.5911.1.7"
@@ -11800,7 +11933,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Integrative taxonomy of Tenumembrana Luo &amp;amp; Wang, 2025 (Blattodea, Blattidae), with clarification of its type species and descriptions of two new species",
         "url": "https://doi.org/10.3897/zookeys.1297.196375",
-        "text": "Integrative taxonomy of Tenumembrana Luo &amp;amp; Wang, 2025 (Blattodea, Blattidae), with clarification of its type species and descriptions of two new species",
         "news_datum": "2026-11-16",
         "study_datum": "2026-11-16",
         "doi": "10.3897/zookeys.1297.196375"
@@ -11822,7 +11954,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Climate-driven habitat suitability dynamics and species-specific conservation implications for three montane Osmanthus Lour. (Lamiales, Oleaceae) species in Southwest China",
         "url": "https://doi.org/10.3897/natureconservation.66.209306",
-        "text": "Climate-driven habitat suitability dynamics and species-specific conservation implications for three montane Osmanthus Lour. (Lamiales, Oleaceae) species in Southwest China",
         "news_datum": "2026-11-09",
         "study_datum": "2026-11-09",
         "doi": "10.3897/natureconservation.66.209306"
@@ -11844,7 +11975,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "DNA barcoding of freshwater fish species from Upper Lake: A Ramsar site, Bhopal, India: Implications for species authentication and reference barcode database development",
         "url": "https://doi.org/10.4038/cjs.v55i4.9568",
-        "text": "DNA barcoding of freshwater fish species from Upper Lake: A Ramsar site, Bhopal, India: Implications for species authentication and reference barcode database development",
         "news_datum": "2026-11-06",
         "study_datum": "2026-11-06",
         "doi": "10.4038/cjs.v55i4.9568"
@@ -11866,7 +11996,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Five species of the Fusarium solani species complex cause sudden death syndrome and root rot of soybean in Brazil",
         "url": "https://doi.org/10.1007/s40858-026-00860-2",
-        "text": "Five species of the Fusarium solani species complex cause sudden death syndrome and root rot of soybean in Brazil",
         "news_datum": "2026-11-10",
         "study_datum": "2026-11-10",
         "doi": "10.1007/s40858-026-00860-2"
@@ -11888,7 +12017,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Blood coagulation of different animal species assessed with rotational thromboelastometry—Are there differences related to species, sex or age?",
         "url": "https://doi.org/10.1002/ame2.70297",
-        "text": "Blood coagulation of different animal species assessed with rotational thromboelastometry—Are there differences related to species, sex or age?",
         "news_datum": "2026-11-16",
         "study_datum": "2026-11-16",
         "doi": "10.1002/ame2.70297"
@@ -11910,7 +12038,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A New Species of Neoparaphytoseius (Acari: Phytoseiidae: Kampimodromini) from the Atlantic Forest of Brazil, with an Updated Key to All Known Species and Insights into Host Plant Associations",
         "url": "https://doi.org/10.1007/s13744-026-01443-1",
-        "text": "A New Species of Neoparaphytoseius (Acari: Phytoseiidae: Kampimodromini) from the Atlantic Forest of Brazil, with an Updated Key to All Known Species and Insights into Host Plant Associations",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.1007/s13744-026-01443-1"
@@ -11932,7 +12059,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Evaluating Species Introductions: Is Red Maple a Potential Climate-Adaptive Tree Species for Hemiboreal Forestry?",
         "url": "https://doi.org/10.3390/land15112194",
-        "text": "Evaluating Species Introductions: Is Red Maple a Potential Climate-Adaptive Tree Species for Hemiboreal Forestry?",
         "news_datum": "2026-11-16",
         "study_datum": "2026-11-16",
         "doi": "10.3390/land15112194"
@@ -11954,7 +12080,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Does light modulate the success of the invasive species Cryptostegia madagascariensis Bojer ex Decne. over native species in the early stages of growth?",
         "url": "https://doi.org/10.1007/s40415-026-01175-x",
-        "text": "Does light modulate the success of the invasive species Cryptostegia madagascariensis Bojer ex Decne. over native species in the early stages of growth?",
         "news_datum": "2026-11-02",
         "study_datum": "2026-11-02",
         "doi": "10.1007/s40415-026-01175-x"
@@ -11976,7 +12101,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Conservation of Mediterranean Plant Species in Stable Forests",
         "url": "https://doi.org/10.5209/mbot.109383",
-        "text": "Conservation of Mediterranean Plant Species in Stable Forests",
         "news_datum": "2026-11-27",
         "study_datum": "2026-11-27",
         "doi": "10.5209/mbot.109383"
@@ -11998,7 +12122,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Studying invasive species by non-invasive methods: Real-time qPCR successfully detects protected vertebrate species in raccoon scats",
         "url": "https://doi.org/10.1007/s10344-026-02174-9",
-        "text": "Studying invasive species by non-invasive methods: Real-time qPCR successfully detects protected vertebrate species in raccoon scats",
         "news_datum": "2026-11-11",
         "study_datum": "2026-11-11",
         "doi": "10.1007/s10344-026-02174-9"
@@ -12020,7 +12143,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "The nonnative species biomass problem: despite lower numbers, the biomass of nonnative fish and snails equals that of native species in a Florida spring",
         "url": "https://doi.org/10.3391/ai.2026.21.4.218006",
-        "text": "The nonnative species biomass problem: despite lower numbers, the biomass of nonnative fish and snails equals that of native species in a Florida spring",
         "news_datum": "2026-11-24",
         "study_datum": "2026-11-24",
         "doi": "10.3391/ai.2026.21.4.218006"
@@ -12042,7 +12164,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Higher curvature inflation and the species scale",
         "url": "https://doi.org/10.21468/scipostphyscore.9.4.078",
-        "text": "Higher curvature inflation and the species scale",
         "news_datum": "2026-11-30",
         "study_datum": "2026-11-30",
         "doi": "10.21468/scipostphyscore.9.4.078"
@@ -12064,7 +12185,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Development of a Genus- and Species-Specific PCR Diagnostic System for the Detection and Identification of Phytophthora Species in Plant and Soil Samples",
         "url": "https://doi.org/10.5423/ppj.oa.07.2026.0101",
-        "text": "Development of a Genus- and Species-Specific PCR Diagnostic System for the Detection and Identification of Phytophthora Species in Plant and Soil Samples",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.5423/ppj.oa.07.2026.0101"
@@ -12086,7 +12206,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Cross‐Species Comparative Genome and Transcriptome Analysis Uncovers Salt Tolerance Mechanisms in the Wild Grass Species\n                    <i>Chloris virgata</i>",
         "url": "https://doi.org/10.1111/pce.71054",
-        "text": "Cross‐Species Comparative Genome and Transcriptome Analysis Uncovers Salt Tolerance Mechanisms in the Wild Grass Species\n                    <i>Chloris virgata</i>",
         "news_datum": "2026-11-17",
         "study_datum": "2026-11-17",
         "doi": "10.1111/pce.71054"
@@ -12108,7 +12227,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Reconsidering the use of the species-to-genus ratio as a diversity metric in myxomycetes",
         "url": "https://doi.org/10.59265/mycoasia.2026-03",
-        "text": "Reconsidering the use of the species-to-genus ratio as a diversity metric in myxomycetes",
         "news_datum": "2026-11-24",
         "study_datum": "2026-11-24",
         "doi": "10.59265/mycoasia.2026-03"
@@ -12130,7 +12248,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Species-Being and Praxis: Toward a Planetary Theory of Society",
         "url": "https://doi.org/10.1177/07352751261504973",
-        "text": "Species-Being and Praxis: Toward a Planetary Theory of Society",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.1177/07352751261504973"
@@ -12152,7 +12269,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "The Fusarium incarnatum-equiseti, F. tricinctum, and F. nisikadoi Species Complexes in Korea: Taxonomy, Species Diversity, and Host/Substrate Records",
         "url": "https://doi.org/10.5423/ppj.oa.08.2026.0115",
-        "text": "The Fusarium incarnatum-equiseti, F. tricinctum, and F. nisikadoi Species Complexes in Korea: Taxonomy, Species Diversity, and Host/Substrate Records",
         "news_datum": "2026-12-01",
         "study_datum": "2026-12-01",
         "doi": "10.5423/ppj.oa.08.2026.0115"
@@ -12174,7 +12290,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Yeast Products: Application Effects and Species-Specific Host Physiological Responses in Animal Production",
         "url": "https://doi.org/10.1093/lambio/ovag103",
-        "text": "Yeast Products: Application Effects and Species-Specific Host Physiological Responses in Animal Production",
         "news_datum": "2026-11-20",
         "study_datum": "2026-11-20",
         "doi": "10.1093/lambio/ovag103"
@@ -12196,7 +12311,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A New Species of\n                    <i>Dendroseius</i>\n                    (Mesostigmata, Digamasellidae) From Vineyard Soils in Southern France, With an Identification Key to the World Species",
         "url": "https://doi.org/10.1002/njz2.70081",
-        "text": "A New Species of\n                    <i>Dendroseius</i>\n                    (Mesostigmata, Digamasellidae) From Vineyard Soils in Southern France, With an Identification Key to the World Species",
         "news_datum": "2026-11-17",
         "study_datum": "2026-11-17",
         "doi": "10.1002/njz2.70081"
@@ -12218,7 +12332,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Five new species of caddisflies from the Philippines (Insecta, Trichoptera)",
         "url": "https://doi.org/10.11646/zootaxa.5910.1.6",
-        "text": "Five new species of caddisflies from the Philippines (Insecta, Trichoptera)",
         "news_datum": "2026-11-25",
         "study_datum": "2026-11-25",
         "doi": "10.11646/zootaxa.5910.1.6"
@@ -12240,7 +12353,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Host Species Identity Overrides Environmental Perturbation in Structuring Phyllosphere Microbial Communities",
         "url": "https://doi.org/10.3390/plants15223540",
-        "text": "Host Species Identity Overrides Environmental Perturbation in Structuring Phyllosphere Microbial Communities",
         "news_datum": "2026-11-12",
         "study_datum": "2026-11-12",
         "doi": "10.3390/plants15223540"
@@ -12262,7 +12374,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Partitioning the variance of species–area relation into sampling‐ versus scale‐dependent components",
         "url": "https://doi.org/10.1002/ecog.08712",
-        "text": "Partitioning the variance of species–area relation into sampling‐ versus scale‐dependent components",
         "news_datum": "2026-11-16",
         "study_datum": "2026-11-16",
         "doi": "10.1002/ecog.08712"
@@ -12284,7 +12395,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A New Species and a Re-Validated Species of the Massive Coral Dipsastraea (Scleractinia: Merulinidae) Characterized by Groove-And-Tube Structures",
         "url": "https://doi.org/10.2108/zs260017",
-        "text": "A New Species and a Re-Validated Species of the Massive Coral Dipsastraea (Scleractinia: Merulinidae) Characterized by Groove-And-Tube Structures",
         "news_datum": "2026-11-26",
         "study_datum": "2026-11-26",
         "doi": "10.2108/zs260017"
@@ -12306,7 +12416,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Quaternary Palm Fossils from Coastal Florida, USA: A 2016 Hurricane as a Tool for Paleontology Research",
         "url": "https://doi.org/10.3390/geosciences16110471",
-        "text": "Quaternary Palm Fossils from Coastal Florida, USA: A 2016 Hurricane as a Tool for Paleontology Research",
         "news_datum": "2026-11-10",
         "study_datum": "2026-11-10",
         "doi": "10.3390/geosciences16110471"
@@ -12328,7 +12437,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "First records of Leptochoeridae (Artiodactyla) from the John Day Formation of Oregon",
         "url": "https://doi.org/10.1017/jpa.2026.10311",
-        "text": "First records of Leptochoeridae (Artiodactyla) from the John Day Formation of Oregon",
         "news_datum": "2026-11-24",
         "study_datum": "2026-11-24",
         "doi": "10.1017/jpa.2026.10311"
@@ -12350,7 +12458,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Upper Cambrian (Paibian, Steptoean) trilobites from the Shallow Bay Formation, western Newfoundland",
         "url": "https://doi.org/10.1017/jpa.2026.10309",
-        "text": "Upper Cambrian (Paibian, Steptoean) trilobites from the Shallow Bay Formation, western Newfoundland",
         "news_datum": "2026-11-06",
         "study_datum": "2026-11-06",
         "doi": "10.1017/jpa.2026.10309"
@@ -12372,7 +12479,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Divergent mandibular morphology in American mink (\n                    <i>Neogale vison</i>\n                    ) fossils suggests novel role in past environments",
         "url": "https://doi.org/10.1017/jpa.2026.10291",
-        "text": "Divergent mandibular morphology in American mink (\n                    <i>Neogale vison</i>\n                    ) fossils suggests novel role in past environments",
         "news_datum": "2026-11-03",
         "study_datum": "2026-11-03",
         "doi": "10.1017/jpa.2026.10291"
@@ -12394,7 +12500,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "Nerineoids (Gastropoda, Heterobranchia) from the Upper Jurassic–Lower Cretaceous of the Andes of Argentina, Chile, and Peru",
         "url": "https://doi.org/10.1017/jpa.2026.10289",
-        "text": "Nerineoids (Gastropoda, Heterobranchia) from the Upper Jurassic–Lower Cretaceous of the Andes of Argentina, Chile, and Peru",
         "news_datum": "2026-11-27",
         "study_datum": "2026-11-27",
         "doi": "10.1017/jpa.2026.10289"
@@ -12416,7 +12521,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "A new bradoriid\n                    <i>Huoella longispina</i>\n                    from the early Cambrian Chengjiang biota, South China",
         "url": "https://doi.org/10.1017/jpa.2026.10319",
-        "text": "A new bradoriid\n                    <i>Huoella longispina</i>\n                    from the early Cambrian Chengjiang biota, South China",
         "news_datum": "2026-11-24",
         "study_datum": "2026-11-24",
         "doi": "10.1017/jpa.2026.10319"
@@ -12435,24 +12539,25 @@
     {
       "url": "https://doi.org/10.1017/jpa.2026.10254",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
-        "titel": "Survey of tooth-marked hadrosaurid (Dinosauria, Ornithischia) jugals from the Late Cretaceous of Alberta: implications for feeding behavior",
+        "doi": "10.1017/jpa.2026.10254",
         "url": "https://doi.org/10.1017/jpa.2026.10254",
-        "text": "Survey of tooth-marked hadrosaurid (Dinosauria, Ornithischia) jugals from the Late Cretaceous of Alberta: implications for feeding behavior",
-        "news_datum": "2026-11-06",
+        "titel": "Survey of tooth-marked hadrosaurid (Dinosauria, Ornithischia) jugals from the Late Cretaceous of Alberta: implications for feeding behavior",
+        "quelle": "Journal of Paleontology",
         "study_datum": "2026-11-06",
-        "doi": "10.1017/jpa.2026.10254"
+        "news_datum": "2026-11-06",
+        "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-01",
-      "error": "article:HTTPError",
+      "error": "deferred:manual_run_limit",
       "last_attempt": "2026-12-01",
+      "last_source_check": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1017/jpa.2026.10254",
         "relevant": true,
         "category": "dinosaur",
-        "reason": "Fachjournal-Titel nennt unmittelbar eine Dinosauriergruppe; redaktionelle Quellenprüfung folgt."
+        "reason": "Systematische Untersuchung von Zahnmarkierungen auf Hadrosaurier-Jugnale (Ornithischia); Paleobiology und Fressverhalten von Dinosauriern."
       }
     },
     {
@@ -12461,7 +12566,6 @@
         "quelle": "Fachjournal (Crossref)",
         "titel": "New species of\n                    <i>Eucystis</i>\n                    (Blastozoa: Echinodermata) from Laurentia: implications for morphological and biogeographical patterns in the Paleozoic",
         "url": "https://doi.org/10.1017/jpa.2026.10252",
-        "text": "New species of\n                    <i>Eucystis</i>\n                    (Blastozoa: Echinodermata) from Laurentia: implications for morphological and biogeographical patterns in the Paleozoic",
         "news_datum": "2026-11-05",
         "study_datum": "2026-11-05",
         "doi": "10.1017/jpa.2026.10252"
@@ -12480,31 +12584,64 @@
     {
       "url": "https://doi.org/10.1073/pnas.2614248123",
       "candidate": {
-        "quelle": "Fachjournal (Crossref)",
+        "quelle": "Proceedings of the National Academy of Sciences",
         "titel": "Heme signatures in mineralized red blood cells within vascular canals of a 115-million-year-old dinosaur bone",
         "url": "https://doi.org/10.1073/pnas.2614248123",
-        "text": "Heme signatures in mineralized red blood cells within vascular canals of a 115-million-year-old dinosaur bone",
         "news_datum": "2026-11-02",
         "study_datum": "2026-11-02",
-        "doi": "10.1073/pnas.2614248123"
+        "doi": "10.1073/pnas.2614248123",
+        "journal_abstract": true
       },
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-01",
-      "error": "article:HTTPError",
+      "error": "deferred:manual_run_limit",
       "last_attempt": "2026-12-01",
       "decision": {
         "url": "https://doi.org/10.1073/pnas.2614248123",
         "relevant": true,
         "category": "dinosaur",
-        "reason": "Fachjournal-Titel nennt unmittelbar eine Dinosauriergruppe; redaktionelle Quellenprüfung folgt."
+        "reason": "Nachweis von Häm-Signaturen und mineralisierten roten Blutkörperchen in 115 Millionen Jahre alten Knochen des Theropoden Aratasaurus; Biomolekül-Paläontologie."
       }
+    },
+    {
+      "url": "https://doi.org/10.1086/743832",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "The Quarterly Review of Biology",
+        "titel": "The Story of Birds: A New History from Their Dinosaur Origins to Present",
+        "url": "https://doi.org/10.1086/743832",
+        "news_datum": "2026-12-01",
+        "study_datum": "2026-12-01",
+        "doi": "10.1086/743832",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1007/s12549-026-00736-y",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Palaeobiodiversity and Palaeoenvironments",
+        "titel": "Dinosaur track-bearing succession on Gondwanan Upper Cretaceous peritidal flats of the Yacoraite Formation, Argentina",
+        "url": "https://doi.org/10.1007/s12549-026-00736-y",
+        "news_datum": "2026-11-03",
+        "study_datum": "2026-11-03",
+        "doi": "10.1007/s12549-026-00736-y",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
     "date": "2026-12-01",
-    "ready": 0,
-    "excluded": 0,
-    "pending": 56
-  }
+    "ready": 2,
+    "excluded": 49,
+    "pending": 8
+  },
+  "last_successful_review": "2026-12-01"
 }

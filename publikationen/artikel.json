@@ -1690,6 +1690,90 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "dinosaurierspuren-aus-dem-mittleren-jura-im-stlichen-tibet-entdec-938a3edf2b",
+      "titel": "Dinosaurierspuren aus dem Mittleren Jura im östlichen Tibet entdeckt",
+      "untertitel": "Im Landkreis Chaya im östlichen Tibet wurden Dinosaurierspuren aus der Mitteljura-Formation Dabuka dokumentiert. Die Funde stammen aus der Ortschaft Duolongwa und liefern neue Erkenntnisse zur Paläobiogeographie Südwestchinas. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Fundsituation und geologischer Rahmen",
+          "absatz": [
+            "Das Changdu-Becken im östlichen Tibet gilt als wichtiger Lebensraum für Dinosaurierfaunen des Juras, doch belastbare Fossilberichte aus der Region sind bislang selten.[[S1]] Die neu beschriebene Fundstelle Duolongwa enthält zwei voneinander getrennte Spurenschichten, was sedimentologischen Analysen zufolge einem fluvialen Ablagerungssystem aus Flusskanal- und Überschwemmungsablagerungen entspricht.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Beschreibung der Spurenschichten",
+          "absatz": [
+            "Die untere Schicht DLW1 enthält Theropodenfährten, die der Ichnogruppe Eubrontidae zugeordnet werden (Morphotyp 1). Die rekonstruierten Körpermaße der Spurenleger liegen demnach bei einer Hüfthöhe von 0,98 bis 1,71 m und einer Körperlänge von 2,59 bis 4,48 m; als wahrscheinlichster Verursacher wird Gasosaurus constructus genannt.[[S1]] Die obere Schicht DLW2 enthält Sauropodenfährten, die als Brontopodus isp. (Morphotyp 2) klassifiziert werden; die geschätzte Hüfthöhe beträgt hier 2,96 m bei einer Körperlänge von etwa 10,94 m, und die Spuren werden juvenilen Tieren der Shunosaurus-Mamenchisaurus-Fauna zugeschrieben.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Paläobiogeographische Bedeutung",
+          "absatz": [
+            "Die Fundstelle belegt enge faunistische Verbindungen zwischen dem östlichen Tibet und den zeitgleichen Dinosaurierfaunen der Regionen Sichuan und Yunnan.[[S1]] Dieser Befund stützt die Hypothese eines Faunenaustauschs innerhalb Südwestchinas im Mittleren Jura, wobei weiterführende Aussagen zur genauen Migrationsgeschichte auf Grundlage des vorliegenden Abstracts nicht möglich sind.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-01",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-11-19",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Geosciences",
+      "original_url": "https://doi.org/10.3390/geosciences16110482",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.3390/geosciences16110482",
+          "titel": "New Discovery of Middle Jurassic Dinosaur Tracks in Chaya County, Eastern Tibet, China",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.3390/geosciences16110482",
+      "mindestwoerter": 110
+    },
+    {
+      "slug": "nyana-rooiwalensis-fr-her-sauropodomorpher-mit-gut-erhaltenem-sch-4458f74389",
+      "titel": "Nyana rooiwalensis: Früher Sauropodomorpher mit gut erhaltenem Schädel aus Südafrika",
+      "untertitel": "Ein neu beschriebener Dinosaurier aus der Oberen Trias der südafrikanischen Ostkap-Provinz liefert den ersten nahezu vollständigen Schädel aus der unteren Elliot-Formation. Der Fund ergänzt die bislang lückenhafte Überlieferung triassischer Sauropodomorphen auf dem afrikanischen Kontinent erheblich. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Fund und Beschreibung",
+          "absatz": [
+            "Nyana rooiwalensis ist ein neuer früh abzweigender Sauropodomorpher, dessen Holotyp neben Hirnschale, Gaumen und Skleralringen auch postcranialesKnochenmaterial umfasst.[[S1]] Triassisches Schädelmaterial dieser Gruppe war bisher vor allem aus Argentinien, Brasilien und Europa bekannt; aus dem südlichen Afrika bewahrten zuvor nur Mbiresaurus und Kholumolumo Schädelreste, jedoch lediglich als fragmentarisches Material.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Wachstum und Körpergröße",
+          "absatz": [
+            "Schätzungen der Körpermasse ergaben rund 400 Kilogramm, doch osteohistologische Analysen zeigen höchstens zwei Wachstumsunterbrechungslinien und eine charakteristische periostale Oberfläche, was auf ein frühes Ontogeniestadium hindeutet.[[S1]] Diese Befunde werden im Abstract als Hinweis auf eine früh entstandene Fähigkeit zu raschem Wachstum innerhalb der Sauropodomorpha gewertet, die als Vorläufer des späteren Riesenwuchses der Sauropoden interpretiert wird.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Phylogenetische Einordnung",
+          "absatz": [
+            "Phylogenetische Analysen stellen Nyana entweder als Schwestertaxon zum nordamerikanischen Sarahsaurus oder zum südafrikanischen Ngwevu und ordnen es entweder als früh abzweigenden Massopoden oder innerhalb der Massospondylidae ein.[[S1]] Da lediglich ein Abstract vorliegt, bleiben methodische Details dieser Analysen hier nicht beurteilbar."
+          ]
+        }
+      ],
+      "datum": "2026-12-01",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-11-11",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Royal Society Open Science",
+      "original_url": "https://doi.org/10.1098/rsos.261002",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1098/rsos.261002",
+          "titel": "Nyana rooiwalensis : South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1098/rsos.261002",
+      "mindestwoerter": 110
     }
   ]
 }
