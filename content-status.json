@@ -1,9 +1,22 @@
 {
   "version": 1,
-  "updated": "2026-12-01T19:25:56.204534+00:00",
+  "updated": "2026-12-01T19:27:16.866476+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "a24c79c990baf892ac09b02d90a27906",
+      "url": "https://phys.org/news/2026-10-rare-fossil-discovery-reveals-dinosaur.html",
+      "title": "Neue Dinosaurierart: Fruchtkostverköstiger aus der Kreidezeit",
+      "state": "failed",
+      "stage": "research",
+      "reason": "technical_error",
+      "updated": "2026-12-01T19:27:16.864179+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "cd303c8be286e1246b13d1f3e8247033",
       "url": "https://doi.org/10.1093/zoolinnean/zlag162",
@@ -387,19 +400,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-11-14T11:54:27.851340+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "a24c79c990baf892ac09b02d90a27906",
-      "url": "https://phys.org/news/2026-10-rare-fossil-discovery-reveals-dinosaur.html",
-      "title": "Neue Dinosaurierart: Fruchtkostverköstiger aus der Kreidezeit",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-13T16:43:01.174516+00:00",
       "sources": [],
       "score": null,
       "script": null,
