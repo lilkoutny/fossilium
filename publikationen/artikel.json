@@ -452,6 +452,12 @@
           "url": "https://www.curtin.edu.au/news/media-release/dinosaur-blood-oldest-discovery-rewrites-what-fossils-can-reveal-about-the-past/",
           "titel": "Curtin University (3. November 2026): Dinosaur blood – oldest discovery rewrites what fossils can reveal about the past",
           "umfang": "Mitteilung der beteiligten Forschungsinstitution gelesen"
+        },
+        {
+          "id": "S4",
+          "url": "https://doi.org/10.1073/pnas.2614248123",
+          "titel": "Heme signatures in mineralized red blood cells within vascular canals of a 115-million-year-old dinosaur bone",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
         }
       ],
       "bilder": [],
@@ -1774,6 +1780,78 @@
       ],
       "bilder": [],
       "doi": "10.1098/rsos.261002",
+      "mindestwoerter": 110
+    },
+    {
+      "slug": "zahnspuren-auf-hadrosaurier-jochbeinen-aus-der-oberkreide-alberta-eeee037a9a",
+      "titel": "Zahnspuren auf Hadrosaurier-Jochbeinen aus der Oberkreide Albertas",
+      "untertitel": "Eine systematische Untersuchung von 148 Jochbeinen (Jugalia) von Hadrosauriern aus der Oberkreide Albertas hat Zahnspuren auf einem bedeutenden Teil der Knochen nachgewiesen. Die Studie liefert neue Hinweise auf das Fressverhalten kreidezeitlicher Fleischfresser an Kadavern. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Datenbasis und Befunde",
+          "absatz": [
+            "Die Autorinnen und Autoren untersuchten Jugalia aus verschiedenen spätkreidezeitlichen Formationen Kanadas und stellten an 20 der 148 Elemente (13,6 %) insgesamt 48 Zahnspuren fest.[[S1]] Diese waren ausschließlich auf der lateralen Oberfläche lokalisiert, wobei 40 % im mittleren Bereich des Jochbeinkörpers lagen und keine bevorzugte Ausrichtung zeigten.[[S1]] Isolierte Funde wiesen häufiger Zahnspuren auf als Material aus Knochenbetten; artikulierte oder assoziierte Exemplare zeigten sie selten.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Interpretation und Grenzen",
+          "absatz": [
+            "Die Häufigkeit der Markierungen ist nach Angaben des Abstracts mit Zahnspurfrequenzen moderner Säugetierkarnivoren vergleichbar.[[S1]] Die Spuren entstanden den Verfassenden zufolge wahrscheinlich postmortem, doch ob dabei der Jochbeinkörper freigelegt wurde, um die darunter liegende Adduktormuskulatur zu erreichen, oder ob extraorale Gewebe entfernt wurden, bleibt ungeklärt.[[S1]] Zusätzlich wurden zwei Exemplare mit verheilten, längsgerichteten Marken unbekannter Ursache dokumentiert.[[S1]] Der vorliegende Befund basiert ausschließlich auf dem veröffentlichten Abstract; der Volltext der Studie wurde nicht geprüft."
+          ]
+        }
+      ],
+      "datum": "2026-12-01",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-11-06",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Journal of Paleontology",
+      "original_url": "https://doi.org/10.1017/jpa.2026.10254",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1017/jpa.2026.10254",
+          "titel": "Survey of tooth-marked hadrosaurid (Dinosauria, Ornithischia) jugals from the Late Cretaceous of Alberta: implications for feeding behavior",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1017/jpa.2026.10254",
+      "mindestwoerter": 110
+    },
+    {
+      "slug": "knochengewebe-als-fenster-in-die-biologie-der-sauropodomorphen-12ccb1f446",
+      "titel": "Knochengewebe als Fenster in die Biologie der Sauropodomorphen",
+      "untertitel": "Sauropodomorphe Dinosaurier zählen zu den am intensivsten erforschten Dinosauriergruppen, da sie die größten bekannten landlebenden Wirbeltiere umfassen. Ein 2026 erschienener Übersichtsartikel fasst den Forschungsstand zur Paläobiologie dieser Gruppe auf Grundlage von Knochen- und Zahnmikrostrukturen zusammen. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Methoden und Themenbereiche",
+          "absatz": [
+            "Der Artikel wertet osteologische und dentale Histologie als zentrale Datenquelle aus.[[S1]] Dabei werden laut Abstract unter anderem Altersbestimmung, Wachstumsraten, Wachstumsdynamik, Lebenslaufgeschichten, ontogenetische Stadien, Skelettelementbildung, Weichteilrekonstruktionen, Paläopathologien, Paläozytologie sowie Zahnimplantation und Zahnersatzraten behandelt.[[S1]] Zusätzlich enthält die Arbeit eine umfangreiche Literatursichtung zu bisher publizierten Histologiestudien an Sauropodomorphen.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einordnung und Grenzen",
+          "absatz": [
+            "Da ausschließlich ein Abstract vorliegt, lassen sich weder Einzelergebnisse noch methodische Details der zugrundeliegenden Studien beurteilen.[[S1]] Die Synthese bündelt nach eigener Darstellung der Autorenschaft den wesentlichen Erkenntnisfortschritt, den die Paleohistologie für das Verständnis sauropodomorpher Paläobiologie erbracht hat.[[S1]] Konkrete Befunde zu einzelnen Arten oder Zeitabschnitten sind dem Abstract nicht zu entnehmen und werden hier daher nicht behauptet.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-01",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-11-02",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Publicación Electrónica de la Asociación Paleontológica Argentina",
+      "original_url": "https://doi.org/10.5710/peapa.30.07.2026.583",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.5710/peapa.30.07.2026.583",
+          "titel": "GIANTS UNDER A MICROSCOPE: REVEALING SAUROPODOMORPH DINOSAUR PALEOBIOLOGY THROUGH THE BONE AND TOOTH MICROSTRUCTURE",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.5710/peapa.30.07.2026.583",
       "mindestwoerter": 110
     }
   ]
