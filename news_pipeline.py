@@ -347,10 +347,10 @@ def run(candidates, *, root=Path("."), classifier=None, fetcher=None, article_wr
         records.setdefault(url, {"url": url, "candidate": c, "status": "pending", "attempts": 0, "first_seen": today})
     awaiting_abstract = {url for url, c in work.items() if c.get("journal_abstract") is True and url not in available_abstracts}
     to_classify = [c for url, c in work.items() if url not in awaiting_abstract and not records[url].get("decision") and not (url in articles and old.get(url, {}).get("relevant") is True)]
-    journal_local = [c for c in to_classify if c.get("journal_abstract") is True]
+    journal_local = [c for c in to_classify if c.get("journal_abstract") is True or c.get("quelle") == "Fachjournal (Crossref)"]
     for c in journal_local:
         records[c["url"]]["decision"] = classify_journal_locally(c)
-    to_classify = [c for c in to_classify if c.get("journal_abstract") is not True]
+    to_classify = [c for c in to_classify if not (c.get("journal_abstract") is True or c.get("quelle") == "Fachjournal (Crossref)") ]
     for offset in range(0, len(to_classify), 20):
         batch = to_classify[offset:offset+20]
         if time.monotonic() >= deadline: break
