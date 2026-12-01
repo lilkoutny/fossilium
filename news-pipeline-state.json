@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 48,
+      "attempts": 49,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -837,7 +837,7 @@
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
       "last_attempt": "2026-12-01",
-      "error": "deferred:manual_run_limit"
+      "error": "article:HTTPError"
     },
     {
       "url": "https://www.spektrum.de/kolumne/schlichting-die-kugel-fest-im-griff/2342507",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 40,
+      "attempts": 41,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1658,7 +1658,7 @@
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
       "last_attempt": "2026-12-01",
-      "error": "deferred:manual_run_limit"
+      "error": "article:HTTPError"
     },
     {
       "url": "https://www.spektrum.de/news/silber-gegen-die-superkeime/2340302",
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 21,
+      "attempts": 22,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -12951,8 +12951,8 @@
     },
     {
       "url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
-      "status": "pending",
-      "attempts": 2,
+      "status": "ready",
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "candidate": {
         "quelle": "Phys.org",
@@ -12965,10 +12965,10 @@
         "url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
         "relevant": true,
         "category": "dinosaur",
-        "reason": "Zentrale Thema ist der enten-schnäblige Dinosaurier Tethyshadros insularis aus Italien und die Rekonstruktion seines Kiefer-/Schnabelbaus. Dies ist direkt auf Dinosaurier fokussiert."
+        "reason": "Zentrale Behandlung des Dinosauriers Tethyshadros insularis, eines Hadrosauriden aus Italien. Die Forschung untersucht detailliert die Schnabelstruktur dieses Dinosauriers mittels Mikro-CT-Scans und trägt zu unserem Verständnis der Dinosaurierevolution bei."
       },
       "last_attempt": "2026-12-01",
-      "error": "deferred:manual_run_limit"
+      "publication": "/publikationen/schnabelr-tsel-gel-st-italiens-entenschnabel-dinosaurier-hatte-ei-c36b41e645/"
     },
     {
       "url": "https://phys.org/news/2026-11-prehistoric-ecosystems-clues-future-wildfires.html",
@@ -13072,8 +13072,8 @@
     },
     {
       "url": "https://phys.org/news/2026-11-newly-south-african-dinosaur-heavyweight.html",
-      "status": "pending",
-      "attempts": 2,
+      "status": "ready",
+      "attempts": 3,
       "first_seen": "2026-12-01",
       "candidate": {
         "quelle": "Phys.org",
@@ -13089,7 +13089,7 @@
         "reason": "Behandelt Nyana rooiwalensis, eine neu identifizierte Dinosaurierart aus dem Obertriasium Südafrikas – zentrales Thema ist der Dinosaurier selbst."
       },
       "last_attempt": "2026-12-01",
-      "error": "deferred:manual_run_limit"
+      "publication": "/publikationen/nyana-rooiwalensis-fr-her-sauropodomorpher-mit-gut-erhaltenem-sch-4458f74389/"
     },
     {
       "url": "https://phys.org/news/2026-11-tropics-werent-diverse-marine-environments.html",
@@ -13378,8 +13378,8 @@
   "last_run": {
     "date": "2026-12-01",
     "ready": 1,
-    "excluded": 1,
-    "pending": 15
+    "excluded": 0,
+    "pending": 13
   },
   "last_successful_review": "2026-12-01"
 }

@@ -1782,6 +1782,12 @@
           "url": "https://doi.org/10.1098/rsos.261002",
           "titel": "Nyana rooiwalensis : South Africa's earliest near-complete sauropodomorph dinosaur skull from the Late Triassic of the Eastern Cape Province",
           "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://phys.org/news/2026-11-newly-south-african-dinosaur-heavyweight.html",
+          "titel": "A newly discovered South African dinosaur was a heavyweight even as a youngster",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
         }
       ],
       "bilder": [],
@@ -2003,6 +2009,66 @@
       "bilder": [],
       "doi": "10.3390/d18110716",
       "mindestwoerter": 110
+    },
+    {
+      "slug": "schnabelr-tsel-gel-st-italiens-entenschnabel-dinosaurier-hatte-ei-c36b41e645",
+      "titel": "Schnabelrätsel gelöst: Italiens Entenschnabel-Dinosaurier hatte einen vogelartigen Hornschnabel",
+      "untertitel": "Ein Forschungsteam hat mit Mikro-CT-Scans die Mundstruktur von Tethyshadros insularis neu bewertet. Was jahrzehntelang als freistehende Knochenzacken galt, war demnach das innere Gerüst eines komplexen Hornschnabels. Die Studie erschien im Journal Royal Society Open Science.",
+      "abschnitte": [
+        {
+          "titel": "Ein ungewöhnlicher Dinosaurier aus Norditalien",
+          "absatz": [
+            "Tethyshadros insularis ist ein Hadrosauroid, dessen Fossilien an der Fundstätte Villaggio del Pescatore nahe Triest geborgen wurden.[[S1]] Seit über 15 Jahren gehört der Dinosaurier zu den am ungewöhnlichsten rekonstruierten Vertretern seiner Gruppe, weil die Spitze des Oberkiefers auf jeder Seite drei nach vorn gerichtete knöcherne Fortsätze aufweist.[[S1]] Diese wurden lange als sichtbare „Zacken\" oder zahnähnliche Schnabelornamente gedeutet.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Neue Bildgebung ohne Beschädigung der Fossilien",
+          "absatz": [
+            "Forschende der Universität Bologna, der Elettra Sincrotrone Trieste, des University College London und der Freien Universität Berlin nutzten hochauflösende Röntgen-Mikrotomografie an der TomoLab-Anlage der Elettra Sincrotrone Trieste.[[S1]] Untersucht wurden drei Exemplare, darunter der Holotyp „Antonio\".[[S1]] Das Verfahren ermöglichte es, Kanäle von teils unter einem Millimeter Durchmesser zu verfolgen, die von außen unsichtbar sind, ohne die empfindlichen Fossilien zu beschädigen.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Zacken als inneres Gerüst, nicht als äußere Ornamente",
+          "absatz": [
+            "Die Scans zeigten, dass die vermeintlichen Zacken zu Lebzeiten des Tieres nicht nach außen sichtbar waren, sondern das knöcherne Stützgerüst eines größeren, tief sitzenden Hornschnabels (Rhamphotheca) bildeten.[[S1]] Dieser Schnabel war reich mit Blutgefäßen und sensorischem Gewebe versorgt und strukturell an moderne Vogelschnäbel erinnernd.[[S1]] Digitale 3D-Rekonstruktionen legten ein komplexes neurovaskuläres System frei, das die rasch nachwachsende Hornscheide ernährte und Tastorgane ähnlich denen lebender Vögel stützte.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Mehrere physiologische Funktionen",
+          "absatz": [
+            "Laut der Meldung erfüllte der Schnabel gleichzeitig mehrere Aufgaben: Er kompensierte mechanischen Verschleiß durch abrasive, erdbeladene Vegetation, diente als taktiles Sinnesorgan beim Fressen und fungierte als Wärmetauscher, der Körperwärme abführte, bevor gekühltes Blut zum Hirnschädel zurückfloss.[[S1]] Das Forschungsteam sieht in dieser Kombination einen möglichen Faktor für den Evolutionserfolg der Entenschnabel-Dinosaurier, insbesondere im Zuge zunehmend größerer Körpermaße.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Neu bestimmte Körpergröße",
+          "absatz": [
+            "Im Rahmen der Studie wurde auch das Exemplar SC 57026 („Secundus\") neu bewertet.[[S1]] Demnach erreichten ausgewachsene Tethyshadros-Individuen eine Länge von 5,2 bis 5,9 Metern.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einordnung und Grenzen",
+          "absatz": [
+            "Die Villaggio-del-Pescatore-Fossilien gelten als einige der vollständigsten Dinosaurierfunde Europas, und die neuen Ergebnisse zeigen nach Angaben der Meldung, dass selbst jahrelang untersuchte Exemplare noch unerwartete Informationen bergen können.[[S1]] Da die zugrunde liegende Studie im Volltext nicht geprüft wurde, beziehen sich alle hier genannten Befunde ausschließlich auf die Pressemitteilung; weiterführende Interpretationen zu Verhalten oder Ökologie des Tieres, die über die berichteten Befunde hinausgehen, sind nicht Gegenstand dieses Artikels.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-01",
+      "news_datum": "2026-11-19",
+      "study_datum": "Nicht unabhängig geprüft",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "Phys.org",
+      "original_url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://phys.org/news/2026-11-duck-billed-dinosaur-italy-birdlike.html",
+          "titel": "Duck-billed dinosaur discovered in Italy had a birdlike beak hidden among its bizarre 'spikes'",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1098/rsos.260392",
+      "mindestwoerter": 300
     }
   ]
 }
