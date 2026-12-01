@@ -42,7 +42,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NEWS_JOURNAL_PILOT: '1'
-          NEWS_MAX_ARTICLES: ${{ inputs.max_articles || (github.event_name == 'push' && '1') || '0' }}
+          NEWS_MAX_ARTICLES: ${{ inputs.max_articles || '0' }}
         run: python -u hole_news.py
 
       - name: Publikationsseiten prüfen
