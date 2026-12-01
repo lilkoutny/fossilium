@@ -64,3 +64,5 @@ jobs:
 # trigger: journal DOI source fetch
 
 # trigger: include Crossref titles without abstracts
+
+# trigger: retry existing journal DOIs
