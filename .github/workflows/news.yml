@@ -58,3 +58,5 @@ jobs:
           git push
 
 # trigger: broad journal intake validation
+
+# trigger: local journal gate
