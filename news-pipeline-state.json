@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 49,
+      "attempts": 50,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 41,
+      "attempts": 42,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 22,
+      "attempts": 23,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -13373,6 +13373,27 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-01",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "How life recovered from Earth's worst one-day disaster",
+        "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+        "text": "Sixty-six million years ago, an asteroid 6 miles (10 kilometers) wide slammed into the shallow seas off Mexico's Yucatán Peninsula. The cataclysmic impact caused a global mass extinction, marking the end of the reign of the dinosaurs.",
+        "news_datum": "2026-12-01"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Der Artikel behandelt die Auswirkungen des Cretaceous-Paleogene-Massensterbens vor 66 Millionen Jahren, das das Ende der Dinosaurier markierte. Er dokumentiert Fossilien und Spurenfossilien von der Erholung des Ökosystems nach dieser Katastrophe. Obwohl der Fokus auf Spurenfossilien liegt, ist die Forschung zum Dinosauieraussterben und dessen Folgen zentral relevant für die Fossilium-Policy, die Forschung zum Dinosauieraussterben als relevant einstuft."
+      },
+      "last_attempt": "2026-12-01",
+      "publication": "/publikationen/spurenfossilien-aus-colorado-beleuchten-die-erholung-nach-dem-mas-4bca6c6651/"
     }
   ],
   "last_run": {
