@@ -1,9 +1,22 @@
 {
   "version": 1,
-  "updated": "2026-12-01T23:25:19.132426+00:00",
+  "updated": "2026-12-03T04:32:31.713846+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "0cd2d795f5a9b126809672eb0b85ed0b",
+      "url": "https://phys.org/news/2026-10-flexible-tails-boost-ancient-sea.html",
+      "title": "Flexible Schwänze verrieten die Jagdstrategie von Mosasauriern",
+      "state": "failed",
+      "stage": "research",
+      "reason": "technical_error",
+      "updated": "2026-12-03T04:32:31.710790+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "a87d49d65872c6759910b07aae36d838",
       "url": "https://phys.org/news/2026-10-fossil-evidence-small-raptor-apex.html",
@@ -550,19 +563,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-11-23T16:29:28.111292+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "0cd2d795f5a9b126809672eb0b85ed0b",
-      "url": "https://phys.org/news/2026-10-flexible-tails-boost-ancient-sea.html",
-      "title": "Flexible Schwänze verrieten die Jagdstrategie von Mosasauriern",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-18T13:38:07.962190+00:00",
       "sources": [],
       "score": null,
       "script": null,
