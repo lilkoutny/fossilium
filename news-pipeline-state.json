@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 50,
+      "attempts": 51,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-01",
+      "last_attempt": "2026-12-03",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 42,
+      "attempts": 43,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-01",
+      "last_attempt": "2026-12-03",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 23,
+      "attempts": 24,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-01",
+      "last_attempt": "2026-12-03",
       "error": "article:HTTPError"
     },
     {
@@ -13204,7 +13204,8 @@
         "study_datum": "2026-11-03",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-03"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13394,13 +13395,253 @@
       },
       "last_attempt": "2026-12-01",
       "publication": "/publikationen/spurenfossilien-aus-colorado-beleuchten-die-erholung-nach-dem-mas-4bca6c6651/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery",
+        "url": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
+        "text": "The disaster movie \"Don't Look Up\" is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an asteroid 10 km (6.2 miles) wide traveling at 20 km a second (12.4 miles a second) slammed into the Gulf of Mexico, killing off the dinosaurs, causing a decades-long winter and collapsing Earth's ecosystems.",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Dinosaurier werden nur beiläufig erwähnt. Das zentrale Thema ist die aktuelle Biodiversitätskrise und Massenaussterben, nicht Dinosaurier oder ihre Evolution."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://phys.org/news/2026-11-jurassic-fossils-reveal-early-mammals.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Jurassic fossils reveal early mammals and their relatives grew at strikingly different rates",
+        "url": "https://phys.org/news/2026-11-jurassic-fossils-reveal-early-mammals.html",
+        "text": "Mammals are remarkably different in their development, growth rates and behaviors. For instance, kangaroos give birth to tiny offspring that grow and develop extensively while nursing, whereas mice have longer pregnancies and give birth to more developed pups.",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-11-jurassic-fossils-reveal-early-mammals.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Fokus auf frühe Säugetiere und deren Wachstumsraten. Säugetiere fallen nicht unter die Fossilium-Policy, auch nicht im Jura-Kontext ohne direkten Dinosaurierbezug."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/news/was-nuetzt-das-rechenzentrum-der-gemeinde/2357048",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Studie zu 1500 Anlagen: Was nützt das Rechenzentrum der Gemeinde?",
+        "url": "https://www.spektrum.de/news/was-nuetzt-das-rechenzentrum-der-gemeinde/2357048",
+        "text": "Weltweit fließen Unsummen in den Bau von Rechenzentren. Das schafft kurzfristig Jobs im Bau. Die regionale Wirtschaft rund um die neuen Zentren profitiert jedoch kaum.",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/was-nuetzt-das-rechenzentrum-der-gemeinde/2357048",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Keine Verbindung zu Paläontologie, Fossilien oder den behandelten Tiergruppen. Rein wirtschaftliches Thema."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/news/gute-kompromisse-menschen-folgen-intuitiv-der-spieltheorie/2356922",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Gute Kompromisse: Menschen folgen intuitiv der Spieltheorie",
+        "url": "https://www.spektrum.de/news/gute-kompromisse-menschen-folgen-intuitiv-der-spieltheorie/2356922",
+        "text": "Bei Interessenkonflikten gilt oft die Lösung als die beste, die in der Summe den größten Nutzen bringt. Doch die meisten Menschen bevorzugen eine bestimmte Art von Kompromiss.",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/gute-kompromisse-menschen-folgen-intuitiv-der-spieltheorie/2356922",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Spieltheorie und menschliche Entscheidungsfindung. Kein Bezug zu Fossilien oder prähistorischen Organismen."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/news/neue-resultate-der-esa-mission-gaia/2345343",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Neuer Datenschatz für die Astronomie: Gaias erster vollständiger Sternkatalog",
+        "url": "https://www.spektrum.de/news/neue-resultate-der-esa-mission-gaia/2345343",
+        "text": "In der vierten Datenveröffentlichung des europäischen Satelliten Gaia sind noch mehr und präzisere Daten enthalten. Zu den Highlights gehören neue Rekorde bei Schwarzen Löchern.",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/neue-resultate-der-esa-mission-gaia/2345343",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Sternkatalog. Keine Verbindung zu Paläontologie oder fossilisierten Organismen."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/news/intelligenz-koennen-alle-lebewesen-denken/2218949",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Streitpunkt: Können alle Lebewesen denken?",
+        "url": "https://www.spektrum.de/news/intelligenz-koennen-alle-lebewesen-denken/2218949",
+        "text": "Die Antwort auf diese brisante Frage hängt davon ab, wie wir Intelligenz, Denken und Bewusstsein definieren. Eine Kritik am Konzept der »basalen Kognition«.",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/intelligenz-koennen-alle-lebewesen-denken/2218949",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Biologie und Kognition. Kein spezifischer Bezug zu Dinosauriern, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/mission-energiewende-was-macht-eine-klimakommunikatorin/2356819",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Was macht eine Klimakommunikatorin, Michaela Koschak?",
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-was-macht-eine-klimakommunikatorin/2356819",
+        "text": "2026 war ein extremes Jahr – mit außergewöhnlich langen und intensiven Hitzewellen. Führende Fachleute sagen: Wir müssen dranbleiben an der Klimakommunikation. Aber wie? 🎙️",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-was-macht-eine-klimakommunikatorin/2356819",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Klimakommunikation und Energiewende. Kein paläontologischer Inhalt."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/news/seltene-gaeste-hunderte-sibirische-tannenhaeher-gesichtet/2357015",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Seltene Gäste: Hunderte Sibirische Tannenhäher gesichtet",
+        "url": "https://www.spektrum.de/news/seltene-gaeste-hunderte-sibirische-tannenhaeher-gesichtet/2357015",
+        "text": "Seit Wochen werden ungewöhnlich viele Sibirische Tannenhäher in Brandenburg und anderen Teilen Deutschlands beobachtet. Warum sind sie hier?",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/seltene-gaeste-hunderte-sibirische-tannenhaeher-gesichtet/2357015",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Vögel und aktuelle Vogelbeobachtungen. Moderne Vögel sind ausgeschlossen; nur fossile Vögel mit direktem Dinosaurierbezug sind relevant."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-astronomie-der-rauhnaechte/2356863",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Zwischen Aberglaube und Wissenschaft",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-astronomie-der-rauhnaechte/2356863",
+        "text": "Behutsam verbindet Florian Freistetter bei seinem Blick auf die Raunächte die Perspektive des Wissenschaftlers mit dem Respekt vor Tradition und Brauchtum. Eine Rezension",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-astronomie-der-rauhnaechte/2356863",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulturelle und traditionelle Aspekte der Raunächte. Kein wissenschaftlicher oder paläontologischer Inhalt."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/video/dasgehirn-info-was-alte-zukunftsprognosen-verraten/2356825",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Was alte Zukunftsprognosen der Neurowissenschaft verraten",
+        "url": "https://www.spektrum.de/video/dasgehirn-info-was-alte-zukunftsprognosen-verraten/2356825",
+        "text": "In diesem Gespräch geht es um vergangene Verheißungen, aktuelle Entwicklungen und grundlegenden Optimismus der Neurowissenschaft.",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/dasgehirn-info-was-alte-zukunftsprognosen-verraten/2356825",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Neurowissenschaft und Gehirnforschung. Kein Bezug zur Paläontologie."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/riffreporter-podcast-wie-przewalski-pferde-in-der-klimakrise-helfen/2356822",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Können uns Przewalski-Pferde in der Klimakrise helfen?",
+        "url": "https://www.spektrum.de/podcast/riffreporter-podcast-wie-przewalski-pferde-in-der-klimakrise-helfen/2356822",
+        "text": "Przewalski-Pferde kehren nach zweihundert Jahren in die Steppe Kasachstans zurück. Thomas Krumenacker erzählt, wie diese Wildpferde die Landschaft retten könnten. 🎙️",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/riffreporter-podcast-wie-przewalski-pferde-in-der-klimakrise-helfen/2356822",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Säugetiere und Klimakrise. Moderne Tiere und allgemeine Biologie sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-die-anziehungskraft-gebrannter-mandeln/2348437",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-03",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Die magische Anziehungskraft gebrannter Mandeln",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-die-anziehungskraft-gebrannter-mandeln/2348437",
+        "text": "Die Leckerei hinter dem 2. Türchen ist ein Klassiker auf dem Weihnachtsmarkt. Ihr Duft entsteht bei einer faszinierenden Reaktion.",
+        "news_datum": "2026-12-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-die-anziehungskraft-gebrannter-mandeln/2348437",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulinarisches Thema zu gebrannten Mandeln. Keine Verbindung zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2026-12-03"
     }
   ],
   "last_run": {
-    "date": "2026-12-01",
-    "ready": 1,
-    "excluded": 0,
+    "date": "2026-12-03",
+    "ready": 0,
+    "excluded": 12,
     "pending": 13
   },
-  "last_successful_review": "2026-12-01"
+  "last_successful_review": "2026-12-03"
 }
