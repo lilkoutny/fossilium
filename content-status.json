@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-03T04:32:31.713846+00:00",
+  "updated": "2026-12-04T05:43:00.295726+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "352fe91ba519eb76ca3f0b39e598daea",
+      "url": "https://phys.org/news/2026-10-zimbabwe-dinosaurs-south-africa-species.html",
+      "title": "Sauriervielfalt am Sambesi: Simbabwes frühe Dinosaurier waren keine südafrikanischen Ableger",
+      "state": "failed",
+      "stage": "research",
+      "reason": "technical_error",
+      "updated": "2026-12-04T05:43:00.290395+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "fbd4fb0b8c905107f456267cbc18eedc",
+      "url": "https://doi.org/10.3390/geosciences16120507",
+      "title": "Die Lone-Ranger-Fährte: Schrittweise Analyse eines 158 Meter langen Theropoden-Trackways",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-04T05:42:59.842546+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "0cd2d795f5a9b126809672eb0b85ed0b",
       "url": "https://phys.org/news/2026-10-flexible-tails-boost-ancient-sea.html",
@@ -550,19 +576,6 @@
       "stage": "research",
       "reason": "api_not_enabled",
       "updated": "2026-11-23T16:30:10.607020+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "352fe91ba519eb76ca3f0b39e598daea",
-      "url": "https://phys.org/news/2026-10-zimbabwe-dinosaurs-south-africa-species.html",
-      "title": "Sauriervielfalt am Sambesi: Simbabwes frühe Dinosaurier waren keine südafrikanischen Ableger",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-23T16:29:28.111292+00:00",
       "sources": [],
       "score": null,
       "script": null,
