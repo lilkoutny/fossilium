@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 51,
+      "attempts": 52,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-03",
+      "last_attempt": "2026-12-04",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 43,
+      "attempts": 44,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-03",
+      "last_attempt": "2026-12-04",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 24,
+      "attempts": 25,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-03",
+      "last_attempt": "2026-12-04",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-03"
+      "last_source_check": "2026-12-04"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13635,13 +13635,400 @@
         "reason": "Kulinarisches Thema zu gebrannten Mandeln. Keine Verbindung zu Paläontologie oder fossilen Organismen."
       },
       "last_attempt": "2026-12-03"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-humans-fastest-decline-life-earth.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Humans are driving the fastest decline in life on Earth since the dinosaur-killing asteroid",
+        "url": "https://phys.org/news/2026-12-humans-fastest-decline-life-earth.html",
+        "text": "Humans are driving the second-fastest disruption to Earth's biosphere in its history—but they also have the potential to make its biggest gains. Researchers led by the University of Leicester compared the speed and scale of modern human impacts with 31 major episodes of biosphere change preserved in the geological record, including mass extinctions and transformative evolutionary events.",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-humans-fastest-decline-life-earth.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt aktuelle menschliche Auswirkungen auf die Biosphäre und vergleicht diese mit historischen Ereignissen einschließlich des Dinosaurier-Aussterbens. Dinosaurier werden nur beiläufig als Vergleichspunkt erwähnt, nicht als zentrales Thema. Allgemeine Biologie und modernes Leben sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/news/borderline-betroffene-deuten-ein-versehen-eher-als-absicht/2357146",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Persönlichkeitsstörungen: Borderline-Betroffene deuten ein Versehen eher als Absicht",
+        "url": "https://www.spektrum.de/news/borderline-betroffene-deuten-ein-versehen-eher-als-absicht/2357146",
+        "text": "Fügt eine Person einer anderen Schaden zu, kann das ein Missgeschick oder böser Wille sein. Menschen mit Borderline-Persönlichkeitsstörung haben Mühe, dazwischen zu unterscheiden.",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/borderline-betroffene-deuten-ein-versehen-eher-als-absicht/2357146",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologie und Persönlichkeitsstörungen haben keinen Bezug zu den relevanten Themen (Dinosaurier, frühe Vögel, Flugsaurier, marine Reptilien)."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/news/widerspruch-zu-einstein-in-der-quantenwelt-koennte-gravitation-abstossen/2357323",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Widerspruch zu Einstein: In der Quantenwelt kann Gravitation abstoßend wirken",
+        "url": "https://www.spektrum.de/news/widerspruch-zu-einstein-in-der-quantenwelt-koennte-gravitation-abstossen/2357323",
+        "text": "Auf Quantenebene kann die Schwerkraft auch eine abstoßende Wirkung haben – das legen zumindest neue Berechnungen nahe. Das eröffnet Tests für eine Theorie der Quantengravitation.",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/widerspruch-zu-einstein-in-der-quantenwelt-koennte-gravitation-abstossen/2357323",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Quantenphysik und Gravitationsforschung sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/news/mit-abstand-dringendste-warnung-von-nsa-und-ki-giganten/2357279",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Alarm um digitale Verschlüsselung: Mit Abstand dringlichste Warnung von NSA und KI-Giganten",
+        "url": "https://www.spektrum.de/news/mit-abstand-dringendste-warnung-von-nsa-und-ki-giganten/2357279",
+        "text": "US-Behörden und Tech-Giganten drängen auf Umbau der digitalen Sicherheit. Auslöser sind geheime Erkenntnisse von KI-Unternehmen, die bestehende Verschlüsselungsverfahren betreffen.",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/mit-abstand-dringendste-warnung-von-nsa-und-ki-giganten/2357279",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Digitale Sicherheit und Verschlüsselung gehören nicht zum Themenbereich von Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/hoergang-neuer-lipid-konsensus-in-oesterreich/2357128",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Neuer Lipid-Konsensus in Österreich",
+        "url": "https://www.spektrum.de/podcast/hoergang-neuer-lipid-konsensus-in-oesterreich/2357128",
+        "text": "Warum man beim Cholesterin nicht länger warten sollte und ein einziger Bluttest viel verraten kann, darum geht es in der Folge des Podcasts »Hörgang«. 🎙️",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/hoergang-neuer-lipid-konsensus-in-oesterreich/2357128",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Lipidforschung und Bluttests sind nicht relevant."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/news/sonderfall-warum-sich-das-dengue-fieber-massiv-ausbreitet/2357079",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Sonderfall unter den Infektionskrankheiten: Warum sich das Dengue-Fieber massiv ausbreitet",
+        "url": "https://www.spektrum.de/news/sonderfall-warum-sich-das-dengue-fieber-massiv-ausbreitet/2357079",
+        "text": "Die Fallzahlen bei Dengue steigen, berichten Fachleute. Eine Ursache dürfte der weltweite Klimawandel sein. Zudem kann die Immunität gegen das Virus tückisch sein.",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/sonderfall-warum-sich-das-dengue-fieber-massiv-ausbreitet/2357079",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Infektionskrankheiten und moderne Epidemiologie gehören nicht zu den relevanten Themen."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/video/christian-spannagel-kombinatorik-beim-musikhoeren/2357073",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kombinatorik beim Musikhören",
+        "url": "https://www.spektrum.de/video/christian-spannagel-kombinatorik-beim-musikhoeren/2357073",
+        "text": "Heutiges Thema im »Christian Spannagel«-Video: Kombinatorik.",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/christian-spannagel-kombinatorik-beim-musikhoeren/2357073",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Musik sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/wtf-talk-hexerei-und-historischer-aberglaube/2357070",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hexerei und historischer Aberglaube",
+        "url": "https://www.spektrum.de/podcast/wtf-talk-hexerei-und-historischer-aberglaube/2357070",
+        "text": "In der 103. Folge vom »WTF Talk«-Podcast geht es um Schadzauber, Schutzzauber und Hexenprozesse. 🎙️",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/wtf-talk-hexerei-und-historischer-aberglaube/2357070",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulturgeschichte und Hexenprozesse gehören nicht zum Themenbereich von Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/ist-mathematik-die-sprache-der-natur-anna-wienhard/2357248",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Ist Mathematik die Sprache der Natur, Anna Wienhard?",
+        "url": "https://www.spektrum.de/podcast/ist-mathematik-die-sprache-der-natur-anna-wienhard/2357248",
+        "text": "Ob im Skelett einer Koralle, der Form eines Blumenkohls oder den Bewegungen der Planeten: Überall begegnen uns mathematische Muster. Spricht die Natur also Mathematik? 🎙️",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/ist-mathematik-die-sprache-der-natur-anna-wienhard/2357248",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Mathematik und Naturmuster sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-wunderbuecher/2357060",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wunderbücher",
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-wunderbuecher/2357060",
+        "text": "In dieser Folge des Podcasts »Geschichten aus der Geschichte« geht es um eine Geschichte über Wundersammlungen und Wallfahrtsorte. 🎙️",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-wunderbuecher/2357060",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulturgeschichte und historische Sammlungen gehören nicht zum Themenbereich von Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/news/symmetrie-und-geometrie-wie-mathematik-unsere-welt-formt/2353921",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die großen Fragen der Wissenschaft: »In der Mathematik ist Halluzinieren etwas Gutes«",
+        "url": "https://www.spektrum.de/news/symmetrie-und-geometrie-wie-mathematik-unsere-welt-formt/2353921",
+        "text": "Manchmal wirkt es, als würde sich die Welt in mathematischen Mustern ausdrücken. Ist diese Ordnung schon da oder erfinden wir sie? Ein Gespräch mit der Mathematikerin Anna Wienhard",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/symmetrie-und-geometrie-wie-mathematik-unsere-welt-formt/2353921",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematische Muster in der Natur sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/news/auf-zu-jupiter-europa-clipper-holt-schwung-an-der-erde/2357066",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Auf zu Jupiter: Europa Clipper holt Schwung",
+        "url": "https://www.spektrum.de/news/auf-zu-jupiter-europa-clipper-holt-schwung-an-der-erde/2357066",
+        "text": "Heute, am 3. Dezember, 2026 nutzt die NASA-Sonde Europa Clipper die Erde für ein Swing-by-Manöver auf ihrem Weg zum Jupiter. Dabei werden auch die Instrumente an Bord getestet.",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/auf-zu-jupiter-europa-clipper-holt-schwung-an-der-erde/2357066",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrt und astronomische Missionen gehören nicht zum Themenbereich von Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-zeit-der-alchemisten/2357163",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Mehr als Scharlatanerie",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-zeit-der-alchemisten/2357163",
+        "text": "Alchemie sei eine Pseudowissenschaft, so das gängige Urteil. Für Kit Chapman war sie hingegen die Voraussetzung der heutigen wissenschaftlichen Chemie. Eine Rezension",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-zeit-der-alchemisten/2357163",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Alchemiegeschichte und historische Chemie sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/video/dasgehirn-info-von-funktionen-zu-systemen-und-zurueck/2357031",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Onur Güntürkün: Von Funktionen zu Systemen und zurück",
+        "url": "https://www.spektrum.de/video/dasgehirn-info-von-funktionen-zu-systemen-und-zurueck/2357031",
+        "text": "Henning Scheich spricht über Vogelgehirne: Wie können Vögel mit solch einem winzigen Gehirn komplexe Aufgaben lösen, Werkzeuge verwenden, eine Vorstellung von »Ich« und »Du« haben?",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/dasgehirn-info-von-funktionen-zu-systemen-und-zurueck/2357031",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Vogelgehirne sind ausgeschlossen; relevante Themen sind frühe fossile Vögel mit direktem Dinosaurierbezug, nicht moderne Vögel."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/pythagoras-und-das-streben-nach-erkenntnis/2357028",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Pythagoras und das Streben nach Erkenntnis",
+        "url": "https://www.spektrum.de/podcast/pythagoras-und-das-streben-nach-erkenntnis/2357028",
+        "text": "Pythagoras ist einer der bekanntesten Mathematiker der Geschichte – über sein Leben und seine Werke ist dabei erstaunlich wenig bekannt. 🎙️",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/pythagoras-und-das-streben-nach-erkenntnis/2357028",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematikgeschichte gehört nicht zum Themenbereich von Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-was-gehoert-in-punsch-und-gluehwein/2348434",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Was gehört in Punsch und Glühwein?",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-was-gehoert-in-punsch-und-gluehwein/2348434",
+        "text": "Für viele sind Punsch und Glühwein Synonyme. Doch für eins der beiden Getränke gelten strenge Regeln. Hinter dem 3. Türchen erfahren Sie, welches das ist.",
+        "news_datum": "2026-12-03"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-was-gehoert-in-punsch-und-gluehwein/2348434",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Getränkezusammensetzung und kulinarische Themen sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag200",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Breaking the cryptic barrier: a re-evaluation of the fireworm Eurythoe complanata complex in the Atlantic Ocean",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag200",
+        "news_datum": "2026-12-03",
+        "study_datum": "2026-12-03",
+        "doi": "10.1093/zoolinnean/zlag200",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag200",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Borstenwürmer (Feuerchwürmer) der Gattung Eurythoe sind moderne marine Invertebraten, keine ausgestorbenen Meeresreptilien. Insekten und marine Wirbellose sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10296",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Journal of Paleontology",
+        "titel": "Evolution of mammal communities through the Cenozoic of Oregon",
+        "url": "https://doi.org/10.1017/jpa.2026.10296",
+        "news_datum": "2026-12-03",
+        "study_datum": "2026-12-03",
+        "doi": "10.1017/jpa.2026.10296",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1017/jpa.2026.10296",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Säugetiergemeinschaften des Känozoikums von Oregon sind relevant als Paläontologie, aber Säugetiere/Mammalia sind explizit ausgeschlossen. Der Fokus liegt auf modernen Faunen-Evolution nach dem Dinosaurier-Zeitalter, nicht auf Dinosauriern selbst."
+      },
+      "last_attempt": "2026-12-04"
+    },
+    {
+      "url": "https://doi.org/10.3390/geosciences16120507",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-04",
+      "candidate": {
+        "quelle": "Geosciences",
+        "titel": "Tracking the Lone Ranger: Continuous Locomotor Variation Along a 158 m Theropod Trackway",
+        "url": "https://doi.org/10.3390/geosciences16120507",
+        "doi": "10.3390/geosciences16120507",
+        "news_datum": "2026-12-03",
+        "study_datum": "2026-12-03",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.3390/geosciences16120507",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Studie analysiert eine 158 m lange Theropoden-Fährte (Lone Ranger trackway) aus dem Dinosaur Valley State Park, Texas. Sie untersucht systematisch die Lokomotionsmuster eines Theropoden anhand fossiler Fußabdrücke. Theropoden sind Dinosaurier und das zentrale Thema dieser paläontologischen Ichnologie-Studie."
+      },
+      "last_attempt": "2026-12-04",
+      "publication": "/publikationen/die-lone-ranger-f-hrte-schrittweise-analyse-eines-158-meter-lange-fbd4fb0b8c/"
     }
   ],
   "last_run": {
-    "date": "2026-12-03",
-    "ready": 0,
-    "excluded": 12,
+    "date": "2026-12-04",
+    "ready": 1,
+    "excluded": 18,
     "pending": 13
   },
-  "last_successful_review": "2026-12-03"
+  "last_successful_review": "2026-12-04"
 }

@@ -1,6 +1,20 @@
 {
-  "stand": "2026-12-03",
+  "stand": "2026-12-04",
   "meldungen": [
+    {
+      "titel": "Die Lone-Ranger-Fährte: Schrittweise Analyse eines 158 Meter langen Theropoden-Trackways",
+      "zusammenfassung": "Der sogenannte Lone-Ranger-Trackway im Dinosaur Valley State Park in Texas gilt als die längste dokumentierte Theropoden-Fährte entlang des Paluxy River. Eine Studie analysierte ihn Schritt für Schritt, um zu prüfen, ob die Fortbewegung über die gesamte Länge gleichförmig verlief. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "quelle": "Geosciences",
+      "url": "https://doi.org/10.3390/geosciences16120507",
+      "datum": "2026-12-04",
+      "erstmals_angezeigt": "2026-12-04",
+      "news_datum": "Nicht angegeben",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Die Studie analysiert eine 158 m lange Theropoden-Fährte (Lone Ranger trackway) aus dem Dinosaur Valley State Park, Texas. Sie untersucht systematisch die Lokomotionsmuster eines Theropoden anhand fossiler Fußabdrücke. Theropoden sind Dinosaurier und das zentrale Thema dieser paläontologischen Ichnologie-Studie.",
+      "publikation": "/publikationen/die-lone-ranger-f-hrte-schrittweise-analyse-eines-158-meter-lange-fbd4fb0b8c/",
+      "study_datum": "2026-12-03"
+    },
     {
       "titel": "130 Fußspuren auf neun Steinplatten: Wer lief am Seeufer von Gansu?",
       "zusammenfassung": "In der chinesischen Provinz Gansu liegen winzige Dinosaurierfährten neben Abdrücken von Vögeln und Flugsauriern. Das Team zählt 130 Spuren auf nur 3,2 Quadratmetern. Ob die Tiere zur selben Zeit dort waren, ist eine andere Frage.",

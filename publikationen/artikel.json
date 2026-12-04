@@ -2129,6 +2129,48 @@
       "bilder": [],
       "doi": "10.24872/rmgjournal.61.2.85",
       "mindestwoerter": 450
+    },
+    {
+      "slug": "die-lone-ranger-f-hrte-schrittweise-analyse-eines-158-meter-lange-fbd4fb0b8c",
+      "titel": "Die Lone-Ranger-Fährte: Schrittweise Analyse eines 158 Meter langen Theropoden-Trackways",
+      "untertitel": "Der sogenannte Lone-Ranger-Trackway im Dinosaur Valley State Park in Texas gilt als die längste dokumentierte Theropoden-Fährte entlang des Paluxy River. Eine Studie analysierte ihn Schritt für Schritt, um zu prüfen, ob die Fortbewegung über die gesamte Länge gleichförmig verlief. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Datengrundlage und Vorgehen",
+          "absatz": [
+            "Für die Analyse wurden öffentlich verfügbare georeferenzierte Spurenüberlagerungen des Texas Parks and Wildlife Department in einen maßstabsgetreuen digitalen Arbeitsbereich importiert.[[S1]] Von schätzungsweise 188 Fußabdrücken sind 158 erhalten, die sich über 158 Meter erstrecken.[[S1]] Der Abstract beschreibt ein methodisches Vorgehen; der Volltext der Studie wurde hier nicht eingesehen."
+          ]
+        },
+        {
+          "titel": "Beobachtungen zur Bewegung",
+          "absatz": [
+            "Die Schrittlänge variiert zwischen 0,71 und 2,60 Metern, wobei der Mittelwert im zweiten Abschnitt (LR-2) mit 1,89 Metern etwas größer ist als im ersten (LR-1) mit 1,65 Metern.[[S1]] Die Fährte verläuft nahezu geradlinig (Geradlinigkeitsindex 0,957), weist jedoch zwischen aufeinanderfolgenden Schritten Richtungsänderungen von rund 6° auf.[[S1]] Der relative Schrittlängenwert von 0,50 bis 1,83 deutet den Autoren zufolge durchgehend auf Gehen hin, unabhängig von unterschiedlichen Hüfthöhenschätzungen.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Reichweite der Ergebnisse",
+          "absatz": [
+            "Die Studie zeigt laut Abstract, dass lange Fährten andauernde Fortbewegungsmuster von lokalen Schwankungen trennen können.[[S1]] Zudem werden archivierte georeferenzierte Datensätze als wiederverwendbare Grundlage für quantitative Ichnologie hervorgehoben.[[S1]] Aussagen über Ursachen der Variationen oder das Verhalten des Tieres sind dem Abstract nicht zu entnehmen und werden hier nicht ergänzt."
+          ]
+        }
+      ],
+      "datum": "2026-12-04",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-12-03",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Geosciences",
+      "original_url": "https://doi.org/10.3390/geosciences16120507",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.3390/geosciences16120507",
+          "titel": "Tracking the Lone Ranger: Continuous Locomotor Variation Along a 158 m Theropod Trackway",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.3390/geosciences16120507",
+      "mindestwoerter": 110
     }
   ]
 }
