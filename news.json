@@ -1,6 +1,20 @@
 {
-  "stand": "2026-12-04",
+  "stand": "2026-12-05",
   "meldungen": [
+    {
+      "titel": "Supkwa santanderensis: Neuer Meeresreptil-Fund aus der Unterkreide Kolumbiens",
+      "zusammenfassung": "Ein neues Thalattosuchia-Fossil aus Kolumbien liefert laut einem Studienmaterial-Abstract Hinweise auf verwandtschaftliche Beziehungen zwischen süd- und nordamerikanischen sowie europäischen Krokodylomorphen der Unterkreide. Es handelt sich um den ersten Nachweis eines Metriorhynchoiden aus dem nördlichen Südamerika dieser Zeitepoche. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "quelle": "Zoological Journal of the Linnean Society",
+      "url": "https://doi.org/10.1093/zoolinnean/zlag137",
+      "datum": "2026-12-05",
+      "erstmals_angezeigt": "2026-12-05",
+      "news_datum": "Nicht angegeben",
+      "relevant": true,
+      "relevanz_kategorie": "marine_reptile",
+      "relevanz_begruendung": "Thalattosuchian (Metriorhynchoid) aus der Frühen Kreide. Metriorhynchiden sind ausgestorbene marine Krokodile und gehören zu den ausgestorbenen Meeresreptilien, die Fossilium behandelt. Das zentrale Thema ist die Beschreibung dieser neuen Art und ihre phylogenetischen Beziehungen.",
+      "publikation": "/publikationen/supkwa-santanderensis-neuer-meeresreptil-fund-aus-der-unterkreide-d0aaded059/",
+      "study_datum": "2026-12-04"
+    },
     {
       "titel": "Die Lone-Ranger-Fährte: Schrittweise Analyse eines 158 Meter langen Theropoden-Trackways",
       "zusammenfassung": "Der sogenannte Lone-Ranger-Trackway im Dinosaur Valley State Park in Texas gilt als die längste dokumentierte Theropoden-Fährte entlang des Paluxy River. Eine Studie analysierte ihn Schritt für Schritt, um zu prüfen, ob die Fortbewegung über die gesamte Länge gleichförmig verlief. Grundlage ist das veröffentlichte Abstract der Studie.",

@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 52,
+      "attempts": 53,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-04",
+      "last_attempt": "2026-12-05",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 44,
+      "attempts": 45,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-04",
+      "last_attempt": "2026-12-05",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 25,
+      "attempts": 26,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-04",
+      "last_attempt": "2026-12-05",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-04"
+      "last_source_check": "2026-12-05"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -14022,13 +14022,480 @@
       },
       "last_attempt": "2026-12-04",
       "publication": "/publikationen/die-lone-ranger-f-hrte-schrittweise-analyse-eines-158-meter-lange-fbd4fb0b8c/"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "An extinct human species survived where scientists thought it couldn’t",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+        "text": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Homo erectus ist ein ausgestorbener Mensch, nicht im Fokus von Fossilium. Allgemeine Säugetier- und Menschheitsevolution sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/tianwen-china-gelingt-erstmals-probenentnahme-von-asteroiden/2357665",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Tianwen: Raumsonde Tianwen-2 gelingt Probenentnahme von Asteroiden",
+        "url": "https://www.spektrum.de/news/tianwen-china-gelingt-erstmals-probenentnahme-von-asteroiden/2357665",
+        "text": "Nach Japan und den USA ist es nun auch der chinesischen Raumsonde Tianwen-2 gelungen, Material von einem Asteroiden einzusammeln.",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/tianwen-china-gelingt-erstmals-probenentnahme-von-asteroiden/2357665",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Asteroiden und Raumfahrttechnik haben keinen Bezug zu Dinosauriern, fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/patagonien-pumas-im-schlaraffenland/2337750",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Pumas in Patagonien: Räuber im Schlaraffenland",
+        "url": "https://www.spektrum.de/news/patagonien-pumas-im-schlaraffenland/2337750",
+        "text": "Seitdem die Pumas wieder da sind, fressen sie sich durch Patagoniens Pinguinkolonien. Im Nationalpark schaut man fasziniert zu und fragt: Wie viel Natur verträgt die Natur noch?",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/patagonien-pumas-im-schlaraffenland/2337750",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Pumas und Pinguine sind moderne Tiere, keine fossilen Organismen oder Dinosaurier im Sinne von Fossilium."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-deutsche-weltraummission-qube-ii/2357490",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Deutsche Weltraummission QUBE-II",
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-deutsche-weltraummission-qube-ii/2357490",
+        "text": "Wie der Austausch eines Quantenschlüssels zwischen einem winzigen Satelliten und einer Bodenstation auf der Erde gelingt, zeigt das Video von »Urknall, Weltall und das Leben«.",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-deutsche-weltraummission-qube-ii/2357490",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Quantenschlüssel und Satellitenkommunikation haben keinen Bezug zu Paläontologie oder fossilen Reptilien."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/video/christian-spannagel-am-runden-tisch/2357487",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Am runden Tisch",
+        "url": "https://www.spektrum.de/video/christian-spannagel-am-runden-tisch/2357487",
+        "text": "Heutiges Thema im »Christian Spannagel«-Video: Kombinatorik.",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/christian-spannagel-am-runden-tisch/2357487",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kombinatorik ist ein mathematisches Thema ohne Paläontologie-Bezug."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/sternengeschichten-die-tscherenkow-strahlung/2357484",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die Tscherenkow-Strahlung",
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-die-tscherenkow-strahlung/2357484",
+        "text": "Überlichtgeschwindigkeit ist erstens unmöglich und leuchtet zweitens blau. Das klingt verwirrend, ist aber richtig und ein wichtiges Werkzeug für die Astronomie. 🎙️",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-die-tscherenkow-strahlung/2357484",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Tscherenkow-Strahlung und Astronomie haben keinen Bezug zu Dinosauriern oder ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/nerds-at-work-das-gesetz-der-trivialitaet/2357480",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Das Gesetz der Trivialität",
+        "url": "https://www.spektrum.de/podcast/nerds-at-work-das-gesetz-der-trivialitaet/2357480",
+        "text": "Gute Arbeit dauert manchmal etwas länger. Aber die Wissenschaft kennt auch ein Gesetz, das sagt, dass sie umso länger dauert, je mehr Zeit man hat. Und je unwichtiger sie ist. 🎙️",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/nerds-at-work-das-gesetz-der-trivialitaet/2357480",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Wissenschaftsphilosophie ist nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/spektrum-podcast-strassennetz-der-alten-roemer-als-rueckgrat-des-reiches/2357478",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Straßennetz der alten Römer: Rückgrat des Reiches?",
+        "url": "https://www.spektrum.de/podcast/spektrum-podcast-strassennetz-der-alten-roemer-als-rueckgrat-des-reiches/2357478",
+        "text": "Das Römische Reich hatte ein ausgedehntes Straßennetz. Im Spektrum-Podcast geht es um dessen Bedeutung und um neue Forschung, die tausende Kilometer unbekannter Straßen aufdeckt. 🎙️",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/spektrum-podcast-strassennetz-der-alten-roemer-als-rueckgrat-des-reiches/2357478",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Römische Archäologie und Infrastruktur gehören nicht zu den Themenfeldern von Fossilium."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-nahrhafte-walnuesse/2348429",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Nahrhafte Walnüsse",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-nahrhafte-walnuesse/2348429",
+        "text": "Eine Walnuss im Adventskalender? Besser wären sieben! Warum, klärt das 5. Türchen unseres Adventskalenders.",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-nahrhafte-walnuesse/2348429",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Walnüsse und Ernährung sind allgemeine Biologie, nicht Paläontologie."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/nsa-krypto-geheimnisse-hoert-endlich-mit-dieser-panikmache-auf/2357588",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "NSA-Geheimnisse schüren Angst: Hört endlich mit dieser Panikmache auf!",
+        "url": "https://www.spektrum.de/kolumne/nsa-krypto-geheimnisse-hoert-endlich-mit-dieser-panikmache-auf/2357588",
+        "text": "Die NSA warnt vor einer Gefahr für unsere Verschlüsselungen, deren Ausmaß unklar ist. Von dieser Aufregung profitieren bloß KI- und Sicherheitsfirmen, kommentiert Manon Bischoff.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/nsa-krypto-geheimnisse-hoert-endlich-mit-dieser-panikmache-auf/2357588",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "NSA-Verschlüsselung und Cybersicherheit haben keinen Bezug zu fossilen Organismen."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/stromnetz-mit-mehr-wind-und-solarstrom-steigt-risiko-von-blackouts/2357505",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Studie zu Europas Stromnetzen: Mit mehr Wind- und Solarstrom steigt das Risiko von Blackouts",
+        "url": "https://www.spektrum.de/news/stromnetz-mit-mehr-wind-und-solarstrom-steigt-risiko-von-blackouts/2357505",
+        "text": "Je höher der Anteil erneuerbarer Energien, desto stärker neigt das europäische Stromnetz zu Instabilität. Mit zwei Maßnahmen lassen sich die Risiken aber auffangen.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/stromnetz-mit-mehr-wind-und-solarstrom-steigt-risiko-von-blackouts/2357505",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Energiewirtschaft und Stromnetze sind nicht Thema von Fossilium."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/alias/bilder-der-woche/schmetterlingsfabrik-diese-schuppen-machen-das-licht-gruen/2357371",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Bilder der Woche: Diese Schuppen machen das Licht grün",
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/schmetterlingsfabrik-diese-schuppen-machen-das-licht-gruen/2357371",
+        "text": "Farben entstehen nicht nur durch Pigmente, sondern auch durch winzige Materialstrukturen. Sie lassen die Schwingen dieses Tieres in einem satten Grün erstrahlen.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/schmetterlingsfabrik-diese-schuppen-machen-das-licht-gruen/2357371",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Schmetterlinge und deren Strukturbiologie gehören nicht zu den Themenfeldern von Fossilium."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/neuromedizin-meilensteine-der-modernen-hirnforschung/2350388",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Infografik: Die größten Meilensteine der Neuromedizin",
+        "url": "https://www.spektrum.de/news/neuromedizin-meilensteine-der-modernen-hirnforschung/2350388",
+        "text": "Von verbesserten Diagnoseverfahren bis zu Hightech-Implantaten: Diese Entwicklungen haben die Neuromedizin in den vergangenen 25 Jahren grundlegend verändert.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/neuromedizin-meilensteine-der-modernen-hirnforschung/2350388",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Neuromedizin und Hirnforschung sind nicht relevant für Paläontologie."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/kaengurus-ist-das-der-aelteste-tiertransport-der-welt/2357557",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kängurus: Ist das der älteste Tiertransport der Welt?",
+        "url": "https://www.spektrum.de/news/kaengurus-ist-das-der-aelteste-tiertransport-der-welt/2357557",
+        "text": "Seit die Menschen sich über die Erde ausbreiten, nehmen sie Tiere mit. Der womöglich erste gezielte Transport umfasste wohl Kängurus.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/kaengurus-ist-das-der-aelteste-tiertransport-der-welt/2357557",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Kängurus und menschliche Naturgeschichte sind ausgeschlossen; keine fossilen Reptilien betroffen."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/toedlicher-brand-in-russischem-atomforschungszentrum/2357506",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Zwischenfall in der Nuklearforschung: Tödlicher Brand in russischem Atomforschungszentrum",
+        "url": "https://www.spektrum.de/news/toedlicher-brand-in-russischem-atomforschungszentrum/2357506",
+        "text": "Bei einem schweren Zwischenfall in einem abgeschirmten russischen Atomforschungszentrum sind fünf Menschen gestorben. In der Anlage wird an Nukleartechnik und Atombomben geforscht.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/toedlicher-brand-in-russischem-atomforschungszentrum/2357506",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Nuklearforschung und Unfallmeldungen haben keinen Bezug zu Dinosauriern oder ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/sonne-aktuell/2355160",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Sonne aktuell: Rückblick und Prognose: Abwechslungsreiches Geschehen",
+        "url": "https://www.spektrum.de/news/sonne-aktuell/2355160",
+        "text": "Im November gab es auf der Sonne viel zu sehen: eine eruptive Gruppe, zahlreiche kleine Flecken und einen großen Einzelfleck.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/sonne-aktuell/2355160",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Sonnenaktivität und Astronomie sind nicht relevant für Paläontologie."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/pi-ist-falsch-warum-manche-mathematiker-lieber-tau-haetten/2314219",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Pi versus Tau: Streit um die Kreiskonstante",
+        "url": "https://www.spektrum.de/news/pi-ist-falsch-warum-manche-mathematiker-lieber-tau-haetten/2314219",
+        "text": "Am 14. März feiern Mathefans weltweit den Pi-Tag. Doch eine wachsende Minderheit hält das für einen Fehler. Statt Pi solle man einer anderen Kreiszahl huldigen.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/pi-ist-falsch-warum-manche-mathematiker-lieber-tau-haetten/2314219",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Kreiskonstanten gehören nicht zu den Themenfeldern von Fossilium."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/gentherapie-zwischen-versprechen-auf-heilung-und-risiko/2337973",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Gentherapie: Wie viel Risiko ist Heilung wert?",
+        "url": "https://www.spektrum.de/news/gentherapie-zwischen-versprechen-auf-heilung-und-risiko/2337973",
+        "text": "In China ist ein sechsjähriges Mädchen an einer experimentellen Gentherapie gestorben. Wie sicher sind solche Behandlungen und welche klinischen Erfahrungen gibt es damit?",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/gentherapie-zwischen-versprechen-auf-heilung-und-risiko/2337973",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Gentherapie und medizinische Ethik sind nicht relevant für Paläontologie."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/news/verschollene-voegel-seltene-einblicke-in-verborgene-bergwelt/2357347",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Verschollene Vögel: Ornithologen gelingen seltene Einblicke in verborgene Bergwelt",
+        "url": "https://www.spektrum.de/news/verschollene-voegel-seltene-einblicke-in-verborgene-bergwelt/2357347",
+        "text": "Die Bergwelt der Salomoneninsel Guadalcanal ist extrem schwer zugänglich: Eine Exkursion kam von dort mit Sichtungen verschollener Vögel zurück - inklusive Bildern.",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/verschollene-voegel-seltene-einblicke-in-verborgene-bergwelt/2357347",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Vögel und gegenwärtige Ornithologie sind ausgeschlossen; es geht nicht um fossile Vögel mit Dinosaurierbezug."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/hoergang-lipidtherapie-neu-gedacht/2357267",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Lipidtherapie neu gedacht",
+        "url": "https://www.spektrum.de/podcast/hoergang-lipidtherapie-neu-gedacht/2357267",
+        "text": "Der neue österreichische Lipidkonsensus bringt Tempo in die Prävention: Risiko bestimmen, Zielwert kennen, Therapie früh intensivieren. 🎙️",
+        "news_datum": "2026-12-04"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/hoergang-lipidtherapie-neu-gedacht/2357267",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Lipidtherapie und Medizin sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag137",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "A new metriorhynchoid (Crocodylomorpha, Thalattosuchia) from the Early Cretaceous of Colombia and a South American radiation of Rhacheosaurini",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag137",
+        "news_datum": "2026-12-04",
+        "study_datum": "2026-12-04",
+        "doi": "10.1093/zoolinnean/zlag137",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag137",
+        "relevant": true,
+        "category": "marine_reptile",
+        "reason": "Thalattosuchian (Metriorhynchoid) aus der Frühen Kreide. Metriorhynchiden sind ausgestorbene marine Krokodile und gehören zu den ausgestorbenen Meeresreptilien, die Fossilium behandelt. Das zentrale Thema ist die Beschreibung dieser neuen Art und ihre phylogenetischen Beziehungen."
+      },
+      "last_attempt": "2026-12-05",
+      "publication": "/publikationen/supkwa-santanderensis-neuer-meeresreptil-fund-aus-der-unterkreide-d0aaded059/"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag156",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Deciphering global phylogeography and species’ diversity in the rafting goose-neck barnacle Lepas (Thoracica: Lepadidae)",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag156",
+        "news_datum": "2026-12-04",
+        "study_datum": "2026-12-04",
+        "doi": "10.1093/zoolinnean/zlag156",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag156",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt rezente Seepocken (Lepas) und deren Phylogeographie. Moderne marine Evertebraten sind nicht Teil von Fossiliums Fokus auf ausgestorbene Reptilien und fossile Vögel."
+      },
+      "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag180",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Integrative taxonomic revision of the North African burrowing dwarf tarantula genus Luphocemus Denis, 1960 (Araneae: Theraphosidae: Ischnocolinae)",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag180",
+        "news_datum": "2026-12-04",
+        "study_datum": "2026-12-04",
+        "doi": "10.1093/zoolinnean/zlag180",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag180",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Taxonomische Revision rezenter nordafrikanischer Vogelspinnen (Theraphosidae). Moderne Arthropoden sind ausgeschlossen und haben keinen Bezug zu Fossiliums Themenbereich."
+      },
+      "last_attempt": "2026-12-05"
     }
   ],
   "last_run": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "ready": 1,
-    "excluded": 18,
+    "excluded": 22,
     "pending": 13
   },
-  "last_successful_review": "2026-12-04"
+  "last_successful_review": "2026-12-05"
 }

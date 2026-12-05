@@ -2171,6 +2171,48 @@
       "bilder": [],
       "doi": "10.3390/geosciences16120507",
       "mindestwoerter": 110
+    },
+    {
+      "slug": "supkwa-santanderensis-neuer-meeresreptil-fund-aus-der-unterkreide-d0aaded059",
+      "titel": "Supkwa santanderensis: Neuer Meeresreptil-Fund aus der Unterkreide Kolumbiens",
+      "untertitel": "Ein neues Thalattosuchia-Fossil aus Kolumbien liefert laut einem Studienmaterial-Abstract Hinweise auf verwandtschaftliche Beziehungen zwischen süd- und nordamerikanischen sowie europäischen Krokodylomorphen der Unterkreide. Es handelt sich um den ersten Nachweis eines Metriorhynchoiden aus dem nördlichen Südamerika dieser Zeitepoche. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Fund und Beschreibung",
+          "absatz": [
+            "Die neue Art Supkwa santanderensis ist anhand eines nahezu vollständigen Schädels bekannt.[[S1]] Zu den diagnostischen Merkmalen zählen protrakte Vorderzähne, ein gelappter vorderer Frontalfortsatz, ein stark gewölbter dorsaler Rand der Schläfengrube sowie unornamentierte Schädelknochen.[[S1]] Die geschätzte Körperlänge beträgt etwa drei Meter, was dem Größenbereich anderer bekannter Metriorhynchiden entspricht.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Phylogenetische Einordnung",
+          "absatz": [
+            "Die phylogenetische Analyse des Abstracts stützt eine eigenständige südamerikanische Radiation der Rhacheosaurini, die als Schwestergruppe einer parallelen europäischen Radiation gilt.[[S1]] Diese Ergebnisse stimmen laut Abstract mit mehreren früheren Studien überein, und die taxonomische Nomenklatur wurde entsprechend aktualisiert.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einschränkungen",
+          "absatz": [
+            "Da für diesen Artikel ausschließlich ein Kurztext des Abstracts vorlag, können Methoden, Datensätze und weitergehende Interpretationen der vollständigen Studie hier nicht beurteilt werden.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-05",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-12-04",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Zoological Journal of the Linnean Society",
+      "original_url": "https://doi.org/10.1093/zoolinnean/zlag137",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1093/zoolinnean/zlag137",
+          "titel": "A new metriorhynchoid (Crocodylomorpha, Thalattosuchia) from the Early Cretaceous of Colombia and a South American radiation of Rhacheosaurini",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1093/zoolinnean/zlag137",
+      "mindestwoerter": 110
     }
   ]
 }
