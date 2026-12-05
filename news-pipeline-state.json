@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 53,
+      "attempts": 54,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 45,
+      "attempts": 46,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 26,
+      "attempts": 27,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -14489,12 +14489,32 @@
         "reason": "Taxonomische Revision rezenter nordafrikanischer Vogelspinnen (Theraphosidae). Moderne Arthropoden sind ausgeschlossen und haben keinen Bezug zu Fossiliums Themenbereich."
       },
       "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/der-eliza-effekt-wie-chatbots-vertrauen-erzeugen/2352675",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-05",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Vorsicht, Denkfalle! : Sag’s noch einmal, Chatbot!",
+        "url": "https://www.spektrum.de/kolumne/der-eliza-effekt-wie-chatbots-vertrauen-erzeugen/2352675",
+        "text": "Im Wiederholen liegt die Kraft. Das gilt auch für maschinelle Seelentröster, meint unser Psychologiekolumnist.",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/der-eliza-effekt-wie-chatbots-vertrauen-erzeugen/2352675",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt Chatbots und Psychologie (ELIZA-Effekt), nicht Dinosaurier, Flugsaurier, marine Reptilien oder frühe fossile Vögel. Kein Bezug zur Fossilienforschung oder Evolution dieser Tiergruppen."
+      },
+      "last_attempt": "2026-12-05"
     }
   ],
   "last_run": {
     "date": "2026-12-05",
-    "ready": 1,
-    "excluded": 22,
+    "ready": 0,
+    "excluded": 1,
     "pending": 13
   },
   "last_successful_review": "2026-12-05"
