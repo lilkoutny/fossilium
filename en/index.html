@@ -520,7 +520,7 @@ const DINOS = [
     "kost": "Carnivore",
     "lat": 31,
     "lon": -4,
-    "bild": "/bilder/spinosaurus.png",
+    "bild": "/bilder/spinosaurus.png?v=20261205",
     "bedeutung": "“Spine lizard”",
     "jahre": "99–93 million years ago",
     "laenge": "up to 15 m",
@@ -689,7 +689,7 @@ const DINOS = [
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",spinosaurus:"/bilder/portraits/spinosaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {

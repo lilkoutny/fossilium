@@ -457,7 +457,7 @@ const DINOS = @@dinos@@;
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"@@assetRoot@@bilder/portraits/acrocanthosaurus.png",majungasaurus:"@@assetRoot@@bilder/portraits/majungasaurus.png",triceratops:"@@assetRoot@@bilder/portraits/triceratops.png",yutyrannus:"@@assetRoot@@bilder/portraits/yutyrannus.png",tyrannosaurus:"@@assetRoot@@bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"@@assetRoot@@bilder/portraits/acrocanthosaurus.png",majungasaurus:"@@assetRoot@@bilder/portraits/majungasaurus.png",spinosaurus:"@@assetRoot@@bilder/portraits/spinosaurus.png",triceratops:"@@assetRoot@@bilder/portraits/triceratops.png",yutyrannus:"@@assetRoot@@bilder/portraits/yutyrannus.png",tyrannosaurus:"@@assetRoot@@bilder/portraits/tyrannosaurus.png?v=20261105"};
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {
