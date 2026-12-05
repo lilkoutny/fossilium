@@ -789,7 +789,7 @@ function baueRaster(){
       ${bildHTML(d)}
       <a class="karte-text" href="#artikel" onclick="zeigeArtikel('${d.id}');return false;">
         <span class="karte-name">${d.name}</span><br>
-        <span class="karte-meta">${d.zeit} · ${d.kost} · ${d.laenge}</span>
+        <span class="karte-meta">${d.zeit} · ${d.kost} · ${d.jahre}</span>
       </a>
     </article>`).join("");
   document.getElementById("leer").hidden = treffer.length > 0;
