@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from . import languages, render
+from . import languages, legal, render
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -33,7 +33,7 @@ def home(lang):
             item["bild"] = "/" + item["bild"].lstrip("/")
         data.append(item)
     ui.update(dinos=dump(data).strip().replace("<", r"\u003c"),
-              locale=lang, head=languages.head(lang), switch=languages.switch(lang),
+              locale=lang, head=languages.head(lang), switch=languages.switch(lang), legalLink=languages.legal_link(lang),
               assetRoot="/" if lang == "en" else "", dinoTotal=str(len(data)),
               newsRoot=r"en\/" if lang=="en" else "")
     template = (ROOT / "locales/home.html.in").read_text("utf-8")
@@ -65,6 +65,10 @@ def build():
     articles = load("publikationen/artikel.json")
     render.validate(articles)
     result = {Path("index.html"):home("de"), Path("en/index.html"):home("en")}
+    operator = legal.load()
+    for lang in languages.NAMES:
+        path = Path(languages.route(lang, "impressum/").lstrip("/")) / "index.html"
+        result[path] = legal.render(lang, operator)
     # Pre-existing briefs with different wording retain their own translations.
     translations = {(x["de"]["titel"],x["de"]["zusammenfassung"]):
                     (x["en"]["titel"],x["en"]["zusammenfassung"]) for x in load("locales/news-legacy.json")}

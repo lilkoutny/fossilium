@@ -2,9 +2,9 @@ name: Fossilium Website prüfen
 on:
   push:
     branches: [main]
-    paths: ["index.html", "locales/**", "en/**", "assets/**", "bilder/**", "news*.json", "hole_news.py", "news_pipeline.py", ".github/workflows/news.yml", "publikationen/**", "tests/**", ".github/workflows/site-checks.yml"]
+    paths: ["index.html", "impressum/**", "locales/**", "en/**", "assets/**", "bilder/**", "news*.json", "hole_news.py", "news_pipeline.py", ".github/workflows/news.yml", "publikationen/**", "tests/**", ".github/workflows/site-checks.yml"]
   pull_request:
-    paths: ["index.html", "locales/**", "en/**", "assets/**", "bilder/**", "news*.json", "hole_news.py", "news_pipeline.py", ".github/workflows/news.yml", "publikationen/**", "tests/**", ".github/workflows/site-checks.yml"]
+    paths: ["index.html", "impressum/**", "locales/**", "en/**", "assets/**", "bilder/**", "news*.json", "hole_news.py", "news_pipeline.py", ".github/workflows/news.yml", "publikationen/**", "tests/**", ".github/workflows/site-checks.yml"]
 permissions:
   contents: read
 jobs:

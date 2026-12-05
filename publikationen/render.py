@@ -110,7 +110,8 @@ def render(a, lang="de"):
         f'{figs}<div class="kennzahlen">{nums}</div>{sections}'
         f'<section class="quellen"><h2>{tr("Quellen","Sources")}</h2><ol>{qs}</ol>'
         f'<p><a href="{esc(a["original_url"])}">{tr("Originalartikel:", "Original article at")} '
-        f'{esc(a["original_quelle"])}</a></p></section></article></main></body></html>'
+        f'{esc(a["original_quelle"])}</a></p></section></article></main>'
+        f'<footer class="article-footer">{languages.legal_link(lang)}</footer></body></html>'
     )
 
 def main():

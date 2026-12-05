@@ -444,8 +444,8 @@
   <div class="lightbox-inner"><button class="lightbox-close" id="lightboxSchliessen" type="button" aria-label="@@close@@">×</button>
   <img id="lightboxBild" alt=""><div class="lightbox-caption" id="lightboxTitel"></div></div>
 </div>
-<footer>
-  @@footer@@
+<footer class="site-footer">
+  <span>@@footer@@</span> @@legalLink@@
 </footer>
 
 <script>

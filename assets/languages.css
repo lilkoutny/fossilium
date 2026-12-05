@@ -29,3 +29,8 @@ header:has(.languages) { align-items:center }
   .languages summary { padding:8px 10px }
 }
 @media print { .languages { display:none } }
+
+.site-footer { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 24px }
+.article-footer { max-width:1800px; margin:auto; padding:16px clamp(14px,3vw,40px) 28px; border-top:1px solid var(--linie); font-size:15px }
+.legal-link { display:inline-flex; align-items:center; min-height:44px; font-weight:600; text-decoration:underline; text-underline-offset:.2em }
+.legal-link:focus-visible { outline:3px solid #a2422e; outline-offset:3px }

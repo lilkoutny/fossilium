@@ -22,6 +22,10 @@ FLAG = {
 def route(lang, path=""):
     return ("/en/" if lang == "en" else "/") + path
 
+def legal_link(lang):
+    label = "Legal notice" if lang == "en" else "Impressum"
+    return f'<a class="legal-link" href="{route(lang, "impressum/")}">{label}</a>'
+
 def head(lang, path=""):
     url = lambda code: html.escape(ORIGIN + route(code, path), quote=True)
     links = [f'<link rel="canonical" href="{url(lang)}">']
