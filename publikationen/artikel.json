@@ -92,7 +92,55 @@
           "url": "https://www.fieldmuseum.org/about/press/don-t-judge-a-fossil-by-its-teeth",
           "umfang": "Mitteilung einer an der Forschung beteiligten Institution; ergänzender Ernährungskontext"
         }
-      ]
+      ],
+      "en": {
+        "titel": "What can Longipteryx tell us about flight without a tail fan?",
+        "untertitel": "Two exceptionally well-preserved fossils show the plumage of a 121-million-year-old bird. Where tail feathers would normally be expected, there is no trace of them.",
+        "abschnitte": [
+          {
+            "titel": "The Discovery Lies in the Detail",
+            "absatz": [
+              "A bird fossil reveals more about flight than its bones alone. Feathers also determine how an animal generates lift, manoeuvres and lands. Two newly described specimens of Longipteryx chaoyangensis now offer a closer look at these normally perishable structures. The animals came from the Early Cretaceous Jiufotang Formation in northeastern China.[[S1]]",
+              "Specimens STM 8-28 and STM 8-132 preserve feather traces across much of the body and on the wings. Yet they show no recognisable tail feathers.[[S1]] Alexander Clark and his team therefore consider it likely that this species truly lived without such a tail covering.[[S1]] This is a reasoned interpretation of the fossil material, not a direct observation of a living animal."
+            ]
+          },
+          {
+            "titel": "Why a Missing Feather Can Be Informative",
+            "absatz": [
+              "The absence of a feature in a fossil does not by itself prove that the living animal lacked it. Soft tissues can decay before burial, be lost during transport or remain invisible in the rock.[[S1]] In this case, preservation is part of the research question. A bare piece of rock is not, on its own, evidence that the living bird had a bare tail.",
+              "The pattern becomes more informative when several specimens are compared. The study compiles 19 Longipteryx fossils.[[S1]] Not all preserve soft tissues equally well. Several nevertheless document body feathers, while the two newly described animals also preserve clear traces of flight feathers.[[S1]] The fact that no tail-feather impression appears even there strengthens the conclusion. The authors explicitly discuss possible preservation bias rather than ruling it out.[[S1]]"
+            ]
+          },
+          {
+            "titel": "What the Wing Feathers Show",
+            "absatz": [
+              "The long outer flight feathers are called primaries. Feathers attached to the forearm are known as secondaries. Their length ratio is an important clue to the possible wing shape. Table 1 of the study lists maximum primaries of 98 millimetres and secondaries of 55 millimetres for STM 8-28. For STM 8-132, the values are 120 and 71.8 millimetres.[[S1]] These values describe preserved or measured feather traces, not a fully spread flight silhouette.",
+              "From these data, the researchers reconstruct a possible wing shape ranging from relatively broad to especially elongate profiles.[[S1]] Comparisons with modern birds allow several possible flight styles. They do not provide a definitive record of the ancient wingbeat because the fossil wings are partly folded and their complete in-flight posture remains reconstructed.[[S1]] It would therefore be excessive to infer a certain hunting method or exact flight speed from one ratio alone."
+            ]
+          },
+          {
+            "titel": "A Different Tail from Many Relatives",
+            "absatz": [
+              "Longipteryx belongs to the enantiornithines, a diverse group of Mesozoic birds. Many of its representatives are known to have elongated, conspicuous tail feathers.[[S1]] These structures need not have served the same aerodynamic function as the fanned tails of modern birds. Display functions and sexual differences have been discussed for various finds.[[S1]]",
+              "For Longipteryx, the team proposes that both sexes lacked tail feathers.[[S1]] The reasoning rests on the recurring pattern in the available sample. It does not involve determining the sex of every individual fossil. Nor can the precise mechanics of landing and steering yet be reconstructed from it. Above all, the find expands the range of possible body and plumage forms in early birds."
+            ]
+          },
+          {
+            "titel": "Teeth Do Not Automatically Mean Fish-Eating",
+            "absatz": [
+              "Longipteryx had a long snout with conspicuous teeth at its tip. This head shape early encouraged comparisons with fish-eating birds.[[S2]] A study presented in 2024, however, provided a more direct clue to its diet. Seeds were identified as preserved stomach contents in two other Longipteryx specimens. The Field Museum describes them as seeds from the fruits of an ancient tree.[[S2]]",
+              "The older dietary study and the new plumage work answer different questions. Together they show why scientific reconstructions may change. A striking tooth or familiar-looking silhouette can inspire a hypothesis, while preserved food and feather traces can add to or correct it. The seeds demonstrate plant food in the individuals concerned, but they do not establish an exclusively fruit-based diet for the species as a whole.[[S2]]"
+            ]
+          },
+          {
+            "titel": "What Remains of the News",
+            "absatz": [
+              "The central news is not that an unknown bird has been discovered. What is new is the detailed description of exceptionally well-preserved plumage remains and the resulting picture of a Longipteryx without tail feathers.[[S1]] The study was published on 7 October 2026. The linked news report followed on 27 October, and Fossilium covered the topic on 29 October.",
+              "The unanswered questions are part of the result. How complete is the preserved plumage? How much did individual animals differ? And how did a bird with this combination of wings and tail fly? Further well-preserved finds may sharpen the reconstruction. Until then, the image of an early bird without a tail fan remains an intriguing and plausibly supported interpretation of the evidence."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "paludohadros-englands-feuchtgebiete",
@@ -169,7 +217,48 @@
           "url": "https://doi.org/10.1080/14772019.2026.2726221",
           "umfang": "Studienreferenz aus der Institutsmitteilung; Volltext beim Abruf nicht zugänglich"
         }
-      ]
+      ],
+      "en": {
+        "titel": "An old clay pit yields a new dinosaur called Paludohadros",
+        "untertitel": "Excavated in 2001 and recognised as a distinct genus in 2026: a Surrey fossil reshapes our picture of the plant-eating dinosaurs of southern England.",
+        "abschnitte": [
+          {
+            "titel": "A new name for a familiar fossil",
+            "absatz": [
+              "A new dinosaur species need not come to light through a bone freshly lifted from the rock. Paludohadros proudlovii had long been held in a collection. The fossil was discovered in 2001 at the Ewhurst Brick and Tile Works in Surrey and given to the Natural History Museum in London.[[S1]] Only a fresh scientific examination led to its naming as a distinct genus and species.[[S1]]",
+              "The herbivore belonged to the iguanodontians. The research team places it in a landscape of the Early Cretaceous, about 125 million years ago.[[S1]] What is now southern England was then shaped by muddy wetlands. The genus name refers to this setting. The Latin word palus means ‘marsh’.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Large — and probably not yet fully grown",
+            "absatz": [
+              "For the individual found, the museum’s account gives a length of about five metres and an estimated mass of 1.5 to two tonnes.[[S1]] In the team’s assessment, bone development suggests that the animal had not yet reached full maturity.[[S1]] This qualification matters because the fossil does not provide a directly measured record size for an adult Paludohadros.",
+              "The possibility mentioned in the account that a fully grown animal may have been considerably larger remains an extrapolation.[[S1]] Fossilium therefore distinguishes the individual examined from a conjectured adult size. Growth, individual variation and the state of preservation can all affect estimates of size. Giving a figure without that context would imply more precision than the material supports."
+            ]
+          },
+          {
+            "titel": "Why museum collections can yield new species",
+            "absatz": [
+              "The news is about more than a name. New comparisons can place old finds in a different scientific context. The account points to a 2023 redescription of Mantellisaurus, which brought differences among southern England’s iguanodontians into sharper focus.[[S1]] Alongside new excavations, renewed work on fossils already in collections can therefore expand the known range of species.",
+              "Editorially, the distinction between discovery and identification can be put simply. A collection preserves the material, while a taxonomic study tests how it should be classified. These are separate steps. The age of a label tells us little about whether the combination of bones it refers to is fully understood. The original paper would need to be consulted to establish the anatomical features underpinning the diagnosis of Paludohadros. Its full text could not be checked here."
+            ]
+          },
+          {
+            "titel": "Baryonyx lived in the same fossil landscape",
+            "absatz": [
+              "The report draws an intriguing connection with Baryonyx. This predatory dinosaur was also found at the Ewhurst works, and according to the museum the sites were only about 100 metres apart.[[S1]] Baryonyx is known to have eaten fish, as well as remains of a young iguanodontian.[[S1]]",
+              "That does not, however, establish a hunt involving the two named species. The team cannot assign the iguanodontian that was eaten specifically to Paludohadros.[[S1]] Nor is it clear whether it was actively hunted or scavenged after dying. An encounter could be imagined for an illustration, but it should not be presented as an event proved by these finds."
+            ]
+          },
+          {
+            "titel": "The species name honours a person",
+            "absatz": [
+              "The name proudlovii honours Will Proudlove, a former employee and later manager of the Ewhurst works. He died shortly before the excavation.[[S1]] The naming thus connects the history of the research with the people at the place where the fossil was found. The new genus is described in a paper in the Journal of Systematic Palaeontology.[[S2]]",
+              "The report brings together two timescales. One is the roughly 125 million years since the animal lived, and the other is the decades between excavation and reclassification. Its long stay in storage does not make the find any less current. What is current is its new scientific identification. Further study of collections may reveal how much diversity is still hidden beneath older labels.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "gerrothorax-amphibie-im-meer",
@@ -246,7 +335,48 @@
           "url": "https://doi.org/10.1038/s41559-026-03209-9",
           "umfang": "Studienreferenz geprüft; Volltext beim Abruf nicht zugänglich"
         }
-      ]
+      ],
+      "en": {
+        "titel": "Gerrothorax maritimus, an amphibian that lived in the sea",
+        "untertitel": "Two nearly complete skeletons from China point to a fully marine way of life around 237 million years ago. The case rests on evidence ranging from the fossil-bearing rock to the chemistry of the bones.",
+        "abschnitte": [
+          {
+            "titel": "A find that challenges the familiar picture",
+            "absatz": [
+              "Gerrothorax maritimus was not a species of modern salamander, although its size invites the comparison. The newly described fossil amphibian had a broad, flattened body and bony armour. It is reconstructed as roughly 90 centimetres long. Its remains come from Guizhou Province in China and are about 237 million years old.[[S1]]",
+              "The research team from UC Davis, Peking University and the Geological Museum of Guizhou interprets the finds as evidence of a fully marine way of life.[[S1]] That would set it apart strikingly from the habitats of amphibians today. The news is therefore not simply that an amphibian bone lies in marine deposits, but that several clues together suggest an organism that lived there."
+            ]
+          },
+          {
+            "titel": "What evidence points to life in the sea",
+            "absatz": [
+              "The study is based on two nearly complete skeletons. According to the UC Davis account, the animals lie in former marine deposits that formed far from large landmasses.[[S1]] The preservation of delicate parts of the limbs is particularly important to the interpretation. A carcass transported for a long time might lose parts before it was finally buried.",
+              "Another clue comes from geochemical analyses. The account reports that the fossils’ strontium isotope ratios match those of seawater at the time.[[S1]] This is presented here as the team’s reported finding. Without access to the full paper, neither specific values nor the strength of individual statistical comparisons can be independently recalculated. The depositional setting and the geochemical result complement one another. A retelling should not replace either with an invented set of measurements."
+            ]
+          },
+          {
+            "titel": "Why salt poses a problem for amphibians",
+            "absatz": [
+              "Many living amphibians have permeable skin involved in water and gas exchange.[[S1]] A persistently salty environment therefore places particular demands on water and salt balance. Salt tolerance is not the same as a fully marine way of life. A species may tolerate brackish water for a time without spending its entire life cycle in the open sea.",
+              "This distinction explains why the new interpretation matters. A find from a saline setting alone would not show how the animal took in food, regulated water or reproduced. Here, ‘fully marine’ describes the researchers’ conclusion about its habitat. It does not mean that every physiological detail can already be read from the fossil."
+            ]
+          },
+          {
+            "titel": "Armour and gills: a possible solution",
+            "absatz": [
+              "The team discusses a possible link between bony armour and water balance. The armour may have limited water exchange across the body surface.[[S1]] Gills are known in the genus Gerrothorax. The suggestion that such structures played a part in salt regulation forms part of the proposed biological explanation.[[S1]]",
+              "This is a functional hypothesis, not a preserved film or an experiment on a living animal. The wording therefore matters. The armour may have helped, but on its own it does not prove a particular mechanism. Likewise, the proposed interpretation of the animal as a bottom-dwelling ambush predator that fed by suction is a reconstruction based on body and skull shape.[[S1]]"
+            ]
+          },
+          {
+            "titel": "What would be interesting to investigate next",
+            "absatz": [
+              "The open research questions now lie between habitat and function. How robustly can a marine habitat be confirmed through further specimens and measurements? Which body features, if any, were crucial to salt tolerance? And what does the find tell us about the habitats amphibians were able to colonise over geological time? These questions should be kept separate from what the material already described establishes.",
+              "For Fossilium, this story is therefore about a well-supported new interpretation of the Triassic fauna. It does not claim that modern frogs could simply make the same move into the sea. The study in Nature Ecology & Evolution remains the principal scientific reference.[[S2]] If its full text can be assessed reliably, the details deliberately left open here can be refined."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "riesenkranich-dna-raetsel",
@@ -323,7 +453,48 @@
           "url": "https://doi.org/10.1098/rsos.260699",
           "umfang": "Studienreferenz und Veröffentlichungsdatum geprüft; Volltext beim Abruf nicht zugänglich"
         }
-      ]
+      ],
+      "en": {
+        "titel": "The giant crane may never have been a species of its own",
+        "untertitel": "Ancient DNA is changing how large crane bones from Europe are interpreted. A new study suggests that the supposedly extinct Grus primigenia was made up of larger individuals of today’s common crane.",
+        "abschnitte": [
+          {
+            "titel": "Large bones, a big conclusion",
+            "absatz": [
+              "In the nineteenth century, unusually large crane bones from caves in southern France were described as the remains of a distinct extinct species called Grus primigenia.[[S1]] The name joined a feature of size to a far-reaching claim about the birdlife of the past. A new study suggests that this distinction may not be needed after all.",
+              "A team led by John Stewart of Bournemouth University assigns the large cranes examined to the common crane, Grus grus, a species still living today.[[S1]] The animals of the past were therefore larger individuals of a species that survives today. The news is not the rediscovery of a living giant crane, but a fresh classification of remains already known."
+            ]
+          },
+          {
+            "titel": "What the DNA adds",
+            "absatz": [
+              "The study was carried out with the Centre for Palaeogenetics in Stockholm. According to the university, the researchers analysed ancient DNA samples from 18 crane bones from England, Wales, France, Germany and the Balearic Islands.[[S1]] The genetic comparison adds to earlier identifications based on bone shape and size.",
+              "One methodological point matters. A bone can be large without belonging to a different species. Individuals of the same species vary, and fossils usually preserve only part of that variation. Genetic material provides an additional basis for comparison when it has survived and can be analysed reliably. The full paper, which was not available here, would be needed to check the specific sequence data, comparison groups and analytical methods."
+            ]
+          },
+          {
+            "titel": "Sex and body size may help explain the story",
+            "absatz": [
+              "The research team suggests that differences between larger male and smaller female cranes may have contributed to the earlier split.[[S1]] This is an explanation for how the historical interpretation arose. It is separate from the genetic finding and should not be taken as proof that every large ancient bone belonged to a male.",
+              "For readers, the case is an example of taxonomic reassessment. A species name expresses a scientific hypothesis about how organisms should be distinguished. When new evidence argues against a division, that classification can change. The fossils remain the same, while the claim about the diversity they represent changes."
+            ]
+          },
+          {
+            "titel": "Why did the birds become smaller?",
+            "absatz": [
+              "That question remains open. Stewart and his team identify changes to wetlands and human land use as possible starting points for further research.[[S1]] The university’s account does not establish a proven link between a particular drainage measure and a precisely measured decrease in size.",
+              "This report therefore separates two levels. The new study changes the species classification, while the reason for the change in size remains a question for future research. A plausible environmental story is not yet a tested cause. Testing it would require, among other things, a closer comparison of the timeline and local conditions with the material. This is an editorial explanation of the open question, not an additional finding reported by the study."
+            ]
+          },
+          {
+            "titel": "What this means for supposed extinctions",
+            "absatz": [
+              "If Grus primigenia was not a separate species, that affects the tally of an assumed extinct form. It does not mean that bird losses in the past have generally been overestimated or that present-day threats should be taken less seriously. The reassessment concerns the cranes examined in this case.",
+              "The broader question is how confidently species can be distinguished from fragmentary remains. Size, anatomy, age of the find and genetic information can each contribute a different part of the picture. According to the participating university’s account, the new paper in Royal Society Open Science shows how an additional line of evidence can alter a long-established idea.[[S1]] Each further case must be assessed using its own material."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "fossile-meeresvielfalt-in-kolumbien-bergang-ohne-massensterben-28bdc12b7f",
@@ -381,7 +552,48 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 300
+      "mindestwoerter": 300,
+      "en": {
+        "titel": "Colombia’s marine fossils record a transition without mass extinction",
+        "untertitel": "Palaeontologists have studied a fossil marine ecosystem in Colombia’s Paja Formation with unusually high species diversity. The findings point to a new mode of large-scale evolutionary transition that does not involve mass extinction. The researchers call the concept ‘biotic inflexion’.",
+        "abschnitte": [
+          {
+            "titel": "The Paja Formation as a basis for research",
+            "absatz": [
+              "The Paja Formation lies near Villa de Leyva in central Colombia and is considered an exceptionally fossil-rich site.[[S1]] Among the remains preserved there are long-necked plesiosaurs, marine crocodile relatives, turtles, sharks and crustaceans.[[S1]] The Centro de Investigaciones Paleontológicas (CIP) holds most of these finds.",
+              "The fossils come from the Early Cretaceous and together represent what is known as the Paja Biota.[[S1]] According to the researchers, this community is among the most ecologically complex marine faunas documented to date.[[S1]] Earlier work by the same team had already reconstructed the food web of this biota."
+            ]
+          },
+          {
+            "titel": "The concept of biotic inflexion",
+            "absatz": [
+              "Researchers at McGill University and the CIP propose the concept of ‘biotic inflexion’.[[S1]] They use it for a period when older lineages that are dying out coexist with newly emerging groups that later diversify further.[[S1]] The focus is therefore on these groups existing side by side.",
+              "Conceptually, this pattern differs from a classic mass extinction, in which species losses occur abruptly and across a wide area.[[S1]] In the Paja Formation, survivors from Jurassic groups overlap in an unusual way with new Cretaceous lineages.[[S1]] Whether the same pattern can be observed elsewhere remains an open question."
+            ]
+          },
+          {
+            "titel": "Environmental conditions as possible contributing factors",
+            "absatz": [
+              "The researchers identify several environmental factors that may have encouraged this exceptional diversity.[[S1]] These include greenhouse temperatures, high sea levels, nutrient-rich coastal waters, and new marine connections between the eastern Pacific and the early Atlantic through what is now Colombia.[[S1]]",
+              "The report presents these factors as possible explanations, not proven causes.[[S1]] The researchers also point out that similar conditions can promote biological diversity today.[[S1]] The information available here is not enough to assess the causal links conclusively."
+            ]
+          },
+          {
+            "titel": "Food-web structure and ecological complexity",
+            "absatz": [
+              "An earlier study by the same team had already analysed the Paja Biota’s food web.[[S1]] It was found to be among the most complex ever described, with a wide range of apex predators.[[S1]] That prior work provides part of the context for the current study.",
+              "The current paper appeared in the journal Frontiers in Ecology and Evolution.[[S1]] It was written by Dirley Cortés of McGill University and Professor Hans Larsson of the university’s Department of Biology.[[S1]] The underlying study was not reviewed in full for this article."
+            ]
+          },
+          {
+            "titel": "Open questions and further research",
+            "absatz": [
+              "The researchers themselves emphasise the need for more fossil data, more precise dating and comparisons with other sites.[[S1]] Only then will it be possible to judge how widespread the pattern of biotic inflexion actually was in Earth’s history.[[S1]] The timescale of comparable events is also still unclear.",
+              "The effects of this pattern have yet to be quantified as well.[[S1]] The researchers describe their concept as a new model of global biodiversity change that requires further testing.[[S1]] It is therefore a starting point, not a settled finding."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "fossilisierte-blutzellen-in-einem-115-millionen-jahre-alten-dinos-ffef91e2d3",
@@ -468,7 +680,52 @@
       ],
       "bilder": [],
       "mindestwoerter": 300,
-      "doi": "10.1073/pnas.2614248123"
+      "doi": "10.1073/pnas.2614248123",
+      "en": {
+        "titel": "A 115-million-year-old dinosaur bone yields molecular traces linked to blood",
+        "untertitel": "A research team reports haem traces in mineralised structures in an Aratasaurus fossil from north-eastern Brazil. In the team’s view, the combination of chemical and microscopic findings supports their interpretation as preserved remains of red blood cells.",
+        "abschnitte": [
+          {
+            "titel": "The fossil’s origin and the institutions involved",
+            "absatz": [
+              "The limb bones examined belong to Aratasaurus museunacionali, a theropod about 115 million years old.[[S1]] The research team was led by Curtin University and included scientists from Curtin’s School of Earth and Planetary Sciences, the Japan Agency for Marine-Earth Science and Technology, Brazil’s National Museum, the Regional University of Cariri and Johns Hopkins University.[[S1]]",
+              "Curtin University places the find in north-eastern Brazil.[[S3]] The ‘north-west’ location given in the report distributed by Phys.org is therefore corrected here."
+            ]
+          },
+          {
+            "titel": "What the chemical analyses show",
+            "absatz": [
+              "According to the study summary, haem B and haem compounds altered by fossilisation processes were identified in the bone extract.[[S2]] By contrast, the surrounding matrix showed mainly porphyrin signatures from chlorophyll and bacteriochlorophyll.[[S2]] The team regards this difference as evidence that the bone molecules originated from the animal itself.[[S2]]",
+              "Raman spectroscopy and transmission electron microscopy provided complementary spatial evidence. Haem-related signals and the elements iron, nitrogen and carbon were associated with ellipsoidal microstructures.[[S2]] The researchers interpret these structures as mineralised red blood cells.[[S2]] The key point is the link between the chemical signals and their location in the bone, not simply a cell-like shape.[[S2]]"
+            ]
+          },
+          {
+            "titel": "Preservation conditions and mineralisation",
+            "absatz": [
+              "The structures interpreted as red blood cells lay in vascular channels in the bones and were mineralised with hausmannite.[[S3]] The research team considers that this mineralisation acted like a natural time capsule, stabilising the cellular structures and biomolecular components over geological timescales.[[S3]] The team also identifies rapid burial after the animal’s death in an oxygen-poor, microbially active environment as a contributing factor.[[S3]]"
+            ]
+          },
+          {
+            "titel": "Why this matters for molecular palaeontology",
+            "absatz": [
+              "In the researchers’ view, the result challenges previous assumptions that certain biomolecules, such as haemoglobin, cannot survive geological timescales.[[S1]] Kliti Grice, founding director of Curtin University’s WA Organic and Isotope Geochemistry Centre and the study’s lead author, described the discovery as a major milestone that could open up new ways to investigate evolutionary questions at the molecular level.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Relevance to astrobiology",
+            "absatz": [
+              "Martin Van Kranendonk, head of Curtin University’s School of Earth and Planetary Sciences, pointed to the possible relevance of the findings to astrobiology.[[S1]] Insights into how molecular structures can survive for long periods under harsh conditions could also matter in the search for ancient life beyond Earth.[[S1]]"
+            ]
+          },
+          {
+            "titel": "What the findings do — and do not — establish",
+            "absatz": [
+              "The study abstract explicitly notes that claims of original biomolecules in fossils are disputed because of the possibility of contamination.[[S2]] The combination of analyses presented is intended to make this alternative explanation less likely.[[S2]] The results should therefore be read as a reasoned scientific interpretation. Calling them ‘irrefutable’ would overstate the case.",
+              "The reported analyses concern molecular traces and mineralised microstructures.[[S2]] They do not establish the presence of dinosaur DNA or the preservation of living blood cells. In the participants’ view, the findings open new research questions about the animal’s physiology, but do not yet answer them fully.[[S3]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "nanotyrannus-skelett-jodi-f-r-47-millionen-dollar-versteigert-68b90cd4d1",
@@ -527,7 +784,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 300
+      "mindestwoerter": 300,
+      "en": {
+        "titel": "Nanotyrannus skeleton Jodi sells for $47 million",
+        "untertitel": "A rare Nanotyrannus skeleton fetched a price at auction in New York many times higher than the original estimate. The fossil, known from only three specimens to date, changed hands for US$47.3 million.",
+        "abschnitte": [
+          {
+            "titel": "The auction and its result",
+            "absatz": [
+              "On 27 October 2026, Sotheby’s auctioned the skeleton, nicknamed ‘Jodi’, in New York.[[S1]] Sotheby’s had estimated in advance that it would fetch between six and nine million US dollars, but it actually sold for $47.3 million.[[S1]] Six bidders competed online and by telephone during the roughly 12-minute live auction. The winning bidder remained anonymous.[[S1]]"
+            ]
+          },
+          {
+            "titel": "How it ranks in the auction market",
+            "absatz": [
+              "At this price, ‘Jodi’ is the second most expensive dinosaur skeleton ever sold at auction.[[S1]] The current record is held by a T. rex fossil called ‘Gus’, which also sold at Sotheby’s in summer 2026, for $50.1 million.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The animal and its distinctive features",
+            "absatz": [
+              "Nanotyrannus lived about 67 million years ago, during the Cretaceous, alongside Tyrannosaurus rex.[[S1]] It reached about half the length of an adult T. rex and differed anatomically in having proportionally longer forelimbs, larger hand claws and more slender, blade-like teeth.[[S1]] The ‘Jodi’ skeleton stands 2.9 metres tall, measures just under six metres long and is considered about 70 per cent complete.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Scientific status",
+            "absatz": [
+              "For decades, researchers disputed whether Nanotyrannus was a distinct genus or simply a juvenile T. rex.[[S1]] According to the media report, a study published the previous year concluded that it was a distinct dinosaur genus. The underlying study itself was not reviewed in full for this news item.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Discovery and excavation",
+            "absatz": [
+              "Rancher Jodi Pierson discovered the fossil on her Montana property in 2019, and the skeleton was named after her.[[S1]] The excavation by a team of professional fossil hunters was documented in an episode of the Discovery Channel series Dino Hunters in 2020.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Scientific criticism",
+            "absatz": [
+              "Several scientists voiced concerns about private sales of this kind.[[S1]] Their argument is that important fossils should remain in museums or other public institutions so that they are accessible to researchers and visible to the public.[[S1]] The report does not say whether, or on what terms, ‘Jodi’ will be accessible to the public or to researchers in future."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "invictibellatrix-amberina-erstes-europ-isches-megaraptor-fossil-a-63b222534b",
@@ -586,7 +885,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Invictibellatrix amberina from the Isle of Wight is Europe’s first known megaraptoran",
+        "untertitel": "A dinosaur fossil about 120 million years old has been identified on the Isle of Wight as the first known European megaraptoran. The new species, named Invictibellatrix amberina, was described by a team led by University College London. The discovery provides the first fossil evidence for a proposed migration route of this group through Europe.",
+        "abschnitte": [
+          {
+            "titel": "A museum specimen overlooked",
+            "absatz": [
+              "The fossil consists of a fragment from the rear of the skull and entered the collection of the Natural History Museum in London in 1924.[[S1]] It remained unstudied for almost a century, until the newly published study examined it in detail.[[S1]] Amateur palaeontologist Reginald Walter Tooley originally found it at the foot of a cliff on the Isle of Wight’s south-west coast. It was among more than a thousand specimens the museum acquired after Tooley’s death.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Anatomical features and identification",
+            "absatz": [
+              "The research team used CT scanning to create a three-dimensional model of the skull fragment and the brain cavity preserved within it.[[S1]] The researchers then compared it with the skulls of tyrannosaurs, spinosaurs, raptors and other bipedal carnivorous dinosaurs.[[S1]] Two distinctive features stood out. One was an oval opening through which the spinal cord entered the brain, and the other was an hourglass-shaped crest.[[S1]] Computer algorithms analysing the character states in comparison with other species consistently assigned the find to the megaraptoran group.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Size and relationships",
+            "absatz": [
+              "Megaraptorans had been considered the most enigmatic group of large carnivorous dinosaurs because few fossils are known.[[S1]] They were close relatives of tyrannosaurs but had a slender head. Their long arms and strongly curved claws were their principal grasping tools.[[S1]] In the team’s assessment, Invictibellatrix amberina is among the smallest and oldest megaraptorans known.[[S1]] Based on its closest relatives, the authors reconstruct an animal three to four metres long and about one and a half metres tall at the shoulder.[[S1]] According to lead author Cassius Morrison of UCL Earth Sciences, its claws may have been 10 to 20 centimetres long.[[S1]]"
+            ]
+          },
+          {
+            "titel": "What the find means for megaraptoran dispersal",
+            "absatz": [
+              "Before this discovery, no megaraptoran fossils were known from Europe, leaving the prevailing hypothesis that they migrated from Asia through Europe to Gondwana without direct evidence.[[S1]] The team now regards Invictibellatrix amberina as the first fossil evidence that megaraptorans were indeed present in Europe.[[S1]] Co-author Charlie Scherer, a PhD student at UCL Earth Sciences, interprets this to mean that the group reached Gondwana by this land route rather than island-hopping farther south.[[S1]] This is the researchers’ interpretation based on the fossil record currently known. The underlying study was not reviewed in full."
+            ]
+          },
+          {
+            "titel": "Regional distribution through the Cretaceous",
+            "absatz": [
+              "The team used mathematical modelling to investigate how the global distribution of megaraptorans may have changed over time.[[S1]] The model draws on known fossils, family trees, geography and climate data.[[S1]] The results suggest that megaraptorans were widespread globally in the Early Cretaceous, but probably died out in the northern continent of Laurasia during the Late Cretaceous.[[S1]] In Gondwana, by contrast, they became apex predators and reached much larger sizes. Claws up to 35 centimetres long are known in later forms.[[S1]] According to the press release, the study does not explain why the group disappeared in the north. Climate change, environmental change and competition from other tyrannosaurs are mentioned as possible factors.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The potential of historic museum collections",
+            "absatz": [
+              "Senior author Paul Barrett of the Natural History Museum noted that new dinosaur species continue to be found on the Isle of Wight despite more than two centuries of fossil hunting, while carnivorous forms have been particularly rare.[[S1]] In the team’s view, the study demonstrates the scientific value of systematically examining historic museum collections, where many finds are still awaiting study.[[S1]] According to the paper, the name Invictibellatrix — roughly, ‘unconquered female warrior’ — is intended as a symbol of strength for people who experience discrimination and oppression. Amberina refers both to the amber in the fossil-bearing rock and to a feminine given name.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "jahrzehnte-im-museumsdepot-neues-fossil-belegt-europ-ische-megara-991e1d4b5a",
@@ -645,7 +986,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "After decades in storage, a museum fossil reveals megaraptorans in Europe",
+        "untertitel": "A skull fragment left unnoticed for almost a century at the Natural History Museum in London has proved to be the remains of a previously unknown dinosaur species. The new species, Invictibellatrix amberina, is the first European representative of the enigmatic megaraptoran group. The discovery also fills a gap in the dispersal history of these predatory dinosaurs.",
+        "abschnitte": [
+          {
+            "titel": "An overlooked fossil comes to light",
+            "absatz": [
+              "The skull fragment was originally collected by amateur palaeontologist Reginald Walter Tooley on the south-west coast of the Isle of Wight.[[S1]] Over his lifetime, Tooley assembled more than 1,000 fossil finds.[[S1]] After his death, the collection went to the Natural History Museum in London, which acquired the specimen in 1924.[[S1]] Although the fragment remained in storage there, its scientific importance went unrecognised for almost a century.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Identification using CT scans and algorithms",
+            "absatz": [
+              "Researchers at University College London (UCL) examined the fossil using computed tomography to create a three-dimensional reconstruction of the skull fragment and the cavity that once housed the brain.[[S1]] They then compared its anatomy with fossils of various bipedal carnivores, including tyrannosaurids, spinosaurids and raptors.[[S1]] Two especially striking features helped with the identification. These were an oval opening at the junction between the spinal cord and brain, and an hourglass-shaped crest.[[S1]] The researchers also used computer algorithms, which consistently placed the animal within the megaraptoran group.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Anatomy and classification of the new species",
+            "absatz": [
+              "The study, published in the journal Royal Society Open Science, names the animal Invictibellatrix amberina, which can be translated as ‘unconquered female warrior’.[[S1]] The species name amberina refers both to the amber in the rock layers at the site and to the feminine given name Amberina.[[S1]] According to lead author Cassius Morrison of UCL Earth Sciences, the animal was estimated to have been three to four metres long and just under one and a half metres tall.[[S1]] It would thus have been one of the earliest and smallest megaraptorans known.[[S1]] Unlike the huge tyrannosaurs, megaraptorans had relatively narrow skulls, strong arms and large, curved claws.[[S1]]"
+            ]
+          },
+          {
+            "titel": "A European link in the dispersal history",
+            "absatz": [
+              "Before this find, Europe was missing as a stop along the proposed megaraptoran route from Asia through Europe to Gondwana, the southern supercontinent.[[S1]] According to the researchers, Invictibellatrix now provides the first evidence that this group was also present in Europe.[[S1]] The report quotes PhD student Charlie Scherer of UCL Earth Sciences as saying that the new species shows for the first time that megaraptorans reached Europe and travelled from there to Gondwana, rather than taking a more southerly route via islands.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Global distribution and later fate",
+            "absatz": [
+              "Mathematical models combining the fossil record with evolutionary relationships, ancient geography and climate data suggest that megaraptorans were widespread during the Early Cretaceous.[[S1]] They appear to have disappeared from the northern supercontinent Laurasia, corresponding to present-day Europe and Asia, during the Late Cretaceous.[[S1]] In Gondwana, by contrast, some members of the group evolved into enormous predators. Maip macrothorax from what is now Argentina is thought to have been nine to ten metres long and as heavy as an elephant, with claws up to 35 centimetres long.[[S1]] According to the researchers, it remains unclear why megaraptorans disappeared from northern regions. Climate change, environmental conditions and competition from tyrannosaurids are under discussion.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Why historic museum collections matter",
+            "absatz": [
+              "The find illustrates how important scientific discoveries can sometimes lie unrecognised in museum stores.[[S1]] Senior author Paul Barrett of the Natural History Museum emphasises the exceptional value of working with historic collections in the report.[[S1]] The study was funded by the Palaeontographical Society, the Royal Society and UKRI.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "musango-matusadonaensis-neue-dinosaurierart-aus-simbabwe-beleucht-dc17afb5d1",
@@ -704,7 +1087,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Musango matusadonaensis, a new species from Zimbabwe, sheds light on early dinosaur evolution",
+        "untertitel": "A newly described dinosaur species from southern Africa shows that Zimbabwe’s fossil fauna is more distinctive than previously thought. The find comes from the Late Triassic and adds to our picture of a prehistoric world that differed markedly from the better-known South African sites.",
+        "abschnitte": [
+          {
+            "titel": "The history of the find and its geographical setting",
+            "absatz": [
+              "Zimbabwe is part of Africa’s dinosaur record, which has continued to grow since the nineteenth century. The first scientifically documented dinosaur bones from the country were reported as early as 1916, but it was not until the 1970s that the work of Zimbabwean palaeontologists Geoffrey Bond and Michael Raath brought these finds greater scientific attention.[[S1]] The two explored sites in the hinterland of Bulawayo and in the lower Zambezi Valley, although most of the finds at the time were initially classified as belonging to South African species.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Research resumes and expeditions begin",
+            "absatz": [
+              "After palaeontology in Zimbabwe had been dormant for several decades, Steve Edwards, a local safari lodge operator, discovered new, productive sites on the shore of Lake Kariba.[[S1]] The news eventually reached Jonah Choiniere of the University of the Witwatersrand in Johannesburg, who assembled an international team of South African, Zimbabwean and British researchers.[[S1]] Because the sites lie deep within Matusadona National Park, the researchers used a houseboat as a mobile hotel and laboratory while systematically surveying the shoreline. Two expeditions took place in 2017 and 2018.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Geology and the context of the fossil beds",
+            "absatz": [
+              "The collected fossils come from brick-red siltstone and sandstone deposited by ancient rivers about 210 million years ago, during the Late Triassic (237–201 million years ago).[[S1]] Geological evidence and plant fossils indicate that the landscape around Kariba was dry at the time, with stands of large conifers and green belts of vegetation along permanent waterways.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Anatomy and classification of Musango matusadonaensis",
+            "absatz": [
+              "The new species Musango matusadonaensis is a sauropodomorph, a member of the dinosaur group from which long-necked, four-legged giants such as Diplodocus later evolved.[[S1]] The incomplete skeleton was found on the bank of the Nyamasango River near Musango Island, a location reflected in its scientific name.[[S1]] Its anatomy indicates a bipedal gait, a body length of about 4.5 metres and a weight of roughly 220 kilograms. Growth marks in the bones show that the individual was not fully grown when it died.[[S1]] The skull was not preserved, so the animal’s diet cannot be determined. Available evidence suggests that close relatives of the species were mainly herbivorous.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The surprising distinctiveness of Zimbabwe’s fauna",
+            "absatz": [
+              "Contrary to the original expectation that the Zimbabwean beds would contain South African species, every animal recovered so far has proved distinctive rather than identical to its South African neighbours.[[S1]] Both Musango and Musankwa, described from the same beds in 2024, are considered unique to Zimbabwe.[[S1]] Other fossils have also been recovered, including lungfish and aquatic reptiles called phytosaurs, which are rare or absent at South African sites.[[S1]] A reassessment of historic dinosaur collections in Bulawayo suggests that older finds, too, cannot simply be assigned to South African species as had previously been assumed.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Hypotheses and next steps",
+            "absatz": [
+              "The report identifies Zimbabwe’s geographical position as one possible explanation for the faunal differences. The country lies farther north and closer to the equator than South Africa, so climatic differences may have played a part. Climate is known to affect the distribution of living animals.[[S1]] According to the report, this hypothesis remains unconfirmed. Further expeditions to Kariba, more precise dating and environmental analyses of the fossil-bearing beds are intended to provide greater clarity.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "kleiner-raubdinosaurier-fra-offenbar-an-einem-apex-r-uber-oder-ei-a87d49d658",
@@ -757,7 +1182,43 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 300
+      "mindestwoerter": 300,
+      "en": {
+        "titel": "Tooth marks on Albertosaurus point to a smaller scavenger",
+        "untertitel": "Tooth marks on an Albertosaurus jaw may have been left by a small dromaeosaurid feeding on the larger animal. A young Albertosaurus is an alternative possibility. The study offers a glimpse of the Cretaceous food web in Alberta.",
+        "abschnitte": [
+          {
+            "titel": "The find and its background",
+            "absatz": [
+              "The fossils were discovered and reported by a member of the public in 2022 near Drumheller, Alberta.[[S1]] They consist of scattered skull fragments from an Albertosaurus, later recovered and prepared by the Royal Tyrrell Museum.[[S1]] Museum technicians noticed structures they interpreted as tooth marks and sent the fragments to the University of Alberta for further study.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The animal and its geological context",
+            "absatz": [
+              "Albertosaurus — roughly, ‘Alberta lizard’ — was the apex predator in what is now Alberta during the Late Cretaceous, around 73 to 67 million years ago.[[S1]] The researchers estimate that the specimen was about eight years old, still a subadult, roughly six metres long and around 530 kilograms in weight.[[S1]] Its cause of death is unknown.[[S1]]"
+            ]
+          },
+          {
+            "titel": "How the trace marks were analysed",
+            "absatz": [
+              "Joshua Doyon, a master’s student in palaeontology and lead author of the study published in the Journal of Paleontology, systematically examined the tooth marks on the jaw bones.[[S1]] The researchers successively ruled out possible makers until only a few candidates remained.[[S1]] As there are no signs of healing on the bones, they conclude that the marks were made around the time of death or afterwards — while feeding or scavenging.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Two competing explanations",
+            "absatz": [
+              "The more likely hypothesis is that a dromaeosaurid — the group of small carnivorous dinosaurs made famous by the film Jurassic Park — fed on the dead animal.[[S1]] The study describes this as the first evidence of a raptor feeding or scavenging on a tyrannosaur.[[S1]] The second, less likely possibility is that a very young Albertosaurus, about two metres long, fed on the larger animal, which would count as cannibalism.[[S1]] The spacing of the tooth marks on the Albertosaurus jaw is consistent with animals known from Alberta’s prehistoric ecosystem.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Why this matters for palaeontology",
+            "absatz": [
+              "The report quotes Philip Currie of the University of Alberta as saying that a very small dinosaur feeding on a large, dangerous tyrannosaur turns previous expectations upside down.[[S1]] The study was published in 2026 in the Journal of Paleontology and also marks an early career milestone for Doyon, who began the research as an undergraduate.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "flexible-schw-nze-verrieten-die-jagdstrategie-von-mosasauriern-0cd2d795f5",
@@ -811,7 +1272,44 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Flexible tails reveal how mosasaurs hunted",
+        "untertitel": "A study led by Rutgers University has examined how differences in mosasaur tail shape may have affected their agility when catching prey. Using physical models, the team reconstructed the initial bursts of four species and found clear differences between the groups. The results were published in the journal Current Biology.",
+        "abschnitte": [
+          {
+            "titel": "What were mosasaurs?",
+            "absatz": [
+              "Mosasaurs were a group of lizards adapted to life in the sea, and they inhabited the oceans during the age of the dinosaurs.[[S1]] They were not dinosaurs, but belonged to Squamata, the group of scaled reptiles that includes modern lizards and snakes.[[S1]] They reached a wider audience partly through appearances in the Jurassic World film series and the documentary series Prehistoric Planet.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Research question and method",
+            "absatz": [
+              "The study began with a striking anatomical difference. The two main lineages of mosasaurs differed considerably in the proportions of their tails.[[S1]] Kiersten Formoso, an assistant professor at Rutgers’ School of Environmental and Biological Sciences, wanted to know whether these differences affected the speed of a sudden attack burst.[[S1]] Earlier work had focused mainly on sustained swimming, meaning the steady use of the tail over longer distances.[[S1]]",
+              "The team modelled a movement it calls a ‘slam-start’. The animal bends its tail to one side and then swings it back powerfully, propelling itself forwards.[[S1]] For the four species studied — Platecarpus, Tylosaurus, Mosasaurus and Plotosaurus — the researchers first examined complete fossil skeletons to establish body size and tail shape.[[S1]] Missing musculature was reconstructed using the anatomy of living lizards, including Komodo dragons.[[S1]] The team then varied assumptions about muscle strength, tail flexibility and water resistance to test how robust the results were.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Differences in burst speed",
+            "absatz": [
+              "The calculations show that Platecarpus and Tylosaurus achieved faster initial bursts relative to their body size than Mosasaurus and Plotosaurus. Platecarpus was the fastest of the four.[[S1]] A key advantage was a longer, more flexible section of the tail, allowing a wider backswing before the return stroke.[[S1]] The extent to which the tail could bend had a much greater effect on the modelled speeds than any other variable tested.[[S1]] For an especially large Tylosaurus, the model estimates a burst speed of about 24 kilometres per hour from a single tail stroke. The exact values remain uncertain and describe a brief acceleration, not a sustained speed.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Clues to different hunting styles",
+            "absatz": [
+              "From these biomechanical differences, the researchers infer possible differences in ecological roles. Platecarpus and Tylosaurus may have benefited from short, powerful bursts, suggesting ambush hunting in shallower seas.[[S1]] Mosasaurus, and especially Plotosaurus, appear better suited to pursuing prey in the open ocean, since their tails were more adapted for sustained swimming.[[S1]] The researchers emphasise that these findings are consistent with other lines of evidence, such as studies of bite force, tooth wear and the chemical composition of fossils.[[S1]] Interpretations of specific hunting behaviour, however, are based on models and carry corresponding uncertainty."
+            ]
+          },
+          {
+            "titel": "Context and open questions",
+            "absatz": [
+              "According to the researchers, this is the first study to provide numerical estimates of burst speed in a Mesozoic marine reptile.[[S1]] They also modelled particularly large individuals, including a Mosasaurus based on a fossil from New Jersey held at the New Jersey State Museum in Trenton.[[S1]] The tools used are being made freely available so that other researchers can apply them to additional extinct swimmers, including animals without close living relatives.[[S1]] The entire approach rests on the assumption that the physical laws of swimming were the same millions of years ago as they are today.[[S1]] The full underlying study could not be checked as part of this news item."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "sauriervielfalt-am-sambesi-simbabwes-fr-he-dinosaurier-waren-kein-352fe91ba5",
@@ -870,7 +1368,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Fossils along the Zambezi reveal how Zimbabwe’s early dinosaurs differed from South Africa’s",
+        "untertitel": "Fossils found on the shore of Lake Kariba show that Zimbabwe’s Late Triassic dinosaurs formed a distinctive fauna, markedly different from the better-known South African species. The description of Musango matusadonaensis adds another chapter to this unexpected discovery. The reasons for the faunal differences are still being investigated.",
+        "abschnitte": [
+          {
+            "titel": "Africa’s fossil map and Zimbabwe’s place in it",
+            "absatz": [
+              "Africa is home to as much as a quarter of the world’s animal and plant species, a richness attributed to its varied habitats and deep evolutionary roots.[[S1]] Palaeontological research on the continent has been under way for nearly two centuries. The first scientifically described African dinosaur find came from South Africa’s Eastern Cape in the 1850s.[[S1]] Zimbabwe has been part of this picture since dinosaur bones were reported there in 1916, but for a long time it was overshadowed by better-known sites in South Africa, Tanzania and Morocco.[[S1]]"
+            ]
+          },
+          {
+            "titel": "From early discoveries to an international expedition",
+            "absatz": [
+              "Early fossil finds in Zimbabwe initially received little attention from scientists. They came more into focus in the 1970s through the work of Zimbabwean palaeontologists Geoffrey Bond and Michael Raath, who both discovered rich material around Bulawayo and in the lower Zambezi Valley.[[S1]] Most of these finds were then assigned to known South African species. Decades later, safari camp manager Steve Edwards kept the search around Lake Kariba alive and found new productive sites.[[S1]] The news eventually reached Jonah Choiniere of the University of the Witwatersrand in Johannesburg, who assembled an international team from South Africa, Zimbabwe and the United Kingdom.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Expeditions in Matusadona National Park",
+            "absatz": [
+              "Because the sites lay deep within Matusadona National Park, the team solved the logistical challenge by using a houseboat on Lake Kariba as a mobile hotel and laboratory.[[S1]] Two expeditions were carried out in 2017 and 2018, recovering a wealth of material from brick-red mudstone and sandstone.[[S1]] These rock layers were deposited by ancient rivers about 210 million years ago, in the Late Triassic. Geological evidence and plant fossils point to a dry landscape with scattered stands of conifers and waterways lined with vegetation.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Musango matusadonaensis: anatomy and classification",
+            "absatz": [
+              "From this material, Musango matusadonaensis was described as a new sauropodomorph, a subgroup of dinosaurs from which long-bodied quadrupeds such as Diplodocus later evolved.[[S1]] The incomplete skeleton was found on the bank of the Nyamasango River near Musango Island, which is reflected in the scientific name.[[S1]] Its anatomy shows that the animal walked on two legs, was about 4.5 metres long and weighed roughly 220 kilograms. Growth marks in the bones show that it was not fully grown.[[S1]] The skull was not preserved, so the animal’s diet cannot be determined. Close relatives are considered mainly herbivorous.[[S1]]"
+            ]
+          },
+          {
+            "titel": "An unexpected distinctiveness",
+            "absatz": [
+              "Musango and Musankwa, described from the same beds in 2024, are known only from Zimbabwe and are not close relatives of the South African dinosaurs.[[S1]] Contrary to the original expectation of finding South African species there, all material recovered so far has proved distinct from faunas in other regions.[[S1]] Other fossils, including lungfish and phytosaurs, also occur at the Zimbabwean sites, although they are rare or entirely absent in South Africa.[[S1]] A reassessment of the historic collections in Bulawayo suggests that many older finds, too, cannot be assigned to South African species.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Open questions and next steps",
+            "absatz": [
+              "One possible explanation for the faunal differences is the region’s geographical and climatic position. During the Triassic, Zimbabwe lay farther north and closer to the equator than South Africa, which may have meant different living conditions. Climate is considered a strong influence on animal distributions.[[S1]] This hypothesis has not yet been demonstrated. The research team plans further expeditions to Lake Kariba, as well as more precise dating and environmental reconstruction of the fossil-bearing beds, to enable a more direct comparison with other sites.[[S1]] According to the report, the importance of Zimbabwe’s dinosaur fossils for understanding early dinosaur evolution is only now coming into focus.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "infernogallus-jamesi-der-fruchtkostfressende-dinosaurier-aus-der-a24c79c990",
@@ -929,7 +1469,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Infernogallus jamesi may have specialised in eating fruit",
+        "untertitel": "The skull anatomy of a newly described dinosaur species from the Late Cretaceous suggests it was specialised for eating fruit. The researchers infer this from its reconstructed chewing mechanics. The find adds to the picture of ecological diversity in the time of Tyrannosaurus rex and Triceratops.",
+        "abschnitte": [
+          {
+            "titel": "Discovery and naming",
+            "absatz": [
+              "Palaeontologists from Stony Brook University, the Royal Ontario Museum and the North Dakota Geological Survey have described a new dinosaur species named Infernogallus jamesi.[[S1]] The name means roughly ‘hell chicken’ and refers to the Hell Creek Formation, where the fossils were recovered — a geological unit extending across Montana, North Dakota, South Dakota and Wyoming.[[S1]] The finds include an almost complete, articulated skull and a partial skeleton, both on display at the Royal Ontario Museum.[[S1]] The results were published in the journal Nature Communications.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Classification and body size",
+            "absatz": [
+              "Infernogallus jamesi belongs to the caenagnathids, a group of toothless, feathered dinosaurs within the Oviraptorosauria.[[S1]] As an adult, it was about the size of a turkey and is estimated to have weighed 12 kilograms, making it one of the smallest members of its group.[[S1]] Remarkably, caenagnathids are evolutionarily related to carnivorous dinosaurs, even though Infernogallus jamesi appears to have relied on a very different food source.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Skull anatomy and chewing muscles",
+            "absatz": [
+              "The skull of Infernogallus jamesi has features that distinguish it from every other known dinosaur.[[S1]] Using CT scans, the researchers reconstructed the skull and found that the palate bones — the parts that form the roof of the mouth — curve downwards into the oral cavity.[[S1]] This arrangement meant that certain chewing muscles were oriented forwards and backwards rather than up and down, as in most other dinosaurs.[[S1]] It enabled a sliding, back-and-forth chewing motion, similar to that of mammals and familiar in humans.[[S1]] A comparable muscle arrangement is otherwise found only in fruit-eating birds such as the vulturine parrot (Psittrichas).[[S1]]"
+            ]
+          },
+          {
+            "titel": "A specialisation for stone fruits",
+            "absatz": [
+              "Analysis of the chewing mechanics led the researchers to conclude that the skull of Infernogallus jamesi was adapted to crush stone fruits, separating the flesh from the pit.[[S1]] This was a surprising finding, since no clear link had previously been established between dinosaur diversity and the evolution of flowering plants.[[S1]] The find suggests that caenagnathids further developed their specialised chewing abilities as fruits became larger and more abundant.[[S1]] The researchers note that fruit-eaters are generally rare in the animal kingdom and that this specialisation involves remarkable anatomical adaptations.[[S1]]"
+            ]
+          },
+          {
+            "titel": "A possible ecological role as a seed disperser",
+            "absatz": [
+              "The finding matters beyond the description of a new species. It suggests that dinosaurs may have contributed to the evolution of flowering plants by dispersing seeds, a role now performed by birds, reptiles and small mammals.[[S1]] During the Cretaceous, flowering plants displaced the previously dominant gymnosperms as the main land vegetation, a change also reflected in the fossil record of petrified fruits.[[S1]] The researchers place the discovery within a scientific debate about whether dinosaurs were already in decline before their extinction, and see it as evidence that the actual ecological diversity of the Late Cretaceous remains incompletely understood.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Context and limits of the find",
+            "absatz": [
+              "According to the participating researchers, complete remains of small dinosaurs are generally rare in the fossil record, which underscores the value of this find.[[S1]] At the same time, the information summarised here is based on a press release. The underlying study was not reviewed in full.[[S1]] Claims about behaviour or ecological interactions beyond the anatomical evidence remain interpretations and should be treated as such.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "au-ergew-hnlich-erhaltenes-meeresreptil-aus-china-gibt-einblick-i-d7596a6ac5",
@@ -988,7 +1570,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "A remarkably preserved marine reptile from China offers a glimpse of its ancient digestive system",
+        "untertitel": "A roughly 245-million-year-old fossil of the long-necked marine reptile Austronaga minuta from China preserves not only an almost complete skeleton, but also much of its digestive tract. An international research team analysed the find and published the results in the journal Science Advances. According to the report, it is the oldest known largely complete digestive system of a reptile.",
+        "abschnitte": [
+          {
+            "titel": "The find and the research team",
+            "absatz": [
+              "The fossil comes from China and was described jointly by researchers from several institutions, including the Institute of Vertebrate Palaeontology and Palaeoanthropology in Beijing, National Museums Scotland, the State Museum of Natural History Stuttgart, the University of Hohenheim, the Field Museum in Chicago and the University of Zurich.[[S1]] Stephan Spiekman, a palaeontologist at the State Museum of Natural History Stuttgart and the University of Hohenheim, is a co-author of the study.[[S1]] The fossil is held in Beijing.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The animal and its physical features",
+            "absatz": [
+              "Austronaga minuta lived during the Middle Triassic in seas that covered parts of what is now China.[[S1]] The animal was only about 60 centimetres long, but had a notably elongated neck and tail.[[S1]] The long tail probably provided propulsion, while the elongated, flipper-like forelimbs helped with steering and stability. The hindlimbs were much smaller and seem to have contributed little to swimming.[[S1]] Despite a comparable swimming strategy, Austronaga was not closely related to ichthyosaurs or mosasaurs, but belonged among the archosaur relatives, a group that also includes crocodiles and dinosaurs.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Adaptation to life in the sea",
+            "absatz": [
+              "Its place among the archosaurs makes this find especially significant for evolutionary history. Until now, the adaptation of early archosaur relatives to life in the sea was considered limited.[[S1]] According to the report, Austronaga shows that early members of this lineage had already developed complex adaptations to ocean life comparable to those of other, better-known fossil marine reptiles.[[S1]] Austronaga’s ancestors still lived on land, so the identified marine adaptations must have evolved over a relatively short period.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The preserved digestive system",
+            "absatz": [
+              "While examining a dark area between the fossil’s ribs, the research team realised it was the remains of a largely intact digestive tract.[[S1]] The analysis used, among other techniques, ultraviolet photography and mass spectrometry.[[S1]] Several organs could be identified. These included a large, sac-like stomach near the front, a strikingly red liver in which traces of haemoglobin could still be detected, and a long, simple intestinal tract comprising the small and large intestine.[[S1]] According to the report, this is the oldest known largely complete digestive system in a reptile.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Comparison with other reptiles and evolutionary conclusions",
+            "absatz": [
+              "Although Austronaga was highly specialised for swimming in its external anatomy, the preserved organs suggest a relatively simple internal organisation, according to the report.[[S1]] Unlike modern birds and crocodiles, which have a two-part stomach, Austronaga apparently had only a single stomach chamber.[[S1]] The research team infers that the archosaur stomach was originally simple, with a more complex structure evolving later.[[S1]] The relatively short, uncomplicated digestive tract also resembles that of modern fish-eating reptiles, although the report makes no further claims about the animal’s actual diet.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Significance and what comes next",
+            "absatz": [
+              "According to the report, the find provides an unusually complete view of the external and internal anatomy of an early marine reptile.[[S1]] The research team places it within a broader investigation of the early history of modern reptile groups and the diversity of Triassic seas.[[S1]] Future discoveries may provide further clues to the evolutionary history of marine reptiles and their land-dwelling relatives.[[S1]] The underlying study was not reviewed in full for this article. The details are based on the original report assessed here.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "meeresalgen-als-nahrungsquelle-dinosaurier-an-der-k-ste-der-kreid-ec33f80881",
@@ -1046,7 +1670,48 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Seaweed may have fed dinosaurs on the Cretaceous coast",
+        "untertitel": "A new study suggests that coastal dinosaurs and other Cretaceous animals may have included seaweed and other marine material in their diets. The evidence comes from analysis of carbon isotopes in fossil teeth. The research casts new light on the links between marine and terrestrial ecosystems deep in Earth’s history.",
+        "abschnitte": [
+          {
+            "titel": "Marine food washed ashore — a familiar phenomenon",
+            "absatz": [
+              "Storms regularly wash marine material onto coasts, where land animals can eat it. This phenomenon is known as marine subsidy and is well documented in modern coastal ecosystems, particularly when terrestrial ecosystems produce less food than usual, for example during dry periods.[[S1]]",
+              "Until now, it was unclear whether this mechanism also played a part in prehistoric ecosystems. According to a report on a study published in the journal Frontiers in Ecology and Evolution, this is now said to have been demonstrated for Cretaceous ecosystems for the first time.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Carbon isotopes as a chemical fingerprint",
+            "absatz": [
+              "Plants contain two carbon isotopes, the lighter C-12 and the heavier C-13. The ratio of these isotopes, expressed as a δ13C value, is passed through food into an animal’s body and is reflected in its tooth enamel. In living animals, the difference between the δ13C value in tooth enamel and that of the food consumed is typically between 11 and 13 parts per thousand.[[S1]]",
+              "In dinosaurs, however, this difference was consistently greater in fossils, a pattern that had remained unexplained. Dinosaur δ13C values were also higher than expected for a diet based solely on land plants, since marine plants have higher δ13C values than terrestrial plants. The hypothesis that marine food sources could explain this discrepancy was the starting point for the study.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Fossils from coastal and inland sites",
+            "absatz": [
+              "The research team led by Clayton Forster, a geologist at the University of Arkansas, analysed tooth enamel powder from fossils of various animals, including dinosaurs, crocodiles, turtles and fish. The sites lay along the former shores of the Western Interior Seaway, a vast inland sea that split North America into two landmasses about 100 million years ago, and along the ancient coast of what is now the Gulf of Mexico. Fossils from sites far inland were also included for comparison.[[S1]]",
+              "The beds studied come from two time intervals. The Early Albian spans about 113 to 107 million years ago, while the Early Cenomanian dates to roughly 100 to 96 million years ago. The analysis found that fossils from coastal sites consistently had higher δ13C values than those from inland sites. This pattern held regardless of latitude or time interval.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Seaweed as the most likely explanation",
+            "absatz": [
+              "According to the source, marine macroalgae — seaweed — are the most plausible candidates for the cause of the elevated isotope values. The food source in question had to be present on coasts but absent inland, available over millions of years, and low enough in the food chain to affect both aquatic and terrestrial animals.[[S1]]",
+              "However, not all dinosaurs appear to have used marine resources. Tenontosaurus tilletti, a large herbivorous dinosaur known from numerous Cretaceous sites, had δ13C values comparable to those of modern animals with an entirely terrestrial diet. This finding suggests that the elevated values do reflect feeding habits rather than later geological changes in the tooth enamel.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Limitations and open questions",
+            "absatz": [
+              "According to the source, the study relies on finds from certain coastal deposits and lacks data for the studied intervals from polar or equatorial latitudes. Whether marine subsidy was also widespread in other geological periods, such as the Jurassic or early Cenozoic, remains an open question for future research.[[S1]]",
+              "In the participants’ view, the results underscore the deep links between marine and terrestrial ecosystems, which appear to have existed for hundreds of millions of years. The study itself was not available in full for this summary, which is based on the press release.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "fossiler-speiballen-wie-plesiosaurier-ihren-verdauungsabfall-an-d-49081c54bd",
@@ -1062,7 +1727,7 @@
         {
           "titel": "Zusammensetzung und Identifikation",
           "absatz": [
-            "Die analysierten Speiballen enthielten Muscheln, Röhrenwurmgehäuse, Crinoiden und Belemniten – allesamt hartschalige oder exoskeletttragende Tiere des Meeresbodens.[[S1]] Der Inhalt deutet auf ein Tier hin, das auf das Fressen solcher hartschaligen Beute spezialisiert war und groß genug war, um Ballen von bis zu zehn Zentimetern Größe auszuwürgen.[[S1]] Um die Urheberschaft zu klären, prüfte Knaust systematisch verschiedene zeitgenössische Tiergruppen: Kopropoden, Fische, Haie und Krokodile schieden aufgrund von Größe, Zusammensetzung oder Nahrungsgewohnheiten aus.[[S1]] Jurassische Haie und Krokodile jagten bevorzugt Fische, im Speiballen fanden sich jedoch keine Fischknochen.[[S1]] Die Vergleiche erfolgten auch mit einem über ein Jahrhundert umfassenden Bestand bereits beschriebener Speiballen-Fossilien aus Europa und Nordamerika.[[S1]]"
+            "Die analysierten Speiballen enthielten Muscheln, Röhrenwurmgehäuse, Crinoiden und Belemniten – allesamt hartschalige oder exoskeletttragende Tiere des Meeresbodens.[[S1]] Der Inhalt deutet auf ein Tier hin, das auf das Fressen solcher hartschaligen Beute spezialisiert war und groß genug war, um Ballen von bis zu zehn Zentimetern Größe auszuwürgen.[[S1]] Um die Urheberschaft zu klären, prüfte Knaust systematisch verschiedene zeitgenössische Tiergruppen: Kopffüßer, Fische, Haie und Krokodile schieden aufgrund von Größe, Zusammensetzung oder Nahrungsgewohnheiten aus.[[S1]] Jurassische Haie und Krokodile jagten bevorzugt Fische, im Speiballen fanden sich jedoch keine Fischknochen.[[S1]] Die Vergleiche erfolgten auch mit einem über ein Jahrhundert umfassenden Bestand bereits beschriebener Speiballen-Fossilien aus Europa und Nordamerika.[[S1]]"
           ]
         },
         {
@@ -1105,12 +1770,54 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Fossil pellets suggest plesiosaurs regurgitated prey near the coast",
+        "untertitel": "Palaeontological research suggests that plesiosaurs regularly swam into river deltas to regurgitate indigestible food remains. Around 20 fossilised pellets from Jurassic sediments off the Norwegian coast provide the first direct fossil evidence for this behaviour. The findings were published in the journal Geological Magazine.",
+        "abschnitte": [
+          {
+            "titel": "A find in a drill core",
+            "absatz": [
+              "Palaeontologist Dirk Knaust of the Norwegian energy company Equinor ASA has analysed several thousand metres of drill-core samples from North Sea wells over more than three decades.[[S1]] The fossils examined here come from the vicinity of a planned subsea CO₂ storage site near the Troll gas and oil field, about 50 kilometres off the Norwegian coast.[[S1]] In these cores, Knaust found clusters of fossilised regurgitated pellets, known as regurgitalites, ranging in size from a walnut to a mango.[[S1]] Bone fragments and coprolites — fossil faeces — from various marine animals were also found nearby.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Composition and identification",
+            "absatz": [
+              "The pellets analysed contained bivalves, tube-worm casings, crinoids and belemnites, all hard-shelled or exoskeleton-bearing animals from the seabed.[[S1]] Their contents suggest an animal that specialised in eating such hard-shelled prey and was large enough to regurgitate pellets up to 10 centimetres across.[[S1]] To identify the producer, Knaust systematically assessed various animal groups from the same period. Cephalopods, fish, sharks and crocodiles were ruled out on the basis of size, composition or feeding habits.[[S1]] Jurassic sharks and crocodiles preferred to hunt fish, but no fish bones were found in the pellets.[[S1]] The comparisons also drew on more than a century’s worth of described fossil pellets from Europe and North America.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Plesiosaurs become the prime suspects",
+            "absatz": [
+              "After this process of elimination, Knaust identified cryptoclidid plesiosaurs as the most likely source.[[S1]] These animals grew to four to eight metres long and lived from the Middle Jurassic to the Early Cretaceous, roughly 174 to 100.5 million years ago.[[S1]] The identification is based on the match between their size and feeding profile and the fossilised pellets.[[S1]] Earlier anatomical studies had already suggested that plesiosaurs tilted their heads towards the seabed to pick up shellfish and, unable to chew the hard parts, regurgitated them as pellets, much like owls and similar animals.[[S1]] It could not be determined conclusively whether a single pellet found directly beside the bone fragment also came from a plesiosaur or possibly from an ichthyosaur.[[S1]]"
+            ]
+          },
+          {
+            "titel": "A river delta as a place to regurgitate",
+            "absatz": [
+              "The location of the finds is particularly revealing. The bivalves in the pellets needed the stable salinity of the open sea and could not have lived in the brackish water of a river delta.[[S1]] Since their remains nevertheless turn up there, an animal must have brought them in.[[S1]] Knaust concludes that plesiosaurs ate the shellfish in deeper seawater and then swam into shallower delta waters to expel the indigestible remains.[[S1]] Comparisons with modern fur seals and marine reptiles suggest similar behaviour, although plesiosaurs probably stayed in the water rather than coming ashore, given their body size and shape.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Preservation and further finds",
+            "absatz": [
+              "These fragile objects were preserved as fossils through a combination of compactness, a coating of mucus and rapid burial by river sediment.[[S1]] Some pellets were also partly protected in burrows made by crustaceans on the seabed.[[S1]] In the same drill cores, Knaust documented dinosaur tracks — made by bipedal predators and long-necked herbivores — preserved in the delta region.[[S1]] This palaeoecological setting shows that during the Jurassic the area was part of the same narrow arm of the sea as today’s Jurassic Coast in southern England.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Context and limitations",
+            "absatz": [
+              "According to the news report, this is the first study to identify plesiosaur pellets containing shellfish.[[S1]] The conclusions rely on elimination, mineralogical comparisons and palaeoecological reasoning. The underlying study could not be reviewed in full. Which exact species of plesiosaur produced them, and whether this behaviour was common or rare, remain open questions.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "geheilte-rippenfraktur-aus-dem-bekanntesten-t-rex-skelett-bewahrt-e74808e109",
-      "titel": "Geheilte Rippenfraktur aus dem bekanntesten T.-rex-Skelett bewahrt 66 Millionen Jahre alte Blutgefäße",
-      "untertitel": "Forschende haben in einem fossilen Rippenknochen des Tyrannosaurus rex „Scotty“ ein Netzwerk mineralisierter Blutgefäße nachgewiesen, das sich offenbar zum Zeitpunkt des Todes noch im Heilungsprozess befand. Zur Untersuchung wurden Neutronen- und Röntgenbildgebung kombiniert, ohne das Fossil zu beschädigen.",
+      "titel": "Was eine gebrochene Rippe des T. rex Scotty über ihre Heilung verrät",
+      "untertitel": "Als der Tyrannosaurus rex Scotty starb, war eine gebrochene Rippe erst teilweise verheilt. Eisenreiche Strukturen an der Bruchstelle deuten darauf hin, dass sich dort während der Heilung neue Blutgefäße gebildet hatten. Das Team deutet die Strukturen als mineralische Abgüsse.",
       "abschnitte": [
         {
           "titel": "Der Fund und sein Fundort",
@@ -1121,13 +1828,13 @@
         {
           "titel": "Ungewöhnliche Erhaltungsbedingungen",
           "absatz": [
-            "Weichgewebe wie Blutgefäße verschwinden normalerweise während der Verwesung, lange bevor die Fossilisierung abgeschlossen ist.[[S1]] Im Fall von Scottys Rippe verlangsamte eine salzige Sumpfumgebung die Zersetzung und trug zur Erhaltung des fragilen Gefäßnetzwerks bei.[[S1]] Nach dem Knochenbruch trat eisenreiches Blut in das verletzte Gewebe ein, und neue Blutgefäße bildeten sich als Teil des Heilungsprozesses – ein Vorgang, der im Fossilbefund erkennbar geblieben ist.[[S1]] Mauricio Barbi, Physikprofessor an der University of Regina, bezeichnete den Fund laut der Meldung als außergewöhnlichen Glücksfall.[[S1]]"
+            "Weichgewebe wie Blutgefäße zerfällt meist lange vor dem Ende der Fossilisierung.[[S1]] Das Team vermutet, dass eine salzige, sauerstoffarme Umgebung die Zersetzung verlangsamte und die Einlagerung von Mineralien begünstigte.[[S1]] Die Forschenden verglichen den verletzten Abschnitt mit anderen Teilen der Rippe. Nur im Bereich der Fraktur fanden sie ein Netz auffälliger eisenreicher Strukturen. Ihre Lage und Form sprechen dafür, dass beim Heilen des Bruchs neue Gefäße in das Gewebe einwuchsen.[[S2]] Die chemische Analyse ergab keinen Nachweis für ursprüngliches organisches Gefäßgewebe oder erhaltenes Blut. Stattdessen zeichnet das mineralische Material den möglichen Verlauf der Gefäße nach.[[S2]] Mauricio Barbi von der University of Regina bezeichnete den Fund laut der Meldung als außergewöhnlichen Glücksfall.[[S1]]"
           ]
         },
         {
           "titel": "Entdeckungsgeschichte und erste Bildgebung",
           "absatz": [
-            "Die Untersuchungen begannen im Jahr 2020, als Jerit Mitchell, damals noch im Bachelorstudium an der University of Regina, Hinweise auf Blutgefäße in Scottys Rippe entdeckte.[[S1]] Am Canadian Light Source wurde zunächst Mikro-Computertomografie eingesetzt, eine nicht-invasive Röntgenmethode, die fossiles Weichgewebe in Schnittabschnitten der Rippe bestätigte.[[S1]] In weiteren Schritten kombinierten die Forschenden Synchrotronstrahlung mit Mikroskopie, was eine Analyse auf zellulärer Ebene ermöglichte.[[S1]] Mitchell leitet das Projekt unter der Betreuung von Barbi und ist inzwischen Doktorand in der Physik.[[S1]]"
+            "Die Untersuchungen begannen im Jahr 2020, als Jerit Mitchell, damals noch im Bachelorstudium an der University of Regina, Hinweise auf Blutgefäße in Scottys Rippe entdeckte.[[S1]] Am Canadian Light Source zeigten Röntgenaufnahmen aus der Mikro-Computertomografie die feinen Strukturen im Inneren der Rippe.[[S1]] In weiteren Schritten kombinierten die Forschenden Synchrotronstrahlung mit Mikroskopie, was eine Analyse auf zellulärer Ebene ermöglichte.[[S1]] Mitchell leitet das Projekt unter der Betreuung von Barbi und ist inzwischen Doktorand in der Physik.[[S1]]"
           ]
         },
         {
@@ -1139,13 +1846,13 @@
         {
           "titel": "Methodik, Grenzen und Ausblick",
           "absatz": [
-            "Die Meldung weist darauf hin, dass die Forschenden die Auswertung der am VENUS und MARS gewonnenen Daten fortsetzen und die Methode auf weitere Fossilien aus Sammlungen ausdehnen wollen.[[S1]] Geplant ist auch ein Vergleich von Verletzungs- und Heilungsmustern verschiedener Arten sowie eine Gegenüberstellung antiker Gewebepathologien mit Befunden moderner Spezies.[[S1]] Hassina Bilheux, leitende Instrumentenwissenschaftlerin für VENUS, betonte laut der Meldung das Innovationspotenzial von Neutronen als Werkzeug für paläobiologische Fragen jenseits ihrer üblichen Anwendung in der Materialforschung.[[S1]] Da die zugrunde liegende Studie im Volltext nicht geprüft wurde, beschränkt sich die hier dargelegte Darstellung auf den Inhalt der Originalmeldung; Aussagen zu biologischen Mechanismen und Erhaltungsprozessen sollten als Interpretationen der beteiligten Forschenden verstanden werden, nicht als gesichertes Lehrbuchfaktum.[[S1]]"
+            "Die Meldung weist darauf hin, dass die Forschenden die Auswertung der am VENUS und MARS gewonnenen Daten fortsetzen und die Methode auf weitere Fossilien aus Sammlungen ausdehnen wollen.[[S1]] Geplant ist auch ein Vergleich von Verletzungs- und Heilungsmustern verschiedener Arten sowie eine Gegenüberstellung antiker Gewebepathologien mit Befunden moderner Spezies.[[S1]] Hassina Bilheux, leitende Instrumentenwissenschaftlerin für VENUS, betonte laut der Meldung das Innovationspotenzial von Neutronen als Werkzeug für paläobiologische Fragen jenseits ihrer üblichen Anwendung in der Materialforschung.[[S1]] Die Angaben zur Neutronenbildgebung von 2026 stammen aus der Meldung. Wie genau das Gefäßnetz entstand und erhalten blieb, ist eine Interpretation der beteiligten Forschenden.[[S1]]"
           ]
         }
       ],
       "datum": "2026-11-03",
       "news_datum": "2026-09-23",
-      "study_datum": "Nicht unabhängig geprüft",
+      "study_datum": "2025-07-04",
       "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
       "original_quelle": "ScienceDaily",
       "original_url": "https://www.sciencedaily.com/releases/2026/09/260922005709.htm",
@@ -1153,12 +1860,55 @@
         {
           "id": "S1",
           "url": "https://www.sciencedaily.com/releases/2026/09/260922005709.htm",
-          "titel": "Geheilte Rippenfraktur offenbart 66 Millionen Jahre alte Blutgefäße",
+          "titel": "ScienceDaily",
           "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://doi.org/10.1038/s41598-025-06981-z",
+          "umfang": "Primärstudie von 2025. Aussagen zur Mineralisierung und zum Heilungszustand geprüft.",
+          "titel": "Mitchell et al. (2025). In situ analysis of vascular structures in fractured Tyrannosaurus rex rib. Scientific Reports 15, 20327."
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "What a broken rib tells us about healing in Scotty the T. rex",
+        "untertitel": "When Scotty the Tyrannosaurus rex died, a broken rib had only partly healed. Iron-rich structures at the fracture site suggest that new blood vessels had formed during healing. The team interprets the structures as mineral casts.",
+        "abschnitte": [
+          {
+            "titel": "The find and where it came from",
+            "absatz": [
+              "‘Scotty’ is considered the largest known Tyrannosaurus rex skeleton. It was discovered by teams from the Royal Saskatchewan Museum in the Frenchman River Valley in Saskatchewan, Canada — one of North America’s richest fossil regions.[[S1]] The region’s rock layers preserve evidence of dinosaur life shortly before the mass extinction that ended the age of non-avian dinosaurs.[[S1]] The rib examined has a fracture that had not fully healed when the animal died.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Unusual conditions of preservation",
+            "absatz": [
+              "Soft tissues such as blood vessels usually decay long before fossilisation is complete.[[S1]] The team suggests that a saline, oxygen-poor environment slowed decay and favoured mineral deposition.[[S1]] The researchers compared the injured area with other parts of the rib. Only at the fracture site did they find a network of distinctive iron-rich structures. Their shape and distribution suggest that new vessels grew into the tissue as the break healed.[[S2]] The chemical analysis found no evidence of original organic vessel tissue or preserved blood. Mineral deposits appear to trace the paths of the vessels.[[S2]] According to the report, Mauricio Barbi of the University of Regina described the find as an extraordinary stroke of luck.[[S1]]"
+            ]
+          },
+          {
+            "titel": "How the discovery was made and first imaged",
+            "absatz": [
+              "The investigation began in 2020, when Jerit Mitchell, then an undergraduate at the University of Regina, noticed signs of blood vessels in Scotty’s rib.[[S1]] At the Canadian Light Source, X-ray microtomography revealed fine structures inside the rib.[[S1]] In later steps, the researchers combined synchrotron radiation with microscopy, enabling analysis at the cellular level.[[S1]] Mitchell leads the project under Barbi’s supervision and is now a PhD student in physics.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Neutron imaging at Oak Ridge National Laboratory",
+            "absatz": [
+              "In April 2026, the team examined the fossils at the US Department of Energy’s Oak Ridge National Laboratory (ORNL), using two instruments. These were the MARS instrument at the High Flux Isotope Reactor and the VENUS instrument at the Spallation Neutron Source.[[S1]] Neutrons are especially sensitive to light elements such as hydrogen, making them useful for detecting soft-tissue structures. X-rays mainly reveal heavy elements, so the two methods complement one another in a way comparable to MRI and conventional X-rays in medicine.[[S1]] MARS produces cold neutrons, which proved suitable for high-resolution images of smaller bones, amber and fossil scales. VENUS provides high-energy neutrons that can penetrate large objects and produce three-dimensional images.[[S1]] Marcella Berg, an assistant professor of physics at the University of Regina, said neutron imaging not only confirmed earlier synchrotron findings, but also provided additional image contrast as a valuable independent method for searching for soft-tissue preservation in fossils.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Methods, limitations and what comes next",
+            "absatz": [
+              "The report says that the researchers are continuing to analyse data collected at VENUS and MARS and plan to extend the method to other fossils in collections.[[S1]] They also intend to compare patterns of injury and healing across species, and to compare ancient tissue pathologies with findings in modern species.[[S1]] According to the report, Hassina Bilheux, lead instrument scientist for VENUS, highlighted the innovative potential of neutrons as a tool for palaeobiological questions beyond their usual use in materials research.[[S1]] The details of the 2026 neutron imaging come from the news report. How the network formed and was preserved remains an interpretation by the researchers.[[S1]]"
+            ]
+          }
+        ]
+      },
+      "doi": "10.1038/s41598-025-06981-z"
     },
     {
       "slug": "k-rpertemperatur-von-t-rex-erstmals-direkt-gemessen-968d461a02",
@@ -1211,7 +1961,43 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "T. rex had a body temperature of about 36°C, isotope analysis suggests",
+        "untertitel": "Researchers at UCLA have developed a method for estimating the body temperature of extinct animals from fossil tooth enamel. Applied to teeth from the famous ‘Thomas’ skeleton, it gave a value of about 36°C for Tyrannosaurus rex — similar to that of humans. The study was published in Science Advances on 16 September.",
+        "abschnitte": [
+          {
+            "titel": "A method a decade in the making",
+            "absatz": [
+              "Researchers at UCLA began developing a geochemical method about ten years ago to determine from skeletal remains whether extinct animals were warm- or cold-blooded.[[S1]] The original procedure, however, required amounts of material that would have been unacceptable for unique museum specimens.[[S1]] Over the following decade, the team managed to reduce the amount needed by about 90 per cent.[[S1]] This technical breakthrough was ultimately what made it possible to access fossil T. rex teeth at all.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The principle of a fossil thermometer",
+            "absatz": [
+              "The method relies on rare bonds between carbon and oxygen isotopes that form in tooth enamel.[[S1]] How often these bonds form depends partly on temperature. More form in cooler conditions and fewer in warmer ones.[[S1]] This ratio allows the chemical signature in fossil enamel to be used as a kind of palaeothermometer.[[S1]] Tooth enamel is particularly suitable because its large crystal structures are exceptionally durable and largely resist chemical changes from the surrounding environment over millions of years, unlike bone tissue, which is continually remodelled in a living body.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Measuring the T. rex called Thomas",
+            "absatz": [
+              "After careful consideration, the Natural History Museum of Los Angeles County provided tiny samples from two teeth of the ‘Thomas’ skeleton, one of the most complete T. rex specimens known.[[S1]] Lead author Randy Flores and co-author Robert Eagle used a dental drill to extract small amounts of enamel, dissolved the resulting powder in phosphoric acid and fed the carbon dioxide released into a mass spectrometer.[[S1]] By concentrating the gas, the isotope ratios could be measured reliably even from very small samples.[[S1]] The measurement indicates that T. rex maintained a body temperature of about 36°C. This is well above the 28–30°C typical of modern cold-blooded reptiles and noticeably below the 40–43°C of many birds.[[S1]]"
+            ]
+          },
+          {
+            "titel": "A crocodilian as a control measurement",
+            "absatz": [
+              "The team also analysed fossil remains of an ancient crocodilian from the same site in Montana’s Hell Creek Formation.[[S1]] The method gave this animal a body temperature of 30°C, considerably lower than the 36°C measured for T. rex.[[S1]] If geological processes at the site had altered the chemical signals in both animals in the same way, similar values would be expected. The clearly different results instead suggest that the measured differences were biological.[[S1]] This internal comparison strengthens the reliability of the main claim, without proving it conclusively.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Evolutionary context and geographic range",
+            "absatz": [
+              "Palaeontologist Alessandro Chiarenza of University College London points out that no lizard, turtle or crocodile fossils are known so far from Cretaceous Alaska, whereas T. rex fossils have been found there.[[S1]] A regulated internal body temperature could help explain why tyrannosaurids may have survived in regions that posed difficulties for cold-blooded reptiles.[[S1]] Using past climate models, the team reconstructed a possible range extending from Mexico to Alaska 66 million years ago.[[S1]] The temperature measurement alone cannot establish whether or exactly how this relationship holds. The study provides an empirical data point, not a complete explanation.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "diplodocus-erstmals-au-erhalb-nordamerikas-in-spanien-nachgewiese-c8d44fb972",
@@ -1271,7 +2057,50 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "A find in Spain marks the first record of Diplodocus outside North America",
+        "untertitel": "Palaeontologists have identified fossils in Spain’s Teruel Province as the first evidence of the famous sauropod Diplodocus outside North America. The find dates to the Late Jurassic and offers clues to animal migrations between continents. The fossils are also considered one of Europe’s most complete diplodocid skeletons.",
+        "abschnitte": [
+          {
+            "titel": "The site and the material recovered",
+            "absatz": [
+              "The fossils were discovered at the La Tejería site near El Castellar in Teruel Province.[[S1]] A team from the Fundación Conjunto Paleontológico de Teruel-Dinópolis recovered 14 exceptionally well-preserved tail vertebrae and several chevron bones.[[S1]] Before this find, every confirmed Diplodocus record was restricted to the Morrison Formation in the western United States.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Anatomical features and scientific classification",
+            "absatz": [
+              "The specimen’s excellent preservation allowed the researchers to describe several distinctive anatomical features.[[S1]] These include large pneumatic cavities in the vertebrae, deep longitudinal grooves on the underside of the tail bones, forked chevron bones with prominent medial pits, and elongated vertebral bodies without lateral ridges.[[S1]] Alongside traditional anatomical comparisons, the researchers used phylogenetic analysis methods, including maximum parsimony and Bayesian inference.[[S1]] The results place the specimen clearly within the genus Diplodocus and identify it as a close relative of Diplodocus hallorum.[[S1]]",
+              "The authors include Sergio Sánchez-Fenollosa, Josué García-Cobeña and Alberto Cobos.[[S1]] In the report, Sánchez-Fenollosa describes how anatomical comparisons and several separate evolutionary analyses gradually led to the same classification of the Spanish fossil.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Continental connections in the Late Jurassic",
+            "absatz": [
+              "The Spanish animal lived about 150 million years ago, towards the end of the Jurassic.[[S1]] The researchers regard its presence in Europe as evidence that dinosaurs could move between North America and Europe during this period.[[S1]] The news report suggests that temporary land bridges may have formed during regressive phases of the proto-North Atlantic, when sea levels fell.[[S1]] The find thus offers clues to repeated periods of faunal exchange between the continents.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Size and place in the Iberian sauropod fauna",
+            "absatz": [
+              "According to the researchers, the Diplodocus specimen from El Castellar reached about 25 metres in length, making it comparable in size to its North American relatives.[[S1]] It joins an already remarkable group of giant sauropods from Jurassic Spain, including Turiasaurus and Losillasaurus, which differ markedly in their features from diplodocids.[[S1]] According to the report, the fossils of all these animals make Teruel a reference site for understanding this exceptional diversity.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The region’s ecosystem and diversity",
+            "absatz": [
+              "The area around the site has already yielded remains of several dinosaur groups, including sauropods, theropods, stegosaurs and ornithopods.[[S1]] Taken together, these finds suggest that the region’s prehistoric coastal environments supported rich and varied dinosaur ecosystems.[[S1]] The new Diplodocus record adds to this picture and expands the known range of species in the region.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Where the fossils are now and why they matter",
+            "absatz": [
+              "The fossils are now on display in the dinosaur gallery of the Museo Aragonés de Paleontología at the Dinópolis complex in Teruel, where they are accessible both for further research and to the public.[[S1]] Diplodocus is among the best-known dinosaurs. Since it was first described in 1878, casts of its skeleton have been displayed in major natural history museums around the world.[[S1]] The study’s results were published in the Journal of Vertebrate Paleontology.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "blutspuren-im-dinosaurierknochen-fund-fordert-grundannahmen-der-p-9ad9c4695d",
@@ -1324,7 +2153,43 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Molecular traces of blood in dinosaur bone challenge palaeontology’s assumptions",
+        "untertitel": "Researchers have identified chemical remains of blood in 115-million-year-old dinosaur bones. The find is described as the first definitive molecular evidence of haemoglobin derivatives in fossil red blood cells. The results were published in the Proceedings of the National Academy of Sciences.",
+        "abschnitte": [
+          {
+            "titel": "The dinosaur and where it was found",
+            "absatz": [
+              "The animal examined was Aratasaurus museunacionali, a carnivorous theropod whose remains were discovered in north-eastern Brazil.[[S1]] The international research project involved institutions from several countries, including Curtin University in Australia, Brazil’s National Museum, the Regional University of Cariri, the Japan Agency for Marine-Earth Science and Technology, and Johns Hopkins University.[[S1]] The project was led by Kliti Grice, a professor at Curtin University and founding director of its WA Organic and Isotope Geochemistry Centre.[[S1]]"
+            ]
+          },
+          {
+            "titel": "What the analysis revealed",
+            "absatz": [
+              "When researchers examined the animal’s limb bones, they found numerous mineralised red blood cells in the vascular canals — the tiny channels that once contained blood vessels.[[S1]] Chemical analysis detected haem molecules, components of haemoglobin, which carries oxygen in red blood cells.[[S1]] The researchers also detected amino acids associated with collagen, a structural protein in bone and connective tissue.[[S1]] Earlier studies had described structures resembling blood cells, but until then scientists had not been able to establish clear chemical evidence of haemoglobin derivatives inside fossil red blood cells.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Why the material survived",
+            "absatz": [
+              "In the researchers’ assessment, the exceptional preservation is associated with the mineral hausmannite.[[S1]] This mineral appears to have stabilised the fossil blood cells and protected their molecular components over an immense span of geological time.[[S1]] The researchers also suspect that conditions at the time the animal was buried played a crucial part. Rapid burial by sediment in an oxygen-poor environment with high microbial activity may have helped preserve biological material that would otherwise have decayed.[[S1]] This is the researchers’ interpretation. The report does not establish the precise mechanisms conclusively."
+            ]
+          },
+          {
+            "titel": "A challenge to existing assumptions",
+            "absatz": [
+              "The find challenges a long-standing assumption in palaeontology that molecules such as haemoglobin cannot survive over such immense spans of time.[[S1]] According to the researchers, the results open up new possibilities for molecular palaeontology, potentially allowing the evolution of blood, metabolism and other physiological traits in extinct animals to be investigated.[[S1]] The findings also raise the question of whether other fossils may contain molecular information that conventional examinations have so far overlooked.[[S1]] The report leaves open how often such evidence might actually be found in other specimens."
+            ]
+          },
+          {
+            "titel": "Possible relevance to astrobiology",
+            "absatz": [
+              "The implications of the find may extend beyond the study of extinct animals. According to the report, Martin Van Kranendonk, head of Curtin University’s School of Earth and Planetary Sciences, said the results change our understanding of how molecular structures can survive for very long periods under extreme conditions.[[S1]] If biological molecules or their chemical signatures can endure for more than 100 million years under suitable conditions, the reasoning goes, this could affect where and how scientists search for signs of life in other environments — including beyond Earth.[[S1]] The research was funded by an Australian Research Council Laureate Fellowship awarded in 2021.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "kolumbianische-fossilien-zeigen-koexistenz-alter-und-neuer-tiergr-f4af5b1661",
@@ -1383,7 +2248,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Old and new animal groups coexisted in Colombia’s Early Cretaceous seas",
+        "untertitel": "Researchers at McGill University and the Centro de Investigaciones Paleontológicas have found an unusual association of Jurassic and Cretaceous marine life in Colombia’s Paja Formation. The findings suggest that major evolutionary transitions do not necessarily require mass extinctions. The researchers propose a new concept for this pattern: ‘biotic inflexion’.",
+        "abschnitte": [
+          {
+            "titel": "The site and its fossil record",
+            "absatz": [
+              "The Paja Formation lies near Villa de Leyva in central Colombia and dates to the Early Cretaceous.[[S1]] Its deposits have preserved an exceptionally diverse marine fauna, including long-necked plesiosaurs, marine crocodile relatives, turtles, sharks and crustaceans.[[S1]] Most of the fossils recovered are held at the Centro de Investigaciones Paleontológicas.[[S1]] This diversity makes the formation one of the most ecologically complex known marine fossil systems in Earth’s history.[[S1]]"
+            ]
+          },
+          {
+            "titel": "An ecosystem in transition",
+            "absatz": [
+              "What makes the so-called Paja Biota unusual is the coexistence of declining lineages of Jurassic ancestry with emerging groups that later diversified further.[[S1]] In an earlier study, also conducted by Hans Larsson and Dirley Cortés, the food-web relationships within the Paja Biota were reconstructed.[[S1]] The analysis found an exceptionally layered food web, with an unusually large number of apex predators at the highest levels of the ecosystem.[[S1]] This structural complexity makes the site particularly useful for studying ecosystem change during evolutionary transitions.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Environmental conditions as a possible cause",
+            "absatz": [
+              "The researchers see a combination of environmental factors as a possible explanation for this unusual coexistence.[[S1]] Warm greenhouse temperatures, higher sea levels and nutrient-rich coastal waters may have encouraged an especially diverse marine world.[[S1]] At this time, new marine connections also formed between the eastern Pacific and the early Atlantic through what is now Colombia.[[S1]] In the researchers’ view, these conditions together created ecological niches in which different animal groups could thrive side by side.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The concept of biotic inflexion",
+            "absatz": [
+              "On the basis of these observations, Larsson and Cortés propose the term ‘biotic inflexion’.[[S1]] They use it for an evolutionary turning point at which older groups nearing extinction coexist with younger, diversifying lineages.[[S1]] The concept offers an alternative to the common explanatory model that major faunal turnovers always follow mass extinctions.[[S1]] Instead, such transitions may also be marked by periods of unusually high diversity.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Limitations and further research",
+            "absatz": [
+              "The researchers explicitly emphasise that more evidence is needed to assess how widespread this pattern may be.[[S1]] Additional fossil finds, more precise dating and comparisons with geological formations in other parts of the world are identified as necessary next steps to determine whether similar transitions occurred elsewhere.[[S1]] As the underlying study was not available in full for this report, its methods and data cannot be assessed in detail here. Biotic inflexion is a newly proposed concept that requires testing by other independent research groups.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Funding and institutional involvement",
+            "absatz": [
+              "The research was supported by several institutions and funding programmes, including the Natural Sciences and Engineering Research Council of Canada, the Smithsonian Tropical Research Institute, the Anders Foundation, other foundations and McGill’s Department of Biology.[[S1]] The involvement of Colombia’s Centro de Investigaciones Paleontológicas ensures access to local fossil collections and makes the collaboration a binational research project.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "erdbahn-vulkane-und-einschlag-drei-kr-fte-formten-das-klima-nach-250044e1d3",
@@ -1442,7 +2349,49 @@
         }
       ],
       "bilder": [],
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Orbital cycles, volcanism and impact shaped climate after the mass extinction",
+        "untertitel": "A study of marine sediments from several regions of the world examines the factors that influenced Earth’s climate during the first hundreds of thousands of years after the asteroid impact about 66 million years ago. The findings suggest that later climate fluctuations were more closely linked to changes in Earth’s orbit than to the volcanism then under way on the Indian subcontinent.",
+        "abschnitte": [
+          {
+            "titel": "Background: an impact, volcanism and unresolved questions",
+            "absatz": [
+              "About 66 million years ago, a large asteroid struck Earth and triggered the mass extinction that claimed, among others, the non-avian dinosaurs.[[S1]] At the same time, enormous volumes of basalt lava flowed across what is now India, forming the so-called Deccan Traps.[[S1]] Researchers have since debated how the impact and volcanism were related, and how much each contributed to the extinction and the subsequent recovery of life.[[S1]] Rock layers preserve evidence of both events, but their timing and individual causes are difficult to disentangle.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Methods: sediments from three marine regions",
+            "absatz": [
+              "Researchers at the University of Zaragoza, led by Vicente Gilabert, compared deposits from the Atlantic, Pacific and former Tethys Sea.[[S1]] The study spans about 750,000 years, from the final 100,000 years of the Cretaceous to roughly 650,000 years after the asteroid impact.[[S1]] The team assessed stable carbon and oxygen isotope ratios and mercury concentrations in the sediments, comparing them with fossil marine plankton.[[S1]] Isotope ratios provide clues to the carbon cycle and marine conditions, while mercury enrichments can indicate possible volcanic eruptions.[[S1]] Fossils of planktonic foraminifera, tiny single-celled organisms with calcareous shells, show how communities at the time responded to environmental change.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Before the impact: plankton remained stable despite signs of volcanism",
+            "absatz": [
+              "In the final roughly 100,000 years before the catastrophe, the deposits studied suggest gradual cooling.[[S1]] Some sites show elevated mercury levels 30,000 to 15,000 years before the Cretaceous–Palaeogene boundary, possibly linked to eruptions of the Deccan Traps.[[S1]] Despite these indications of volcanic activity, the composition of planktonic foraminifera communities in the open ocean initially changed little, and the broader cooling trend continued.[[S1]] The data therefore show no clear climatic shift immediately before the impact.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The impact and its immediate effects in the sediments",
+            "absatz": [
+              "At the boundary about 66 million years ago, the chemical signatures of marine deposits changed abruptly.[[S1]] Planktonic foraminifera diversity collapsed, and in the first roughly 10,000 years afterwards, especially adaptable species and individuals with unusually shaped calcareous shells became more common.[[S1]] Mercury is also strongly enriched in some deposits from this period, but its source cannot be attributed unequivocally to either the impact or volcanism.[[S1]] Another mercury peak about 15,000 to 20,000 years after the impact may indicate increased eruptions, but it does not coincide with a new shift in foraminifera.[[S1]] Around 70,000 to 200,000 years after the boundary, especially resilient plankton forms spread again, at times alongside mercury signals that may point to Deccan volcanism.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Orbital cycles likely paced later climate changes",
+            "absatz": [
+              "Two later disruptions of the carbon cycle, known as Dan-C2 and LC29n, can be identified in Atlantic and Tethyan strata.[[S1]] According to the analysis, their timing does not match the strongest phases of Deccan volcanism as an immediate trigger.[[S1]] Instead, the changes coincide with recurring variations in Earth’s orbit, particularly cycles in orbital eccentricity — the degree to which Earth’s orbit departs from a circle.[[S1]] Dan-C2 also lacks a consistent signal of pronounced warming, although it was previously interpreted as a marked hot period.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Context and limits of the findings",
+            "absatz": [
+              "The study distinguishes three influences more clearly. These are the immediate impact, temporary stresses from volcanism and later climate changes probably paced by orbital cycles.[[S1]] However, the attribution relies on timing correlations and indirect sediment indicators, not experimental proof of the respective causes.[[S1]] The report is based on a study in the journal Geobios. The full study was not reviewed here.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "hintighernia-edingerae-ein-alter-sch-delrest-bekommt-einen-neuen-cd303c8be2",
@@ -1484,7 +2433,31 @@
       ],
       "bilder": [],
       "doi": "10.1093/zoolinnean/zlag162",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "An old skull fragment gets a new name, Hintighernia edingerae",
+        "untertitel": "A new study has assigned a Cretaceous skull fragment from England to a previously undescribed pterosaur species. The research team names it Hintighernia edingerae. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "What has changed about the find",
+            "absatz": [
+              "The skull fragment CAMSM B54406 from the Cambridge Greensand was often assigned to the species Ornithostoma sedgwicki. The team now places it among the tapejarids and describes Hintighernia edingerae as a new genus and species. Its classification is based in part on the shape of the upper temporal openings and an elongated bony crest at the back of the skull.[[S1]]"
+            ]
+          },
+          {
+            "titel": "What the CT scans reveal",
+            "absatz": [
+              "The researchers also used micro-CT scans to examine the internal anatomy of the skull. They report similarities with the related pterosaur Tapejara wellnhoferi. The reassessment also affects the previous name. The team retains four jaw fragments in Ornithostoma sedgwicki.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Why the find matters for Europe’s pterosaurs",
+            "absatz": [
+              "The study identifies Europe as a region where different tapejarid lineages can be documented early. The researchers also discuss Europe as a possible point of origin for lineages later found in eastern Laurasia and South America. The classification of other finds from the Cambridge Greensand remains partly unresolved. They link a single snout fragment to Hintighernia only provisionally.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "meeresalgen-als-nahrungsquelle-fossile-belege-f-r-marine-eintr-ge-06c161ac8d",
@@ -1545,7 +2518,50 @@
       ],
       "bilder": [],
       "doi": "10.3389/fevo.2026.1895247",
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Fossils suggest that seaweed supplied nutrients to Cretaceous coastal ecosystems",
+        "untertitel": "A study published in Frontiers in Ecology and Evolution suggests that dinosaurs and other vertebrates living near the coast took in nutrients from the sea about 100 million years ago. Chemical signatures in fossil teeth indicate that marine resources — possibly seaweed — entered land-based food webs. The underlying study was not reviewed in full for this article; the details below are based on an original report.",
+        "abschnitte": [
+          {
+            "titel": "Marine inputs to coastal ecosystems",
+            "absatz": [
+              "Modern storms regularly wash algae and other marine organisms onto shorelines, where land animals can eat them. Specialists call this process marine subsidy.[[S1]] It occurs particularly in coastal habitats and becomes more important when land-based food is scarce, for example during droughts.[[S1]] The new study investigated whether a similar process existed during the Cretaceous.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Carbon isotopes as chemical fingerprints",
+            "absatz": [
+              "Plants contain two stable carbon isotopes — the lighter C-12 and the heavier C-13.[[S1]] The ratio between them, expressed as a δ13C value, passes into an animal’s tooth enamel through feeding and is used as an indicator of diet.[[S1]] In living animals, the δ13C value of tooth enamel is typically 11 to 13 parts per thousand higher than that of the food consumed.[[S1]] Earlier measurements of dinosaur teeth, however, had repeatedly produced unusually high δ13C values, above the range expected for a diet based solely on land plants.[[S1]] One possible explanation was that these animals, or their prey, consumed nutrients of marine origin.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Comparing fossils from coastal and inland regions",
+            "absatz": [
+              "The research team analysed fossil material from former coastal deposits along the Western Interior Seaway, a vast inland sea that split North America into two landmasses during the Cretaceous, and from the ancient coastline of the Gulf of Mexico.[[S1]] Fossils from sites farther inland were also examined to allow comparison between coastal and inland animals.[[S1]] The samples came from two Cretaceous intervals. The Early Albian dates to about 113–107 million years ago, while the Early Cenomanian spans roughly 100–96 million years ago.[[S1]] Carbon isotope ratios were measured in ground fossil material from both periods. The geographical latitudes of the sites were also recorded.[[S1]]",
+              "Coastal fossils consistently had higher δ13C values than fossils from inland formations.[[S1]] Notably, the coastal signatures were similar regardless of geographical latitude or geological age.[[S1]] In the researchers’ assessment, these findings provide the first fossil evidence of marine subsidy in prehistoric ecosystems.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Seaweed as the most likely source",
+            "absatz": [
+              "To explain the chemical patterns, the food source needed to be common along coasts, absent inland, low in the food chain and available over millions of years.[[S1]] Clayton Forster of the University of Arkansas, the study’s lead author, identifies marine macroalgae — seaweed — as the most plausible explanation, since few other organisms meet all these criteria.[[S1]] The same pattern was found in animals from such different groups as fish, turtles, crocodiles and dinosaurs, so the marine source must have been well established in the food chain to affect both aquatic and terrestrial animals.[[S1]]"
+            ]
+          },
+          {
+            "titel": "A counterexample strengthens the interpretation",
+            "absatz": [
+              "Not all the dinosaurs examined showed elevated δ13C values. The large herbivore Tenontosaurus tilletti had values comparable to those of modern animals that eat only land plants.[[S1]] This finding argues against the possibility that geological processes after death generally altered the isotope values in the teeth. Such diagenetic effects would not produce species-specific differences.[[S1]] The researchers therefore regard variation between species as evidence that the measured differences reflect actual dietary differences.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Open questions and limits of geographic coverage",
+            "absatz": [
+              "The available fossil material includes no finds from polar or equatorial regions during the Cretaceous intervals studied, so the geographic extent of the phenomenon remains unclear.[[S1]] Further studies are needed to determine whether comparable patterns existed in other geological periods, such as the Jurassic or early Cenozoic.[[S1]] Forster says the study nevertheless demonstrates how closely terrestrial and marine ecosystems have been linked over geological time.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "krankhafter-knochen-zahnfehlstellungen-und-frakturen-bei-mosasaur-6e78da06d1",
@@ -1587,7 +2603,31 @@
       ],
       "bilder": [],
       "doi": "10.1093/zoolinnean/zlag190",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Dental misalignment and fractures in Mosasaurus hoffmannii",
+        "untertitel": "Two skulls of the giant mosasaur Mosasaurus hoffmannii from Belgium’s Maastricht Formation show severe pathological changes, reassessed using modern imaging techniques. The findings offer insight into injuries and healing in one of the best-known marine reptiles of the Cretaceous. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "Discovery history and method",
+            "absatz": [
+              "Mosasaurus hoffmannii has been known for more than 250 years. The first finds came from the Dutch Maastricht Formation.[[S1]] For the current study, two skulls from Belgium’s Maastricht Formation were analysed using micro-computed tomography (μCT) to reassess earlier diagnoses.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Pathologies reinterpreted",
+            "absatz": [
+              "The first skull, from a subadult individual, shows not an infected fracture but a misaligned tooth socket.[[S1]] Trauma to the lower jaw apparently caused a tooth to grow towards the tongue, leading to severe inflammation and bone resorption.[[S1]] The second, adult skull does show an unhealed fracture with a pseudoarthrosis. Marks originally interpreted as infection are now thought to represent inflammation-related resorption.[[S1]] This specimen also bears possible bite marks, including one that cut through the alveolar canal, with signs of neurovascular reconnection.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Context and limitations",
+            "absatz": [
+              "The findings add to the growing record of injuries in large mosasaurs and, according to the abstract, illustrate the challenges that these animals’ kinetic jaw anatomy posed for normal healing processes.[[S1]] As only the abstract is available, no further claims can be made here about the causes or frequency of such pathologies."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "kieferfund-erlian-becken-hadrosauroid",
@@ -1629,7 +2669,31 @@
         }
       ],
       "doi": "10.3897/fr.29.208273",
-      "mindestwoerter": 180
+      "mindestwoerter": 180,
+      "en": {
+        "titel": "A jaw fills a gap in Inner Mongolia’s fossil record",
+        "untertitel": "Many Late Cretaceous dinosaurs were already known from the Erlian Basin. Now a relative of the duck-billed dinosaurs can also be documented there in the Early Cretaceous. Its lower jaw and tooth shape provide the decisive evidence.",
+        "abschnitte": [
+          {
+            "titel": "The gap lay in the age of the rocks",
+            "absatz": [
+              "Early members of the hadrosauroids, a group of herbivorous dinosaurs, are known from the Early Cretaceous of East Asia.[[S1]] The Erlian Basin of Inner Mongolia lacked such a record from this interval, despite the many dinosaur fossils found in younger strata in the region.[[S1]] The partial skeleton described by Weilesi Guo and their team comes from the Baiyanhua Formation and fills this regional gap.[[S1]]"
+            ]
+          },
+          {
+            "titel": "What stands out about the teeth",
+            "absatz": [
+              "The team examined the left lower jaw using a computed tomography scanner.[[S1]] The tooth crowns in the lower jaw are short and broad.[[S1]] A prominent ridge on the upper-jaw teeth runs almost exactly down the centre of each crown.[[S1]] Additional ridges lie on either side.[[S1]] This combination is informative. The subsidiary ridges are known from early members of the group, while the central main ridge is common in later hadrosaurids.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Why the dinosaur has no species name yet",
+            "absatz": [
+              "In the researchers’ assessment, this unusual combination of features points to a previously unknown hadrosauroid outside the more narrowly defined family Hadrosauridae.[[S1]] However, the only known specimen, catalogue number IMMNH-pv03119, is incomplete.[[S1]] The study leaves its genus and species unnamed.[[S1]] More complete finds from the same beds could show where the animal belongs in the evolutionary tree.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "gansu-fussspuren-dinosaurier-voegel-flugsaurier",
@@ -1702,7 +2766,45 @@
             "Wie stark der Untergrund das Ergebnis verändert, zeigt ein älterer Fund aus derselben Gegend in Gansu. Bei großen langhalsigen Dinosauriern waren stellenweise nur die Krallenspitzen der Hinterfüße im Sand erhalten.[[S4]] Das Team erklärte das mit zwei Schichten. Die Tiere liefen auf weichem Schlamm und Schluff. Ihre Krallen drangen beim Auftreten bis in den Sand darunter vor. In dieser tieferen Lage hinterließ also nur ein Teil jedes Fußes seine Spur.[[S4]] Für die neun neuen Platten lohnt sich derselbe genaue Blick. Messbar sind Zahl, Form und Anordnung der Abdrücke. Der Schritt von diesen Beobachtungen zu einem gemeinsam genutzten Futterplatz bleibt eine Deutung.[[S2]][[S4]]"
           ]
         }
-      ]
+      ],
+      "en": {
+        "titel": "Who left 130 footprints on nine slabs beside a lake in Gansu?",
+        "untertitel": "In China’s Gansu Province, tiny dinosaur tracks lie beside prints left by birds and pterosaurs. The team counts 130 tracks across just 3.2 square metres. Whether the animals were there at the same time is another question.",
+        "abschnitte": [
+          {
+            "titel": "Three groups in a small area",
+            "absatz": [
+              "The slabs come from the Yanguoxia area in Yongjing County. They preserve tracks from the Early Cretaceous.[[S1]][[S2]] The team assigns seven of the 130 prints to non-avian theropod dinosaurs, 63 to birds and 60 to pterosaurs.[[S2]] These are individual prints. A single animal may leave several as it walks.[[S2]]",
+              "The distribution stands out only when the 63 bird prints and 60 pterosaur prints are added together. That leaves just seven of the 130 tracks for the other dinosaurs.[[S2]] These proportions are of little use for estimating the animals living around the lake. The six steps in the small dinosaur track make this clear. One animal alone would account for almost the entire third group of prints.[[S2]]"
+            ]
+          },
+          {
+            "titel": "A foot less than three centimetres long",
+            "absatz": [
+              "This is particularly clear in six consecutive steps. Each measures only 2.3 to 2.8 centimetres.[[S2]] The team assigns this three-toed trackway to the ichnogenus Minisauripus.[[S2]] The name describes the form of the track. The prints alone cannot reveal which biological dinosaur species walked over the ground.[[S2]]"
+            ]
+          },
+          {
+            "titel": "What the tracks’ proximity suggests",
+            "absatz": [
+              "The researchers propose a lakeshore as the setting. As the water level fell, a feeding area may temporarily have become available to small animals.[[S2]] The distribution of the prints is consistent with this explanation. Whether birds, pterosaurs and small dinosaurs were actually feeding at the same time remains unknown.[[S2]]",
+              "The team also looked for clues in the rock beside the footprints. There, it identified ripple marks and traces of invertebrates.[[S2]] These observations support the idea of a feeding area that was accessible at times. They do not reveal what any individual animal ate there or which of two animals arrived first.[[S2]]"
+            ]
+          },
+          {
+            "titel": "What a tiny footprint can reveal",
+            "absatz": [
+              "A comparison comes from tracks of the same ichnogenus in South Korea’s Jinju Formation. Kyung Soo Kim and his team even described impressions of the skin beneath the feet. The individual fields in the skin pattern measured less than half a millimetre.[[S3]] The pattern was visible across the entire contact surface and in every step of a trackway.[[S3]] A suitable substrate could therefore preserve details in such a small animal far finer than the outlines of its three toes.[[S3]] Gansu raises a different question about how tracks from different groups are positioned relative to one another in a small area.[[S1]][[S2]]"
+            ]
+          },
+          {
+            "titel": "The ground leaves its mark on the track",
+            "absatz": [
+              "An older find from the same area of Gansu shows how strongly the substrate can affect what is preserved. In places, only the claw tips of the hind feet of large long-necked dinosaurs were preserved in the sand.[[S4]] The team explained this by the presence of two layers. The animals walked on soft mud and silt, while their claws penetrated down into the sand beneath as they stepped. Only part of each foot therefore left a mark in this deeper layer.[[S4]] The same close attention is useful for the nine new slabs. The number, shape and arrangement of the prints can be measured. Moving from those observations to the interpretation of a shared feeding area remains an inference.[[S2]][[S4]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "dinosaurierspuren-aus-dem-mittleren-jura-im-stlichen-tibet-entdec-938a3edf2b",
@@ -1744,7 +2846,31 @@
       ],
       "bilder": [],
       "doi": "10.3390/geosciences16110482",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Middle Jurassic dinosaur tracks discovered in eastern Tibet",
+        "untertitel": "Dinosaur tracks from the Middle Jurassic Dabuka Formation have been documented in Chaya County, eastern Tibet. The finds come from Duolongwa village and offer new insights into the palaeobiogeography of south-western China. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "Find circumstances and geological setting",
+            "absatz": [
+              "The Changdu Basin in eastern Tibet is considered an important Jurassic dinosaur habitat, but reliable fossil reports from the region have so far been rare.[[S1]] The newly described Duolongwa site contains two separate track-bearing layers which, according to sedimentological analyses, represent a fluvial depositional system of river-channel and floodplain deposits.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Description of the track-bearing layers",
+            "absatz": [
+              "The lower layer, DLW1, contains theropod trackways assigned to the ichnogroup Eubrontidae (morphotype 1). The estimated dimensions of the trackmakers are a hip height of 0.98 to 1.71 metres and a body length of 2.59 to 4.48 metres. Gasosaurus constructus is named as the most likely trackmaker.[[S1]] The upper layer, DLW2, contains sauropod trackways classified as Brontopodus isp. (morphotype 2). The estimated hip height is 2.96 metres and body length about 10.94 metres, and the tracks are attributed to juvenile animals from the Shunosaurus–Mamenchisaurus fauna.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Palaeobiogeographical significance",
+            "absatz": [
+              "The site documents close faunal connections between eastern Tibet and contemporaneous dinosaur faunas in Sichuan and Yunnan.[[S1]] This finding supports the hypothesis of faunal exchange within south-western China during the Middle Jurassic, although the available abstract does not allow more detailed claims about the precise migration history.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "nyana-rooiwalensis-fr-her-sauropodomorpher-mit-gut-erhaltenem-sch-4458f74389",
@@ -1792,7 +2918,31 @@
       ],
       "bilder": [],
       "doi": "10.1098/rsos.261002",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Nyana rooiwalensis from South Africa preserves a rare early sauropodomorph skull",
+        "untertitel": "A newly described dinosaur from the Late Triassic of South Africa’s Eastern Cape provides the first nearly complete skull from the Lower Elliot Formation. The find substantially adds to the previously sparse record of Triassic sauropodomorphs on the African continent. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "The find and its description",
+            "absatz": [
+              "Nyana rooiwalensis is a newly identified early-diverging sauropodomorph. Its holotype includes postcranial bone material as well as a braincase, palate and scleral rings.[[S1]] Triassic skull material from this group was previously known mainly from Argentina, Brazil and Europe. From southern Africa, only Mbiresaurus and Kholumolumo had previously yielded skull remains, and these were fragmentary.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Growth and body size",
+            "absatz": [
+              "Body mass estimates indicate about 400 kilograms, but osteohistological analyses show no more than two lines of arrested growth and a characteristic periosteal surface, pointing to an early ontogenetic stage.[[S1]] The abstract interprets these findings as evidence that the capacity for rapid growth arose early within Sauropodomorpha, a trait viewed as a precursor to the later gigantism of sauropods.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Phylogenetic classification",
+            "absatz": [
+              "Phylogenetic analyses place Nyana either as the sister taxon of the North American Sarahsaurus or of the South African Ngwevu, and classify it either as an early-diverging massopod or within Massospondylidae.[[S1]] As only an abstract is available, the methodological details of these analyses cannot be assessed here."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "zahnspuren-auf-hadrosaurier-jochbeinen-aus-der-oberkreide-alberta-eeee037a9a",
@@ -1828,7 +2978,25 @@
       ],
       "bilder": [],
       "doi": "10.1017/jpa.2026.10254",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Tooth marks on hadrosaur cheekbones from the Late Cretaceous of Alberta",
+        "untertitel": "A systematic study of 148 hadrosaur cheek bones (jugals) from the Late Cretaceous of Alberta found tooth marks on a substantial proportion of the bones. The study offers new clues to how Cretaceous carnivores fed on carcasses. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "Data and findings",
+            "absatz": [
+              "The authors examined jugals from several Late Cretaceous formations in Canada and found a total of 48 tooth marks on 20 of the 148 bones (13.6%).[[S1]] The marks were located exclusively on the lateral surface. Forty per cent lay in the middle part of the jugal body, and they showed no preferred orientation.[[S1]] Isolated finds had tooth marks more often than material from bonebeds, while articulated or associated specimens rarely showed them.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Interpretation and limitations",
+            "absatz": [
+              "According to the abstract, the frequency of the marks is comparable to tooth-mark frequencies in modern mammalian carnivores.[[S1]] The authors consider the marks likely to have formed after death, but it remains unclear whether the jugal body was exposed to reach the underlying adductor muscle or whether extraoral tissues were removed.[[S1]] Two specimens with healed, longitudinal marks of unknown origin were also documented.[[S1]] The present account is based solely on the published abstract. The full study was not reviewed."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "knochengewebe-als-fenster-in-die-biologie-der-sauropodomorphen-12ccb1f446",
@@ -1864,7 +3032,25 @@
       ],
       "bilder": [],
       "doi": "10.5710/peapa.30.07.2026.583",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Bone tissue offers a window into sauropodomorph biology",
+        "untertitel": "Sauropodomorph dinosaurs are among the most intensively studied dinosaur groups, as they include the largest known land-dwelling vertebrates. A 2026 review summarises current research on the palaeobiology of this group using bone and tooth microstructures. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "Methods and topics",
+            "absatz": [
+              "The article treats osteological and dental histology as a central source of evidence.[[S1]] According to the abstract, it covers, among other topics, age estimation, growth rates, growth dynamics, life histories, ontogenetic stages, skeletal element formation, soft-tissue reconstructions, palaeopathologies, palaeocytology, and tooth implantation and replacement rates.[[S1]] The paper also includes an extensive literature review of previously published histological studies on sauropodomorphs.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Context and limitations",
+            "absatz": [
+              "As only an abstract is available, neither individual findings nor the methods used in the underlying studies can be assessed.[[S1]] The authors describe their synthesis as bringing together the main advances that palaeohistology has made in understanding sauropodomorph palaeobiology.[[S1]] The abstract does not provide specific findings for individual species or time periods, so none are claimed here.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "argentinien-dinosaurierfaehrten-unter-der-trittflaeche",
@@ -1906,7 +3092,31 @@
           "titel": "López-Isla et al. (2026), Palaeobiodiversity and Palaeoenvironments",
           "umfang": "Öffentliches Abstract auf der Verlagsseite, 3. November 2026"
         }
-      ]
+      ],
+      "en": {
+        "titel": "Why can a dinosaur track look sharper below the surface?",
+        "untertitel": "In north-western Argentina, researchers found at least 36 three-toed footprints. Some were more clearly defined in the layer beneath the trodden surface than at the surface itself. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "Seven layers across about 1.2 metres",
+            "absatz": [
+              "Gabriel R. López-Isla and his team examined a 33-metre-thick rock section at the Huichaira site in the Yacoraite Formation.[[S1]] The tracks cluster near its base. Within a section about 1.2 metres thick, the researchers found seven superimposed limestone layers bearing footprints.[[S1]] They used photogrammetry to record the shape of the prints and examined the rock at the actual contact surface in detail.[[S1]]"
+            ]
+          },
+          {
+            "titel": "How a footstep affects deeper layers",
+            "absatz": [
+              "A comparison between two adjacent layers proved particularly informative. A foot landed on the third layer from the bottom. The pressure also deformed the material in the second layer.[[S1]] There, some contours were more sharply defined than at the point touched by the foot.[[S1]] The team attributes this difference to how firmly the water-saturated sediments held together.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Which animals walked there",
+            "absatz": [
+              "The study assigns one track shape to Hadrosauropodus. It provides further evidence for duck-billed dinosaurs in the latest Cretaceous of north-western Argentina.[[S1]] Other prints resemble theropod footprints. The identification of some of the three-toed tracks remains open.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "fleischrei-en-wie-adler-experiment-zeigt-wie-theropoden-fra-en-c2b854f17b",
@@ -1972,7 +3182,49 @@
       ],
       "bilder": [],
       "doi": "10.1111/pala.70096",
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "An experiment suggests theropods tore flesh like eagles",
+        "untertitel": "Researchers at the University of Reading and the University of Illinois Urbana-Champaign used a purpose-built machine to investigate how the teeth of carnivorous dinosaurs worked during feeding. Their experiments suggest that pulling the teeth diagonally backwards through flesh was much more efficient than biting straight down. The study appeared in the journal Palaeontology on 26 November 2026.",
+        "abschnitte": [
+          {
+            "titel": "Steak-knife teeth under investigation",
+            "absatz": [
+              "Theropods are the dinosaur group that includes Allosaurus and Velociraptor, as well as living birds.[[S1]] Many had flat, backward-curving teeth with serrated front and rear edges, shaped rather like steak knives.[[S1]] Although these distinctive teeth have long been known, their cutting performance had not previously been tested physically. According to the news report, the published study is the first such experiment.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The DinoSAW machine",
+            "absatz": [
+              "To investigate the question experimentally, the team built a new device called DinoSAW.[[S1]] The machine pressed a replica Allosaurus tooth either straight down or diagonally backwards into ballistic gel, a material often used to simulate flesh.[[S1]] Sensors measured the forces involved, while the gel’s response was filmed under polarised light to reveal internal stress patterns.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Experimental results: pulling requires less force",
+            "absatz": [
+              "The measurements showed a clear difference between the two directions of movement. The average peak force was about 14 newtons when pulling diagonally backwards, compared with about 21.4 newtons for a vertical bite, a reduction in force of roughly one third.[[S1]] Pulling backwards also distributed stress more evenly through the gel, while the vertical bite produced bright, concentrated flashes of stress.[[S1]] The researchers attribute this difference to tooth geometry. A vertical bite uses only the front edge, whereas pulling backwards follows the tooth’s curve and engages both serrated edges at once.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Comparison with living animals and fossil traces",
+            "absatz": [
+              "The researchers relate the results to observations of living animals. Birds of prey, as living theropods, and Komodo dragons, the only living reptiles with similarly shaped teeth, feed in comparable ways.[[S1]] Fossil bite marks on dinosaur bones also often show groove-like traces, suggesting that teeth were dragged across the surface.[[S1]] Together, these findings challenge an earlier hypothesis that theropods first bit down vertically and then pulled. The new experiment suggests that pulling probably produced both penetration and the cut.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Limits of interpretation",
+            "absatz": [
+              "The researchers themselves emphasise that the behaviour of extinct animals cannot be observed directly.[[S1]] Physical and engineering methods can distinguish more efficient from less efficient behaviours and thus identify more likely scenarios, but the conclusions remain interpretative.[[S1]] This account is based on the published news report. The full study text was not reviewed for this article.[[S1]]"
+            ]
+          },
+          {
+            "titel": "What comes next",
+            "absatz": [
+              "The team plans to use the DinoSAW apparatus for other tooth and movement types, including the blade-like incisors of extinct sabre-toothed cats.[[S1]] The study was led by Manabu Sakamoto of the University of Reading, with Philip Anderson of the University of Illinois Urbana-Champaign as a co-author.[[S1]] The results were published in Palaeontology under DOI 10.1111/pala.70096.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "erste-sauropodomorpha-spuren-der-sp-ten-trias-aus-s-dostasien-0ad4dc728b",
@@ -2008,7 +3260,25 @@
       ],
       "bilder": [],
       "doi": "10.3390/d18110716",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "The first Late Triassic sauropodomorph tracks from South-East Asia",
+        "untertitel": "Researchers describe dinosaur tracks from north-eastern Thailand that are considered the oldest known sauropodomorph trackways in South-East Asia. The find comes from Norian fluvial to lacustrine deposits and provides new clues to the early geographic spread of this dinosaur group across the supercontinent Pangaea. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "Description of the site and material",
+            "absatz": [
+              "The so-called Tad Yai assemblage comprises 49 individual prints forming three trackways preserved in situ, including 15 manus–pes pairs.[[S1]] The footprints show elongated oval pes impressions and rounded to slightly crescent-shaped manus impressions, positioned anteromedially relative to the pes.[[S1]] Individual toe impressions are not preserved. The trackways have a wide gauge and moderate heteropody.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Classification and significance",
+            "absatz": [
+              "On the basis of the consistent manus–pes relationship and trackway geometry, the authors assign the material to a basal sauropodomorph group, although they cannot name a genus.[[S1]] A global comparison with tracks of similar age from Gondwana and Laurasia shows that the Tad Yai tracks have an unusual combination of wide gauge and moderate heteropody.[[S1]] The find extends the known distribution of quadrupedal sauropodomorphs to the Indochina Block and, according to the abstract, provides evidence of an early dispersal of these dinosaurs across eastern Pangaea.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "schnabelr-tsel-gel-st-italiens-entenschnabel-dinosaurier-hatte-ei-c36b41e645",
@@ -2068,7 +3338,49 @@
       ],
       "bilder": [],
       "doi": "10.1098/rsos.260392",
-      "mindestwoerter": 300
+      "mindestwoerter": 300,
+      "en": {
+        "titel": "Italy’s duck-billed dinosaur had a bird-like keratin beak",
+        "untertitel": "A research team has reassessed the mouth structure of Tethyshadros insularis using micro-CT scans. What for decades was thought to be a set of exposed bony spikes was, according to the new study, the internal framework of a complex keratin beak. The study appeared in Royal Society Open Science.",
+        "abschnitte": [
+          {
+            "titel": "An unusual dinosaur from northern Italy",
+            "absatz": [
+              "Tethyshadros insularis is a hadrosauroid whose fossils were recovered at the Villaggio del Pescatore site near Trieste.[[S1]] For more than 15 years, it has been among the most unusually reconstructed members of its group because the tip of its upper jaw has three forward-pointing bony projections on each side.[[S1]] These were long interpreted as visible ‘spikes’ or tooth-like beak ornaments.[[S1]]"
+            ]
+          },
+          {
+            "titel": "New imaging without damaging the fossils",
+            "absatz": [
+              "Researchers from the University of Bologna, Elettra Sincrotrone Trieste, University College London and Freie Universität Berlin used high-resolution X-ray microtomography at the TomoLab facility of Elettra Sincrotrone Trieste.[[S1]] They examined three specimens, including the holotype ‘Antonio’.[[S1]] The method made it possible to trace channels, some less than a millimetre in diameter, that are invisible from the outside, without damaging the fragile fossils.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Spikes as an internal framework, not external ornaments",
+            "absatz": [
+              "The scans showed that the supposed spikes were not visible externally while the animal was alive, but formed the bony support framework for a larger, deeply set keratin beak (rhamphotheca).[[S1]] The beak was richly supplied with blood vessels and sensory tissue and was structurally similar to modern bird beaks.[[S1]] Digital 3D reconstructions revealed a complex neurovascular system that supplied the rapidly growing keratin sheath and supported tactile organs similar to those of living birds.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Several physiological functions",
+            "absatz": [
+              "According to the report, the beak served several purposes at once. It compensated for mechanical wear from abrasive, soil-laden vegetation, acted as a tactile sensory organ while feeding and functioned as a heat exchanger, carrying body heat away before cooled blood flowed back to the braincase.[[S1]] The research team sees this combination as a possible factor in the evolutionary success of duck-billed dinosaurs, particularly as their body sizes increased.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Revised body-size estimate",
+            "absatz": [
+              "The study also reassessed specimen SC 57026 (‘Secundus’).[[S1]] It suggests that adult Tethyshadros individuals reached 5.2 to 5.9 metres in length.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Context and limitations",
+            "absatz": [
+              "The Villaggio del Pescatore fossils are considered among Europe’s most complete dinosaur finds. According to the report, the new results show that even specimens studied for years can still yield unexpected information.[[S1]] As the underlying study was not reviewed in full, all findings mentioned here refer solely to the press release. This article does not cover further interpretations of the animal’s behaviour or ecology beyond the reported findings.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "spurenfossilien-aus-colorado-beleuchten-die-erholung-nach-dem-mas-4bca6c6651",
@@ -2128,7 +3440,49 @@
       ],
       "bilder": [],
       "doi": "10.24872/rmgjournal.61.2.85",
-      "mindestwoerter": 450
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Trace fossils from Colorado reveal how life recovered after the mass extinction",
+        "untertitel": "Thousands of trace fossils from Corral Bluffs, Colorado, offer a glimpse of ecosystem recovery after the mass extinction at the Cretaceous–Palaeogene boundary 66 million years ago. A new study in Rocky Mountain Geology, led by Anthony Martin of Emory University, assesses nests, burrows, root traces and damaged leaves. The findings concern vertebrates, invertebrates, plants and fungi alike.",
+        "abschnitte": [
+          {
+            "titel": "The impact and its consequences",
+            "absatz": [
+              "66 million years ago, an asteroid about 10 kilometres wide struck the shallow seas off the Yucatán Peninsula.[[S1]] The impact triggered massive earthquakes and tsunamis, sent huge quantities of dust and ash into the atmosphere, and temporarily heated Earth’s surface to extreme temperatures, followed by years of darkness that blocked sunlight.[[S1]] An estimated 75 per cent of all animal and plant species subsequently became extinct.[[S1]]"
+            ]
+          },
+          {
+            "titel": "The Corral Bluffs site",
+            "absatz": [
+              "The area east of Colorado Springs has extensive exposed rock layers that document the transition from the end of the Cretaceous into the early Palaeogene.[[S1]] When these deposits formed, the region lay just above sea level in a subtropical climate of floodplains and ponds.[[S1]] More than a thousand vertebrate body fossils and thousands of leaf and pollen fossils had already been recovered there and studied by scientists at the Denver Museum of Nature and Science.[[S1]] For the current study, the team brought in Martin as an ichnologist to analyse and interpret the trace fossils systematically.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Nests, resting hollows and burrows",
+            "absatz": [
+              "Among the outstanding finds are structures interpreted as reptile burrow nests, which may be the first interpreted fossil reptile burrow nests from the Cenozoic.[[S1]] The best-preserved example is a turtle nest about 62 centimetres wide and 56 centimetres deep, suggesting an animal about the size of a large modern snapping turtle.[[S1]] The study also documents resting hollows, or body impressions, probably made by small crocodilians or turtles about 70 centimetres long.[[S1]] According to the report, these formed when animals burrowed into soft mud and the depressions were later covered by sand.[[S1]] Vertical burrows may have been made by crocodilians, while horizontal structures may have been made by turtles, which still display similar behaviour today.[[S1]] Invertebrates also left traces. Horizontal burrows with characteristic backfill may have been made by beetles or cicadas, while vertical structures in river sediments may have been made by aquatic insect larvae.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Traces on bones",
+            "absatz": [
+              "Several alligatorid skulls show different kinds of bone modification.[[S1]] Circular boreholes at the base of one skull were attributed to the larvae of dermestid beetles, flesh-eating insects that are still widespread today.[[S1]] Another alligatorid skull had pits and grooves around the snout, which vertebrate palaeontologist Emily Lessner interpreted as healed bite wounds inflicted by another alligatorid during a territorial fight.[[S1]] The healed wounds show that the animal survived the encounter.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Plant traces and insect feeding",
+            "absatz": [
+              "Palm root traces show where individual trees once stood, as the roots grew through sediment and underlying fossilised leaves.[[S1]] Most fossil palm leaves bear insect feeding marks as well as damage from pathogens such as fungi.[[S1]] Visible traces include marginal feeding, surface feeding, punctures made by insects with piercing-sucking mouthparts, and leaf-miner tunnels.[[S1]] The pattern of feeding traces over time suggests that the diversity of insect feeding on plants declined sharply immediately after the extinction and then recovered gradually.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Significance and limitations of the findings",
+            "absatz": [
+              "According to the report, a strength of the study is the exceptional range of trace-makers it documents, including vertebrates, invertebrates, plants and fungi.[[S1]] The trace fossils complement the site’s existing body fossils and reveal organisms not represented in the body-fossil record.[[S1]] Some interpretations remain explicitly tentative because comparative material is lacking. One example is the identification of a mineral concretion as a possible cololite, or an animal’s intestinal contents.[[S1]] The underlying study was not available in full. The findings presented here are based on Emory University’s press release.[[S1]]"
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "die-lone-ranger-f-hrte-schrittweise-analyse-eines-158-meter-lange-fbd4fb0b8c",
@@ -2170,7 +3524,31 @@
       ],
       "bilder": [],
       "doi": "10.3390/geosciences16120507",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Tracing a theropod’s steps along the 158-metre Lone Ranger trackway",
+        "untertitel": "The so-called Lone Ranger trackway in Dinosaur Valley State Park, Texas, is considered the longest documented theropod trackway along the Paluxy River. A study analysed it step by step to test whether movement was uniform along its entire length. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "Data and approach",
+            "absatz": [
+              "For the analysis, publicly available georeferenced track overlays from the Texas Parks and Wildlife Department were imported into a scale-accurate digital workspace.[[S1]] Of an estimated 188 footprints, 158 are preserved, extending over 158 metres.[[S1]] The abstract describes the method, but the full study was not consulted here."
+            ]
+          },
+          {
+            "titel": "Observations about movement",
+            "absatz": [
+              "Stride length varies from 0.71 to 2.60 metres, with a slightly higher mean in the second section (LR-2), at 1.89 metres, than in the first (LR-1), at 1.65 metres.[[S1]] The trackway is almost straight (straightness index 0.957), but changes direction by about 6° between successive steps.[[S1]] According to the authors, a relative stride-length value of 0.50 to 1.83 indicates walking throughout, regardless of differing estimates of hip height.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Scope of the results",
+            "absatz": [
+              "According to the abstract, the study shows that long trackways can distinguish sustained patterns of movement from local variation.[[S1]] It also highlights archived georeferenced datasets as a reusable basis for quantitative ichnology.[[S1]] The abstract provides no statements about the causes of the variations or the animal’s behaviour, so none are added here."
+            ]
+          }
+        ]
+      }
     },
     {
       "slug": "supkwa-santanderensis-neuer-meeresreptil-fund-aus-der-unterkreide-d0aaded059",
@@ -2212,7 +3590,31 @@
       ],
       "bilder": [],
       "doi": "10.1093/zoolinnean/zlag137",
-      "mindestwoerter": 110
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Supkwa santanderensis is a new marine reptile from Colombia’s Lower Cretaceous",
+        "untertitel": "According to the study abstract, a new thalattosuchian fossil from Colombia offers clues to relationships among Lower Cretaceous crocodylomorphs from South America, North America and Europe. It is the first record of a metriorhynchoid from northern South America for this period. This account is based on the published study abstract.",
+        "abschnitte": [
+          {
+            "titel": "The find and its description",
+            "absatz": [
+              "The new species Supkwa santanderensis is known from an almost complete skull.[[S1]] Diagnostic features include procumbent front teeth, a lobed anterior frontal process, a strongly convex dorsal margin of the temporal fenestra and unornamented skull bones.[[S1]] Its estimated body length is about three metres, within the size range of other known metriorhynchids.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Phylogenetic classification",
+            "absatz": [
+              "The phylogenetic analysis in the abstract supports a distinct South American radiation of Rhacheosaurini, considered the sister group of a parallel European radiation.[[S1]] According to the abstract, these results are consistent with several earlier studies, and the taxonomic nomenclature has been updated accordingly.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Limitations",
+            "absatz": [
+              "As only a short version of the abstract was available for this article, the methods, datasets and further interpretations in the full study cannot be assessed here.[[S1]]"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

@@ -454,8 +454,8 @@
       "publikation": "/publikationen/fossiler-speiballen-wie-plesiosaurier-ihren-verdauungsabfall-an-d-49081c54bd/"
     },
     {
-      "titel": "Geheilte Rippenfraktur aus dem bekanntesten T.-rex-Skelett bewahrt 66 Millionen Jahre alte Blutgefäße",
-      "zusammenfassung": "Forschende haben in einem fossilen Rippenknochen des Tyrannosaurus rex „Scotty“ ein Netzwerk mineralisierter Blutgefäße nachgewiesen, das sich offenbar zum Zeitpunkt des Todes noch im Heilungsprozess befand. Zur Untersuchung wurden Neutronen- und Röntgenbildgebung kombiniert, ohne das Fossil zu beschädigen.",
+      "titel": "Was eine gebrochene Rippe des T. rex Scotty über ihre Heilung verrät",
+      "zusammenfassung": "Als der Tyrannosaurus rex Scotty starb, war eine gebrochene Rippe erst teilweise verheilt. Eisenreiche Strukturen an der Bruchstelle deuten darauf hin, dass sich dort während der Heilung neue Blutgefäße gebildet hatten. Das Team deutet die Strukturen als mineralische Abgüsse.",
       "quelle": "ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/09/260922005709.htm",
       "datum": "2026-09-22",
@@ -464,7 +464,8 @@
       "relevant": true,
       "relevanz_kategorie": "dinosaur",
       "relevanz_begruendung": "Zentrale Studie über Scotty, einen Tyrannosaurus rex, mit Fokus auf geheilte Rippenfraktur und konservierte Blutgefäße. Dinosaurierbiologie und Fossilienforschung sind das Kernthema der Meldung.",
-      "publikation": "/publikationen/geheilte-rippenfraktur-aus-dem-bekanntesten-t-rex-skelett-bewahrt-e74808e109/"
+      "publikation": "/publikationen/geheilte-rippenfraktur-aus-dem-bekanntesten-t-rex-skelett-bewahrt-e74808e109/",
+      "study_datum": "2025-07-04"
     },
     {
       "titel": "Isotopenanalyse deutet auf rund 36 Grad Körpertemperatur bei T. rex hin",

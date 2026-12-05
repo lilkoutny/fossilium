@@ -1,0 +1,342 @@
+{
+  "title": {
+    "de": "Fossilium – Das Lexikon der Dinosaurier",
+    "en": "Fossilium – The Dinosaur Encyclopaedia"
+  },
+  "strap": {
+    "de": "Das freie Lexikon der Dinosaurier",
+    "en": "The free dinosaur encyclopaedia"
+  },
+  "map": {
+    "de": "Weltkarte",
+    "en": "World map"
+  },
+  "research": {
+    "de": "Forschung",
+    "en": "Research"
+  },
+  "journey": {
+    "de": "Fossilium · Feldnotizen",
+    "en": "Fossilium · Field notes"
+  },
+  "hero": {
+    "de": "Urzeit.<br>Ganz nah.",
+    "en": "Prehistory.<br>Up close."
+  },
+  "intro": {
+    "de": "Dinosaurier, Fundorte und neue Forschung – verständlich erzählt und direkt auf der Karte entdeckt.",
+    "en": "Meet the dinosaurs, explore where their fossils were found and discover the latest research."
+  },
+  "dexOpen": {
+    "de": "Dinodex öffnen",
+    "en": "Open the Dinodex"
+  },
+  "read": {
+    "de": "Forschung lesen",
+    "en": "Explore the research"
+  },
+  "daily": {
+    "de": "Triceratops-Porträt öffnen",
+    "en": "Open the Triceratops profile"
+  },
+  "dailySuffix": {
+    "de": "-Porträt öffnen",
+    "en": " profile"
+  },
+  "art": {
+    "de": "Künstlerische Rekonstruktion: ",
+    "en": "Artist’s reconstruction of "
+  },
+  "periodSuffix": {
+    "de": "d.zeit+\"zeit\"",
+    "en": "d.zeit"
+  },
+  "period": {
+    "de": "Kreidezeit",
+    "en": "Cretaceous"
+  },
+  "mapTitle": {
+    "de": "Wo die Dinosaurier gefunden wurden",
+    "en": "Where dinosaur fossils were found"
+  },
+  "mapIntro": {
+    "de": "Von Montana bis Liaoning: Entdecke die schematischen Fundregionen hinter den Fossilien. Wähle einen Fundpunkt oder einen Namen und erfahre mehr über seine Geschichte.",
+    "en": "From Montana to Liaoning, explore the regions where the fossils came to light. Pick a point or a name to discover its story."
+  },
+  "atlas": {
+    "de": "Atlas der Fundorte",
+    "en": "Fossil site atlas"
+  },
+  "siteCount": {
+    "de": " Entdeckungen",
+    "en": " discoveries"
+  },
+  "sites": {
+    "de": "Die Fundorte der Dinosaurier",
+    "en": "Dinosaur fossil sites"
+  },
+  "mapDesc": {
+    "de": "Weltkarte mit auswählbaren Fundorten. Die Namen neben der Karte öffnen dieselben Artikel.",
+    "en": "World map with selectable fossil sites. The names alongside the map open the same profiles."
+  },
+  "region": {
+    "de": "Heutige Kontinente · Fundregionen schematisch",
+    "en": "Present-day continents · Approximate fossil locations"
+  },
+  "near": {
+    "de": "Nahe Punkte zur Auswahl versetzt",
+    "en": "Nearby markers are offset for easier selection"
+  },
+  "discoverSites": {
+    "de": "Fundorte entdecken",
+    "en": "Explore fossil sites"
+  },
+  "chooseStory": {
+    "de": "Wähle eine Geschichte.",
+    "en": "Choose a story."
+  },
+  "eras": {
+    "de": "Erdzeitalter",
+    "en": "Geological periods"
+  },
+  "triassic": {
+    "de": "Trias",
+    "en": "Triassic"
+  },
+  "jurassic": {
+    "de": "Jura",
+    "en": "Jurassic"
+  },
+  "cretaceous": {
+    "de": "Kreide",
+    "en": "Cretaceous"
+  },
+  "mapSource": {
+    "de": "Kartendaten:",
+    "en": "Map data from"
+  },
+  "researchHeading": {
+    "de": "Aus der Forschung",
+    "en": "Latest research"
+  },
+  "viewAll": {
+    "de": "Alle Meldungen anzeigen",
+    "en": "Show all stories"
+  },
+  "archiveTitle": {
+    "de": "Alle bisherigen Meldungen",
+    "en": "Research archive"
+  },
+  "sorted": {
+    "de": "Nach Datum sortiert – die neuesten zuerst.",
+    "en": "Newest stories first."
+  },
+  "find": {
+    "de": "Dino suchen …",
+    "en": "Find a dinosaur …"
+  },
+  "findLabel": {
+    "de": "Dinosaurier suchen",
+    "en": "Search for dinosaurs"
+  },
+  "timeFilter": {
+    "de": "Nach Zeitalter filtern",
+    "en": "Filter by period"
+  },
+  "all": {
+    "de": "Alle",
+    "en": "All"
+  },
+  "dietFilter": {
+    "de": "Nach Ernährung filtern",
+    "en": "Filter by diet"
+  },
+  "meat": {
+    "de": "Fleischfresser",
+    "en": "Carnivore"
+  },
+  "plants": {
+    "de": "Pflanzenfresser",
+    "en": "Herbivore"
+  },
+  "both": {
+    "de": "Allesfresser",
+    "en": "Omnivore"
+  },
+  "meatShort": {
+    "de": "Fleisch",
+    "en": "Meat"
+  },
+  "plantShort": {
+    "de": "Pflanzen",
+    "en": "Plants"
+  },
+  "allShort": {
+    "de": "Allesfresser",
+    "en": "Omnivore"
+  },
+  "empty": {
+    "de": "Kein Dinosaurier gefunden. Andere Suche versuchen?",
+    "en": "No matches. Try another name, location or filter."
+  },
+  "close": {
+    "de": "Großansicht schließen",
+    "en": "Close enlarged image"
+  },
+  "footer": {
+    "de": "Fossilium · Künstlerische Rekonstruktionen · Fakten nach bestem Wissen zusammengestellt",
+    "en": "Fossilium · Artistic reconstructions · Based on the best evidence available to us"
+  },
+  "zoom": {
+    "de": "Großansicht öffnen",
+    "en": "Enlarge image"
+  },
+  "openProfile": {
+    "de": "Artikel öffnen",
+    "en": "Open profile"
+  },
+  "missingImage": {
+    "de": "Bild nicht verfügbar:",
+    "en": "Image unavailable"
+  },
+  "siteAria": {
+    "de": ", Fundort ",
+    "en": ", fossil site "
+  },
+  "dinoCount": {
+    "de": "· ${treffer.length} von ${DINOS.length} Dinos",
+    "en": "· ${treffer.length} of ${DINOS.length} dinosaurs"
+  },
+  "overview": {
+    "de": "‹ Zurück zur Übersicht",
+    "en": "‹ Back to overview"
+  },
+  "bread": {
+    "de": "DINODEX / PORTRÄT ",
+    "en": "DINODEX / PROFILE "
+  },
+  "of": {
+    "de": " VON ",
+    "en": " OF "
+  },
+  "imageOf": {
+    "de": "Bild von ",
+    "en": "Image of "
+  },
+  "zoomHint": {
+    "de": "Bild anklicken für Großansicht",
+    "en": "Select the image to enlarge it"
+  },
+  "age": {
+    "de": "Zeitalter",
+    "en": "Period"
+  },
+  "diet": {
+    "de": "Ernährung",
+    "en": "Diet"
+  },
+  "length": {
+    "de": "Länge",
+    "en": "Length"
+  },
+  "weight": {
+    "de": "Gewicht",
+    "en": "Weight"
+  },
+  "facts": {
+    "de": "Das wissen wir",
+    "en": "What we know"
+  },
+  "sources": {
+    "de": "Quellen",
+    "en": "Sources"
+  },
+  "dinoWorld": {
+    "de": "Seine Welt",
+    "en": "Its world"
+  },
+  "regionDesc": {
+    "de": "Heutige Lage der schematischen Fundregion",
+    "en": "Approximate fossil site on a present-day map"
+  },
+  "openMap": {
+    "de": "Auf der Weltkarte entdecken",
+    "en": "View on the world map"
+  },
+  "next": {
+    "de": "Weiterentdecken",
+    "en": "Keep exploring"
+  },
+  "prevProfile": {
+    "de": "Vorheriges Porträt",
+    "en": "Previous profile"
+  },
+  "nextProfile": {
+    "de": "Nächstes Porträt",
+    "en": "Next profile"
+  },
+  "dateLocale": {
+    "de": "de-DE",
+    "en": "en-GB"
+  },
+  "unknown": {
+    "de": "Datum nicht angegeben",
+    "en": "Date unavailable"
+  },
+  "unchecked": {
+    "de": "ungeprüft",
+    "en": "unchecked"
+  },
+  "readArticle": {
+    "de": "Zur Publikation",
+    "en": "Read article"
+  },
+  "original": {
+    "de": "Originalartikel bei",
+    "en": "Original article at"
+  },
+  "few": {
+    "de": "Bisher ${alle.length} ${alle.length===1 ? \"Meldung\" : \"Meldungen\"} verfügbar.",
+    "en": "${alle.length} ${alle.length===1 ? \"story\" : \"stories\"} available."
+  },
+  "shown": {
+    "de": "${vorschau.length} aktuelle · ${alle.length} insgesamt",
+    "en": "${vorschau.length} latest · ${alle.length} in total"
+  },
+  "partial": {
+    "de": "Das vollständige Archiv ist gerade nicht erreichbar. Hier siehst du die verfügbaren Meldungen.",
+    "en": "The full archive is temporarily unavailable. These stories are still available."
+  },
+  "hideArchive": {
+    "de": "Liste wieder schließen",
+    "en": "Close the list"
+  },
+  "unavailable": {
+    "de": "News nicht erreichbar",
+    "en": "News unavailable"
+  },
+  "invalidNews": {
+    "de": "Ungültige Meldungsliste",
+    "en": "Invalid news feed"
+  },
+  "noManifest": {
+    "de": "Publikationsliste nicht erreichbar",
+    "en": "Article index unavailable"
+  },
+  "latest": {
+    "de": "Neueste Meldung vom ",
+    "en": "Latest story · "
+  },
+  "noStories": {
+    "de": "Für den aktuellen Stand liegen keine passenden Paläo-Meldungen vor. Die News werden täglich aktualisiert.",
+    "en": "There are no matching palaeontology stories at the moment. We check for new research every day."
+  },
+  "newsDown": {
+    "de": "Die Paläo-News sind gerade nicht erreichbar. Bitte später erneut versuchen.",
+    "en": "The research feed is temporarily unavailable. Please try again later."
+  },
+  "dailyPrefix": {
+    "de": "",
+    "en": "Open "
+  }
+}

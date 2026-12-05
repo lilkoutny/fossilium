@@ -239,13 +239,23 @@ def write_article(candidate, source):
     text = call_claude({
         "task": f"Schreibe einen eigenständigen deutschen Fossilium-Artikel mit etwa {target} Wörtern, gegliedert in {'zwei bis vier' if candidate.get('journal_abstract') else 'vier bis sechs'} Abschnitte. Der Umfang richtet sich nach dem belegten Inhalt; kurze Quellen nicht künstlich mit Spekulation verlängern. Eigene Darstellung, keine Übersetzung Absatz für Absatz und keine Wiederholungen. Jede Tatsachenbehauptung direkt nach dem Satz mit [[S1]] belegen. Jeden Absatz mit einem Quellenverweis abschließen. Beobachtungen, Interpretation und Grenzen trennen. Keine erfundenen Daten, Zitate oder Hintergründe. Keine neuen Aussagen über Stabilität, Ernährung oder Verhalten, wenn diese nicht in der Quelle stehen. Sensationsbehauptungen nicht verstärken. Keine wörtlichen Zitate. {'Die Quelle ist ein Abstract; behaupte NICHT, den Volltext oder die Studie vollständig gelesen zu haben.' if candidate.get('journal_abstract') else 'Die Quelle ist eine Nachricht; behaupte NICHT, die Studie gelesen zu haben.'} Keine Bilder. Personen ohne unbelegte Geschlechtszuordnung benennen.",
         "format": f"Erste Zeile: # Eigener deutscher Titel. Dann 2 bis 3 Sätze kurze Zusammenfassung. Danach {'zwei bis vier' if candidate.get('journal_abstract') else 'sechs'} Abschnitte, jeweils beginnend mit ## Abschnittstitel. Absatztrennung durch Leerzeilen. Nur diese Markdown-Überschriften, keine Listen, Tabellen oder Hervorhebungen. Kein JSON und kein Quellenverzeichnis; diese erstellt das System.",
+        "translation": ("Nach dem vollständigen deutschen Artikel schreibe auf eine eigene Zeile genau ===EN===. "
+            "Danach übersetze deinen gesamten Fossilium-Artikel in natürliches britisches Englisch, "
+            "im identischen Markdown-Format: # Titel, Zusammenfassung und ## Überschriften. "
+            "Bewahre die Zahl der Absätze und Sätze, alle Zahlen, Namen, Unsicherheiten "
+            "und in jedem Absatz exakt dieselben [[S1]]-Belege nach denselben Sätzen. "
+            "Keine zusätzlichen Titel, Markierungen oder Quellen. Verändere keine Fakten."),
         "source": source}, model="claude-sonnet-4-6", as_text=True)
     try:
-        return {**decision, "article": parse_article_text(text)}
+        parts = re.split(r"(?mi)^[ \t]*={2,}\s*EN\s*={2,}[ \t]*$", text)
+        response = {**decision, "article": parse_article_text(parts[0])}
+        if len(parts) == 2:
+            response["en"] = parse_article_text(parts[1])
+        return response
     except ValueError:
         return {**decision, "article": {}, "raw_draft": text}
 
-def build_article(response, candidate, source, today):
+def build_article(response, candidate, source, today, *, require_english=False):
     if not isinstance(response, dict) or response.get("relevant") is not True or response.get("category") not in CATEGORIES: raise ValueError("Keine bestätigte Artikelrelevanz")
     raw = response.get("article")
     if not isinstance(raw, dict) or not isinstance(raw.get("titel"), str): raise ValueError("Artikel fehlt")
@@ -278,6 +288,23 @@ def build_article(response, candidate, source, today):
     valid_sections = 2 <= sections <= 4 if is_abstract else sections >= 4
     if not minimum <= words <= maximum or not valid_sections: raise ValueError(f"Artikellänge/Gliederung unzureichend: {words} Wörter, {sections} Abschnitte")
     if any("[[S1]]" not in p or re.search(r"(?<![.!?])\[\[S1\]\]", p) for p in paragraphs): raise ValueError("Inline-Belege fehlen oder stehen nicht am Satzende")
+    if "en" in response:
+        tr = response["en"]
+        # Use translated prose only. Dates, source URLs, IDs and licences are shared.
+        article["en"] = {
+            "titel": tr["titel"],
+            "untertitel": tr["untertitel"].replace("[[S1]]", "").strip(),
+            "abschnitte": [{"titel": s["titel"], "absatz": [
+                re.sub(r"\s+(?=\[\[S1\]\])", "", re.sub(r"\[\[S1\]\]([.!?])", r"\1[[S1]]", p))
+                for p in s["absatz"]]} for s in tr["abschnitte"]],
+        }
+        if is_abstract and article["en"]["untertitel"]:
+            article["en"]["untertitel"] += " This account is based on the study’s published abstract."
+        publication.languages.check_prose(article, article["en"])
+    elif require_english:
+        # Keep the draft in the existing retry queue. Never publish an empty or
+        # German-only article on the English site.
+        raise ValueError("English article missing")
     return article
 
 def article_doi(article):
@@ -326,6 +353,7 @@ def run(candidates, *, root=Path("."), classifier=None, fetcher=None, article_wr
     deadline = time.monotonic() + 20 * 60  # checkpoint before the 30-minute runner timeout
     today = today or datetime.now(timezone.utc).strftime("%Y-%m-%d")
     root = Path(root)
+    bilingual = (root / "locales" / "ui.json").is_file()
     archive_path, news_path = root/"news-archiv.json", root/"news.json"
     pub_path, state_path = root/"publikationen/artikel.json", root/"news-pipeline-state.json"
     archive, current = load_json(archive_path, {"meldungen": []}), load_json(news_path, {"meldungen": []})
@@ -473,7 +501,7 @@ def run(candidates, *, root=Path("."), classifier=None, fetcher=None, article_wr
                         r.pop(field, None)
                     continue
                 if response and source.get("url") == url and source.get("id") == "S1":
-                    try: article = build_article(response, c, source, today)
+                    try: article = build_article(response, c, source, today, require_english=bilingual)
                     except (ValueError, TypeError, KeyError): pass
                 if article is None:
                     if max_articles and attempted >= max_articles:
@@ -498,7 +526,7 @@ def run(candidates, *, root=Path("."), classifier=None, fetcher=None, article_wr
                     if isinstance(response, dict) and response.get("relevant") is False and response.get("category") == "excluded" and response.get("reason"):
                         r.update(status="excluded", decision={"url": url, "relevant": False, "category": "excluded", "reason": response["reason"]}); excluded += 1; continue
                     try:
-                        article = build_article(response, c, source, today)
+                        article = build_article(response, c, source, today, require_english=bilingual)
                     except (ValueError, TypeError, KeyError):
                         r["draft"] = response
                         r["source_metadata"] = {k:v for k,v in source.items() if k != "text"}

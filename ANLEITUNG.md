@@ -4,7 +4,7 @@
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | Deine komplette Website (Karte, Dinodex, News-Bereich) |
+| `index.html`, `en/index.html` | Generierte deutsche und englische Startseite |
 | `news.json` | Die aktuellen News – wird täglich automatisch überschrieben |
 | `news-archiv.json` | Alle bisher veröffentlichten Meldungen; neue Einträge werden dauerhaft ergänzt |
 | `hole_news.py` | Skript: holt RSS-Meldungen, fasst sie per Claude API zusammen |
@@ -46,12 +46,35 @@ Auf der Startseite erscheinen die vier neuesten verfügbaren Meldungen. Der Butt
    frische Meldungen enthalten. Ab jetzt läuft das jeden Morgen
    automatisch (5:00 UTC – Uhrzeit änderbar in `news.yml`, Zeile `cron`).
 
-## Deine Blender-Bilder
+## Die beiden Sprachfassungen bearbeiten
 
-Renders in den Ordner `bilder/` hochladen, Dateinamen wie im Platzhalter
-auf der Seite angezeigt (z.B. `bilder/tyrannosaurus.png`). Neue Dinos
-trägst du in `index.html` im Block `const DINOS = [` ein – Marker auf der
-Weltkarte und Dinodex-Eintrag entstehen automatisch.
+Die deutsche Seite liegt auf `/`, die englische auf `/en/`. Das Sprachmenü
+verlinkt die gleiche Seite in der anderen Sprache. Beide nutzen dieselben
+Bilder und dieselben Quellen. Für redaktionelle Änderungen gilt dieser Ablauf.
+
+1. Neue Dinos in `locales/dinodex.json` mit gemeinsamen Koordinaten, Quellen
+   und Bildpfad sowie vollständigen Feldern in `de` und `en` ergänzen.
+   Ganztierbilder liegen in `bilder/`, Porträts in `bilder/portraits/`.
+   Neue Porträts bei `PORTRAITS` in `locales/home.html.in` registrieren.
+2. Die Vorlage für Karte, Suche und Nachrichten liegt in `locales/home.html.in`.
+   Die Platzhalter beziehen sich auf Sprachpaare in `locales/ui.json`.
+3. Langartikel in `publikationen/artikel.json` enthalten unter `en` Titel,
+   Vorspann und alle Abschnitte auf Englisch. Die übrigen Angaben gelten
+   für beide Fassungen. Bildtexte, Kennzahlen und Quellenhinweise stehen in
+   `locales/references.en.json`. Frühere Meldungen mit eigenem Kartentext
+   sind in `locales/news-legacy.json` übersetzt. Die Sichtbarkeitsfilter gelten
+   weiterhin für beide Sprachen.
+4. Im Repo mit Python ab 3.10 `python -m publikationen.build_site` ausführen.
+   Anschließend `python -m publikationen.build_site --check` und
+   `python -m unittest discover -s tests` ausführen. Quellen und generierte
+   Dateien einschließlich `en/` gemeinsam einchecken. Die erstellten
+   HTML-Seiten werden beim nächsten Durchlauf neu erzeugt.
+5. Nach der Bereitstellung auf der öffentlichen Seite den Sprachwechsel
+   in der Übersicht, im Steckbrief und im verlinkten Artikel testen.
+
+Der News-Lauf fordert beide Sprachen in derselben Claude-Antwort an.
+Unvollständige Fassungen bleiben zur Nachprüfung in der Warteschlange.
+Für den Sprachwechsel im Browser entstehen keine API-Aufrufe.
 
 ## Häufige Stolpersteine
 

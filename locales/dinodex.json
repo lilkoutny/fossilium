@@ -1,0 +1,321 @@
+[
+  {
+    "id": "tyrannosaurus",
+    "name": "Tyrannosaurus rex",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 47,
+    "lon": -107,
+    "bild": "bilder/tyrannosaurus.png?v=20261105",
+    "de": {
+      "bedeutung": "„Königsechse der Tyrannen“",
+      "jahre": "vor 68–66 Mio. Jahren",
+      "laenge": "bis 12,5 m",
+      "gewicht": "ca. 8 t",
+      "fundort": "Hell Creek, Montana (USA)",
+      "text": [
+        "Der Tyrannosaurus rex war einer der größten landlebenden Raubtiere aller Zeiten. Mit seinem massigen Schädel und bananengroßen Zähnen konnte er eine der stärksten Beißkräfte entwickeln, die je bei einem Landtier gemessen wurde – genug, um Knochen zu zermalmen.",
+        "Trotz seiner winzigen Arme war der T. rex kein plumper Riese: Analysen seiner Beinknochen deuten darauf hin, dass er sich zügig fortbewegen konnte. Ob er aktiv jagte oder auch Aas fraß, wird bis heute diskutiert – vermutlich tat er beides.",
+        "Die meisten Funde stammen aus der Hell-Creek-Formation im Westen Nordamerikas. Das berühmteste Skelett trägt den Spitznamen „Sue“ und ist zu über 90 Prozent erhalten."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Tyrant lizard king”",
+      "jahre": "68–66 million years ago",
+      "laenge": "up to 12.5 m",
+      "gewicht": "about 8 t",
+      "fundort": "Hell Creek, Montana, USA",
+      "text": [
+        "Tyrannosaurus rex was one of the largest predators ever to live on land. Its massive skull and banana-sized teeth delivered one of the most powerful bites estimated for a land animal, strong enough to crush bone.",
+        "Despite its tiny arms, T. rex was far from lumbering. Analyses of its leg bones suggest that it could move briskly. Researchers still debate how much it hunted and how much it scavenged. It probably did both.",
+        "Most finds come from the Hell Creek Formation in western North America. More than 90 per cent of the best-known skeleton, nicknamed Sue, survives."
+      ]
+    }
+  },
+  {
+    "id": "triceratops",
+    "name": "Triceratops",
+    "zeit": "Kreide",
+    "kost": "Pflanzenfresser",
+    "lat": 45,
+    "lon": -104,
+    "bild": "bilder/triceratops.png",
+    "de": {
+      "bedeutung": "„Dreihorngesicht“",
+      "jahre": "vor 68–66 Mio. Jahren",
+      "laenge": "bis 9 m",
+      "gewicht": "ca. 6–8 t",
+      "fundort": "Montana / Wyoming (USA)",
+      "text": [
+        "Der Triceratops ist an seinen drei Hörnern und dem großen Nackenschild sofort zu erkennen. Die beiden Brauenhörner konnten über einen Meter lang werden und dienten vermutlich der Verteidigung und dem Imponieren gegenüber Artgenossen.",
+        "Mit seinem papageienartigen Schnabel schnitt er zähe Pflanzen ab, die er mit Batterien aus hunderten Zähnen zerkleinerte. Abgenutzte Zähne wurden ständig durch neue ersetzt.",
+        "Triceratops lebte zur selben Zeit und in derselben Region wie der Tyrannosaurus rex – an manchen Fossilien wurden sogar verheilte Bissspuren gefunden, die auf Kämpfe zwischen beiden hindeuten."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Three-horned face”",
+      "jahre": "68–66 million years ago",
+      "laenge": "up to 9 m",
+      "gewicht": "about 6–8 t",
+      "fundort": "Montana and Wyoming, USA",
+      "text": [
+        "Three horns and a large bony frill make Triceratops instantly recognisable. Its two brow horns could grow more than a metre long. They probably served both for defence and for display to other Triceratops.",
+        "It clipped tough plants with a parrot-like beak, then sliced them up with batteries of hundreds of teeth. New teeth continually replaced worn ones.",
+        "Triceratops shared its range and its time with Tyrannosaurus rex. Healed bite marks on some fossils suggest that the two sometimes fought."
+      ]
+    }
+  },
+  {
+    "id": "diplodocus",
+    "name": "Diplodocus",
+    "zeit": "Jura",
+    "kost": "Pflanzenfresser",
+    "lat": 42,
+    "lon": -106,
+    "bild": "bilder/diplodocus.png",
+    "de": {
+      "bedeutung": "„Doppelbalken“",
+      "jahre": "vor 154–152 Mio. Jahren",
+      "laenge": "bis 27 m",
+      "gewicht": "ca. 12–15 t",
+      "fundort": "Wyoming (USA)",
+      "text": [
+        "Der Diplodocus gehört zu den längsten vollständig bekannten Dinosauriern. Der größte Teil seiner Länge entfiel auf den peitschenartigen Schwanz und den langen, waagerecht getragenen Hals.",
+        "Seine stiftförmigen Zähne saßen nur vorn im Maul – ideal, um Blätter und Farne wie mit einem Kamm abzustreifen. Gekaut hat er kaum; Magensteine halfen vermutlich bei der Verdauung.",
+        "Manche Forschende vermuten, dass er seinen Schwanz mit Überschallgeschwindigkeit knallen lassen konnte – als Warnsignal oder zur Verteidigung."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Double beam”",
+      "jahre": "154–152 million years ago",
+      "laenge": "up to 27 m",
+      "gewicht": "about 12–15 t",
+      "fundort": "Wyoming, USA",
+      "text": [
+        "Diplodocus is among the longest dinosaurs known from complete skeletons. Its whip-like tail and long, horizontally held neck accounted for most of its length.",
+        "Its peg-like teeth sat only at the front of its mouth, where they could strip leaves and fern fronds like a comb. It did little chewing. Stones in its stomach may have helped it digest its food.",
+        "Some researchers have suggested that it could crack its tail at supersonic speed, perhaps as a warning or for defence."
+      ]
+    }
+  },
+  {
+    "id": "spinosaurus",
+    "name": "Spinosaurus",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 31,
+    "lon": -4,
+    "bild": "bilder/spinosaurus.png",
+    "de": {
+      "bedeutung": "„Dornenechse“",
+      "jahre": "vor 99–93 Mio. Jahren",
+      "laenge": "bis 15 m",
+      "gewicht": "ca. 7 t",
+      "fundort": "Kem-Kem-Region (Marokko)",
+      "text": [
+        "Der Spinosaurus war wahrscheinlich länger als der Tyrannosaurus rex und trug ein bis zu 1,8 Meter hohes Rückensegel aus verlängerten Wirbelfortsätzen. Wozu es diente, ist umstritten – Schaustück, Wärmeregulator oder beides.",
+        "Vieles an seinem Körperbau deutet auf ein Leben am und im Wasser hin: ein langes, krokodilartiges Maul, kegelförmige Zähne für glitschige Beute und dichte Knochen, wie man sie von tauchenden Tieren kennt. Er gilt als der erste bekannte weitgehend wasserlebende Dinosaurier.",
+        "Das Originalskelett wurde 1944 bei einem Bombenangriff auf München zerstört – erst neue Funde in Marokko ab 2014 haben unser Bild dieses ungewöhnlichen Räubers grundlegend verändert."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Spine lizard”",
+      "jahre": "99–93 million years ago",
+      "laenge": "up to 15 m",
+      "gewicht": "about 7 t",
+      "fundort": "Kem Kem region, Morocco",
+      "text": [
+        "Spinosaurus was probably longer than Tyrannosaurus rex. Elongated spines on its vertebrae supported a sail up to 1.8 metres tall. Whether it was used for display, to regulate body temperature or both is still debated.",
+        "Several features suggest a life in and around water. It had long, crocodile-like jaws, conical teeth suited to gripping slippery prey and dense bones like those of diving animals. It has been described as the first known largely aquatic dinosaur.",
+        "The original skeleton was destroyed in an air raid on Munich in 1944. Discoveries in Morocco from 2014 onwards radically changed our picture of this unusual predator."
+      ]
+    }
+  },
+  {
+    "id": "utahraptor",
+    "name": "Utahraptor",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 38.5,
+    "lon": -109.5,
+    "bild": "bilder/utahraptor.png",
+    "de": {
+      "bedeutung": "„Räuber aus Utah“",
+      "jahre": "vor 139–135 Mio. Jahren",
+      "laenge": "bis 7 m",
+      "gewicht": "ca. 300–500 kg",
+      "fundort": "Cedar-Mountain-Formation, Utah (USA)",
+      "text": [
+        "Der Utahraptor ist der größte bekannte Dromaeosauride – jene Familie schneller, gefiederter Räuber, zu der auch der viel kleinere Velociraptor zählt. Mit seinem massigen, kräftigen Körperbau war er eher ein Hinterhalt-Jäger als ein Langstreckenläufer und konnte es mit deutlich größerer Beute wie Iguanodontiern oder gepanzerten Ankylosauriern aufnehmen.",
+        "Seine wichtigste Waffe trug er an der zweiten Zehe: eine sichelförmige Kralle von etwa 24 Zentimetern Länge, die er beim Laufen angehoben hielt. Kräftige Griffpolster an den Zehenknochen deuten darauf hin, dass er sie mit erheblicher Kraft einsetzen konnte.",
+        "2001 entdeckte man in der Nähe von Moab einen neun Tonnen schweren Sandsteinblock mit den Überresten von mindestens sieben Tieren – von einem ausgewachsenen Exemplar bis zu einem frisch geschlüpften Jungtier. Vermutlich handelt es sich um eine natürliche Falle, in der mehrere Utahraptoren gemeinsam mit ihrer Beute stecken blieben."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Utah thief”",
+      "jahre": "139–135 million years ago",
+      "laenge": "up to 7 m",
+      "gewicht": "about 300–500 kg",
+      "fundort": "Cedar Mountain Formation, Utah, USA",
+      "text": [
+        "Utahraptor is the largest known dromaeosaurid, a family of agile, feathered predators that includes the much smaller Velociraptor. Its heavy, powerful build was better suited to ambush than to a long chase. It could tackle much larger prey such as iguanodontians or armoured ankylosaurs.",
+        "On its second toe it carried a sickle-shaped claw about 24 centimetres long, held clear of the ground as it walked. Prominent gripping surfaces on the toe bones suggest it could exert considerable force with this claw.",
+        "In 2001, near Moab, researchers discovered a nine-tonne block of sandstone containing the remains of at least seven individuals, from an adult to a hatchling. Several Utahraptor may have become stuck in a natural trap along with their prey."
+      ]
+    }
+  },
+  {
+    "id": "yutyrannus",
+    "name": "Yutyrannus huali",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 41.5,
+    "lon": 122,
+    "bild": "bilder/yutyrannus.png?v=20261112-01cc1209",
+    "de": {
+      "bedeutung": "„Schöner gefiederter Tyrann“",
+      "jahre": "vor rund 125 Mio. Jahren",
+      "laenge": "bis 9 m",
+      "gewicht": "ca. 1,4 t",
+      "fundort": "Yixian-Formation, Liaoning (China)",
+      "text": [
+        "Der Yutyrannus ist der größte bekannte Dinosaurier, von dem direkte Federspuren erhalten sind – rund vierzigmal schwerer als alle zuvor bekannten gefiederten Dinosaurier. Als früher Verwandter der Tyrannosaurier lebte er rund 60 Millionen Jahre vor seinem berühmten Cousin T. rex.",
+        "Sein Körper war mit bis zu 20 Zentimeter langen, fadenartigen Federn bedeckt – vermutlich eher zur Wärmedämmung als zum Fliegen, da auch seine nächsten Verwandten flugunfähig waren. Auf der Schnauze trug er zudem eine wellenartige Knochenleiste, die wohl der Zurschaustellung diente.",
+        "Drei nahezu vollständige Skelette wurden in der Yixian-Formation in der chinesischen Provinz Liaoning geborgen – einer Fundstätte, die für ihre außergewöhnlich gut erhaltenen gefiederten Dinosaurier und Urvögel berühmt ist."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Beautiful feathered tyrant”",
+      "jahre": "about 125 million years ago",
+      "laenge": "up to 9 m",
+      "gewicht": "about 1.4 t",
+      "fundort": "Yixian Formation, Liaoning, China",
+      "text": [
+        "Yutyrannus is the largest dinosaur for which direct traces of feathers survive. It was about forty times as heavy as any feathered dinosaur known before its discovery. An early relative of the tyrannosaurs, it lived about 60 million years before its famous cousin T. rex.",
+        "Filament-like feathers up to 20 centimetres long covered its body. They probably provided insulation. Its closest relatives were also flightless. A wavy bony ridge on its snout may have served for display.",
+        "Three nearly complete skeletons were recovered from the Yixian Formation in Liaoning Province, China, famous for its exceptionally well-preserved feathered dinosaurs and early birds."
+      ]
+    }
+  },
+  {
+    "id": "majungasaurus",
+    "name": "Majungasaurus crenatissimus",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": -16,
+    "lon": 46,
+    "bild": "bilder/majungasaurus.png",
+    "quellen": [
+      [
+        "Krause et al. (2007)",
+        "https://people.ohio.edu/oconnorp/PDFs/Krause%20etal_2007_Majungasaurus_Intro.pdf"
+      ],
+      [
+        "Sampson & Witmer (2007)",
+        "https://people.ohio.edu/witmerl/Downloads/2007_Sampson_%26_Witmer_Majungasaurus_skull.pdf"
+      ]
+    ],
+    "de": {
+      "bedeutung": "„Echse aus Mahajanga“",
+      "jahre": "Maastrichtium (etwa 72–66 Mio. Jahre)",
+      "laenge": "etwa 6–7 m",
+      "gewicht": "nicht sicher bestimmt",
+      "fundort": "Mahajanga-Becken / Maevarano-Formation, Nordwest-Madagaskar (schematische Fundregion)",
+      "text": [
+        "Majungasaurus war ein Abelisaurier. Fossilien einschließlich Schädeln und ergänzenden Teilskeletten ergeben ein vergleichsweise umfassendes Skelettbild.",
+        "Der robuste, skulpturierte Schädel trug einen niedrigen mittigen Stirnfortsatz; eine hohe Hornspitze ist daraus nicht gesichert.",
+        "Die Maevarano-Formation entstand in einer stark saisonalen Flussauenlandschaft. Hautfarben und Weichteile des Bildes sind Rekonstruktion."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Lizard from Mahajanga”",
+      "jahre": "Maastrichtian, about 72–66 million years ago",
+      "laenge": "about 6–7 m",
+      "gewicht": "uncertain",
+      "fundort": "Mahajanga Basin, Maevarano Formation, north-western Madagascar (approximate location)",
+      "text": [
+        "Majungasaurus was an abelisaurid. Skulls and several partial skeletons together give us a relatively complete picture of its skeleton.",
+        "Its stout, sculptured skull bore a low projection in the middle of the forehead. The bones alone do not establish that it had a tall, pointed horn.",
+        "The Maevarano Formation was deposited on a floodplain with pronounced seasons. The colours and soft tissues shown here are a reconstruction."
+      ]
+    }
+  },
+  {
+    "id": "deinocheirus",
+    "name": "Deinocheirus mirificus",
+    "zeit": "Kreide",
+    "kost": "Allesfresser",
+    "lat": 43.5,
+    "lon": 101,
+    "bild": "bilder/deinocheirus.png",
+    "quellen": [
+      [
+        "Lee et al. (2014), Nature",
+        "https://doi.org/10.1038/nature13874"
+      ]
+    ],
+    "de": {
+      "bedeutung": "„Schreckliche Hand“",
+      "jahre": "vor etwa 70 Mio. Jahren",
+      "laenge": "ca. 11 m",
+      "gewicht": "ca. 6,4 t (Schätzung)",
+      "fundort": "Nemegt-Formation, südliche Gobi, Mongolei (schematische Fundregion)",
+      "text": [
+        "1965 waren zunächst fast nur 2,4 m lange Vordergliedmaßen bekannt; 2006 und 2009 folgten weitere Skelette.",
+        "Deinocheirus hatte eine breite Schnauze, hohe Rückenwirbelfortsätze und relativ kurze Hinterbeine – kein spezialisierter Schnellläufer.",
+        "Fischreste und mehr als 1000 Magensteine stützen die Interpretation als Allesfresser feuchter Lebensräume. Federkleid und Farbgebung im Bild sind künstlerisch."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Terrible hand”",
+      "jahre": "about 70 million years ago",
+      "laenge": "about 11 m",
+      "gewicht": "estimated at 6.4 t",
+      "fundort": "Nemegt Formation, southern Gobi, Mongolia (approximate location)",
+      "text": [
+        "When Deinocheirus was discovered in 1965, it was known almost entirely from forelimbs 2.4 metres long. More skeletons came to light in 2006 and 2009.",
+        "Deinocheirus had a broad snout, tall spines on its back vertebrae and relatively short hind legs. It was poorly suited to fast running.",
+        "Fish remains and more than 1,000 stomach stones support the idea that it was an omnivore living in wetlands. The feathers and colours shown here are the artist’s interpretation."
+      ]
+    }
+  },
+  {
+    "id": "therizinosaurus",
+    "name": "Therizinosaurus cheloniformis",
+    "zeit": "Kreide",
+    "kost": "Pflanzenfresser",
+    "lat": 43.5,
+    "lon": 101.8,
+    "bild": "bilder/therizinosaurus.png",
+    "quellen": [
+      [
+        "Natural History Museum: Therizinosaurus",
+        "https://www.nhm.ac.uk/discover/dino-directory/therizinosaurus.html"
+      ]
+    ],
+    "de": {
+      "bedeutung": "„Sichel-Echse“",
+      "jahre": "vor rund 70 Mio. Jahren",
+      "laenge": "rund 10 m (Schätzung)",
+      "gewicht": "nicht sicher bestimmt",
+      "fundort": "Nemegt-Region, Mongolei (schematische Fundregion)",
+      "text": [
+        "Therizinosaurus war ein großer zweibeiniger Theropode mit drei Fingern und extrem verlängerten Handklauen.",
+        "Die knöchernen Klauen waren etwa 50 cm lang. Funktionen wie Heranziehen von Vegetation oder Imponieren sind Hypothesen, nicht bewiesene Waffen.",
+        "Bekannt sind nur Arm-, Bein- und Rippenmaterial; Körperform und Federkleid sind aus Verwandtschaft rekonstruiert. Das Bild zeigt daher kein vollständig fossil belegtes Äußeres."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Scythe lizard”",
+      "jahre": "about 70 million years ago",
+      "laenge": "estimated at 10 m",
+      "gewicht": "uncertain",
+      "fundort": "Nemegt region, Mongolia (approximate location)",
+      "text": [
+        "Therizinosaurus was a large, two-legged theropod with three fingers and exceptionally long claws on its hands.",
+        "The bony claws were about 50 centimetres long. Pulling vegetation within reach and display are possible uses. Their use as weapons has not been demonstrated.",
+        "Only parts of the arms, legs and ribs are known. The body shape and plumage in the illustration are inferred from related species. Fossils do not establish every aspect of its appearance."
+      ]
+    }
+  }
+]

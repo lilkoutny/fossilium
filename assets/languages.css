@@ -1,0 +1,31 @@
+/* Language navigation shared by the Dinodex and the journal. */
+.languages { position:relative; z-index:10; flex:none; font:600 14px/1.25 Jost,Arial,sans-serif; color:#173242; text-align:left }
+.languages summary,.languages a { display:flex; align-items:center; gap:9px; min-height:44px; box-sizing:border-box }
+.languages summary { list-style:none; padding:8px 14px; cursor:pointer; border:1px solid #bac2bf; border-radius:100px; background:#fffaf1; letter-spacing:.05em }
+.languages summary::-webkit-details-marker { display:none }
+.languages summary::after { content:""; width:7px; height:7px; border:solid currentColor; border-width:0 1.7px 1.7px 0; transform:translateY(-2px) rotate(45deg); margin:0 2px 0 3px }
+.languages[open] summary::after { transform:translateY(2px) rotate(225deg) }
+.languages[open] summary,.languages summary:hover { border-color:#397680; background:#edf5f3 }
+.languages .flag { display:block; flex-shrink:0; width:25px; height:15px; border-radius:2px; box-shadow:0 0 0 1px #17324230 }
+.lang-options { position:absolute; right:0; top:calc(100% + 7px); width:167px; padding:6px; border:1px solid #d4dbd6; border-radius:15px; background:#fffaf1; box-shadow:0 10px 26px #17324223 }
+.languages a { font-weight:500; padding:10px; border-radius:9px; color:#173242; letter-spacing:0; text-decoration:none }
+.languages a[aria-current] { background:#e7f0ec }
+.languages a[aria-current]::after { content:"✓"; color:#225f56; margin-left:auto }
+.languages a:hover { background:#16374a; color:white }
+.languages a:hover::after { color:white }
+.languages summary:focus-visible,.languages a:focus-visible { outline:3px solid #a2422e; outline-offset:2px }
+header:has(.languages) { align-items:center }
+.article-top { display:flex; justify-content:space-between; gap:12px; align-items:center; margin-bottom:16px }
+@media(max-width:950px){
+  header:has(.languages) { display:grid; grid-template-columns: minmax(0,1fr) auto; grid-template-areas:"logo lang" "sub sub" "nav nav"; gap:8px }
+  header .logo { grid-area:logo }
+  header .languages { grid-area:lang }
+  header .untertitel { grid-area:sub }
+  header nav { grid-area:nav; margin-left:0; flex-wrap:wrap; column-gap:clamp(12px,4vw,24px) }
+}
+@media(max-width:360px){
+  header:has(.languages){ padding-inline:16px }
+  header .logo { font-size:32px }
+  .languages summary { padding:8px 10px }
+}
+@media print { .languages { display:none } }
