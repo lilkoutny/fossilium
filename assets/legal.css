@@ -28,16 +28,19 @@
 }
 .legal-content > h1,
 .legal-content > p,
+.legal-content > .legal-methods,
 .legal-content > section:last-of-type { grid-column: 1 / -1; }
 .legal-content h1 { margin: 0 0 .4rem; }
 .legal-content p { margin: 0; }
-.legal-content section {
+.legal-content section,
+.legal-methods {
   margin: 0;
   padding: clamp(1.25rem, 3vw, 2rem);
   border: 1px solid var(--linie);
   border-radius: 1rem;
   background: var(--papier-hell);
 }
+.legal-methods p { max-width: 76ch; }
 .legal-content section:last-of-type { background: #e7f0ec; }
 .legal-content h2 { margin: 0 0 1.1rem; font-size: clamp(1.2rem, 2.4vw, 1.55rem); }
 .legal-content dl,

@@ -1,8 +1,4 @@
-"""Small, data-driven renderer for the Fossilium legal notice.
-
-This module deliberately contains no legal boilerplate: only operator data supplied
-by the site owner is rendered.  Empty data can be previewed as a clearly marked draft.
-"""
+"""Render the bilingual Fossilium legal notice and its editorial disclosure."""
 from __future__ import annotations
 
 import html
@@ -21,11 +17,28 @@ TEXT = {
            "operator": "Betreiber", "representation": "Vertretung",
            "address": "Anschrift", "email": "E-Mail", "phone": "Telefon",
            "contact": "Kontakt", "editorial": "Redaktionelle Verantwortung", "editorial_name": "Name und Anschrift",
+           "methods_title": "KI und Quellen",
+           "methods": (
+               "Unsere Dinosaurier-Rekonstruktionen entstehen eigens für Fossilium. In "
+               "unseren Forschungsartikeln fassen wir veröffentlichte Studien und "
+               "Wissenschaftsmeldungen in eigenen Worten zusammen und verlinken die Quellen. "
+               "Sowohl für die Rekonstruktionen als auch für die Texte setzen wir künstliche "
+               "Intelligenz ein. Wenn wir eine Abbildung aus einer Studie zeigen, nennen wir "
+               "Urheber, Quelle und Lizenz direkt am Bild."
+           ),
            "register": "Register", "vat": "Umsatzsteuer-Identifikationsnummer", "legal": "Rechtsgrundlagen"},
     "en": {"title": "Legal notice", "draft": "Draft – details are not complete yet",
            "operator": "Operator", "representation": "Representation",
            "address": "Address", "email": "Email", "phone": "Telephone",
            "contact": "Contact", "editorial": "Editorial responsibility", "editorial_name": "Name and address",
+           "methods_title": "AI and sources",
+           "methods": (
+               "We create our dinosaur reconstructions specifically for Fossilium. In our "
+               "research articles, we summarise published studies and science news in our "
+               "own words and link to our sources. We use artificial intelligence for both "
+               "the reconstructions and the text. When we show a figure from a study, we "
+               "credit its creators and name the source and licence in the caption."
+           ),
            "register": "Register", "vat": "VAT ID", "legal": "Legal references"},
 }
 
@@ -128,7 +141,9 @@ def render(lang, operator, *, draft=False):
             f'{"".join(sections)}<p class="legal-reference">{t["legal"]}: '
             f'<a href="https://www.gesetze-im-internet.de/ddg/__5.html">{ddg_label}</a> · '
             f'<a href="https://www.gesetze-bayern.de/Content/Document/MStV-18">{mstv_label}</a></p>'
-            f'</main></body></html>')
+            '<aside class="legal-methods" aria-labelledby="ki-ai">'
+            f'<h2 id="ki-ai">{_text(t["methods_title"])}</h2><p>{_text(t["methods"])}</p></aside>'
+            '</main></body></html>')
 
 
 def load():
