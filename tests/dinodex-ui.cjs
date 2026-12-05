@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict'),http=require('node:http'),crypto=require('node:crypto'),fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),out=path.join(root,'.content-state/dinodex-modern-2026-10-29');fs.mkdirSync(out,{recursive:true});
-const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writeHead(204).end();return;}const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname),file=path.resolve(root,'.'+(pathname==='/'?'/index.html':pathname));if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}fs.readFile(file,(err,data)=>{if(err){res.writeHead(404).end();return;}res.setHeader('Content-Type',({'.html':'text/html; charset=utf-8','.svg':'image/svg+xml','.json':'application/json','.png':'image/png'})[path.extname(file)]||'application/octet-stream');res.end(data);});});
+const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writeHead(204).end();return;}const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname),file=path.resolve(root,'.'+(pathname==='/'?'/index.html':pathname));if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}fs.readFile(file,(err,data)=>{if(err){res.writeHead(404).end();return;}res.setHeader('Content-Type',({'.html':'text/html; charset=utf-8','.svg':'image/svg+xml','.json':'application/json','.png':'image/png','.css':'text/css','.js':'text/javascript'})[path.extname(file)]||'application/octet-stream');res.end(data);});});
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
@@ -9,7 +9,10 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   const page=await browser.newPage({viewport:{width:1440,height:1100}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
   await page.goto('http://127.0.0.1:'+server.address().port,{waitUntil:'networkidle'});
   const dinos=await page.evaluate(()=>DINOS.map(d=>({id:d.id,name:d.name,bild:d.bild})));
-  assert.equal(dinos.length,9);assert.equal(await page.locator('#markerEbene .marker').count(),9);assert.equal(await page.locator('#raster .karte-dino').count(),9);
+  const catalog=JSON.parse(fs.readFileSync(path.join(root,'locales','dinodex.json'),'utf8'));
+  assert.deepEqual(dinos.map(d=>d.id),catalog.map(d=>d.id));
+  assert.equal(await page.locator('#markerEbene .marker').count(),catalog.length);
+  assert.equal(await page.locator('#raster .karte-dino').count(),catalog.length);
   await page.locator('#raster img').evaluateAll(imgs=>Promise.all(imgs.map(i=>i.decode())));
   const portraitChecks=[];
   for(const d of dinos){

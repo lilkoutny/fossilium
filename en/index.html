@@ -356,7 +356,7 @@
 
     <div class="karten-rahmen">
       <div class="karten-bild">
-        <div class="karten-meta"><span>Fossil site atlas</span><span id="fundortZaehler">9 discoveries</span></div>
+        <div class="karten-meta"><span>Fossil site atlas</span><span id="fundortZaehler">10 discoveries</span></div>
         <svg id="fundortKarte" viewBox="0 35 1000 390" role="group" aria-labelledby="kartenTitel kartenBeschreibung">
           <title id="kartenTitel">Dinosaur fossil sites</title>
           <desc id="kartenBeschreibung">World map with selectable fossil sites. The names alongside the map open the same profiles.</desc>
@@ -648,6 +648,39 @@ const DINOS = [
       "The bony claws were about 50 centimetres long. Pulling vegetation within reach and display are possible uses. Their use as weapons has not been demonstrated.",
       "Only parts of the arms, legs and ribs are known. The body shape and plumage in the illustration are inferred from related species. Fossils do not establish every aspect of its appearance."
     ]
+  },
+  {
+    "id": "acrocanthosaurus",
+    "name": "Acrocanthosaurus atokensis",
+    "zeit": "Cretaceous",
+    "kost": "Carnivore",
+    "lat": 34.4,
+    "lon": -96.1,
+    "bild": "/bilder/acrocanthosaurus.png",
+    "quellen": [
+      [
+        "Carpenter (2016) · Acrocanthosaurus Inside and Out",
+        "https://www.oupress.com/9780806156361/acrocanthosaurus-inside-and-out/"
+      ],
+      [
+        "Currie & Carpenter (2000) · Geodiversitas 22, 207–246",
+        "https://zenodo.org/records/4664675"
+      ],
+      [
+        "Bates et al. (2009) · PLOS ONE 4, e4532",
+        "https://doi.org/10.1371/journal.pone.0004532"
+      ]
+    ],
+    "bedeutung": "“High-spined lizard”",
+    "jahre": "about 115–110 million years ago",
+    "laenge": "about 11.5 m (estimate)",
+    "gewicht": "about 6.2 tonnes (3D estimate)",
+    "fundort": "Antlers Formation, Atoka County, Oklahoma, USA (approximate location)",
+    "text": [
+      "Acrocanthosaurus was a meat-eater that lived in what is now the southern United States about 115 to 110 million years ago.[1] It owes its name to the unusually tall bony spines on the vertebrae of its neck and back.[1][2]",
+      "When Stovall and Langston described the species in 1950, they had two partial skeletons from the Antlers Formation in Atoka County, Oklahoma.[2] A later find in McCurtain County preserved a nearly complete skull.[2]",
+      "Researchers estimated that the McCurtain County animal was about 11.5 metres long.[2] Another team used a laser scan of the skeleton to model how much soft tissue it might have carried.[3] Their preferred reconstruction weighed about 6.2 tonnes.[3]"
+    ]
   }
 ];
 
@@ -656,7 +689,7 @@ const DINOS = [
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {majungasaurus:"/bilder/portraits/majungasaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {
@@ -809,6 +842,14 @@ function filterKnopf(gruppe, setzer){
 
 /* ---------- Artikelansicht ---------- */
 let artikelRueckTrigger=null;
+function textMitQuellen(absatz, quellen = []){
+  return esc(absatz).replace(/\[(\d+)\]/g, (beleg, nr) => {
+    const quelle = quellen[Number(nr) - 1];
+    if (!quelle) return beleg;
+    return `<sup><a href="#dino-quelle-${nr}" aria-label="${esc(quelle[0])}">${beleg}</a></sup>`;
+  });
+}
+
 function zeigeArtikel(id){
   const d = DINOS.find(x=>x.id===id); if(!d) return;
   if(!document.getElementById("artikel").classList.contains("aktiv") && document.activeElement?.isConnected) artikelRueckTrigger=document.activeElement;
@@ -835,8 +876,8 @@ function zeigeArtikel(id){
       <div class="artikel-lesebereich">
         <section class="artikel-story" aria-labelledby="geschichteTitel">
           <h2 id="geschichteTitel">What we know</h2>
-          ${d.text.map(a=>`<p>${a}</p>`).join("")}
-          ${d.quellen?`<section class="artikel-quellenbereich"><h2>Sources</h2><ul class="artikel-quellen">${d.quellen.map(q=>`<li><a href="${q[1]}" target="_blank" rel="noopener noreferrer">${q[0]}</a></li>`).join("")}</ul></section>`:""}
+          ${d.text.map(a=>`<p>${textMitQuellen(a, d.quellen)}</p>`).join("")}
+          ${d.quellen?`<section class="artikel-quellenbereich"><h2>Sources</h2><ol class="artikel-quellen">${d.quellen.map((q,i)=>`<li id="dino-quelle-${i+1}"><a href="${esc(q[1])}" target="_blank" rel="noopener noreferrer">${esc(q[0])}</a></li>`).join("")}</ol></section>`:""}
         </section>
         <aside class="artikel-weltpanel" aria-labelledby="weltTitel">
           <h2 id="weltTitel">Its world</h2>

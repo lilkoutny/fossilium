@@ -356,7 +356,7 @@
 
     <div class="karten-rahmen">
       <div class="karten-bild">
-        <div class="karten-meta"><span>Atlas der Fundorte</span><span id="fundortZaehler">9 Entdeckungen</span></div>
+        <div class="karten-meta"><span>Atlas der Fundorte</span><span id="fundortZaehler">10 Entdeckungen</span></div>
         <svg id="fundortKarte" viewBox="0 35 1000 390" role="group" aria-labelledby="kartenTitel kartenBeschreibung">
           <title id="kartenTitel">Die Fundorte der Dinosaurier</title>
           <desc id="kartenBeschreibung">Weltkarte mit auswählbaren Fundorten. Die Namen neben der Karte öffnen dieselben Artikel.</desc>
@@ -648,6 +648,39 @@ const DINOS = [
       "Die knöchernen Klauen waren etwa 50 cm lang. Funktionen wie Heranziehen von Vegetation oder Imponieren sind Hypothesen, nicht bewiesene Waffen.",
       "Bekannt sind nur Arm-, Bein- und Rippenmaterial; Körperform und Federkleid sind aus Verwandtschaft rekonstruiert. Das Bild zeigt daher kein vollständig fossil belegtes Äußeres."
     ]
+  },
+  {
+    "id": "acrocanthosaurus",
+    "name": "Acrocanthosaurus atokensis",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 34.4,
+    "lon": -96.1,
+    "bild": "bilder/acrocanthosaurus.png",
+    "quellen": [
+      [
+        "Carpenter (2016) · Acrocanthosaurus Inside and Out",
+        "https://www.oupress.com/9780806156361/acrocanthosaurus-inside-and-out/"
+      ],
+      [
+        "Currie & Carpenter (2000) · Geodiversitas 22, 207–246",
+        "https://zenodo.org/records/4664675"
+      ],
+      [
+        "Bates et al. (2009) · PLOS ONE 4, e4532",
+        "https://doi.org/10.1371/journal.pone.0004532"
+      ]
+    ],
+    "bedeutung": "„Echse mit hohen Dornfortsätzen“",
+    "jahre": "vor etwa 115–110 Mio. Jahren",
+    "laenge": "etwa 11,5 m (Schätzung)",
+    "gewicht": "rund 6,2 t (3D-Schätzung)",
+    "fundort": "Antlers-Formation, Atoka County, Oklahoma, USA (ungefähre Lage)",
+    "text": [
+      "Acrocanthosaurus lebte vor etwa 115 bis 110 Millionen Jahren im heutigen Süden der USA und ernährte sich von Fleisch.[1] Seinen Namen verdankt er den ungewöhnlich hohen Knochenfortsätzen an seinen Hals- und Rückenwirbeln.[1][2]",
+      "Als Stovall und Langston die Art 1950 beschrieben, kannten sie zwei Teilskelette aus der Antlers-Formation in Atoka County, Oklahoma.[2] In McCurtain County fand sich später ein Skelett mit fast vollständigem Schädel.[2]",
+      "Für das Tier aus McCurtain County rekonstruierten Forschende eine Länge von etwa 11,5 Metern.[2] Ein anderes Team legte am Computer unterschiedlich viel Weichgewebe um einen Laserscan des Skeletts.[3] Für seine bevorzugte Rekonstruktion errechnete es rund 6,2 Tonnen.[3]"
+    ]
   }
 ];
 
@@ -656,7 +689,7 @@ const DINOS = [
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {majungasaurus:"bilder/portraits/majungasaurus.png",triceratops:"bilder/portraits/triceratops.png",yutyrannus:"bilder/portraits/yutyrannus.png",tyrannosaurus:"bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"bilder/portraits/acrocanthosaurus.png",majungasaurus:"bilder/portraits/majungasaurus.png",triceratops:"bilder/portraits/triceratops.png",yutyrannus:"bilder/portraits/yutyrannus.png",tyrannosaurus:"bilder/portraits/tyrannosaurus.png?v=20261105"};
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {
@@ -809,6 +842,14 @@ function filterKnopf(gruppe, setzer){
 
 /* ---------- Artikelansicht ---------- */
 let artikelRueckTrigger=null;
+function textMitQuellen(absatz, quellen = []){
+  return esc(absatz).replace(/\[(\d+)\]/g, (beleg, nr) => {
+    const quelle = quellen[Number(nr) - 1];
+    if (!quelle) return beleg;
+    return `<sup><a href="#dino-quelle-${nr}" aria-label="${esc(quelle[0])}">${beleg}</a></sup>`;
+  });
+}
+
 function zeigeArtikel(id){
   const d = DINOS.find(x=>x.id===id); if(!d) return;
   if(!document.getElementById("artikel").classList.contains("aktiv") && document.activeElement?.isConnected) artikelRueckTrigger=document.activeElement;
@@ -835,8 +876,8 @@ function zeigeArtikel(id){
       <div class="artikel-lesebereich">
         <section class="artikel-story" aria-labelledby="geschichteTitel">
           <h2 id="geschichteTitel">Das wissen wir</h2>
-          ${d.text.map(a=>`<p>${a}</p>`).join("")}
-          ${d.quellen?`<section class="artikel-quellenbereich"><h2>Quellen</h2><ul class="artikel-quellen">${d.quellen.map(q=>`<li><a href="${q[1]}" target="_blank" rel="noopener noreferrer">${q[0]}</a></li>`).join("")}</ul></section>`:""}
+          ${d.text.map(a=>`<p>${textMitQuellen(a, d.quellen)}</p>`).join("")}
+          ${d.quellen?`<section class="artikel-quellenbereich"><h2>Quellen</h2><ol class="artikel-quellen">${d.quellen.map((q,i)=>`<li id="dino-quelle-${i+1}"><a href="${esc(q[1])}" target="_blank" rel="noopener noreferrer">${esc(q[0])}</a></li>`).join("")}</ol></section>`:""}
         </section>
         <aside class="artikel-weltpanel" aria-labelledby="weltTitel">
           <h2 id="weltTitel">Seine Welt</h2>

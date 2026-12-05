@@ -317,5 +317,52 @@
         "Only parts of the arms, legs and ribs are known. The body shape and plumage in the illustration are inferred from related species. Fossils do not establish every aspect of its appearance."
       ]
     }
+  },
+  {
+    "id": "acrocanthosaurus",
+    "name": "Acrocanthosaurus atokensis",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 34.4,
+    "lon": -96.1,
+    "bild": "bilder/acrocanthosaurus.png",
+    "quellen": [
+      [
+        "Carpenter (2016) · Acrocanthosaurus Inside and Out",
+        "https://www.oupress.com/9780806156361/acrocanthosaurus-inside-and-out/"
+      ],
+      [
+        "Currie & Carpenter (2000) · Geodiversitas 22, 207–246",
+        "https://zenodo.org/records/4664675"
+      ],
+      [
+        "Bates et al. (2009) · PLOS ONE 4, e4532",
+        "https://doi.org/10.1371/journal.pone.0004532"
+      ]
+    ],
+    "de": {
+      "bedeutung": "„Echse mit hohen Dornfortsätzen“",
+      "jahre": "vor etwa 115–110 Mio. Jahren",
+      "laenge": "etwa 11,5 m (Schätzung)",
+      "gewicht": "rund 6,2 t (3D-Schätzung)",
+      "fundort": "Antlers-Formation, Atoka County, Oklahoma, USA (ungefähre Lage)",
+      "text": [
+        "Acrocanthosaurus lebte vor etwa 115 bis 110 Millionen Jahren im heutigen Süden der USA und ernährte sich von Fleisch.[1] Seinen Namen verdankt er den ungewöhnlich hohen Knochenfortsätzen an seinen Hals- und Rückenwirbeln.[1][2]",
+        "Als Stovall und Langston die Art 1950 beschrieben, kannten sie zwei Teilskelette aus der Antlers-Formation in Atoka County, Oklahoma.[2] In McCurtain County fand sich später ein Skelett mit fast vollständigem Schädel.[2]",
+        "Für das Tier aus McCurtain County rekonstruierten Forschende eine Länge von etwa 11,5 Metern.[2] Ein anderes Team legte am Computer unterschiedlich viel Weichgewebe um einen Laserscan des Skeletts.[3] Für seine bevorzugte Rekonstruktion errechnete es rund 6,2 Tonnen.[3]"
+      ]
+    },
+    "en": {
+      "bedeutung": "“High-spined lizard”",
+      "jahre": "about 115–110 million years ago",
+      "laenge": "about 11.5 m (estimate)",
+      "gewicht": "about 6.2 tonnes (3D estimate)",
+      "fundort": "Antlers Formation, Atoka County, Oklahoma, USA (approximate location)",
+      "text": [
+        "Acrocanthosaurus was a meat-eater that lived in what is now the southern United States about 115 to 110 million years ago.[1] It owes its name to the unusually tall bony spines on the vertebrae of its neck and back.[1][2]",
+        "When Stovall and Langston described the species in 1950, they had two partial skeletons from the Antlers Formation in Atoka County, Oklahoma.[2] A later find in McCurtain County preserved a nearly complete skull.[2]",
+        "Researchers estimated that the McCurtain County animal was about 11.5 metres long.[2] Another team used a laser scan of the skeleton to model how much soft tissue it might have carried.[3] Their preferred reconstruction weighed about 6.2 tonnes.[3]"
+      ]
+    }
   }
 ]

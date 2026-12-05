@@ -457,7 +457,7 @@ const DINOS = @@dinos@@;
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {majungasaurus:"@@assetRoot@@bilder/portraits/majungasaurus.png",triceratops:"@@assetRoot@@bilder/portraits/triceratops.png",yutyrannus:"@@assetRoot@@bilder/portraits/yutyrannus.png",tyrannosaurus:"@@assetRoot@@bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"@@assetRoot@@bilder/portraits/acrocanthosaurus.png",majungasaurus:"@@assetRoot@@bilder/portraits/majungasaurus.png",triceratops:"@@assetRoot@@bilder/portraits/triceratops.png",yutyrannus:"@@assetRoot@@bilder/portraits/yutyrannus.png",tyrannosaurus:"@@assetRoot@@bilder/portraits/tyrannosaurus.png?v=20261105"};
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {
@@ -610,6 +610,14 @@ function filterKnopf(gruppe, setzer){
 
 /* ---------- Artikelansicht ---------- */
 let artikelRueckTrigger=null;
+function textMitQuellen(absatz, quellen = []){
+  return esc(absatz).replace(/\[(\d+)\]/g, (beleg, nr) => {
+    const quelle = quellen[Number(nr) - 1];
+    if (!quelle) return beleg;
+    return `<sup><a href="#dino-quelle-${nr}" aria-label="${esc(quelle[0])}">${beleg}</a></sup>`;
+  });
+}
+
 function zeigeArtikel(id){
   const d = DINOS.find(x=>x.id===id); if(!d) return;
   if(!document.getElementById("artikel").classList.contains("aktiv") && document.activeElement?.isConnected) artikelRueckTrigger=document.activeElement;
@@ -636,8 +644,8 @@ function zeigeArtikel(id){
       <div class="artikel-lesebereich">
         <section class="artikel-story" aria-labelledby="geschichteTitel">
           <h2 id="geschichteTitel">@@facts@@</h2>
-          ${d.text.map(a=>`<p>${a}</p>`).join("")}
-          ${d.quellen?`<section class="artikel-quellenbereich"><h2>@@sources@@</h2><ul class="artikel-quellen">${d.quellen.map(q=>`<li><a href="${q[1]}" target="_blank" rel="noopener noreferrer">${q[0]}</a></li>`).join("")}</ul></section>`:""}
+          ${d.text.map(a=>`<p>${textMitQuellen(a, d.quellen)}</p>`).join("")}
+          ${d.quellen?`<section class="artikel-quellenbereich"><h2>@@sources@@</h2><ol class="artikel-quellen">${d.quellen.map((q,i)=>`<li id="dino-quelle-${i+1}"><a href="${esc(q[1])}" target="_blank" rel="noopener noreferrer">${esc(q[0])}</a></li>`).join("")}</ol></section>`:""}
         </section>
         <aside class="artikel-weltpanel" aria-labelledby="weltTitel">
           <h2 id="weltTitel">@@dinoWorld@@</h2>
