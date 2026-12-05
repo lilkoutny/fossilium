@@ -142,7 +142,12 @@ def process(db,jid,retry=False):
         while r['stage']!='video':
             save(db,r,'running')
             if r['stage']=='research':
-                article,links=fetch(r['url']); candidates=list(dict.fromkeys(canonical(u) for u in links if primary(u)))[:8]
+                try:
+                    article,links=fetch(r['url'])
+                except requests.HTTPError as exc:
+                    status = exc.response.status_code if exc.response is not None else None
+                    raise Blocked('source_access_denied' if status == 403 else 'source_http_error') from exc
+                candidates=list(dict.fromkeys(canonical(u) for u in links if primary(u)))[:8]
                 sources=[]
                 def collect(urls):
                     for u in urls:
