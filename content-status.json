@@ -1,9 +1,22 @@
 {
   "version": 1,
-  "updated": "2026-12-05T13:59:10.552812+00:00",
+  "updated": "2026-12-05T17:42:11.631419+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "49081c54bdce42249d94d267e68d08e7",
+      "url": "https://phys.org/news/2026-09-queasy-plesiosaurs-swam-shore-vomit.html",
+      "title": "Fossiler Speiballen: Wie Plesiosaurier ihren Verdauungsabfall an der Küste hinterließen",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "source_access_denied",
+      "updated": "2026-12-05T17:42:11.629030+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "ec33f808815213da7a0471ac630b7a1c",
       "url": "https://phys.org/news/2026-09-dinosaur-snacked-seaweed-north-american.html",
@@ -576,19 +589,6 @@
       "stage": "research",
       "reason": "api_not_enabled",
       "updated": "2026-11-26T14:40:04.893198+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "49081c54bdce42249d94d267e68d08e7",
-      "url": "https://phys.org/news/2026-09-queasy-plesiosaurs-swam-shore-vomit.html",
-      "title": "Fossiler Speiballen: Wie Plesiosaurier ihren Verdauungsabfall an der Küste hinterließen",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-25T15:15:07.815429+00:00",
       "sources": [],
       "score": null,
       "script": null,
