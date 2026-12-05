@@ -1,4 +1,5 @@
 import os, sys, tempfile, unittest
+import requests
 from pathlib import Path
 from unittest.mock import patch, Mock
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -52,6 +53,21 @@ class ProductionTests(unittest.TestCase):
         r=p.load(self.db,self.jid); r['stage']='verify'; r['data']={'script':script(),'sources':[{'url':URL,'text':SOURCE}]}; p.save(self.db,r,'queued')
         with patch.object(p,'model',return_value={'supported':False,'issues':['Unsupported estimate']}):
             self.assertEqual(p.process(self.db,self.jid)['state'],'blocked')
+    def test_source_forbidden_is_reported_as_access_blocked(self):
+        response=Mock(status_code=403)
+        error=requests.HTTPError('403 Forbidden',response=response)
+        with patch.object(p,'fetch',side_effect=error):
+            job=p.process(self.db,self.jid)
+        self.assertEqual(job['state'],'blocked')
+        self.assertEqual(job['reason'],'source_access_denied')
+        self.assertEqual(job['stage'],'research')
+    def test_provider_http_error_is_not_mislabeled_as_source_error(self):
+        r=p.load(self.db,self.jid); r['stage']='scoring'; r['data']={'sources':[{'url':URL,'text':SOURCE}]}; p.save(self.db,r,'queued')
+        response=Mock(status_code=403)
+        with patch.object(p,'model',side_effect=requests.HTTPError('403 Forbidden',response=response)):
+            job=p.process(self.db,self.jid)
+        self.assertEqual(job['state'],'failed')
+        self.assertEqual(job['reason'],'technical_error')
     def test_low_interest_skips_script(self):
         result={'criteria':dict.fromkeys(('relevance','novelty','evidence','understandable_story','visual_potential'),1)}
         with patch.object(p,'fetch',return_value=(SOURCE,[URL])),patch.object(p,'model',return_value=result) as model:
