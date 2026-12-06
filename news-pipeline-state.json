@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 54,
+      "attempts": 55,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-05",
+      "last_attempt": "2026-12-06",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 46,
+      "attempts": 47,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-05",
+      "last_attempt": "2026-12-06",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 27,
+      "attempts": 28,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-05",
+      "last_attempt": "2026-12-06",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-05"
+      "last_source_check": "2026-12-06"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -14509,13 +14509,153 @@
         "reason": "Der Artikel behandelt Chatbots und Psychologie (ELIZA-Effekt), nicht Dinosaurier, Flugsaurier, marine Reptilien oder frühe fossile Vögel. Kein Bezug zur Fossilienforschung oder Evolution dieser Tiergruppen."
       },
       "last_attempt": "2026-12-05"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-06",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+        "text": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated artistic abilities of early modern humans.",
+        "news_datum": "2026-12-05"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Archäologische Funde von menschlichen Kunstwerken aus dem Pleistozän; keine Verbindung zu Dinosauriern oder ausgestorbenen Reptilien gemäß Fossilium-Politik."
+      },
+      "last_attempt": "2026-12-06"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-06",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Tiny chest plates identify a whip spider family's first known fossils",
+        "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+        "text": "The grasping arms of two whip spiders preserved in Brazilian limestone bristle with spines. Living members of their family have spines that form a pincer near the tip of each arm, an arrangement not seen in either fossil. The clue that paleontologists used to link the fossils to that family lay between the animals' legs, in a set of tiny plates.",
+        "news_datum": "2026-12-06"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Fossilien von Spinnentieren (Whip Spiders); Insekten und Spinnentiere sind explizit ausgeschlossen von Fossilium."
+      },
+      "last_attempt": "2026-12-06"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/hat-van-gogh-die-geheimnisse-der-turbulenz-entziffert/2357521",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-06",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Freistetters Formelwelt: Hat van Gogh die Geheimnisse der Turbulenz entziffert?",
+        "url": "https://www.spektrum.de/kolumne/hat-van-gogh-die-geheimnisse-der-turbulenz-entziffert/2357521",
+        "text": "In der »Sternennacht« von van Gogh finden sich Wirbelstrukturen, die scheinbar einem physikalischen Gesetz folgen, das damals noch gar nicht bekannt war.",
+        "news_datum": "2026-12-06"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/hat-van-gogh-die-geheimnisse-der-turbulenz-entziffert/2357521",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kunstgeschichte und Physik der Turbulenz; kein Bezug zu Paläontologie oder ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-06"
+    },
+    {
+      "url": "https://www.spektrum.de/news/kalenderreform-der-geniale-trick-hinter-unserem-kalender/2333796",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-06",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die Kalenderreform von 1582: Die Entstehungsgeschichte unseres Kalenders",
+        "url": "https://www.spektrum.de/news/kalenderreform-der-geniale-trick-hinter-unserem-kalender/2333796",
+        "text": "Kaum bekannt ist, dass der gregorianische Kalender durch seine Schaltregeln auch offen ist für eine Anpassung an langfristige Änderungen im Lauf von Sonne und Mond.",
+        "news_datum": "2026-12-06"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/kalenderreform-der-geniale-trick-hinter-unserem-kalender/2333796",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kalendergeschichte; keine Verbindung zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-06"
+    },
+    {
+      "url": "https://www.spektrum.de/news/raetselhafter-sternentod-eine-supernova-ohne-das-gewisse-extra/2347568",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-06",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Rätselhafter Sternentod: Eine Supernova ohne das gewisse Extra",
+        "url": "https://www.spektrum.de/news/raetselhafter-sternentod-eine-supernova-ohne-das-gewisse-extra/2347568",
+        "text": "Mit einem Röntgenteleskop wurde der erste Lichtblitz einer aufflammenden Supernova registriert. Folgebeobachtungen zeigen, dass die Supernova SN 2026gzf mehr als ungewöhnlich ist.",
+        "news_datum": "2026-12-06"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/raetselhafter-sternentod-eine-supernova-ohne-das-gewisse-extra/2347568",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Supernovae; keine Verbindung zu Dinosauriern oder ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-06"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2265318",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-06",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Welche Zahl ist gesucht?",
+        "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2265318",
+        "text": "Wie lässt sich die erste Ziffer des Produkts ermitteln?",
+        "news_datum": "2026-12-06"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2265318",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel; keine Verbindung zu Paläontologie oder Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-06"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-eine-orange-zum-experimentieren/2348426",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-06",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Eine Orange zum Experimentieren",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-eine-orange-zum-experimentieren/2348426",
+        "text": "Feurige Versuche lassen die Adventszeit weniger besinnlich, dafür etwas spannender werden. Unser 6. Türchen öffnet sich für Experimentierfreudige.",
+        "news_datum": "2026-12-06"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-eine-orange-zum-experimentieren/2348426",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Adventskalender mit Experimentiervorschlägen; keine Verbindung zu Paläontologie oder ausgestorbenen Organismen."
+      },
+      "last_attempt": "2026-12-06"
     }
   ],
   "last_run": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "ready": 0,
-    "excluded": 1,
+    "excluded": 7,
     "pending": 13
   },
-  "last_successful_review": "2026-12-05"
+  "last_successful_review": "2026-12-06"
 }
