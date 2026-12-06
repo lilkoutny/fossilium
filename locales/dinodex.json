@@ -364,5 +364,62 @@
         "Researchers estimated that the McCurtain County animal was about 11.5 metres long.[2] Another team used a laser scan of the skeleton to model how much soft tissue it might have carried.[3] Their preferred reconstruction weighed about 6.2 tonnes.[3]"
       ]
     }
+  },
+  {
+    "id": "tarbosaurus",
+    "name": "Tarbosaurus bataar",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 43.52,
+    "lon": 101.03,
+    "bild": "bilder/tarbosaurus.png",
+    "quellen": [
+      [
+        "Bell, Currie & Lee (2012) · Bissspuren an Deinocheirus",
+        "https://doi.org/10.1016/j.cretres.2012.03.018"
+      ],
+      [
+        "Hurum & Sabath (2003) · Die Schädel von Tarbosaurus und Tyrannosaurus im Vergleich / Skull comparison",
+        "https://app.pan.pl/archive/published/app48/app48-161.pdf"
+      ],
+      [
+        "Maleev (1974) · Skelett und Vordergliedmaßen / Skeleton and forelimbs",
+        "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/Maleev_74.pdf#page=35"
+      ],
+      [
+        "Australian Museum · Tarbosaurus bataar",
+        "https://australian.museum/learn/dinosaurs/fact-sheets/tarbosaurus-bataar/"
+      ],
+      [
+        "Bell et al. (2017) · Fossile Hautabdrücke / Fossil skin impressions",
+        "https://doi.org/10.1098/rsbl.2017.0092"
+      ]
+    ],
+    "de": {
+      "bedeutung": "„Schreckensechse“",
+      "jahre": "vor rund 70 Mio. Jahren",
+      "laenge": "ca. 10–12 m (Schätzung)",
+      "gewicht": "mehrere Tonnen (Schätzung)",
+      "fundort": "Nemegt-Formation, Gobi, Mongolei (ungefähre Fundregion)",
+      "text": [
+        "Winzige Rillen verraten, wer an einem riesigen Dinosaurier fraß. An zwei Bauchrippen von Deinocheirus aus der mongolischen Gobi fanden Forschende parallele Bissspuren. Ihre Form passt zu den gezähnten Kanten von Tarbosaurus-Zähnen. Tarbosaurus ist damit der wahrscheinlichste Verursacher. Wie Deinocheirus starb, bleibt offen.[1]",
+        "Tarbosaurus bataar war ein enger Verwandter von Tyrannosaurus rex. Sein Schädel war seitlich gesehen hoch gebaut und verbreiterte sich am Hinterkopf weniger abrupt. Die Vorderarme waren sehr kurz und trugen pro Hand zwei funktionsfähige Finger mit je einer Kralle.[2][3]",
+        "In der späten Kreidezeit lebte Tarbosaurus im heutigen Zentralasien. Aus der Nemegt-Formation in der südlichen Mongolei stammen zahlreiche Funde. Für große Tiere werden etwa zehn bis zwölf Meter Körperlänge angegeben. Das Gewicht hing vom einzelnen Tier und von der Schätzmethode ab.[2][4][5]",
+        "Fossile Hautabdrücke belegen kleine Schuppen an einzelnen Körperpartien. Die Ganzkörperansicht und das Kopfporträt sind KI-gestützte Rekonstruktionen. Das Farbmuster und die genaue Form der Weichteile sind gestalterische Annahmen.[5]"
+      ]
+    },
+    "en": {
+      "bedeutung": "“Alarming lizard”",
+      "jahre": "about 70 million years ago",
+      "laenge": "about 10–12 m (estimate)",
+      "gewicht": "several tonnes (estimate)",
+      "fundort": "Nemegt Formation, Gobi Desert, Mongolia (approximate fossil region)",
+      "text": [
+        "Tiny grooves offer a clue to what fed on a giant dinosaur. Researchers found parallel bite marks on two belly ribs of Deinocheirus from Mongolia’s Gobi Desert. Their shape matches the serrated edges of Tarbosaurus teeth, making it the most likely source of the marks. How Deinocheirus died remains unknown.[1]",
+        "Tarbosaurus bataar was a close relative of Tyrannosaurus rex. Its skull was deep in side view and widened less abruptly at the back. Its forelimbs were very short, with two functional fingers on each hand, each bearing a claw.[2][3]",
+        "Tarbosaurus lived in what is now Central Asia during the Late Cretaceous. Many fossils come from the Nemegt Formation in southern Mongolia. Large individuals are estimated to have measured about ten to twelve metres long. Weight depended on the individual and on how it was estimated.[2][4][5]",
+        "Fossil skin impressions preserve small scales from parts of the body. The full-body image and head portrait are AI-assisted reconstructions. The colour pattern and precise shape of the soft tissues are artistic interpretations.[5]"
+      ]
+    }
   }
 ]

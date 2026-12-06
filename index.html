@@ -356,7 +356,7 @@
 
     <div class="karten-rahmen">
       <div class="karten-bild">
-        <div class="karten-meta"><span>Atlas der Fundorte</span><span id="fundortZaehler">10 Entdeckungen</span></div>
+        <div class="karten-meta"><span>Atlas der Fundorte</span><span id="fundortZaehler">11 Entdeckungen</span></div>
         <svg id="fundortKarte" viewBox="0 35 1000 390" role="group" aria-labelledby="kartenTitel kartenBeschreibung">
           <title id="kartenTitel">Die Fundorte der Dinosaurier</title>
           <desc id="kartenBeschreibung">Weltkarte mit auswählbaren Fundorten. Die Namen neben der Karte öffnen dieselben Artikel.</desc>
@@ -681,6 +681,48 @@ const DINOS = [
       "Als Stovall und Langston die Art 1950 beschrieben, kannten sie zwei Teilskelette aus der Antlers-Formation in Atoka County, Oklahoma.[2] In McCurtain County fand sich später ein Skelett mit fast vollständigem Schädel.[2]",
       "Für das Tier aus McCurtain County rekonstruierten Forschende eine Länge von etwa 11,5 Metern.[2] Ein anderes Team legte am Computer unterschiedlich viel Weichgewebe um einen Laserscan des Skeletts.[3] Für seine bevorzugte Rekonstruktion errechnete es rund 6,2 Tonnen.[3]"
     ]
+  },
+  {
+    "id": "tarbosaurus",
+    "name": "Tarbosaurus bataar",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 43.52,
+    "lon": 101.03,
+    "bild": "bilder/tarbosaurus.png",
+    "quellen": [
+      [
+        "Bell, Currie & Lee (2012) · Bissspuren an Deinocheirus",
+        "https://doi.org/10.1016/j.cretres.2012.03.018"
+      ],
+      [
+        "Hurum & Sabath (2003) · Die Schädel von Tarbosaurus und Tyrannosaurus im Vergleich / Skull comparison",
+        "https://app.pan.pl/archive/published/app48/app48-161.pdf"
+      ],
+      [
+        "Maleev (1974) · Skelett und Vordergliedmaßen / Skeleton and forelimbs",
+        "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/Maleev_74.pdf#page=35"
+      ],
+      [
+        "Australian Museum · Tarbosaurus bataar",
+        "https://australian.museum/learn/dinosaurs/fact-sheets/tarbosaurus-bataar/"
+      ],
+      [
+        "Bell et al. (2017) · Fossile Hautabdrücke / Fossil skin impressions",
+        "https://doi.org/10.1098/rsbl.2017.0092"
+      ]
+    ],
+    "bedeutung": "„Schreckensechse“",
+    "jahre": "vor rund 70 Mio. Jahren",
+    "laenge": "ca. 10–12 m (Schätzung)",
+    "gewicht": "mehrere Tonnen (Schätzung)",
+    "fundort": "Nemegt-Formation, Gobi, Mongolei (ungefähre Fundregion)",
+    "text": [
+      "Winzige Rillen verraten, wer an einem riesigen Dinosaurier fraß. An zwei Bauchrippen von Deinocheirus aus der mongolischen Gobi fanden Forschende parallele Bissspuren. Ihre Form passt zu den gezähnten Kanten von Tarbosaurus-Zähnen. Tarbosaurus ist damit der wahrscheinlichste Verursacher. Wie Deinocheirus starb, bleibt offen.[1]",
+      "Tarbosaurus bataar war ein enger Verwandter von Tyrannosaurus rex. Sein Schädel war seitlich gesehen hoch gebaut und verbreiterte sich am Hinterkopf weniger abrupt. Die Vorderarme waren sehr kurz und trugen pro Hand zwei funktionsfähige Finger mit je einer Kralle.[2][3]",
+      "In der späten Kreidezeit lebte Tarbosaurus im heutigen Zentralasien. Aus der Nemegt-Formation in der südlichen Mongolei stammen zahlreiche Funde. Für große Tiere werden etwa zehn bis zwölf Meter Körperlänge angegeben. Das Gewicht hing vom einzelnen Tier und von der Schätzmethode ab.[2][4][5]",
+      "Fossile Hautabdrücke belegen kleine Schuppen an einzelnen Körperpartien. Die Ganzkörperansicht und das Kopfporträt sind KI-gestützte Rekonstruktionen. Das Farbmuster und die genaue Form der Weichteile sind gestalterische Annahmen.[5]"
+    ]
   }
 ];
 
@@ -689,7 +731,7 @@ const DINOS = [
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"bilder/portraits/acrocanthosaurus.png",majungasaurus:"bilder/portraits/majungasaurus.png",spinosaurus:"bilder/portraits/spinosaurus.png",triceratops:"bilder/portraits/triceratops.png",yutyrannus:"bilder/portraits/yutyrannus.png",tyrannosaurus:"bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"bilder/portraits/acrocanthosaurus.png",majungasaurus:"bilder/portraits/majungasaurus.png",spinosaurus:"bilder/portraits/spinosaurus.png",tarbosaurus:"bilder/portraits/tarbosaurus.png",triceratops:"bilder/portraits/triceratops.png",yutyrannus:"bilder/portraits/yutyrannus.png",tyrannosaurus:"bilder/portraits/tyrannosaurus.png?v=20261105"};
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {
@@ -777,15 +819,16 @@ function schliesseBild(){document.getElementById("lightbox").hidden=true;documen
 
 function baueKarte(){
   const ebene=document.getElementById("markerEbene");
+  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33]};
   ebene.innerHTML=DINOS.map(d=>{
     const basisX=(d.lon+180)/360*1000,basisY=(90-d.lat)/180*500;
-    const versetzt=d.id==="therizinosaurus";
-    const x=(basisX+(versetzt?26:0)).toFixed(2), y=(basisY+(versetzt?24:0)).toFixed(2);
+    const [dx,dy]=markerVersatz[d.id] || [0,0];
+    const x=(basisX+dx).toFixed(2), y=(basisY+dy).toFixed(2);
     const rechts=Number(x)>780;
     return `<g class="marker" tabindex="0" role="button" data-dino="${d.id}" style="color:${HEXFARBEN[d.zeit]}"
       aria-label="${d.name}, ${d.zeit}, Fundort ${d.fundort}">
       <title>${d.name} · ${d.fundort}</title>
-      ${versetzt?`<path d="M${basisX} ${basisY}L${x} ${y}" stroke="currentColor" stroke-width="1" opacity=".5" pointer-events="none"/>`:""}
+      ${(dx||dy)?`<path d="M${basisX} ${basisY}L${x} ${y}" stroke="currentColor" stroke-width="1" opacity=".5" pointer-events="none"/>`:""}
       <circle cx="${x}" cy="${y}" r="16" fill="transparent"/>
       <circle class="marker-halo" cx="${x}" cy="${y}" r="14"/>
       <circle class="punkt" cx="${x}" cy="${y}" r="7"/>

@@ -356,7 +356,7 @@
 
     <div class="karten-rahmen">
       <div class="karten-bild">
-        <div class="karten-meta"><span>Fossil site atlas</span><span id="fundortZaehler">10 discoveries</span></div>
+        <div class="karten-meta"><span>Fossil site atlas</span><span id="fundortZaehler">11 discoveries</span></div>
         <svg id="fundortKarte" viewBox="0 35 1000 390" role="group" aria-labelledby="kartenTitel kartenBeschreibung">
           <title id="kartenTitel">Dinosaur fossil sites</title>
           <desc id="kartenBeschreibung">World map with selectable fossil sites. The names alongside the map open the same profiles.</desc>
@@ -681,6 +681,48 @@ const DINOS = [
       "When Stovall and Langston described the species in 1950, they had two partial skeletons from the Antlers Formation in Atoka County, Oklahoma.[2] A later find in McCurtain County preserved a nearly complete skull.[2]",
       "Researchers estimated that the McCurtain County animal was about 11.5 metres long.[2] Another team used a laser scan of the skeleton to model how much soft tissue it might have carried.[3] Their preferred reconstruction weighed about 6.2 tonnes.[3]"
     ]
+  },
+  {
+    "id": "tarbosaurus",
+    "name": "Tarbosaurus bataar",
+    "zeit": "Cretaceous",
+    "kost": "Carnivore",
+    "lat": 43.52,
+    "lon": 101.03,
+    "bild": "/bilder/tarbosaurus.png",
+    "quellen": [
+      [
+        "Bell, Currie & Lee (2012) · Bissspuren an Deinocheirus",
+        "https://doi.org/10.1016/j.cretres.2012.03.018"
+      ],
+      [
+        "Hurum & Sabath (2003) · Die Schädel von Tarbosaurus und Tyrannosaurus im Vergleich / Skull comparison",
+        "https://app.pan.pl/archive/published/app48/app48-161.pdf"
+      ],
+      [
+        "Maleev (1974) · Skelett und Vordergliedmaßen / Skeleton and forelimbs",
+        "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/Maleev_74.pdf#page=35"
+      ],
+      [
+        "Australian Museum · Tarbosaurus bataar",
+        "https://australian.museum/learn/dinosaurs/fact-sheets/tarbosaurus-bataar/"
+      ],
+      [
+        "Bell et al. (2017) · Fossile Hautabdrücke / Fossil skin impressions",
+        "https://doi.org/10.1098/rsbl.2017.0092"
+      ]
+    ],
+    "bedeutung": "“Alarming lizard”",
+    "jahre": "about 70 million years ago",
+    "laenge": "about 10–12 m (estimate)",
+    "gewicht": "several tonnes (estimate)",
+    "fundort": "Nemegt Formation, Gobi Desert, Mongolia (approximate fossil region)",
+    "text": [
+      "Tiny grooves offer a clue to what fed on a giant dinosaur. Researchers found parallel bite marks on two belly ribs of Deinocheirus from Mongolia’s Gobi Desert. Their shape matches the serrated edges of Tarbosaurus teeth, making it the most likely source of the marks. How Deinocheirus died remains unknown.[1]",
+      "Tarbosaurus bataar was a close relative of Tyrannosaurus rex. Its skull was deep in side view and widened less abruptly at the back. Its forelimbs were very short, with two functional fingers on each hand, each bearing a claw.[2][3]",
+      "Tarbosaurus lived in what is now Central Asia during the Late Cretaceous. Many fossils come from the Nemegt Formation in southern Mongolia. Large individuals are estimated to have measured about ten to twelve metres long. Weight depended on the individual and on how it was estimated.[2][4][5]",
+      "Fossil skin impressions preserve small scales from parts of the body. The full-body image and head portrait are AI-assisted reconstructions. The colour pattern and precise shape of the soft tissues are artistic interpretations.[5]"
+    ]
   }
 ];
 
@@ -689,7 +731,7 @@ const DINOS = [
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",spinosaurus:"/bilder/portraits/spinosaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",spinosaurus:"/bilder/portraits/spinosaurus.png",tarbosaurus:"/bilder/portraits/tarbosaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {
@@ -777,15 +819,16 @@ function schliesseBild(){document.getElementById("lightbox").hidden=true;documen
 
 function baueKarte(){
   const ebene=document.getElementById("markerEbene");
+  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33]};
   ebene.innerHTML=DINOS.map(d=>{
     const basisX=(d.lon+180)/360*1000,basisY=(90-d.lat)/180*500;
-    const versetzt=d.id==="therizinosaurus";
-    const x=(basisX+(versetzt?26:0)).toFixed(2), y=(basisY+(versetzt?24:0)).toFixed(2);
+    const [dx,dy]=markerVersatz[d.id] || [0,0];
+    const x=(basisX+dx).toFixed(2), y=(basisY+dy).toFixed(2);
     const rechts=Number(x)>780;
     return `<g class="marker" tabindex="0" role="button" data-dino="${d.id}" style="color:${HEXFARBEN[d.zeit]}"
       aria-label="${d.name}, ${d.zeit}, fossil site ${d.fundort}">
       <title>${d.name} · ${d.fundort}</title>
-      ${versetzt?`<path d="M${basisX} ${basisY}L${x} ${y}" stroke="currentColor" stroke-width="1" opacity=".5" pointer-events="none"/>`:""}
+      ${(dx||dy)?`<path d="M${basisX} ${basisY}L${x} ${y}" stroke="currentColor" stroke-width="1" opacity=".5" pointer-events="none"/>`:""}
       <circle cx="${x}" cy="${y}" r="16" fill="transparent"/>
       <circle class="marker-halo" cx="${x}" cy="${y}" r="14"/>
       <circle class="punkt" cx="${x}" cy="${y}" r="7"/>

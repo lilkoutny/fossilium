@@ -457,7 +457,7 @@ const DINOS = @@dinos@@;
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"@@assetRoot@@bilder/portraits/acrocanthosaurus.png",majungasaurus:"@@assetRoot@@bilder/portraits/majungasaurus.png",spinosaurus:"@@assetRoot@@bilder/portraits/spinosaurus.png",triceratops:"@@assetRoot@@bilder/portraits/triceratops.png",yutyrannus:"@@assetRoot@@bilder/portraits/yutyrannus.png",tyrannosaurus:"@@assetRoot@@bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"@@assetRoot@@bilder/portraits/acrocanthosaurus.png",majungasaurus:"@@assetRoot@@bilder/portraits/majungasaurus.png",spinosaurus:"@@assetRoot@@bilder/portraits/spinosaurus.png",tarbosaurus:"@@assetRoot@@bilder/portraits/tarbosaurus.png",triceratops:"@@assetRoot@@bilder/portraits/triceratops.png",yutyrannus:"@@assetRoot@@bilder/portraits/yutyrannus.png",tyrannosaurus:"@@assetRoot@@bilder/portraits/tyrannosaurus.png?v=20261105"};
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {
@@ -545,15 +545,16 @@ function schliesseBild(){document.getElementById("lightbox").hidden=true;documen
 
 function baueKarte(){
   const ebene=document.getElementById("markerEbene");
+  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33]};
   ebene.innerHTML=DINOS.map(d=>{
     const basisX=(d.lon+180)/360*1000,basisY=(90-d.lat)/180*500;
-    const versetzt=d.id==="therizinosaurus";
-    const x=(basisX+(versetzt?26:0)).toFixed(2), y=(basisY+(versetzt?24:0)).toFixed(2);
+    const [dx,dy]=markerVersatz[d.id] || [0,0];
+    const x=(basisX+dx).toFixed(2), y=(basisY+dy).toFixed(2);
     const rechts=Number(x)>780;
     return `<g class="marker" tabindex="0" role="button" data-dino="${d.id}" style="color:${HEXFARBEN[d.zeit]}"
       aria-label="${d.name}, ${d.zeit}@@siteAria@@${d.fundort}">
       <title>${d.name} · ${d.fundort}</title>
-      ${versetzt?`<path d="M${basisX} ${basisY}L${x} ${y}" stroke="currentColor" stroke-width="1" opacity=".5" pointer-events="none"/>`:""}
+      ${(dx||dy)?`<path d="M${basisX} ${basisY}L${x} ${y}" stroke="currentColor" stroke-width="1" opacity=".5" pointer-events="none"/>`:""}
       <circle cx="${x}" cy="${y}" r="16" fill="transparent"/>
       <circle class="marker-halo" cx="${x}" cy="${y}" r="14"/>
       <circle class="punkt" cx="${x}" cy="${y}" r="7"/>
