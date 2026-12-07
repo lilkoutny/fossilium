@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-06T14:08:37.481200+00:00",
+  "updated": "2026-12-07T16:36:48.494799+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "968d461a027afd606f56a6e8c82ac6bb",
+      "url": "https://www.sciencedaily.com/releases/2026/09/260919031020.htm",
+      "title": "Körpertemperatur von T. rex erstmals direkt gemessen",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-07T16:36:48.492339+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "d89bf57d1f19cbfed14b1a6cc39cca0a",
+      "url": "https://doi.org/10.1038/s41559-026-03248-2",
+      "title": "Stickstoffisotope in Dinosaurierzähnen belegen ähnliche Nahrungsnetze wie heute",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-07T16:36:47.780669+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "e74808e109724ae680a82687d34e6d0d",
       "url": "https://www.sciencedaily.com/releases/2026/09/260922005709.htm",
@@ -576,19 +602,6 @@
       "stage": "research",
       "reason": "api_not_enabled",
       "updated": "2026-11-28T13:49:20.146514+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "968d461a027afd606f56a6e8c82ac6bb",
-      "url": "https://www.sciencedaily.com/releases/2026/09/260919031020.htm",
-      "title": "Körpertemperatur von T. rex erstmals direkt gemessen",
-      "state": "blocked",
-      "stage": "research",
-      "reason": "api_not_enabled",
-      "updated": "2026-11-27T14:36:56.722641+00:00",
       "sources": [],
       "score": null,
       "script": null,
