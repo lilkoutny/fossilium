@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 55,
+      "attempts": 56,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-06",
+      "last_attempt": "2026-12-07",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 47,
+      "attempts": 48,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-06",
+      "last_attempt": "2026-12-07",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 28,
+      "attempts": 29,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-06",
+      "last_attempt": "2026-12-07",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-06"
+      "last_source_check": "2026-12-07"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13235,7 +13235,8 @@
         "study_period": "2026-11",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-07"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14649,13 +14650,291 @@
         "reason": "Adventskalender mit Experimentiervorschlägen; keine Verbindung zu Paläontologie oder ausgestorbenen Organismen."
       },
       "last_attempt": "2026-12-06"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Researchers gain rare access near Area 51 to search for Earth's earliest animals",
+        "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
+        "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
+        "news_datum": "2026-12-06"
+      },
+      "last_attempt": "2026-12-07",
+      "error": "classification:unknown"
+    },
+    {
+      "url": "https://www.spektrum.de/news/facebook-konzern-meta-startet-ki-agenten-muse-in-deutschland/2357840",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Einkaufen und Mails schreiben per KI : Meta startet KI-Agenten »Muse« in Deutschland",
+        "url": "https://www.spektrum.de/news/facebook-konzern-meta-startet-ki-agenten-muse-in-deutschland/2357840",
+        "text": "Der KI-Agent soll Reisen buchen, Einkäufe erledigen oder E-Mails verschicken. Der Facebook-Mutterkonzern verspricht volle Kontrolle, doch Sicherheitsexperten mahnen zur Vorsicht.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/facebook-konzern-meta-startet-ki-agenten-muse-in-deutschland/2357840",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "KI-Agenten und ihre Anwendungen sind völlig unabhängig von Paläontologie und haben keinen Bezug zu Dinosauriern, Flugsauriern oder Meeresreptilien."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/wie-schafe-dank-wolle-und-physik-die-kaelte-ueberstehen/2347760",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Schlichting!: Wie Schafe die Kälte überstehen",
+        "url": "https://www.spektrum.de/kolumne/wie-schafe-dank-wolle-und-physik-die-kaelte-ueberstehen/2347760",
+        "text": "Schafe kommen erstaunlich gut mit sehr tiefen Temperaturen und extremen Einwirkungen von Feuchtigkeit, Eis und Schnee zurecht. Physikalische Mechanismen helfen den Tieren dabei.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/wie-schafe-dank-wolle-und-physik-die-kaelte-ueberstehen/2347760",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Säugetiere (Schafe) und ihre Physiologie sind gemäß Policy ausgeschlossen, auch wenn sie physikalische Prinzipien demonstrieren."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/news/was-weiblichen-narzissmus-auszeichnet/1851124",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Persönlichkeit: Die übersehenen Narzisstinnen",
+        "url": "https://www.spektrum.de/news/was-weiblichen-narzissmus-auszeichnet/1851124",
+        "text": "Ein Dokumentarfilm zeigt die wegen Betrugs verurteilte Unternehmerin Elizabeth Holmes aus nächster Nähe. Experten vermuten bei ihr einen Hang zum Narzissmus.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/was-weiblichen-narzissmus-auszeichnet/1851124",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologisches Profil einer zeitgenössischen Person hat keinen Bezug zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/news/musk-konzerne-tesla-fusion-mit-spacex-vorerst-gescheitert/2357826",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Elon Musks Konzerne: Tesla und SpaceX fusionieren vorerst nicht",
+        "url": "https://www.spektrum.de/news/musk-konzerne-tesla-fusion-mit-spacex-vorerst-gescheitert/2357826",
+        "text": "Raketen, E-Autos, Rechenzentren und Roboter aus einer Hand – die Fusion von Tesla und SpaceX wäre die größte der Geschichte geworden. Doch nun ist sie vom Tisch.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/musk-konzerne-tesla-fusion-mit-spacex-vorerst-gescheitert/2357826",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Wirtschaftsnachrichten zu Unternehmenskonzernen sind völlig unabhängig von Dinosauriern und verwandten Gruppen."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/news/raumfahrt-esa-will-bis-2036-selbst-astronauten-fliegen/2357740",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Raumfahrt: Europa will bis 2036 selbst Astronauten fliegen",
+        "url": "https://www.spektrum.de/news/raumfahrt-esa-will-bis-2036-selbst-astronauten-fliegen/2357740",
+        "text": "Europa hat Astronauten, Raketen und einen Weltraumbahnhof. Doch alleine Menschen ins All bringen: Das geht nicht. Bald soll sich das ändern.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/raumfahrt-esa-will-bis-2036-selbst-astronauten-fliegen/2357740",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrtprogramme und Astronautik haben keinen Bezug zu Paläontologie oder fossilen Tiergruppen."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/news/topologie-und-4d-kugel-ki-loest-glatte-poincare-vermutung/2357784",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Glatte Poincaré-Vermutung endlich gelöst: KI findet die mit Abstand seltsamste Kugel in 4D",
+        "url": "https://www.spektrum.de/news/topologie-und-4d-kugel-ki-loest-glatte-poincare-vermutung/2357784",
+        "text": "Alle Fachleute scheiterten an der Suche nach einer solchen Kugel. Nun hat eine KI angeblich unendlich viele gefunden. Damit wäre eines der größten Rätsel der Topologie gelöst.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/topologie-und-4d-kugel-ki-loest-glatte-poincare-vermutung/2357784",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematische Topologie und KI-Lösungen zu abstrakten Problemen sind völlig unabhängig von Paläontologie."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/news/wie-steuern-wir-angesichts-ki-unsere-zukunft/2354155",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Zukunft der Gesellschaft: Den Fortschritt regeln müssen wir alle",
+        "url": "https://www.spektrum.de/news/wie-steuern-wir-angesichts-ki-unsere-zukunft/2354155",
+        "text": "Der Mensch kann sich kaum noch an die beschleunigten Veränderungen anpassen. Die Kybernetik zeigt, warum das so ist und wie wir neue Technologien wie KI dennoch beherrschen können.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/wie-steuern-wir-angesichts-ki-unsere-zukunft/2354155",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Gesellschaftliche Debatten über KI und technologischen Fortschritt haben keinen Bezug zu Dinosauriern oder fossilen Gruppen."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-welt-unter-unseren-fuessen/2357746",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Der Boden lebt",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-welt-unter-unseren-fuessen/2357746",
+        "text": "Frank Ashwood erschließt die verborgene und faszinierende Welt des Bodens. Sie ist uns, obwohl so nah, in vielem so unbekannt wie die Tiefen der Ozeane. Eine Rezension",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-welt-unter-unseren-fuessen/2357746",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die moderne Bodenkunde behandelt rezente biologische und geologische Prozesse, nicht fossile Organismen oder Dinosaurier."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/alias/bilder-der-woche/hera-beobachtet-schattenspiele-auf-didymos/2357472",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Bilder der Woche: Hera beobachtet Schattenspiele auf Didymos",
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/hera-beobachtet-schattenspiele-auf-didymos/2357472",
+        "text": "Eine neue Aufnahme der Raumsonde Hera zeigt den Schatten des Mondes Dimorphos auf seinem Mutterkörper Didymos und den Krater der DART-Mission in hoher Schärfe.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/hera-beobachtet-schattenspiele-auf-didymos/2357472",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumsondenmissionen zu Asteroiden haben keinen Bezug zu Paläontologie oder fossilen Tiergruppen."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/news/baertierchen-wie-sie-jahrelanger-austrocknung-widerstehen/2357200",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Trockenresistenz: So überleben Bärtierchen jahrelange Austrocknung",
+        "url": "https://www.spektrum.de/news/baertierchen-wie-sie-jahrelanger-austrocknung-widerstehen/2357200",
+        "text": "Bärtierchen gehören zu den widerstandsfähigsten Tieren der Erde. Neue Analysen zeigen nun, wie ihre Zellen beim Austrocknen in einen speziellen Ruhezustand wechseln.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/baertierchen-wie-sie-jahrelanger-austrocknung-widerstehen/2357200",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Bärtierchen sind moderne Mikroorganismen; Amphibien und invertebrate moderne Tiere sind gemäß Policy ausgeschlossen."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-sinus/2340607",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie groß ist der Sinus des grünen Winkels?",
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-sinus/2340607",
+        "text": "Wie lässt sich der Sinus des grün markierten Winkels ermitteln?",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-sinus/2340607",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel zur Trigonometrie hat keinen Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-der-traditionsreiche-christstollen/2348424",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Der traditionsreiche Christstollen",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-traditionsreiche-christstollen/2348424",
+        "text": "Wer dieses Gebäck zu Weihnachten genießen will, sollte bald mit dem Backen anfangen. Das 7. Türchen unseres diesjährigen Adventskalenders.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-traditionsreiche-christstollen/2348424",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulinarische Traditionen und Backrezepte sind völlig unabhängig von Paläontologie und fossilen Organismen."
+      },
+      "last_attempt": "2026-12-07"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41559-026-03248-2",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-07",
+      "candidate": {
+        "quelle": "Nature Ecology &amp; Evolution",
+        "titel": "Similar trophic levels in dinosaur and modern ecosystems",
+        "url": "https://doi.org/10.1038/s41559-026-03248-2",
+        "doi": "10.1038/s41559-026-03248-2",
+        "news_datum": "2026-12-07",
+        "study_datum": "2026-12-07",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1038/s41559-026-03248-2",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale Studie zur Trophischen Ökologie mesozoischer Dinosaurier-Gemeinschaften mittels Stickstoff-Isotopie in Zahnschmelz. Analysiert Ernährungsstrukturen von Dinosaurier-Gemeinden aus der Oberkreide und dem Oberjura (Dinosaur Park, Hell Creek und Morrison Formation). Dies ist primärer Forschungsgegenstand zum Dinosaurier-Ökosystem, nicht nur beiläufige Erwähnung."
+      },
+      "last_attempt": "2026-12-07",
+      "publication": "/publikationen/stickstoffisotope-in-dinosaurierz-hnen-belegen-hnliche-nahrungsne-d89bf57d1f/"
     }
   ],
   "last_run": {
-    "date": "2026-12-06",
-    "ready": 0,
-    "excluded": 7,
-    "pending": 13
+    "date": "2026-12-07",
+    "ready": 1,
+    "excluded": 12,
+    "pending": 14
   },
-  "last_successful_review": "2026-12-06"
+  "last_successful_review": "2026-12-07"
 }

@@ -3615,6 +3615,72 @@
           }
         ]
       }
+    },
+    {
+      "slug": "stickstoffisotope-in-dinosaurierz-hnen-belegen-hnliche-nahrungsne-d89bf57d1f",
+      "titel": "Stickstoffisotope in Dinosaurierzähnen belegen ähnliche Nahrungsnetze wie heute",
+      "untertitel": "Ein Abstract einer 2026 in Nature Ecology & Evolution erschienenen Studie beschreibt eine Methode, mit der Stickstoffisotope aus fossilem Zahnschmelz gewonnen und als Nahrungsindikator genutzt wurden. Die Analyse deutet darauf hin, dass Dinosaurierökosysteme ähnlich viele Trophiestufen aufwiesen wie heutige Landökosysteme. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Methode und Erhaltung",
+          "absatz": [
+            "Organisches Material, das im Zahnschmelz gebunden ist, kann laut dem Abstract über Hunderte von Millionen Jahren erhalten bleiben und dabei das ursprüngliche Isotopensignal des Stickstoffs (δ¹⁵N) bewahren.[[S1]] Dies ermöglicht die Anwendung eines etablierten Ernährungs- und Trophieproxys auf das Fossilienarchiv, was bislang wegen schlechter Erhaltung organischen Materials kaum möglich war.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Untersuchte Gemeinschaften und Befunde",
+          "absatz": [
+            "Für drei nordamerikanische Dinosauriergemeinschaften – aus der Morrison-Formation (Später Jura) sowie den Formationen Dinosaur Park und Hell Creek (Späte Kreide) – wurden δ¹⁵N-Werte aus dem Zahnschmelz ermittelt.[[S1]] Die Differenzen zwischen Fleischfressern und Pflanzenfressern ähneln denen, die für Säugetiere in modernen und pliozänen Ökosystemen dokumentiert sind.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Interpretation und Grenzen",
+          "absatz": [
+            "Die Daten werden im Abstract dahingehend interpretiert, dass terrestrische Ökosysteme auf drei Trophiestufen – Produzenten, Primärkonsumenten und Sekundärkonsumenten – begrenzt sind.[[S1]] Da hier lediglich ein Abstract vorliegt und der Volltext nicht geprüft wurde, bleiben methodische Details, Stichprobenumfang und mögliche Einschränkungen der Erhaltungsqualität offen.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-07",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-12-07",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Nature Ecology &amp; Evolution",
+      "original_url": "https://doi.org/10.1038/s41559-026-03248-2",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1038/s41559-026-03248-2",
+          "titel": "Similar trophic levels in dinosaur and modern ecosystems",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1038/s41559-026-03248-2",
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Nitrogen Isotopes in Dinosaur Teeth Reveal Trophic Structures Similar to Today",
+        "untertitel": "An abstract of a study published in Nature Ecology & Evolution in 2026 describes a method by which nitrogen isotopes were extracted from fossil tooth enamel and used as a dietary proxy. The analysis suggests that dinosaur ecosystems supported a similar number of trophic levels to those observed in modern terrestrial ecosystems. This account is based on the study’s published abstract.",
+        "abschnitte": [
+          {
+            "titel": "Method and Preservation",
+            "absatz": [
+              "According to the abstract, organic matter bound within tooth enamel can survive for hundreds of millions of years whilst retaining the original isotopic signal of nitrogen (δ¹⁵N) .[[S1]] This makes it possible to apply a well-established dietary and trophic proxy to the fossil record, something that had previously been severely limited by the poor preservation of organic material .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Communities Studied and Findings",
+            "absatz": [
+              "δ¹⁵N values from tooth enamel were determined for three North American dinosaur communities – from the Morrison Formation (Late Jurassic) and the Dinosaur Park and Hell Creek Formations (Late Cretaceous) .[[S1]] The offsets between carnivores and herbivores closely resemble those documented for mammals in modern and Pliocene terrestrial ecosystems .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Interpretation and Limitations",
+            "absatz": [
+              "The data are interpreted in the abstract as indicating a robust limit of terrestrial ecosystems to three trophic levels – primary producers, primary consumers, and secondary consumers .[[S1]] As only an abstract is available and the full text has not been examined, methodological details, sample sizes, and any constraints on preservation quality remain unclear .[[S1]]"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

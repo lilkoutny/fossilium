@@ -1,6 +1,20 @@
 {
-  "stand": "2026-12-06",
+  "stand": "2026-12-07",
   "meldungen": [
+    {
+      "titel": "Stickstoffisotope in Dinosaurierzähnen belegen ähnliche Nahrungsnetze wie heute",
+      "zusammenfassung": "Ein Abstract einer 2026 in Nature Ecology & Evolution erschienenen Studie beschreibt eine Methode, mit der Stickstoffisotope aus fossilem Zahnschmelz gewonnen und als Nahrungsindikator genutzt wurden. Die Analyse deutet darauf hin, dass Dinosaurierökosysteme ähnlich viele Trophiestufen aufwiesen wie heutige Landökosysteme. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "quelle": "Nature Ecology &amp; Evolution",
+      "url": "https://doi.org/10.1038/s41559-026-03248-2",
+      "datum": "2026-12-07",
+      "erstmals_angezeigt": "2026-12-07",
+      "news_datum": "Nicht angegeben",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Zentrale Studie zur Trophischen Ökologie mesozoischer Dinosaurier-Gemeinschaften mittels Stickstoff-Isotopie in Zahnschmelz. Analysiert Ernährungsstrukturen von Dinosaurier-Gemeinden aus der Oberkreide und dem Oberjura (Dinosaur Park, Hell Creek und Morrison Formation). Dies ist primärer Forschungsgegenstand zum Dinosaurier-Ökosystem, nicht nur beiläufige Erwähnung.",
+      "publikation": "/publikationen/stickstoffisotope-in-dinosaurierz-hnen-belegen-hnliche-nahrungsne-d89bf57d1f/",
+      "study_datum": "2026-12-07"
+    },
     {
       "titel": "Supkwa santanderensis: Neuer Meeresreptil-Fund aus der Unterkreide Kolumbiens",
       "zusammenfassung": "Ein neues Thalattosuchia-Fossil aus Kolumbien liefert laut einem Studienmaterial-Abstract Hinweise auf verwandtschaftliche Beziehungen zwischen süd- und nordamerikanischen sowie europäischen Krokodylomorphen der Unterkreide. Es handelt sich um den ersten Nachweis eines Metriorhynchoiden aus dem nördlichen Südamerika dieser Zeitepoche. Grundlage ist das veröffentlichte Abstract der Studie.",

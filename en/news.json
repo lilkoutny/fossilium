@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-06",
+  "stand": "2026-12-07",
   "meldungen": [
+    {
+      "quelle": "Nature Ecology &amp; Evolution",
+      "url": "https://doi.org/10.1038/s41559-026-03248-2",
+      "datum": "2026-12-07",
+      "news_datum": "Not given",
+      "study_datum": "2026-12-07",
+      "erstmals_angezeigt": "2026-12-07",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "publikation": "/en/publikationen/stickstoffisotope-in-dinosaurierz-hnen-belegen-hnliche-nahrungsne-d89bf57d1f/",
+      "titel": "Nitrogen Isotopes in Dinosaur Teeth Reveal Trophic Structures Similar to Today",
+      "zusammenfassung": "An abstract of a study published in Nature Ecology & Evolution in 2026 describes a method by which nitrogen isotopes were extracted from fossil tooth enamel and used as a dietary proxy. The analysis suggests that dinosaur ecosystems supported a similar number of trophic levels to those observed in modern terrestrial ecosystems. This account is based on the study’s published abstract."
+    },
     {
       "quelle": "Zoological Journal of the Linnean Society",
       "url": "https://doi.org/10.1093/zoolinnean/zlag137",
