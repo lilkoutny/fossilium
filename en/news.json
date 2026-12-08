@@ -1,6 +1,18 @@
 {
-  "stand": "2026-12-07",
+  "stand": "2026-12-08",
   "meldungen": [
+    {
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+      "datum": "2026-12-08",
+      "news_datum": "2026-12-07",
+      "erstmals_angezeigt": "2026-12-08",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "publikation": "/en/publikationen/vier-statt-einer-neue-analyse-trennt-velociraptor-arten-in-der-go-3f4912bf1a/",
+      "titel": "Four Instead of One: New Analysis Distinguishes Velociraptor Species in the Gobi Desert",
+      "zusammenfassung": "Fossils from the Gobi Desert that were assigned to a single species for decades actually represent four distinct species, according to a new study. Researchers at the American Museum of Natural History and Stony Brook University developed a statistical method to determine species boundaries in fossil material more objectively. The results were published in the Proceedings of the National Academy of Sciences."
+    },
     {
       "quelle": "Nature Ecology &amp; Evolution",
       "url": "https://doi.org/10.1038/s41559-026-03248-2",

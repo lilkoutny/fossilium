@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 56,
+      "attempts": 57,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-07",
+      "last_attempt": "2026-12-08",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 48,
+      "attempts": 49,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-07",
+      "last_attempt": "2026-12-08",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 29,
+      "attempts": 30,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-07",
+      "last_attempt": "2026-12-08",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-07"
+      "last_source_check": "2026-12-08"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-07"
+      "last_source_check": "2026-12-08"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-07",
+      "last_attempt": "2026-12-08",
       "error": "classification:unknown"
     },
     {
@@ -14928,13 +14928,418 @@
       },
       "last_attempt": "2026-12-07",
       "publication": "/publikationen/stickstoffisotope-in-dinosaurierz-hnen-belegen-hnliche-nahrungsne-d89bf57d1f/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Gobi Desert fossils reveal multiple velociraptor species",
+        "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+        "text": "New research led by scientists at the American Museum of Natural History and Stony Brook University finds that there was more than one species of Velociraptor, the iconic meat-eating dinosaur known for its fearsome claws and teeth. The study, published in the journal Proceedings of the National Academy of Sciences, is based on a new method for determining where one fossil species ends and another begins.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale Thematik ist die Unterscheidung mehrerer Velociraptor-Arten anhand fossiler Schädelskelette aus der Gobi-Wüste. Velociraptor ist ein Dromaeosaurier-Dinosaurier mit direktem Bezug zur Dinosaurier-Evolution und dem Dinosaurier-Vogel-Übergang. Die Forschung zur Artendifferenzierung dieses ikonischen Fleischfressers ist ein primär dinosaurisches Thema ohne beiläufige Erwähnung."
+      },
+      "last_attempt": "2026-12-08",
+      "publication": "/publikationen/vier-statt-einer-neue-analyse-trennt-velociraptor-arten-in-der-go-3f4912bf1a/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-eruptions-china-life-millions-years.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Eruptions in what is now China may explain why life took millions of years to recover after a mass extinction",
+        "url": "https://phys.org/news/2026-12-eruptions-china-life-millions-years.html",
+        "text": "Explosive volcanic eruptions may have disrupted the climate and slowed the recovery of life after a mass extinction millions of years ago, scientists have discovered.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-eruptions-china-life-millions-years.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt vulkanische Eruptionen und deren Auswirkungen auf die Lebensregeneration nach Massenaussterben. Dies ist allgemeine Paläontologie und Klimageschichte ohne zentralen Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder Meeresreptilien."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Fossil tooth enamel serves as a time capsule for dinosaur diets",
+        "url": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
+        "text": "Researchers have demonstrated that tiny amounts of organic material preserved in dinosaur tooth enamel record clues to diet and can survive for hundreds of millions of years. These remnants contain chemical signatures that provide insights into dinosaur diets and, for the first time, enable reliable geochemical reconstruction of ancient food webs in extinct ecosystems of the Mesozoic Era.",
+        "news_datum": "2026-12-07"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Meldung behandelt zentral Dinosaurier-Zahnschmelz als Quelle für Ernährungsinformationen und Nahrungsnetze des Mesozoikums. Dinosaurier sind das primäre Forschungsobjekt und erfüllen die Relevanzanforderungen vollständig."
+      },
+      "last_attempt": "2026-12-08",
+      "publication": "/publikationen/stickstoffisotope-in-dinosaurierz-hnen-belegen-hnliche-nahrungsne-d89bf57d1f/"
+    },
+    {
+      "url": "https://www.spektrum.de/news/geminiden-2026-bis-zu-150-sternschnuppen-pro-stunde/2357466",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Spektakel am Nachthimmel: Die Geminiden kommen!",
+        "url": "https://www.spektrum.de/news/geminiden-2026-bis-zu-150-sternschnuppen-pro-stunde/2357466",
+        "text": "Eines der schönsten Himmelsschauspiele des Jahres: Die Geminiden ziehen bei klarer Sicht lange, helle Spuren über das Firmament – vor allem in der Nacht auf den 14. Dezember.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/geminiden-2026-bis-zu-150-sternschnuppen-pro-stunde/2357466",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt astronomische Phänomene (Geminiden-Meteorschauer). Kein Bezug zu Paläontologie, Dinosauriern oder verwandten Themen."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/news/langlebigkeit-wo-hunde-und-menschen-aelter-werden/2357928",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Langlebigkeit: Wo Hunde und Menschen länger leben",
+        "url": "https://www.spektrum.de/news/langlebigkeit-wo-hunde-und-menschen-aelter-werden/2357928",
+        "text": "Die Lebenserwartungen von Mensch und seinem »besten Gefährten« hängen vom Wohnort ab. Gibt es Einflüsse aus der Umwelt, die beide beeinflussen?",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/langlebigkeit-wo-hunde-und-menschen-aelter-werden/2357928",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Langlebigkeit moderner Menschen und Hunde in Abhängigkeit vom Wohnort. Dies ist moderne Biologie und Epidemiologie, kein Bezug zu Fossilien oder prähistorischen Tieren."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/news/flughaefen-im-visier-von-drohnen/2350428",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kritische Infrastruktur: Wie schützt man einen Flughafen vor Drohnen?",
+        "url": "https://www.spektrum.de/news/flughaefen-im-visier-von-drohnen/2350428",
+        "text": "Radar, Netze und Laser: Technologien zur Abwehr von Drohnen stehen bereit. Ob sie die Fluggeräte im Ernstfall auch sicher vom Himmel holen, versuchen Forschende nun herauszufinden.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/flughaefen-im-visier-von-drohnen/2350428",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Drohnenabwehrtechnologien an Flughäfen. Dies ist Technik und Infrastrukturschutz, völlig unabhängig von Paläontologie oder Fossilienforschung."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/news/bepicolombo-erkundung-des-raetselhaften-planeten-merkur/2357934",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "BepiColombo : BepiColombo teilt sich auf",
+        "url": "https://www.spektrum.de/news/bepicolombo-erkundung-des-raetselhaften-planeten-merkur/2357934",
+        "text": "Nach mehr als acht Jahren Anreise steht bei der Merkursonde ein entscheidendes Ereignis unmittelbar bevor: Sie teilt sich in ihre beiden Teilsonden.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/bepicolombo-erkundung-des-raetselhaften-planeten-merkur/2357934",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt die BepiColombo-Weltraummission zur Erkundung des Merkur. Dies ist Weltraumforschung und Planetologie, kein Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/wunderkammer-warum-die-natur-diplomatie-braucht/2357817",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Warum die Natur Diplomatie braucht",
+        "url": "https://www.spektrum.de/podcast/wunderkammer-warum-die-natur-diplomatie-braucht/2357817",
+        "text": "In dieser Podcast-Folge geht es um Klänge, Verbindungen und die Frage, wie Natur­schutz global und vor Ort zusammengehören. 🎙️",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/wunderkammer-warum-die-natur-diplomatie-braucht/2357817",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt einen Podcast über Naturschutz, Klänge und globale Vernetzung. Dies ist Naturschutzpolitik und allgemeine Ökologie, kein Bezug zu Fossilien oder prähistorischen Organismen."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/news/raetsel-der-zahlen-erneut-spektakulaere-mathematik-ankuendigung/2357961",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die Rätsel der Zahlen endlich gelöst: Anthropic-Mitarbeiter verkündet Mathematik-Sensation",
+        "url": "https://www.spektrum.de/news/raetsel-der-zahlen-erneut-spektakulaere-mathematik-ankuendigung/2357961",
+        "text": "Levent Alpöge hat schon oft mit spektakulären KI-Beweisen für Aufsehen gesorgt. Nun will er durch eine neue Definition Dutzende offene Probleme der Zahlentheorie geknackt haben.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/raetsel-der-zahlen-erneut-spektakulaere-mathematik-ankuendigung/2357961",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt mathematische Durchbrüche in der Zahlentheorie durch KI. Dies ist pure Mathematik, völlig unabhängig von Paläontologie oder Naturwissenschaft im Sinne der Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/news/der-beginn-einer-neuen-aera-roman-praesentiert-seine-ersten-bilder/2357927",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Der Beginn einer neuen Ära: Roman präsentiert erste spektakuläre Bilder",
+        "url": "https://www.spektrum.de/news/der-beginn-einer-neuen-aera-roman-praesentiert-seine-ersten-bilder/2357927",
+        "text": "Die ersten Aufnahmen des Weltraumteleskops Roman offenbaren das Potenzial des neuen Observatoriums. Große Himmelsbereiche lassen sich in hoher Auflösung und sehr schnell erfassen.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/der-beginn-einer-neuen-aera-roman-praesentiert-seine-ersten-bilder/2357927",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt das Weltraumteleskop Roman und dessen erste Aufnahmen. Dies ist Weltraumforschung und Astronomie, kein Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/video/doktor-whatson-kollagen-ist-ein-scam/2357797",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kollagen ist ein Scam",
+        "url": "https://www.spektrum.de/video/doktor-whatson-kollagen-ist-ein-scam/2357797",
+        "text": "Kollagen-Pulver, -Ampullen und -Cremes können deine Haut zum Strahlen bringen! Oder? Das Video beschäftigt sich mit dem Kollagen-Hype.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/doktor-whatson-kollagen-ist-ein-scam/2357797",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Kollagen-Produkte und deren Effektivität für Hautpflege. Dies ist moderne Biochemie und Kosmetologie, kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/news/starmind-satelliten-koennten-himmel-und-erde-grundlegend-veraendern/2357176",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Orbitale Rechenzentren von SpaceX: Starmind-Satelliten könnten Himmel und Erde grundlegend verändern",
+        "url": "https://www.spektrum.de/news/starmind-satelliten-koennten-himmel-und-erde-grundlegend-veraendern/2357176",
+        "text": "Schon heute leidet der Blick ins Weltall unter den vielen Satelliten. Mit der geplanten Starmind-Konstellation könnte es für die Weltraumforschung um die Existenz gehen.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/starmind-satelliten-koennten-himmel-und-erde-grundlegend-veraendern/2357176",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt geplante SpaceX-Satelliten und deren Auswirkungen auf die Weltraumforschung. Dies ist Weltraumtechnik und Astronomie, kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-letzten-tage-der-schoenheit/2357867",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die Eroberung Roms als Epochenbruch",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-letzten-tage-der-schoenheit/2357867",
+        "text": "Die Eroberung und Plünderung Roms 1527 stellte eine schwere Katastrophe für die Stadt dar. Niklas Maak verbindet mit diesem Ereignis das Ende der Renaissance. Eine Rezension",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-letzten-tage-der-schoenheit/2357867",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung ist eine Buchrezension über die Eroberung Roms 1527 und das Ende der Renaissance. Dies ist Geschichte und Kunstgeschichte, völlig unabhängig von Paläontologie oder Naturwissenschaften."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/news/omics-moderne-methoden-zur-vermessung-der-zelle/2334556",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Omics: Die Vermessung der Zelle",
+        "url": "https://www.spektrum.de/news/omics-moderne-methoden-zur-vermessung-der-zelle/2334556",
+        "text": "Wie Omics-Verfahren und künstliche Intelligenz helfen, das Leben auf molekularer Ebene zu verstehen.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/omics-moderne-methoden-zur-vermessung-der-zelle/2334556",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Omics-Verfahren und künstliche Intelligenz zur molekularen Zellforschung. Dies ist moderne Molekularbiologie und Zellbiologie, kein Bezug zu Fossilien oder prähistorischen Organismen."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/welche-figuren-sollten-sie-waehlen/2340568",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Welche Figuren sollten Sie wählen?",
+        "url": "https://www.spektrum.de/raetsel/welche-figuren-sollten-sie-waehlen/2340568",
+        "text": "Welche beiden Figuren sollten Sie für diese Aufgabe aussuchen?",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/welche-figuren-sollten-sie-waehlen/2340568",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung ist ein mathematisches oder logisches Rätsel. Dies ist Unterhaltung und Kognitionstraining, kein Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-iter-waechst-zusammen/2357778",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "ITER wächst zusammen – Hunderte Tonnen Millimeterarbeit | Hartmut Zohm",
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-iter-waechst-zusammen/2357778",
+        "text": "Wie man bei ITER Bauteile von mehreren Hundert Tonnen mit Millimeterpräzision zusammenfügt, zeigt das Video von »Urknall, Weltall und das Leben«.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-iter-waechst-zusammen/2357778",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt die ITER-Fusionsanlage und deren Konstruktion mit Millimeterpräzision. Dies ist Kernfusionsforschung und Ingenieurwesen, kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/video/christian-spannagel-wege-durch-das-strassengitter/2357775",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wege durch das Straßengitter",
+        "url": "https://www.spektrum.de/video/christian-spannagel-wege-durch-das-strassengitter/2357775",
+        "text": "Heutiges Thema im »Christian Spannagel«-Video: Kombinatorik.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/christian-spannagel-wege-durch-das-strassengitter/2357775",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt kombinatorische Mathematik in einem Video-Format. Dies ist reine Mathematik und Bildung, völlig unabhängig von Paläontologie oder Naturwissenschaften im Sinne der Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/hoergang-was-der-psyche-an-den-feiertagen-hilft/2357772",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Was der Psyche an den Feiertagen hilft",
+        "url": "https://www.spektrum.de/podcast/hoergang-was-der-psyche-an-den-feiertagen-hilft/2357772",
+        "text": "Psychiater und Psychotherapeut Dr. Christian Weider erklärt in dieser Podcast-Folge, wie sich Druck reduzieren lässt und was der Psyche an den Feiertagen guttut. 🎙️",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/hoergang-was-der-psyche-an-den-feiertagen-hilft/2357772",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung ist ein Podcast über Psychologie und mentale Gesundheit während der Feiertage. Dies ist Psychiatrie und Psychotherapie, kein Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-marzipan-mit-verwechslungsgefahr/2348421",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Marzipan mit Verwechslungsgefahr",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-marzipan-mit-verwechslungsgefahr/2348421",
+        "text": "Das einzigartige Aroma von Marzipan strömt hinter dem 8. Türchen hervor. Wir verdanken es einem Molekül, das gleichzeitig eine tödliche Reaktion hervorrufen kann.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-marzipan-mit-verwechslungsgefahr/2348421",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Marzipan und dessen aromatische Molekülstruktur mit potenziellen toxischen Eigenschaften. Dies ist Lebensmittelchemie und Toxikologie, kein Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-08"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2614968123",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-08",
+      "candidate": {
+        "quelle": "Proceedings of the National Academy of Sciences",
+        "titel": "Cryptic species in the dinosaur fossil record",
+        "url": "https://doi.org/10.1073/pnas.2614968123",
+        "doi": "10.1073/pnas.2614968123",
+        "news_datum": "2026-12-07",
+        "study_datum": "2026-12-07",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1073/pnas.2614968123",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Studie behandelt Velociraptor, einen Dromäosaurus-Dinosaurier, und entwickelt ein quantitatives Rahmenwerk zur Artabgrenzung in der Dinosaurier-Paläontologie. Dies ist zentral für die Dinosaurierforschung und nicht beiläufig."
+      },
+      "last_attempt": "2026-12-08",
+      "publication": "/publikationen/vier-statt-einer-neue-analyse-trennt-velociraptor-arten-in-der-go-3f4912bf1a/"
     }
   ],
   "last_run": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "ready": 1,
-    "excluded": 12,
+    "excluded": 17,
     "pending": 14
   },
-  "last_successful_review": "2026-12-07"
+  "last_successful_review": "2026-12-08"
 }

@@ -3652,6 +3652,12 @@
           "url": "https://doi.org/10.1038/s41559-026-03248-2",
           "titel": "Similar trophic levels in dinosaur and modern ecosystems",
           "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://phys.org/news/2026-12-fossil-tooth-enamel-capsule-dinosaur.html",
+          "titel": "Fossil tooth enamel serves as a time capsule for dinosaur diets",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
         }
       ],
       "bilder": [],
@@ -3677,6 +3683,102 @@
             "titel": "Interpretation and Limitations",
             "absatz": [
               "The data are interpreted in the abstract as indicating a robust limit of terrestrial ecosystems to three trophic levels – primary producers, primary consumers, and secondary consumers .[[S1]] As only an abstract is available and the full text has not been examined, methodological details, sample sizes, and any constraints on preservation quality remain unclear .[[S1]]"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "vier-statt-einer-neue-analyse-trennt-velociraptor-arten-in-der-go-3f4912bf1a",
+      "titel": "Vier statt einer: Neue Analyse trennt Velociraptor-Arten in der Gobi-Wüste",
+      "untertitel": "Fossilien aus der Gobi-Wüste, die jahrzehntelang einer einzigen Art zugeordnet wurden, repräsentieren nach einer neuen Studie tatsächlich vier verschiedene Arten. Forscher des American Museum of Natural History und der Stony Brook University entwickelten eine statistische Methode, um Artgrenzen bei Fossilmaterial objektiver zu bestimmen. Die Ergebnisse wurden in den Proceedings of the National Academy of Sciences veröffentlicht.",
+      "abschnitte": [
+        {
+          "titel": "Das Problem der Artenbestimmung bei Fossilien",
+          "absatz": [
+            "Ob Unterschiede zwischen Fossilien auf verschiedene Arten oder auf Variationen innerhalb einer Art hinweisen – etwa durch Alter oder Geschlecht – ist eine der grundlegenden Schwierigkeiten der Paläontologie.[[S1]] Historisch benannten Forschende für nahezu jeden neu gefundenen Fossilknochen eine eigene Art, bis sich im Laufe des 20. Jahrhunderts strengere Standards durchsetzten.[[S1]] Dabei begannen Paläontologen, anatomische Unterschiede zunehmend als individuelle oder wachstumsbedingte Variationen innerhalb einer Art zu interpretieren.[[S1]] Laut der Studie hat diese Korrektur jedoch möglicherweise zu weit geführt, sodass tatsächliche Artunterschiede als Individualvariationen fehlgedeutet wurden.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Schädelmerkmale als stabiler Anker",
+          "absatz": [
+            "Der Schlüssel zur neuen Methode liegt in Skelettmerkmalen, die sich früh in der Entwicklung eines Tieres ausbilden und danach stabil bleiben.[[S1]] Dazu zählen etwa die Positionen von Hirnnerven und Blutgefäßen sowie die Art, wie einzelne Schädelknochen aneinandergrenzen – Eigenschaften, die üblicherweise bereits in der Embryonalentwicklung festgelegt werden.[[S1]] Da diese Merkmale sich während des weiteren Wachstums kaum verändern und innerhalb einer Art nur geringe Variationen zeigen, eignen sie sich besonders, um Artgrenzen von Wachstumsvarianten zu unterscheiden.[[S1]] Auf Grundlage dieser Erkenntnisse, die Napoli bereits in einem früheren Artikel in der Fachzeitschrift Paleobiology dargelegt hatte, entwickelte das Team einen statistischen Algorithmus, der Artgrenzen automatisch anhand der Merkmalsvariationen moderner Tiere erkennt.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Vier Arten in einem Fossilbestand",
+          "absatz": [
+            "Das Forschungsteam wandte den Algorithmus auf ein großes Ensemble von Fossilien an, die zuvor durchgehend als Velociraptor mongoliensis eingestuft worden waren.[[S1]] Ein Großteil dieser Stücke stammt aus den Expeditionen des American Museum of Natural History und der Mongolischen Akademie der Wissenschaften in der Gobi-Wüste in den 1990er-Jahren.[[S1]] Die Analyse ergab, dass dieses Material nicht eine, sondern vier Arten umfasst.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Die neu benannten Arten",
+          "absatz": [
+            "Velociraptor galtuul trägt seinen Namen nach dem mongolischen Wort für Vulkan, in Anspielung auf den Fundort.[[S1]] Velociraptor djadokhtari verweist auf die Djadokhta-Formation sowie auf den ursprünglich vorgesehenen Namen für Velociraptor mongoliensis, nämlich „Ovoraptor djadochtari\".[[S1]] Die vierte Art wurde einer eigenständigen Gattung zugewiesen: Pterolestes fenex, wobei der Gattungsname aus dem Altgriechischen stammt und „Feder- oder Flügeldieb\" bedeutet – eine Anspielung auf die am Exemplar nachgewiesenen Federkielnarbenpunkte – während der Artname auf ein mythisches Vogelwesen Bezug nimmt.[[S1]] Der ursprüngliche Name Velociraptor mongoliensis bleibt unter anderem für das namensgebende Typusexemplar erhalten, das sich in der Sammlung des American Museum of Natural History befindet, sowie für das „Kämpfende Dinosaurier\"-Exemplar, das im Mongolischen Dinosaurier-Museum in Ulaanbaatar ausgestellt ist.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einordnung und Reichweite der Methode",
+          "absatz": [
+            "Laut der Nachrichtenmeldung unterstreichen die Ergebnisse, dass selbst intensiv erforschte Arten wie Velociraptor in ihrer Grundstruktur falsch verstanden worden sein könnten.[[S1]] Die Autoren vergleichen mögliche Fehlzuordnungen damit, Löwen, Tiger und Leoparden als ein und dieselbe Art zu betrachten.[[S1]] Als nächste Schritte planen die Forschenden, die Methode auf weitere Dinosaurierarten anzuwenden und die Datenbasis durch intensivere Studien an modernen Tieren zu verbreitern.[[S1]] Mark Powers von der University of Alberta äußerte die Erwartung, dass die Methode mit zunehmenden Daten präziser werden und möglicherweise zu einem Standardtest in der paläontologischen Arbeit avancieren könnte.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-08",
+      "news_datum": "2026-12-07",
+      "study_datum": "2026-12-07",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "Phys.org",
+      "original_url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+          "titel": "Gobi Desert fossils reveal multiple velociraptor species",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://doi.org/10.1073/pnas.2614968123",
+          "titel": "Cryptic species in the dinosaur fossil record",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1073/pnas.2614968123",
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Four Instead of One: New Analysis Distinguishes Velociraptor Species in the Gobi Desert",
+        "untertitel": "Fossils from the Gobi Desert that were assigned to a single species for decades actually represent four distinct species, according to a new study. Researchers at the American Museum of Natural History and Stony Brook University developed a statistical method to determine species boundaries in fossil material more objectively. The results were published in the Proceedings of the National Academy of Sciences.",
+        "abschnitte": [
+          {
+            "titel": "The Problem of Species Identification in Fossils",
+            "absatz": [
+              "Whether differences between fossils indicate separate species or merely variation within a species — such as that caused by age or sex — is one of the fundamental difficulties in palaeontology .[[S1]] Historically, researchers named a new species for nearly every newly discovered fossil, until stricter standards were established over the course of the twentieth century .[[S1]] In the process, palaeontologists began interpreting anatomical differences increasingly as individual or growth-related variation within a single species .[[S1]] According to the study, however, this correction may have gone too far, with genuine species differences being misread as individual variation .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Skull Traits as a Stable Anchor",
+            "absatz": [
+              "The key to the new method lies in skeletal traits that develop early in an animal's life and subsequently remain stable .[[S1]] These include the positions of cranial nerves and blood vessels, as well as the way individual skull bones connect to one another — properties that are typically established during embryonic development .[[S1]] Because these traits change little during later growth and show limited variation within a species, they are particularly well suited to distinguishing species boundaries from growth-related differences .[[S1]] Building on findings that Napoli had already set out in an earlier article in the journal Paleobiology, the team developed a statistical algorithm that automatically detects species boundaries based on the kinds of trait variation observed in modern animals .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Four Species Within One Fossil Collection",
+            "absatz": [
+              "The research team applied the algorithm to a large body of fossils that had previously been consistently classified as Velociraptor mongoliensis .[[S1]] A substantial portion of this material was recovered during the American Museum of Natural History and Mongolian Academy of Sciences expeditions to the Gobi Desert in the 1990s .[[S1]] The analysis revealed that this material represents not one but four species .[[S1]]"
+            ]
+          },
+          {
+            "titel": "The Newly Named Species",
+            "absatz": [
+              "Velociraptor galtuul takes its name from the Mongolian word for volcano, in reference to the site where it was found .[[S1]] Velociraptor djadokhtari refers to the Djadokhta Formation and to the name originally intended for Velociraptor mongoliensis, namely \"Ovoraptor djadochtari\" .[[S1]] The fourth species was assigned to an entirely new genus: Pterolestes fenex, whose genus name derives from ancient Greek meaning \"feather or wing thief\" — an allusion to the quill knobs identified on the specimen — while the species name refers to a mythical bird-like spirit .[[S1]] The original name Velociraptor mongoliensis is retained for, among others, the name-bearing holotype specimen held in the collection of the American Museum of Natural History, as well as for the \"Fighting Dinosaurs\" specimen on display at the Mongolian Dinosaur Museum in Ulaanbaatar .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Significance and Scope of the Method",
+            "absatz": [
+              "According to the news report, the findings highlight that even intensively studied species such as Velociraptor may have been fundamentally misunderstood .[[S1]] The authors compare potential misassignments to treating lions, tigers, and leopards as a single species .[[S1]] As next steps, the researchers plan to apply the method to further dinosaur species and to broaden the data foundation through more intensive studies of modern animals .[[S1]] Mark Powers of the University of Alberta expressed the expectation that the method will become more precise as data accumulate and may eventually become a standard test accompanying stringent anatomical work in palaeontology .[[S1]]"
             ]
           }
         ]

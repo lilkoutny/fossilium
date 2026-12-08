@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-07",
+  "stand": "2026-12-08",
   "meldungen": [
+    {
+      "titel": "Vier statt einer: Neue Analyse trennt Velociraptor-Arten in der Gobi-Wüste",
+      "zusammenfassung": "Fossilien aus der Gobi-Wüste, die jahrzehntelang einer einzigen Art zugeordnet wurden, repräsentieren nach einer neuen Studie tatsächlich vier verschiedene Arten. Forscher des American Museum of Natural History und der Stony Brook University entwickelten eine statistische Methode, um Artgrenzen bei Fossilmaterial objektiver zu bestimmen. Die Ergebnisse wurden in den Proceedings of the National Academy of Sciences veröffentlicht.",
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+      "datum": "2026-12-08",
+      "erstmals_angezeigt": "2026-12-08",
+      "news_datum": "2026-12-07",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Zentrale Thematik ist die Unterscheidung mehrerer Velociraptor-Arten anhand fossiler Schädelskelette aus der Gobi-Wüste. Velociraptor ist ein Dromaeosaurier-Dinosaurier mit direktem Bezug zur Dinosaurier-Evolution und dem Dinosaurier-Vogel-Übergang. Die Forschung zur Artendifferenzierung dieses ikonischen Fleischfressers ist ein primär dinosaurisches Thema ohne beiläufige Erwähnung.",
+      "publikation": "/publikationen/vier-statt-einer-neue-analyse-trennt-velociraptor-arten-in-der-go-3f4912bf1a/"
+    },
     {
       "titel": "Stickstoffisotope in Dinosaurierzähnen belegen ähnliche Nahrungsnetze wie heute",
       "zusammenfassung": "Ein Abstract einer 2026 in Nature Ecology & Evolution erschienenen Studie beschreibt eine Methode, mit der Stickstoffisotope aus fossilem Zahnschmelz gewonnen und als Nahrungsindikator genutzt wurden. Die Analyse deutet darauf hin, dass Dinosaurierökosysteme ähnlich viele Trophiestufen aufwiesen wie heutige Landökosysteme. Grundlage ist das veröffentlichte Abstract der Studie.",
