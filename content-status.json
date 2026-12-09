@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-08T16:11:54.824200+00:00",
+  "updated": "2026-12-09T18:39:55.602831+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "4725ddb5bfdf45cdc0d339336dd09a88",
+      "url": "https://phys.org/news/2026-10-armored-amphibian-sea-million-years.html",
+      "title": "Marine Amphibie aus dem Meer vor 237 Millionen Jahren",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "source_access_denied",
+      "updated": "2026-12-09T18:39:55.600540+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "ba7eaf7df50ae5c534eeb94a6a67565c",
+      "url": "https://doi.org/10.1098/rsos.260627",
+      "title": "Maschinelles Lernen zur Klassifikation tridaktyler Dinosaurierspuren",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-09T18:39:55.366928+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "c8d44fb9725ae48be8fcf712e769a165",
       "url": "https://www.sciencedaily.com/releases/2026/09/260918024807.htm",
@@ -602,19 +628,6 @@
       "stage": "research",
       "reason": "api_not_enabled",
       "updated": "2026-11-30T16:29:28.611536+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "4725ddb5bfdf45cdc0d339336dd09a88",
-      "url": "https://phys.org/news/2026-10-armored-amphibian-sea-million-years.html",
-      "title": "Marine Amphibie aus dem Meer vor 237 Millionen Jahren",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-11-29T13:55:50.316450+00:00",
       "sources": [],
       "score": null,
       "script": null,
