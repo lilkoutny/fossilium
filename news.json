@@ -1,6 +1,20 @@
 {
-  "stand": "2026-12-08",
+  "stand": "2026-12-09",
   "meldungen": [
+    {
+      "titel": "Maschinelles Lernen zur Klassifikation tridaktyler Dinosaurierspuren",
+      "zusammenfassung": "Ein Abstract einer 2026 veröffentlichten Studie beschreibt einen Rahmen, der maschinelle Lernverfahren zur Klassifikation dreigliedriger Dinosaurierfährten erprobt. Die Methoden sollen sowohl die Spurverursacher-Zuordnung als auch die ichnotaxonomische Bestimmung auf Ichnogattungsebene unterstützen. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "quelle": "Royal Society Open Science",
+      "url": "https://doi.org/10.1098/rsos.260627",
+      "datum": "2026-12-09",
+      "erstmals_angezeigt": "2026-12-09",
+      "news_datum": "Nicht angegeben",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Die Studie behandelt zentral die Klassifizierung von Dinosaurierspuren (Theropoden vs. Ornithopoden) mittels Machine-Learning-Methoden. Dinosaurierspuren und ihre morphologische Analyse sind ein direkter Bestandteil der Dinosaurierforschung und erfüllen die Relevanzkriterien.",
+      "publikation": "/publikationen/maschinelles-lernen-zur-klassifikation-tridaktyler-dinosaurierspu-ba7eaf7df5/",
+      "study_datum": "2026-12-09"
+    },
     {
       "titel": "Vier statt einer: Neue Analyse trennt Velociraptor-Arten in der Gobi-Wüste",
       "zusammenfassung": "Fossilien aus der Gobi-Wüste, die jahrzehntelang einer einzigen Art zugeordnet wurden, repräsentieren nach einer neuen Studie tatsächlich vier verschiedene Arten. Forscher des American Museum of Natural History und der Stony Brook University entwickelten eine statistische Methode, um Artgrenzen bei Fossilmaterial objektiver zu bestimmen. Die Ergebnisse wurden in den Proceedings of the National Academy of Sciences veröffentlicht.",

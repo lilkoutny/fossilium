@@ -3178,6 +3178,12 @@
           "url": "https://doi.org/10.1111/pala.70096",
           "titel": "Recurved teeth of theropod dinosaurs are more efficient at diagonal pull‐cutting than vertical puncturing",
           "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        },
+        {
+          "id": "S3",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+          "titel": "Meat-eating dinosaurs may have eaten very differently than we thought",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
         }
       ],
       "bilder": [],
@@ -3779,6 +3785,72 @@
             "titel": "Significance and Scope of the Method",
             "absatz": [
               "According to the news report, the findings highlight that even intensively studied species such as Velociraptor may have been fundamentally misunderstood .[[S1]] The authors compare potential misassignments to treating lions, tigers, and leopards as a single species .[[S1]] As next steps, the researchers plan to apply the method to further dinosaur species and to broaden the data foundation through more intensive studies of modern animals .[[S1]] Mark Powers of the University of Alberta expressed the expectation that the method will become more precise as data accumulate and may eventually become a standard test accompanying stringent anatomical work in palaeontology .[[S1]]"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "maschinelles-lernen-zur-klassifikation-tridaktyler-dinosaurierspu-ba7eaf7df5",
+      "titel": "Maschinelles Lernen zur Klassifikation tridaktyler Dinosaurierspuren",
+      "untertitel": "Ein Abstract einer 2026 veröffentlichten Studie beschreibt einen Rahmen, der maschinelle Lernverfahren zur Klassifikation dreigliedriger Dinosaurierfährten erprobt. Die Methoden sollen sowohl die Spurverursacher-Zuordnung als auch die ichnotaxonomische Bestimmung auf Ichnogattungsebene unterstützen. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Hintergrund und Fragestellung",
+          "absatz": [
+            "Dinosaurierspuren und Spurenfolgen liefern Informationen über Anatomie, Fortbewegung, Verhalten und die Wechselwirkung zwischen Tier und Substrat.[[S1]] Die Interpretation ist jedoch schwierig, weil die Morphologie eines Fußabdrucks von Anatomie, Kinematik, Substratbedingungen und späteren Veränderungen abhängt.[[S1]] Die Studie adressiert zwei komplementäre Aufgaben: die Unterscheidung zwischen Theropoden- und Ornithopoden-Spuren sowie die Klassifikation auf Ebene des Ichnogenus.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Methoden und Datenbasis",
+          "absatz": [
+            "Analysiert wurden Fotografien, aus Segmentierung abgeleitete Binärmasken, Tiefenkarten und traditionell von Hand gemessene morphometrische Variablen.[[S1]] Transfer Learning verbesserte die Validierungsleistung der Bildmodelle gegenüber zufällig initialisierten Gewichten, während morphometrische Modelle einen interpretierbaren ergänzenden Ansatz boten.[[S1]] Da sich die Datenmodalitäten hinsichtlich Stichprobengröße, Zusammensetzung und Vortraining unterscheiden, werden ihre Validierungsmetriken getrennt ausgewiesen und nicht direkt miteinander verglichen.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einschränkungen und Ausblick",
+          "absatz": [
+            "Die Klassifikation auf Ichnogattungsebene bleibt bei morphologisch ähnlichen und selten belegten Gruppen besonders schwierig.[[S1]] Die Modellausgaben werden daher ausdrücklich als reproduzierbare Entscheidungshilfen und nicht als definitive Bestimmungen behandelt.[[S1]] Der vorgestellte Rahmen soll künftig mit größeren, gruppenunabhängigen Datensätzen geprüft und vorsichtig in ichnologische Arbeitsabläufe integriert werden.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-09",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-12-09",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Royal Society Open Science",
+      "original_url": "https://doi.org/10.1098/rsos.260627",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1098/rsos.260627",
+          "titel": "Machine learning methods for classifying tridactyl dinosaur tracks: integrating image and morphometric data",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1098/rsos.260627",
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Machine Learning for the Classification of Tridactyl Dinosaur Tracks",
+        "untertitel": "An abstract of a study published in 2026 describes a framework that tests machine learning methods for classifying three-toed dinosaur tracks. The approaches are intended to support both the assignment of trackmakers and ichnotaxonomic identification at ichnogenus level. This account is based on the study’s published abstract.",
+        "abschnitte": [
+          {
+            "titel": "Background and Research Questions",
+            "absatz": [
+              "Dinosaur tracks and trackways yield information about anatomy, locomotion, behaviour, and the interaction between animal and substrate .[[S1]] Interpretation is nonetheless difficult, because footprint morphology depends on anatomy, kinematics, substrate conditions, and subsequent modification .[[S1]] The study addresses two complementary tasks: distinguishing between theropod and ornithopod tracks, and classifying tracks at the level of the ichnogenus .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Methods and Data",
+            "absatz": [
+              "Photographs, segmentation-derived binary masks, depth maps, and traditional hand-measured morphometric variables were analysed .[[S1]] Transfer learning improved the validation performance of image models relative to randomly initialised weights, while morphometric models offered an interpretable complementary approach .[[S1]] Because the data modalities differ in sample size, specimen composition, and pre-training source, their validation metrics are reported separately rather than compared directly .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Limitations and Outlook",
+            "absatz": [
+              "Classification at ichnogenus level remains particularly challenging for morphologically similar and sparsely represented groups .[[S1]] Model outputs are therefore explicitly treated as reproducible decision-support scores rather than definitive identifications .[[S1]] The proposed framework is intended for future testing with larger, group-independent datasets and for cautious integration into ichnological workflows .[[S1]]"
             ]
           }
         ]

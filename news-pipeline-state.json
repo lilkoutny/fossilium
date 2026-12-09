@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 57,
+      "attempts": 58,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-08",
+      "last_attempt": "2026-12-09",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 49,
+      "attempts": 50,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-08",
+      "last_attempt": "2026-12-09",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 30,
+      "attempts": 31,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-08",
+      "last_attempt": "2026-12-09",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-08"
+      "last_source_check": "2026-12-09"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-08"
+      "last_source_check": "2026-12-09"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-08",
+      "last_attempt": "2026-12-09",
       "error": "classification:unknown"
     },
     {
@@ -15333,13 +15333,341 @@
       },
       "last_attempt": "2026-12-08",
       "publication": "/publikationen/vier-statt-einer-neue-analyse-trennt-velociraptor-arten-in-der-go-3f4912bf1a/"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Meat-eating dinosaurs may have eaten very differently than we thought",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+        "text": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these prehistoric predators used their powerful necks to slice through meat with remarkable efficiency.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Studie behandelt die Fütterungsmechanik von fleischfressenden Dinosauriern und deren Jagdverhalten mittels experimenteller Analyse ihrer Zahnstruktur – ein direkter Fokus auf Dinosaurierpalaobiologie."
+      },
+      "last_attempt": "2026-12-09",
+      "publication": "/publikationen/fleischrei-en-wie-adler-experiment-zeigt-wie-theropoden-fra-en-c2b854f17b/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "In the 'tree of life,' some branches might be impossible to untangle",
+        "url": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
+        "text": "A new Yale study into the evolutionary lineage of the world's vertebrate species finds that some branches of the so-called \"tree of life,\" the conceptual framework that maps the ancestry of all living and extinct organisms, may remain forever shrouded in mystery.",
+        "news_datum": "2026-12-08"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Diese Studie behandelt allgemein die Evolutionäre Phylogenie von Wirbeltieren; Dinosaurier werden nicht spezifisch erwähnt. Die beiläufige Einbeziehung in ein allgemeines evolutionäres Rahmenwerk reicht nicht für Relevanz aus."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/news/2-6-millionen-jahre-alt-aeltester-elefantenschlachtplatz-der-welt/2358185",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "2,6 Millionen Jahre alt: Ältester Elefantenschlachtplatz der Welt ausgegraben",
+        "url": "https://www.spektrum.de/news/2-6-millionen-jahre-alt-aeltester-elefantenschlachtplatz-der-welt/2358185",
+        "text": "In Äthiopien hat sich ein einzigartiges Fenster in die Zeit der allerersten Frühmenschen erhalten. Es zeigt, wie planvoll sich unsere Ahnen einem riesigen Fleischberg näherten.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/2-6-millionen-jahre-alt-aeltester-elefantenschlachtplatz-der-welt/2358185",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt Frühmenschen und Elefanten aus dem Pleistozän – Säugetiere und menschliche Evolution, nicht Dinosaurier oder deren unmittelbare fossile Verwandte."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/news/kosmische-premiere-konnten-im-orionnebel-exomonde-gesichtet-werden/2358172",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Exomonde: Werdende Exomonde im Orionnebel gesichtet?",
+        "url": "https://www.spektrum.de/news/kosmische-premiere-konnten-im-orionnebel-exomonde-gesichtet-werden/2358172",
+        "text": "Mit dem James-Webb-Weltraumteleskop wurden möglicherweise Exomonde im Transit vor ihren noch heißen Mutterplaneten im altbekannten Orionnebel gesichtet – das wäre eine Premiere.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/kosmische-premiere-konnten-im-orionnebel-exomonde-gesichtet-werden/2358172",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Exoplaneten sind völlig außerhalb des Themenbereichs von Fossilium."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/kleine-geschichte-des-allerersten-lsd-trips/2335423",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hemmer und Meßner erzählen: Kleine Geschichte des allerersten LSD-Trips",
+        "url": "https://www.spektrum.de/kolumne/kleine-geschichte-des-allerersten-lsd-trips/2335423",
+        "text": "Eigentlich hatte Chemiker Albert Hofmann den Stoff aussortiert, doch 1943 experimentierte er erneut damit, erzählen unsere Kolumnisten. Es wurde der erste LSD-Trip der Geschichte.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/kleine-geschichte-des-allerersten-lsd-trips/2335423",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Chemiegeschichte und Pharmakologie haben keinen Bezug zu Paläontologie oder Dinosauriern."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/news/nasa-plan-wohnmodul-fuer-den-mond-soll-aus-italien-kommen/2358183",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Plan von NASA und Italien: Wohnmodul für den Mond soll aus Italien kommen",
+        "url": "https://www.spektrum.de/news/nasa-plan-wohnmodul-fuer-den-mond-soll-aus-italien-kommen/2358183",
+        "text": "Bis zu 30 Tage sollen Menschen in dem Modul leben können. Laut einer Vereinbarung soll es in Italien entwickelt werden, bevor die NASA es auf den Mond bringt.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/nasa-plan-wohnmodul-fuer-den-mond-soll-aus-italien-kommen/2358183",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Weltraumforschung und Mondkolonisierung sind nicht Gegenstand von Fossilium."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/news/immunsystem-wie-das-gehirn-aus-krankheiten-lernt/2357977",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Immunsystem: Wie das Gehirn aus Krankheiten lernt",
+        "url": "https://www.spektrum.de/news/immunsystem-wie-das-gehirn-aus-krankheiten-lernt/2357977",
+        "text": "Das Gehirn reagiert offenbar weit gezielter auf Infektionen als lange gedacht. Es nutzt frühere Erfahrungen, um den Körper auf mögliche Gefahren vorzubereiten.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/immunsystem-wie-das-gehirn-aus-krankheiten-lernt/2357977",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Neurowissenschaften und Immunologie haben keinen Bezug zu fossilen Organismen."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/news/wie-sich-die-venus-in-eine-planetare-hoellenwelt-verwandelte/2357880",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Höllenwelt: Was verwandelte die Venus zu einer planetaren Hölle?",
+        "url": "https://www.spektrum.de/news/wie-sich-die-venus-in-eine-planetare-hoellenwelt-verwandelte/2357880",
+        "text": "Heute präsentiert sich unser Nachbarplanet Venus als eine heiße Höllenwelt. Was geschah mit diesem faszinierenden Planeten?",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/wie-sich-die-venus-in-eine-planetare-hoellenwelt-verwandelte/2357880",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Planetenwissenschaft ist außerhalb des Fokus auf fossile Organismen."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/news/kosmische-spurensuche-als-fuenf-sterne-miteinander-kollidierten/2354711",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Spurensuche in den Magellanschen Wolken: Fünf Sterne auf Kollisionskurs",
+        "url": "https://www.spektrum.de/news/kosmische-spurensuche-als-fuenf-sterne-miteinander-kollidierten/2354711",
+        "text": "Mithilfe von Gaia-Daten konnten Astronomen rekonstruieren, wie fünf massereiche Sterne durch eine komplexe gravitative Wechselwirkung aus dem Sternhaufen R136 geschleudert wurden.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/kosmische-spurensuche-als-fuenf-sterne-miteinander-kollidierten/2354711",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Stellare Dynamik und Astronomie haben keinen Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-welt-der-inuit/2358051",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Identitätssuche zwischen Gestern und Heute",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-welt-der-inuit/2358051",
+        "text": "Politische Aktivistin und Brauchtumshüterin: Wie Frauen in der Arktis früher lebten und wie ihr Alltag heute aussieht, davon berichtet das Kindersachbuch. Eine Rezension",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-die-welt-der-inuit/2358051",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulturgeschichte und Ethnologie sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-kantenlaenge/2340562",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie groß ist die Kantenlänge?",
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-kantenlaenge/2340562",
+        "text": "Wie lässt sich die Kantenlänge des Tetraeders berechnen?",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-kantenlaenge/2340562",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik-Rätsel sind außerhalb des Themenbereichs von Fossilium."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/mission-energiewende-radeln-fuers-klima/2357946",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Radeln fürs Klima: Ingenieurin bereist 38 Länder",
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-radeln-fuers-klima/2357946",
+        "text": "Seit dreieinhalb Jahren fährt die Ingenieurin für Erneuerbare Energien, Jonna Beland, mit dem Fahrrad quer durch Europa und spricht mit Menschen über Energiewende und Klima. 🎙️",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-radeln-fuers-klima/2357946",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Erneuerbare Energien und Klimawandel haben keinen direkten Bezug zu fossilen Organismen oder Paläontologie."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-warum-dominosteine-die-gemueter-spalten/2348419",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Warum Dominosteine die Gemüter spalten",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-warum-dominosteine-die-gemueter-spalten/2348419",
+        "text": "Von wegen Geschmack und Aromen: Noch ein weiterer Faktor bestimmt darüber, ob wir eine Nascherei mögen, wie das 9. Türchen unseres Adventskalenders zeigt.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-warum-dominosteine-die-gemueter-spalten/2348419",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Lebensmittelchemie und kulinarische Themen sind völlig außerhalb des Fokus von Fossilium."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag179",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Evolution of a pincer-like labium facilitates specialized predation in the assassin bug genus Afrodecius (Hemiptera: Reduviidae)",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag179",
+        "news_datum": "2026-12-08",
+        "study_datum": "2026-12-08",
+        "doi": "10.1093/zoolinnean/zlag179",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag179",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Diese Studie behandelt moderne Hemiptera-Insekten und ihre Mundwerkzeuge – rezente Arthropoden sind ausgeschlossen, unabhängig von evolutionärem Interesse."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag204",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Phylogeny and karyotype evolution of scorpion genus Neobuthus (Scorpiones: Buthidae) in the Horn of Africa",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag204",
+        "news_datum": "2026-12-08",
+        "study_datum": "2026-12-08",
+        "doi": "10.1093/zoolinnean/zlag204",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag204",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Diese Studie behandelt moderne Skorpione der Gattung Neobuthus – rezente Arthropoden sind außerhalb des Fossilium-Fokus auf ausgestorbene Organismen."
+      },
+      "last_attempt": "2026-12-09"
+    },
+    {
+      "url": "https://doi.org/10.1098/rsos.260627",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-09",
+      "candidate": {
+        "quelle": "Royal Society Open Science",
+        "titel": "Machine learning methods for classifying tridactyl dinosaur tracks: integrating image and morphometric data",
+        "url": "https://doi.org/10.1098/rsos.260627",
+        "doi": "10.1098/rsos.260627",
+        "news_datum": "2026-12-09",
+        "study_datum": "2026-12-09",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1098/rsos.260627",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Studie behandelt zentral die Klassifizierung von Dinosaurierspuren (Theropoden vs. Ornithopoden) mittels Machine-Learning-Methoden. Dinosaurierspuren und ihre morphologische Analyse sind ein direkter Bestandteil der Dinosaurierforschung und erfüllen die Relevanzkriterien."
+      },
+      "last_attempt": "2026-12-09",
+      "publication": "/publikationen/maschinelles-lernen-zur-klassifikation-tridaktyler-dinosaurierspu-ba7eaf7df5/"
     }
   ],
   "last_run": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "ready": 1,
-    "excluded": 17,
+    "excluded": 14,
     "pending": 14
   },
-  "last_successful_review": "2026-12-08"
+  "last_successful_review": "2026-12-09"
 }
