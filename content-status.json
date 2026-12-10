@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-09T18:39:55.602831+00:00",
+  "updated": "2026-12-10T20:31:52.466012+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "4155c9fb03177fbf9982510034401a1c",
+      "url": "https://www.sciencedaily.com/releases/2026/10/261031011638.htm",
+      "title": "17 Millionen Jahre alter Affenfossil in Ägypten gefunden",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-10T20:31:52.463347+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "843fe2200df9770e7a6c8a57088fbe33",
+      "url": "https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html",
+      "title": "Vernarbte Bisswunden belegen innerartliche Kämpfe bei Spinosaurus",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-10T20:31:51.529776+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "4725ddb5bfdf45cdc0d339336dd09a88",
       "url": "https://phys.org/news/2026-10-armored-amphibian-sea-million-years.html",
@@ -615,19 +641,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-11-30T20:23:17.258639+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "4155c9fb03177fbf9982510034401a1c",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261031011638.htm",
-      "title": "17 Millionen Jahre alter Affenfossil in Ägypten gefunden",
-      "state": "blocked",
-      "stage": "research",
-      "reason": "api_not_enabled",
-      "updated": "2026-11-30T16:29:28.611536+00:00",
       "sources": [],
       "score": null,
       "script": null,
