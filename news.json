@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "meldungen": [
+    {
+      "titel": "Vernarbte Bisswunden belegen innerartliche Kämpfe bei Spinosaurus",
+      "zusammenfassung": "Ein versteinerter Unterkiefer aus Marokko trägt elf verheilte Wunden, die aller Wahrscheinlichkeit nach von einem anderen Spinosaurus stammen. Dies ist der erste direkte Nachweis, dass diese Dinosaurier Auseinandersetzungen mit Artgenossen überlebten. Die Studie erschien im Journal of Vertebrate Paleontology und wurde von der University of Portsmouth vorgelegt.",
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html",
+      "datum": "2026-12-10",
+      "erstmals_angezeigt": "2026-12-10",
+      "news_datum": "2026-12-10",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Der Artikel behandelt Spinosaurus, einen großen fleischfressenden Dinosaurier, und dessen Verhalten basierend auf fossilen Befunden. Das zentrale Thema ist die Paläontologie und das Sozialverhalten von Dinosauriern mit direktem Dinosaurierbezug.",
+      "publikation": "/publikationen/vernarbte-bisswunden-belegen-innerartliche-k-mpfe-bei-spinosaurus-843fe2200d/"
+    },
     {
       "titel": "Maschinelles Lernen zur Klassifikation tridaktyler Dinosaurierspuren",
       "zusammenfassung": "Ein Abstract einer 2026 veröffentlichten Studie beschreibt einen Rahmen, der maschinelle Lernverfahren zur Klassifikation dreigliedriger Dinosaurierfährten erprobt. Die Methoden sollen sowohl die Spurverursacher-Zuordnung als auch die ichnotaxonomische Bestimmung auf Ichnogattungsebene unterstützen. Grundlage ist das veröffentlichte Abstract der Studie.",

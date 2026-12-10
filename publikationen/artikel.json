@@ -3855,6 +3855,96 @@
           }
         ]
       }
+    },
+    {
+      "slug": "vernarbte-bisswunden-belegen-innerartliche-k-mpfe-bei-spinosaurus-843fe2200d",
+      "titel": "Vernarbte Bisswunden belegen innerartliche Kämpfe bei Spinosaurus",
+      "untertitel": "Ein versteinerter Unterkiefer aus Marokko trägt elf verheilte Wunden, die aller Wahrscheinlichkeit nach von einem anderen Spinosaurus stammen. Dies ist der erste direkte Nachweis, dass diese Dinosaurier Auseinandersetzungen mit Artgenossen überlebten. Die Studie erschien im Journal of Vertebrate Paleontology und wurde von der University of Portsmouth vorgelegt.",
+      "abschnitte": [
+        {
+          "titel": "Fund und Erhaltungszustand",
+          "absatz": [
+            "Der fossile Unterkiefer wurde in Marokko entdeckt und weist elf tiefe Verletzungen auf, die zu Lebzeiten des Tieres verheilten.[[S1]] Das Verheilen der Wunden belegt, dass das Individuum die Auseinandersetzungen überstand und noch lange genug lebte, damit sich die Knochen vollständig regenerieren konnten.[[S1]] In einem der dokumentierten Fälle drang ein Biss fast einen Zentimeter tief in den Knochen ein.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Muster der Verletzungen",
+          "absatz": [
+            "Sieben der elf Wunden ordnen sich in zwei parallele Reihen an, deren Abstände und Formen den Bissspuren eines gleich großen Spinosaurus entsprechen.[[S1]] Dies lässt auf direkte Konfrontationen von Angesicht zu Angesicht schließen.[[S1]] Die Forschenden werten diese Anordnung als ersten direkten Beleg für innerartliche Bisskämpfe bei Spinosaurus.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Interpretation des Verhaltens",
+          "absatz": [
+            "Megan Jacobs von der University of Portsmouth, Erstautorin der Studie, erläuterte gegenüber der Nachrichtenquelle, dass der Fund Rückschlüsse auf das Verhalten und nicht nur auf die Anatomie ermöglicht.[[S1]] Ob die Auseinandersetzungen um Reviere, um Paarungspartner in der Brutzeit oder aus anderen Gründen stattfanden, lasse sich anhand des Fossils nicht abschließend klären.[[S1]] Ähnliche Verhaltensweisen sind aus Tyrannosauren bekannt, doch bei Spinosaurus fehlte bislang ein direkter Beleg dieser Art.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einordnung in die Spinosauridenforschung",
+          "absatz": [
+            "Über die Biologie und das Verhalten der Spinosauriden ist insgesamt noch vergleichsweise wenig bekannt.[[S1]] Belege für Verletzungen oder Erkrankungen bei diesen Dinosauriern sind selten; bislang war lediglich ein einzelner deformierter Zahn beschrieben worden.[[S1]] Ein wesentlicher Grund für diese Wissenslücken liegt darin, dass viele Spinosauridenfossilien unvollständig oder fragmentarisch sind und ein erheblicher Teil über den kommerziellen Fossilienhandel in wissenschaftliche Sammlungen gelangte statt durch gezielte Ausgrabungen.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Grenzen des Befundes",
+          "absatz": [
+            "Die Studie stützt sich auf eine Nachrichtenmeldung; der Volltext der zugrunde liegenden Arbeit wurde nicht geprüft.[[S1]] Die konkrete Ursache der Kämpfe – etwa Territorialverhalten oder Rivalität in der Fortpflanzungszeit – bleibt nach Einschätzung der Forschenden selbst offen.[[S1]] Da die Probe aus dem kommerziellen Handel stammen könnte, ist der genaue stratigrafische und geografische Kontext des Fundes möglicherweise nicht vollständig dokumentiert, was weiterführende Interpretationen einschränkt.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-10",
+      "news_datum": "2026-12-10",
+      "study_datum": "Nicht unabhängig geprüft",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "Phys.org",
+      "original_url": "https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html",
+          "titel": "Face-biting fights: Fossil shows Spinosaurus survived repeated battles with rivals",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1080/02724634.2026.2761418",
+      "mindestwoerter": 300,
+      "en": {
+        "titel": "Healed Bite Wounds Provide Evidence of Intraspecific Combat in Spinosaurus",
+        "untertitel": "A fossilised lower jaw from Morocco bears eleven healed wounds most likely inflicted by another Spinosaurus. This constitutes the first direct evidence that these dinosaurs survived confrontations with members of their own species. The study was published in the Journal of Vertebrate Paleontology by researchers at the University of Portsmouth.",
+        "abschnitte": [
+          {
+            "titel": "Find and State of Preservation",
+            "absatz": [
+              "The fossil lower jaw was discovered in Morocco and displays eleven deep injuries that healed during the animal's lifetime.[[S1]] The healing of the wounds demonstrates that the individual survived the encounters and lived long enough for the bone to recover fully.[[S1]] In one of the documented cases, a bite penetrated almost a centimetre into the bone.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Pattern of the Injuries",
+            "absatz": [
+              "Seven of the eleven wounds are arranged in two parallel rows whose spacing and shape correspond to bite marks expected from a similarly sized Spinosaurus.[[S1]] This points to direct face-to-face confrontations between individuals.[[S1]] The researchers regard this arrangement as the first direct evidence of intraspecific biting behaviour in Spinosaurus.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Interpretation of Behaviour",
+            "absatz": [
+              "Megan Jacobs of the University of Portsmouth, lead author of the study, explained to the news source that the find allows conclusions about behaviour rather than anatomy alone.[[S1]] Whether the confrontations took place over territory, over mates during the breeding season, or for other reasons cannot be determined conclusively from the fossil.[[S1]] Similar behaviour is well documented in tyrannosaurs, yet direct evidence of this kind had never previously been found in Spinosaurus.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Contextualisation within Spinosaurid Research",
+            "absatz": [
+              "Comparatively little is still known about the biology and behaviour of spinosaurids overall.[[S1]] Evidence of injury or disease in these dinosaurs is rare; previously, only a single deformed tooth had been described.[[S1]] A significant reason for these gaps in knowledge is that many spinosaurid fossils are incomplete or fragmentary, and a considerable number entered scientific collections through commercial fossil dealers rather than systematic excavations.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Limits of the Evidence",
+            "absatz": [
+              "This article is based on a news report; the full text of the underlying study has not been reviewed.[[S1]] The precise cause of the fights — such as territorial behaviour or rivalry during the breeding season — remains open by the researchers' own assessment.[[S1]] Because the specimen may have come from the commercial trade, the exact stratigraphic and geographical context of the find may not be fully documented, which constrains further interpretation.[[S1]]"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

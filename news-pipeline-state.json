@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 58,
+      "attempts": 59,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-09",
+      "last_attempt": "2026-12-10",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 50,
+      "attempts": 51,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-09",
+      "last_attempt": "2026-12-10",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 31,
+      "attempts": 32,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-09",
+      "last_attempt": "2026-12-10",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-09"
+      "last_source_check": "2026-12-10"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-09"
+      "last_source_check": "2026-12-10"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-09",
+      "last_attempt": "2026-12-10",
       "error": "classification:unknown"
     },
     {
@@ -15661,13 +15661,350 @@
       },
       "last_attempt": "2026-12-09",
       "publication": "/publikationen/maschinelles-lernen-zur-klassifikation-tridaktyler-dinosaurierspu-ba7eaf7df5/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Face-biting fights: Fossil shows Spinosaurus survived repeated battles with rivals",
+        "url": "https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html",
+        "text": "Scientists have uncovered the first direct evidence that Spinosaurus, one of the largest meat-eating dinosaurs ever to walk the Earth, was repeatedly bitten in the face by rivals during confrontations, according to a new study from the University of Portsmouth published in the Journal of Vertebrate Paleontology. The discovery comes from a fossilized lower jawbone found in Morocco. The jaw contains 11 deep wounds that healed during the animal's lifetime, indicating that the dinosaur survived multiple traumatic encounters.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Der Artikel behandelt Spinosaurus, einen großen fleischfressenden Dinosaurier, und dessen Verhalten basierend auf fossilen Befunden. Das zentrale Thema ist die Paläontologie und das Sozialverhalten von Dinosauriern mit direktem Dinosaurierbezug."
+      },
+      "last_attempt": "2026-12-10",
+      "publication": "/publikationen/vernarbte-bisswunden-belegen-innerartliche-k-mpfe-bei-spinosaurus-843fe2200d/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Rare Idaho crocodilian fossils reveal ancient links between continents",
+        "url": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html",
+        "text": "A crocodilian ancestor the size of a house cat once prowled what is now southeastern Idaho 100 million years ago, hunting small animals on land rather than lurking in swamps like its modern relatives. The newly described species is the first North American example of a rare group of crocodyliforms previously found only in Asia and Europe.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt ausschließlich eine ausgestorbene Crocodylomorpha-Art aus der Kreidezeit. Dies ist kein relevantes marines Reptil (Ichthyosaurier, Plesiosaurier, Mosasaurier, marine Krokodile) und keine Dinosaurier. Eine isolierte Geschichte über Krokodile ist gemäß Policy ausgeschlossen."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "270-million-year-old skull holds earliest fossil evidence of land animals hearing airborne sound",
+        "url": "https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html",
+        "text": "Scientists at the Smithsonian's National Museum of Natural History have discovered the earliest evidence of airborne hearing among land animals while examining the fossilized skull of a lizard-like reptile relative that lived more than 270 million years ago.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt ein lizardenartiges Reptil vor 270 Millionen Jahren - älter als der Dinosaurier-Zeitraum (Triassikum-Kreidezeit). Dies fällt unter 'allgemeine Fossilien' und hat keinen direkten Bezug zu Dinosauriern, frühen Vögeln oder den definierten marinen Reptilien."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-human-settlement-island-ecosystems.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Human settlement has lastingly transformed island ecosystems",
+        "url": "https://phys.org/news/2026-12-human-settlement-island-ecosystems.html",
+        "text": "A new study by the University of Bayreuth reveals profound functional changes in the vegetation of the Azores, Canary Islands and Cape Verde since human settlement. The findings, published in the Proceedings of the Royal Society B: Biological Sciences, focus on how the ecological strategies of plants have changed over thousands of years under the influence of human settlement. The researchers show that native forests on the islands studied have declined, while plant species specialized in the highly efficient acquisition and use of resources have become more abundant. Such changes are typical of ecosystems exposed to increased disturbance, for example through agriculture or other forms of human land use.",
+        "news_datum": "2026-12-09"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-human-settlement-island-ecosystems.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt moderne Ökosystemveränderungen und Vegetationsgeschichte von Inseln unter menschlichem Einfluss - kein Bezug zu Fossilien, Dinosauriern oder den relevanten ausgestorbenen Gruppen."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/news/anthropic-ki-erfindet-geheimsprache-um-ihre-gedanken-zu-verbergen/2358374",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Erschreckende Anthropic-Untersuchung: KI erfindet Geheimsprache, um ihre Gedanken zu verbergen",
+        "url": "https://www.spektrum.de/news/anthropic-ki-erfindet-geheimsprache-um-ihre-gedanken-zu-verbergen/2358374",
+        "text": "Ein KI-Modell erkennt, dass es überwacht wird – und erfindet die Geheimsprache »Gaberil«. Eine Studie zeigt, wie tief problematische Verhaltensweisen in KI verwurzelt sind.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/anthropic-ki-erfindet-geheimsprache-um-ihre-gedanken-zu-verbergen/2358374",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Meldung über künstliche Intelligenz und KI-Verhalten - völlig außerhalb des Fossilium-Themenbereichs."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/news/streit-um-das-erste-bild-eines-schwarzen-lochs-ist-es-wirklich-echt/2353940",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Streit um M87*: Ist das erste Bild eines Schwarzen Lochs wirklich echt?",
+        "url": "https://www.spektrum.de/news/streit-um-das-erste-bild-eines-schwarzen-lochs-ist-es-wirklich-echt/2353940",
+        "text": "Im Jahr 2019 gelang erstmals ein Bild des Schattens eines Schwarzen Lochs. Doch zeigt die »Aufnahme« wirklich das Schwarze Loch? Nicht alle Forschungsgruppen sind davon überzeugt.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/streit-um-das-erste-bild-eines-schwarzen-lochs-ist-es-wirklich-echt/2353940",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomische Meldung über Schwarze Löcher - kein Bezug zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/mit-hpv-ist-der-sex-vorbei-muss-nicht-sein/2357103",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Sex matters: Mit HPV ist der Sex vorbei? Muss nicht sein",
+        "url": "https://www.spektrum.de/kolumne/mit-hpv-ist-der-sex-vorbei-muss-nicht-sein/2357103",
+        "text": "Eine Infektion mit humanen Papillomviren (HPV) ist ansteckend und kann das Liebesleben stark belasten. Der Sexualtherapeut Carsten Müller erklärt, wie Paaren ein Neuanfang gelingt.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/mit-hpv-ist-der-sex-vorbei-muss-nicht-sein/2357103",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Meldung über HPV-Infektionen - völlig außerhalb des Fossilium-Themenbereichs."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/news/die-hyaden-im-fernglas/2335822",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Astronomie mit dem Fernglas: Den Stier bei den Hörnern packen",
+        "url": "https://www.spektrum.de/news/die-hyaden-im-fernglas/2335822",
+        "text": "Die Hyaden im Sternbild Stier zählen zu den auffälligsten Sternhaufen des Winterhimmels. Ein Fernglas offenbart hier Farbnuancen und den wahren Reichtum dieser Sternfamilie.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/die-hyaden-im-fernglas/2335822",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomische Meldung über Sternhaufen - kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/news/was-bedeutet-die-organspende-entscheidung-im-bundestag/2358292",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Gesundheit: Was bedeutet die Organspende-Entscheidung im Bundestag?",
+        "url": "https://www.spektrum.de/news/was-bedeutet-die-organspende-entscheidung-im-bundestag/2358292",
+        "text": "Tausende Schwerkranke warten auf eine gespendete Niere oder Leber. Um mehr Transplantationen zu ermöglichen, hat das Parlament die Spendenregeln entscheidend geändert.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/was-bedeutet-die-organspende-entscheidung-im-bundestag/2358292",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Meldung über Gesundheitspolitik und Organspende - kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/news/merkursonde-bepicolombo-hat-sich-erfolgreich-geteilt/2358361",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "BepiColombo: Merkursonde BepiColombo hat sich erfolgreich geteilt",
+        "url": "https://www.spektrum.de/news/merkursonde-bepicolombo-hat-sich-erfolgreich-geteilt/2358361",
+        "text": "In der Nacht vom 9. auf den 10. Dezember 2026 wurde die japanische Raumsonde Mio erfolgreich von der europäischen Merkursonde BepiColombo abgesetzt.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/merkursonde-bepicolombo-hat-sich-erfolgreich-geteilt/2358361",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrt-Meldung über eine Merkursonde - kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/news/fruehes-trauma-unsichere-bindung-unglueckliche-liebe/2357790",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Bindungsangst: Emotionale Fixierung hängt mit frühen Verletzungen zusammen",
+        "url": "https://www.spektrum.de/news/fruehes-trauma-unsichere-bindung-unglueckliche-liebe/2357790",
+        "text": "Jahrelang verliebt, aber kein Happy End in Sicht? Eine britische Studie hat untersucht, was sich hinter der schmerzhaften Sehnsucht nach einer bestimmten Person verbergen könnte.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/fruehes-trauma-unsichere-bindung-unglueckliche-liebe/2357790",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologische Meldung über Bindungsangst - völlig außerhalb des Fossilium-Themenbereichs."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-if-anyone-builds-it-everyone-dies/2358256",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Woran wir alle sterben werden",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-if-anyone-builds-it-everyone-dies/2358256",
+        "text": "Dass wir eine KI trainieren, heißt noch lange nicht, dass wir sie auch kontrollieren. Eliezer Yudkowsky und Nate Soares fürchten um das Überleben der Menschheit. Eine Rezension",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-if-anyone-builds-it-everyone-dies/2358256",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Buchrezension über KI und Menschheit - kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/wissen/fakt-oder-mythos-gibt-es-heilende-klaenge/2346082",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Fakt oder Mythos: Gibt es »heilende Klänge«?",
+        "url": "https://www.spektrum.de/wissen/fakt-oder-mythos-gibt-es-heilende-klaenge/2346082",
+        "text": "In den sozialen Medien wird Tönen einer bestimmten Frequenz eine gesundheitsfördernde Wirkung nachgesagt. Alles Hokuspokus?",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/wissen/fakt-oder-mythos-gibt-es-heilende-klaenge/2346082",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Meldung über Schallfrequenzen und Gesundheit - kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-viele-ecken-kann-ein-polygon-unter-der-bedingung-hoechstens-haben/2340559",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie viele Ecken kann ein Polygon unter der Bedingung höchstens haben?",
+        "url": "https://www.spektrum.de/raetsel/wie-viele-ecken-kann-ein-polygon-unter-der-bedingung-hoechstens-haben/2340559",
+        "text": "Wie lässt sich die maximale Anzahl der Ecken eines ebenen Polygons herausfinden, die es unter der Bedingung aufweisen kann?",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-viele-ecken-kann-ein-polygon-unter-der-bedingung-hoechstens-haben/2340559",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel über Polygone - völlig außerhalb des Fossilium-Themenbereichs."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/geschichte-fm-regentin-witwe-und-diplomatin-im-zentrum-der-macht/2358156",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Regentin, Witwe und Diplomatin im Zentrum der Macht",
+        "url": "https://www.spektrum.de/podcast/geschichte-fm-regentin-witwe-und-diplomatin-im-zentrum-der-macht/2358156",
+        "text": "In dieser Folge des Podcasts »Geschichten aus der Geschichte« geht es um eine Geschichte über Margarete von Österreich. 🎙️",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/geschichte-fm-regentin-witwe-und-diplomatin-im-zentrum-der-macht/2358156",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Geschichtspodcast über Margarete von Österreich - kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-pistazien-heiss-geliebt-und-oft-gefaelscht/2348417",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Echte Pistazien oder falsche Versprechen?",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-pistazien-heiss-geliebt-und-oft-gefaelscht/2348417",
+        "text": "Falsche Angaben und billige Ersatzstoffe: Pistaziencreme hält nicht immer, was sie verspricht. Hinter unserem 10. Türchen wird es kriminell.",
+        "news_datum": "2026-12-10"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-pistazien-heiss-geliebt-und-oft-gefaelscht/2348417",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Meldung über Pistazien und Lebensmittelbetrugserkennung - kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-10"
+    },
+    {
+      "url": "https://doi.org/10.1080/02724634.2026.2761418",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-10",
+      "candidate": {
+        "quelle": "Journal of Vertebrate Paleontology",
+        "titel": "Intraspecific face biting behavior in the semiaquatic dinosaur Spinosaurus",
+        "url": "https://doi.org/10.1080/02724634.2026.2761418",
+        "doi": "10.1080/02724634.2026.2761418",
+        "news_datum": "2026-12-09",
+        "study_datum": "2026-12-09",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "ready": 1,
-    "excluded": 14,
-    "pending": 14
+    "excluded": 15,
+    "pending": 15
   },
-  "last_successful_review": "2026-12-09"
+  "last_successful_review": "2026-12-10"
 }
