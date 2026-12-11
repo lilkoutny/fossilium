@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 59,
+      "attempts": 60,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-10",
+      "last_attempt": "2026-12-11",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 51,
+      "attempts": 52,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-10",
+      "last_attempt": "2026-12-11",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 32,
+      "attempts": 33,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-10",
+      "last_attempt": "2026-12-11",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-10"
+      "last_source_check": "2026-12-11"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-10"
+      "last_source_check": "2026-12-11"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-10",
+      "last_attempt": "2026-12-11",
       "error": "classification:unknown"
     },
     {
@@ -15998,13 +15998,402 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Swiss lake mud helps uncover signs of microbial life from 2.7 billion years ago",
+        "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
+        "text": "Several billion years ago, the oceans contained very little oxygen. How, then, did the microbes living in them respire? Clues may lie in the mud at the bottom of lakes today. In oxygen-depleted environments, some microorganisms use a substance dissolved in the water—sulfate—to respire. In doing so, they release reduced sulfur, which can react with iron to form tiny grains of a mineral known as pyrite. These grains can be preserved in rocks for billions of years.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt mikrobisches Leben vor 2,7 Milliarden Jahren, nicht Dinosaurier oder relevante Reptilien."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Ancient toothed whale fossil reveals new clues to how dolphins evolved",
+        "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html",
+        "text": "The discovery of a previously unknown species of ancient toothed whale in New Zealand is helping scientists better understand the origins of modern whales and dolphins and the evolution of one of nature's most sophisticated biological sonar systems—echolocation.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Zahnwal-Evolution und Echolokation; Säugetiere sind außerhalb des Fokus."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
+        "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+        "text": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary lineages of crocodiles and birds diverged is not yet fully understood. Fossils from this early period of Earth's history are rare, and their evolutionary relationships are often debated.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+        "relevant": true,
+        "category": "early_bird",
+        "reason": "Spondylosoma absconditum ist ein früher Archosaur aus dem Trias, der auf der Vogellinie positioniert wird und damit relevant für die frühe Evolution von Vögeln mit direktem Dinosaurierbezug. Die Studie behandelt die Divergenz von Vogellinien im Kontext der frühen Archosaur-Evolution, was zentral für Fossilium ist."
+      },
+      "last_attempt": "2026-12-11",
+      "publication": "/publikationen/spondylosoma-absconditum-neubewertung-eines-brasilianischen-trias-8d554a9c84/"
+    },
+    {
+      "url": "https://www.spektrum.de/news/artenschutz-das-grosse-comeback-der-arabischen-oryx/2358675",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Artenschutz: Das große Comeback der Arabischen Oryx",
+        "url": "https://www.spektrum.de/news/artenschutz-das-grosse-comeback-der-arabischen-oryx/2358675",
+        "text": "Arabische Oryxe sind sehr elegante Antilopen. Das wurde ihnen einst fast zum Verhängnis. Heute sind sie ein Erfolg für den Artenschutz.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/artenschutz-das-grosse-comeback-der-arabischen-oryx/2358675",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Modernes Säugetier (Antilope) und rezenter Artenschutz; keine fossilen oder prähistorischen Aspekte."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/news/ozeane-riesiger-unterwasserwald-vor-brasilien-entdeckt/2358649",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Ozeane: Riesiger »Unterwasserwald« vor Brasilien entdeckt",
+        "url": "https://www.spektrum.de/news/ozeane-riesiger-unterwasserwald-vor-brasilien-entdeckt/2358649",
+        "text": "Die Tangwälder wachsen in einer Tiefe, wo Satelliten sie kaum erfassen können. Ihre wahre Dimension wurde nach jahrelanger Arbeit bekannt.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/ozeane-riesiger-unterwasserwald-vor-brasilien-entdeckt/2358649",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Tangwälder und ozeanische Ökologie; keine Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Paläontologie: Spinosaurier bekämpften sich bis aufs Blut",
+        "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
+        "text": "Spinosaurier gehörten zu den furchterregendsten Fleischfressern der Urzeit. Und auch untereinander schenkten sie sich nichts.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
+      },
+      "last_attempt": "2026-12-11",
+      "error": "article:HTTPError"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/david-hilbert-weihnachten-und-das-problem-des-handlungsreisenden/2357376",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die fabelhafte Welt der Mathematik: Wie ein legendärer Mathematiker versehentlich Weihnachten rettete",
+        "url": "https://www.spektrum.de/kolumne/david-hilbert-weihnachten-und-das-problem-des-handlungsreisenden/2357376",
+        "text": "David Hilbert wollte eigentlich nur ein geometrisches Rätsel lösen. Doch mehr als 90 Jahre später stellte sich heraus, dass seine Entdeckung auch dem Weihnachtsmann helfen könnte.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/david-hilbert-weihnachten-und-das-problem-des-handlungsreisenden/2357376",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Geschichte; kein Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/detektor-fm-das-cotton-empire-hinter-dem-eisernen-vorhang/2358401",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Das »Cotton Empire« hinter dem Eisernen Vorhang",
+        "url": "https://www.spektrum.de/podcast/detektor-fm-das-cotton-empire-hinter-dem-eisernen-vorhang/2358401",
+        "text": "Der Ostblock gilt in Geschichtsbüchern oft als isolierter Wirtschaftsraum. Doch Forschungen zeigen am Beispiel der Baumwolle, dass das Bild komplexer ist. 🎙️",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/detektor-fm-das-cotton-empire-hinter-dem-eisernen-vorhang/2358401",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Wirtschaftsgeschichte und Baumwollhandel; keine wissenschaftliche oder paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/news/bye-bye-unendlichkeiten-historischer-durchbruch-in-geometrie/2358460",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Anonymer Beweis mit 4,5 Millionen Zeilen Code: Das Ende der Unendlichkeiten? Mathematik vor historischem Durchbruch",
+        "url": "https://www.spektrum.de/news/bye-bye-unendlichkeiten-historischer-durchbruch-in-geometrie/2358460",
+        "text": "Die hartnäckigsten Unregelmäßigkeiten geometrischer Gebilde lassen sich beseitigen. Das behauptet eine anonyme Person, deren Beweis erste unabhängige Prüfungen bestanden hat.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/bye-bye-unendlichkeiten-historischer-durchbruch-in-geometrie/2358460",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Geometrie; kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/atomkernuhr-zeit-so-praezise-messen-wie-nie-zuvor/2358577",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Zeit so präzise messen wie nie zuvor",
+        "url": "https://www.spektrum.de/podcast/atomkernuhr-zeit-so-praezise-messen-wie-nie-zuvor/2358577",
+        "text": "Die Atomkernuhr soll eine neue Ära der Zeitmessung einläuten. Ein erster Prototyp läuft in Wien. Wie er funktioniert und warum eine exakte Zeitmessung so wichtig ist. 🎙️",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/atomkernuhr-zeit-so-praezise-messen-wie-nie-zuvor/2358577",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Atomphysik und Zeitmessung; keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/news/geminiden-meteor-am-herbsthimmel/2357559",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Geminiden-Meteore: Das feurige Blinzeln des Phaeton",
+        "url": "https://www.spektrum.de/news/geminiden-meteor-am-herbsthimmel/2357559",
+        "text": "Die Geminiden zählen zu den stärksten Meteorströmen des Jahres. Rund um den 14. Dezember 2026 bieten sich beste Chancen, zahlreiche Sternschnuppen zu sichten.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/geminiden-meteor-am-herbsthimmel/2357559",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Meteorströme; kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/news/limerenz-wie-unerwiderte-liebe-zur-obsession-wird/2318594",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Limerenz: Wie Verliebtheit zur Obsession wird",
+        "url": "https://www.spektrum.de/news/limerenz-wie-unerwiderte-liebe-zur-obsession-wird/2318594",
+        "text": "Eine unerwiderte Liebe kann zu einer emotionalen Sucht werden. Wie kommt es dazu – und wie wird man die Gefühle wieder los?",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/limerenz-wie-unerwiderte-liebe-zur-obsession-wird/2318594",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologie und menschliche Emotionen; keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-viele-punkte-befinden-sich-auf-einer-halbkugeloberflaeche/2340555",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie viele Punkte befinden sich auf einer Halbkugeloberfläche?",
+        "url": "https://www.spektrum.de/raetsel/wie-viele-punkte-befinden-sich-auf-einer-halbkugeloberflaeche/2340555",
+        "text": "Wie viele der Punkte liegen auf jeden Fall auf einer Halbkugeloberfläche?",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-viele-punkte-befinden-sich-auf-einer-halbkugeloberflaeche/2340555",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik-Rätsel; keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/news/voyager-1-sendet-wieder-daten-zur-erde/2358573",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Computerfehler: Voyager 1 sendet wieder Daten",
+        "url": "https://www.spektrum.de/news/voyager-1-sendet-wieder-daten-zur-erde/2358573",
+        "text": "Nach fast vier Wochen gelang es dem NASA‑Missionsteam, Voyager 1 wieder zum Senden von Daten zu überreden, ein Computerfehler war die Ursache und behinderte die Kommunikation.",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/voyager-1-sendet-wieder-daten-zur-erde/2358573",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrt und Weltraummission; keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/astrogeo-vom-wandertag-zum-kosmischen-rechenfehler/2358353",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Vom Wandertag zum kosmischen Rechenfehler",
+        "url": "https://www.spektrum.de/podcast/astrogeo-vom-wandertag-zum-kosmischen-rechenfehler/2358353",
+        "text": "Wir fliegen nochmal zum Merkur, wandern durchs Nördlinger Ries, entwirren kosmischen Zahlensalat und führen ein ernstes Gespräch über KI-Gebrauch. 🎙️",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/astrogeo-vom-wandertag-zum-kosmischen-rechenfehler/2358353",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Geologie allgemein; kein spezifischer Fokus auf Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-unverwechselbare-vanillekipferl/2348415",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Unverwechselbare Vanillekipferl",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-unverwechselbare-vanillekipferl/2348415",
+        "text": "Ein kleines Sensoriktraining verbirgt sich hinter dem 11. Türchen. Finden Sie heraus, ob Sie schon Experte für Weihnachtsdüfte sind!",
+        "news_datum": "2026-12-11"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-unverwechselbare-vanillekipferl/2348415",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Lebensmittel und Sensorik; keine wissenschaftliche oder paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag187",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Reassessment of Spondylosoma absconditum von Huene, 1942, an enigmatic archosaur from the Middle Triassic of south Brazil",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag187",
+        "news_datum": "2026-12-10",
+        "study_datum": "2026-12-10",
+        "doi": "10.1093/zoolinnean/zlag187",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag187",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Spondylosoma absconditum ist ein archaischer Archosaur aus der Mitteltrias Brasiliens, möglicherweise basaler Panaves-verwandt (Pan-Aves). Die Arbeit behandelt Archosauromorph-Evolution und frühe pan-avische Phylogenie, zentral für Dinosaurier-Evolution."
+      },
+      "last_attempt": "2026-12-11",
+      "publication": "/publikationen/spondylosoma-absconditum-neubewertung-eines-brasilianischen-trias-8d554a9c84/"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag193",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Vertebral shape evolution in riverine and fluvio-marine South American odontocetes",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag193",
+        "news_datum": "2026-12-10",
+        "study_datum": "2026-12-10",
+        "doi": "10.1093/zoolinnean/zlag193",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag193",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Vertebralevolotion rezenter südamerikanischer Zahnwale (Odontoceten); Säugetiere sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10315",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-11",
+      "candidate": {
+        "quelle": "Journal of Paleontology",
+        "titel": "Phylogeny and natural history of Ordovician and Silurian monobathrid crinoids",
+        "url": "https://doi.org/10.1017/jpa.2026.10315",
+        "news_datum": "2026-12-11",
+        "study_datum": "2026-12-11",
+        "doi": "10.1017/jpa.2026.10315",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1017/jpa.2026.10315",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Phylogenie von Ordovizium und Silur Krinoiden; Stachelhäuter sind außerhalb des Fokus."
+      },
+      "last_attempt": "2026-12-11"
     }
   ],
   "last_run": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "ready": 1,
-    "excluded": 15,
-    "pending": 15
+    "excluded": 16,
+    "pending": 16
   },
-  "last_successful_review": "2026-12-10"
+  "last_successful_review": "2026-12-11"
 }

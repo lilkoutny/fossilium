@@ -1,6 +1,18 @@
 {
-  "stand": "2026-12-10",
+  "stand": "2026-12-11",
   "meldungen": [
+    {
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+      "datum": "2026-12-11",
+      "news_datum": "2026-12-11",
+      "erstmals_angezeigt": "2026-12-11",
+      "relevant": true,
+      "relevanz_kategorie": "early_bird",
+      "publikation": "/en/publikationen/spondylosoma-absconditum-neubewertung-eines-brasilianischen-trias-8d554a9c84/",
+      "titel": "Spondylosoma absconditum: Reassessment of a Brazilian Triassic Reptile",
+      "zusammenfassung": "A fossil from Brazil discovered nearly a century ago has been comprehensively re-examined for the first time in more than 25 years. The findings clarify the evolutionary position of the reptile Spondylosoma absconditum – whilst also raising questions that remain to be fully answered."
+    },
     {
       "quelle": "Phys.org",
       "url": "https://phys.org/news/2026-12-fossil-spinosaurus-survived-rivals.html",

@@ -3945,6 +3945,114 @@
           }
         ]
       }
+    },
+    {
+      "slug": "spondylosoma-absconditum-neubewertung-eines-brasilianischen-trias-8d554a9c84",
+      "titel": "Spondylosoma absconditum: Neubewertung eines brasilianischen Triassik-Reptils",
+      "untertitel": "Ein fast hundert Jahre altes Fossil aus Brasilien wird in einer neuen Studie erstmals seit mehr als 25 Jahren umfassend untersucht. Die Ergebnisse klären die stammesgeschichtliche Stellung des Reptils Spondylosoma absconditum neu – und werfen zugleich Fragen auf, die noch nicht abschließend beantwortet sind.",
+      "abschnitte": [
+        {
+          "titel": "Hintergrund: Vögel, Krokodile und ihr gemeinsamer Ursprung",
+          "absatz": [
+            "Vögel und Krokodile gehören beide zur Großgruppe der Archosaurier, die vor mehr als 250 Millionen Jahren entstand und auch die ausgestorbenen Dinosaurier umfasst.[[S1]] Wie genau sich die Entwicklungslinien dieser beiden Gruppen voneinander trennten, ist noch nicht vollständig verstanden.[[S1]] Fossilien aus dieser frühen Erdepoche sind selten, und ihre verwandtschaftlichen Beziehungen werden unter Forschenden häufig diskutiert.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Entdeckung und frühe Beschreibung des Fossils",
+          "absatz": [
+            "Die Fossilreste von Spondylosoma absconditum wurden in den 1920er-Jahren im Süden Brasiliens vom deutschen Paläontologen Friedrich von Huene entdeckt und erstmals 1942 wissenschaftlich beschrieben.[[S1]] Seither wurde debattiert, ob die Art stammesgeschichtlich den Krokodilen oder den Vorfahren der Vögel nähersteht.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Neue Methoden, neue Erkenntnisse",
+          "absatz": [
+            "Ein internationales Forschungsteam unter der Leitung von Gustavo Darlim vom Department für Erd- und Umweltwissenschaften der LMU München hat nun die erste umfassende Neuuntersuchung der Fossilien seit mehr als 25 Jahren durchgeführt.[[S1]] Dabei kamen detaillierte anatomische Vergleiche sowie hochauflösende Mikro-Computertomografie zum Einsatz, mit der sowohl die Knochen als auch ihre inneren Strukturen analysiert wurden.[[S1]] Die Ergebnisse wurden im Zoological Journal of the Linnean Society veröffentlicht.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Stammesgeschichtliche Einordnung",
+          "absatz": [
+            "Die Analysen zeigen, dass Spondylosoma ein frühes Mitglied jener Entwicklungslinie war, aus der später unter anderem Pterosaurier, Dinosaurier und Vögel hervorgingen.[[S1]] Entgegen früheren Annahmen lässt sich die Art jedoch nicht sicher der Gruppe der Aphanosauria zuordnen.[[S1]] Die fragmentarischen Überreste machen es nach Angaben der Forschenden schwierig, die frühesten Verzweigungen des Stammbaums präzise zu rekonstruieren.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Hinweise auf Vorläufer der Knochenpneumatisation",
+          "absatz": [
+            "Besonderes Interesse wecken Merkmale der Halswirbel des Reptils: Die Forschenden identifizierten anatomische Eigenschaften, die auf frühe Stadien der sogenannten Skelettpneumatisation hindeuten könnten.[[S1]] Bei modernen Vögeln bilden sich dabei luftgefüllte Hohlräume in den Knochen, die zur Gewichtsreduktion beitragen.[[S1]] Bei Spondylosoma waren diese Strukturen jedoch noch nicht vollständig ausgebildet.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Bedeutung historischer Sammlungen und Ausblick",
+          "absatz": [
+            "Die Studie unterstreicht den Wert historischer Fossilsammlungen: Dank moderner Methoden lassen sich auch aus fast hundert Jahre alten Funden neue Erkenntnisse gewinnen.[[S1]] Die dreidimensionalen Rekonstruktionen der Fossilien wurden öffentlich zugänglich gemacht, um weitere Forschungen zur frühen Evolution der Archosaurier zu unterstützen.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-11",
+      "news_datum": "2026-12-11",
+      "study_datum": "2026-12-10",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "Phys.org",
+      "original_url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+          "titel": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://doi.org/10.1093/zoolinnean/zlag187",
+          "titel": "Reassessment of Spondylosoma absconditum von Huene, 1942, an enigmatic archosaur from the Middle Triassic of south Brazil",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1093/zoolinnean/zlag187",
+      "mindestwoerter": 300,
+      "en": {
+        "titel": "Spondylosoma absconditum: Reassessment of a Brazilian Triassic Reptile",
+        "untertitel": "A fossil from Brazil discovered nearly a century ago has been comprehensively re-examined for the first time in more than 25 years. The findings clarify the evolutionary position of the reptile Spondylosoma absconditum – whilst also raising questions that remain to be fully answered.",
+        "abschnitte": [
+          {
+            "titel": "Background: Birds, Crocodiles and Their Common Origin",
+            "absatz": [
+              "Birds and crocodiles both belong to the large group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs .[[S1]] Exactly how the evolutionary lineages of these two groups diverged from one another is not yet fully understood .[[S1]] Fossils from this early period of Earth's history are rare, and their evolutionary relationships are frequently debated among researchers .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Discovery and Early Description of the Fossil",
+            "absatz": [
+              "The fossil remains of Spondylosoma absconditum were discovered in southern Brazil in the 1920s by German palaeontologist Friedrich von Huene and first scientifically described in 1942 .[[S1]] Since then, researchers have debated whether the species was more closely related to crocodiles or to the ancestors of birds .[[S1]]"
+            ]
+          },
+          {
+            "titel": "New Methods, New Findings",
+            "absatz": [
+              "An international research team led by Gustavo Darlim from the Department of Earth and Environmental Sciences at LMU Munich has now conducted the first comprehensive re-examination of the fossils in more than 25 years .[[S1]] Detailed anatomical comparisons and high-resolution micro-computed tomography were employed to analyse the bones and their internal structures .[[S1]] The results have been published in the Zoological Journal of the Linnean Society .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Evolutionary Classification",
+            "absatz": [
+              "The analyses show that Spondylosoma was an early member of the evolutionary lineage that later gave rise to pterosaurs, dinosaurs, and birds, among others .[[S1]] Contrary to earlier assumptions, however, the species cannot be confidently assigned to the group known as Aphanosauria .[[S1]] According to the researchers, the fragmentary remains make it difficult to reconstruct the earliest branches of the evolutionary tree with precision .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Indications of Precursors to Skeletal Pneumaticity",
+            "absatz": [
+              "Particularly noteworthy are features of the reptile's cervical vertebrae: the researchers identified anatomical characteristics that could indicate early stages in the development of what is known as skeletal pneumaticity .[[S1]] In modern birds, this process involves the formation of air-filled cavities within bones, which help to reduce body weight .[[S1]] In Spondylosoma, however, these structures were not yet fully developed .[[S1]]"
+            ]
+          },
+          {
+            "titel": "The Value of Historical Collections and Future Prospects",
+            "absatz": [
+              "The study underlines the importance of historical fossil collections: thanks to modern methods, significant new insights can be gained even from finds made almost a century ago .[[S1]] The three-dimensional reconstructions of the fossils have been made publicly available to support further research into the early evolution of archosaurs .[[S1]]"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

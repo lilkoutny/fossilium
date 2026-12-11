@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-10",
+  "stand": "2026-12-11",
   "meldungen": [
+    {
+      "titel": "Spondylosoma absconditum: Neubewertung eines brasilianischen Triassik-Reptils",
+      "zusammenfassung": "Ein fast hundert Jahre altes Fossil aus Brasilien wird in einer neuen Studie erstmals seit mehr als 25 Jahren umfassend untersucht. Die Ergebnisse klären die stammesgeschichtliche Stellung des Reptils Spondylosoma absconditum neu – und werfen zugleich Fragen auf, die noch nicht abschließend beantwortet sind.",
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+      "datum": "2026-12-11",
+      "erstmals_angezeigt": "2026-12-11",
+      "news_datum": "2026-12-11",
+      "relevant": true,
+      "relevanz_kategorie": "early_bird",
+      "relevanz_begruendung": "Spondylosoma absconditum ist ein früher Archosaur aus dem Trias, der auf der Vogellinie positioniert wird und damit relevant für die frühe Evolution von Vögeln mit direktem Dinosaurierbezug. Die Studie behandelt die Divergenz von Vogellinien im Kontext der frühen Archosaur-Evolution, was zentral für Fossilium ist.",
+      "publikation": "/publikationen/spondylosoma-absconditum-neubewertung-eines-brasilianischen-trias-8d554a9c84/"
+    },
     {
       "titel": "Vernarbte Bisswunden belegen innerartliche Kämpfe bei Spinosaurus",
       "zusammenfassung": "Ein versteinerter Unterkiefer aus Marokko trägt elf verheilte Wunden, die aller Wahrscheinlichkeit nach von einem anderen Spinosaurus stammen. Dies ist der erste direkte Nachweis, dass diese Dinosaurier Auseinandersetzungen mit Artgenossen überlebten. Die Studie erschien im Journal of Vertebrate Paleontology und wurde von der University of Portsmouth vorgelegt.",
