@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 60,
+      "attempts": 61,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-11",
+      "last_attempt": "2026-12-12",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 52,
+      "attempts": 53,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-11",
+      "last_attempt": "2026-12-12",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 33,
+      "attempts": 34,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-11",
+      "last_attempt": "2026-12-12",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-11"
+      "last_source_check": "2026-12-12"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-11"
+      "last_source_check": "2026-12-12"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-11",
+      "last_attempt": "2026-12-12",
       "error": "classification:unknown"
     },
     {
@@ -16103,7 +16103,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16118,7 +16118,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-11",
+      "last_attempt": "2026-12-12",
       "error": "article:HTTPError"
     },
     {
@@ -16387,13 +16387,229 @@
         "reason": "Phylogenie von Ordovizium und Silur Krinoiden; Stachelhäuter sind außerhalb des Fokus."
       },
       "last_attempt": "2026-12-11"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Major freshwater fish lineages emerged near the extinction of nonavian dinosaurs, study suggests",
+        "url": "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html",
+        "text": "Although rivers and lakes make up only a small proportion of Earth's aquatic ecosystems, they host a remarkable variety of fish species. Retracing the evolution of freshwater fish could help to shed light on the factors contributing to the richness of species found in rivers and lakes today.",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-major-freshwater-fish-lineages-emerged.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt die Evolution von Süßwasserfischen und ihre Diversifikation. Obwohl das Aussterben von Nicht-Vogel-Dinosauriern als zeitlicher Kontext erwähnt wird, ist dies nur eine beiläufige Erwähnung. Das zentrale Thema sind Fische, die explizit ausgeschlossen sind."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/news/ki-loest-die-groessten-probleme-der-mathematik-was-bleibt-dem-menschen/2358030",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Krise in der Mathematik: KI löst die größten Probleme. Was bleibt für die Menschen?",
+        "url": "https://www.spektrum.de/news/ki-loest-die-groessten-probleme-der-mathematik-was-bleibt-dem-menschen/2358030",
+        "text": "Werden Mathematiker zu Kuratoren der Erkenntnis oder zu Buchhaltern maschineller Resultate? Sieben Forscher erzählen, wie KI ihre Arbeit und ihr Verständnis von Mathematik ändert.",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/ki-loest-die-groessten-probleme-der-mathematik-was-bleibt-dem-menschen/2358030",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt Künstliche Intelligenz und Mathematik. Kein Bezug zu Paläontologie, Dinosauriern, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/was-ist-eine-frage-die-sprachphilosophie-eines-alltagsraetsels/2358406",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Warkus’ Welt: Was macht eine Frage zur Frage?",
+        "url": "https://www.spektrum.de/kolumne/was-ist-eine-frage-die-sprachphilosophie-eines-alltagsraetsels/2358406",
+        "text": "Jeden Tag stellen wir Fragen, doch ihr Wesen ist überraschend schwer zu bestimmen. Die Sprachphilosophie ringt schon lange darum, was Fragen und Antworten eigentlich verbindet.",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/was-ist-eine-frage-die-sprachphilosophie-eines-alltagsraetsels/2358406",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Sprachphilosophie-Kolumne über die Natur von Fragen. Kein paläontologischer Bezug."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/news/sabbatai-zwi-messias-der-endzeit-ekstase/2283482",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Sabbatai Zwi: Der Messias der Endzeit-Ekstase",
+        "url": "https://www.spektrum.de/news/sabbatai-zwi-messias-der-endzeit-ekstase/2283482",
+        "text": "In den 1660er-Jahren erklärte sich in Palästina ein jüdischer Mystiker zum Messias – und versetzte die Menschen in euphorischen Freudentaumel. Bis nach Hamburg. Was war geschehen?",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/sabbatai-zwi-messias-der-endzeit-ekstase/2283482",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Historischer Artikel über einen jüdischen Mystiker des 17. Jahrhunderts. Kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/wissen/kronen-des-silla-koenigreichs-suedkoreas-groesster-schatz/2291435",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kronen des Silla-Königreichs: Südkoreas größter Schatz",
+        "url": "https://www.spektrum.de/wissen/kronen-des-silla-koenigreichs-suedkoreas-groesster-schatz/2291435",
+        "text": "Goldbäume, Jadeperlen, kunstvoller Flitter: Vor rund 1500 Jahren gelangten kostbare Kronen in Grabhügel in Korea. Die einzigartigen Stücke bezeugen die Macht der Elite von Silla.",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/wissen/kronen-des-silla-koenigreichs-suedkoreas-groesster-schatz/2291435",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Archäologischer Artikel über antike koreanische Kronen und Artefakte. Kein paläontologischer Bezug."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/welche-zahl-wird-gesucht/2356481",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Welche Zahl wird gesucht?",
+        "url": "https://www.spektrum.de/raetsel/welche-zahl-wird-gesucht/2356481",
+        "text": "Welche Zahl verbirgt sich hinter dem Fragezeichen?",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/welche-zahl-wird-gesucht/2356481",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel. Kein Bezug zu Paläontologie oder Naturwissenschaften."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-die-quantenphysik-des-universums/2358594",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die Quantenphysik des Universums",
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-die-quantenphysik-des-universums/2358594",
+        "text": "Was die Welt der kleinsten Teilchen mit der Entstehung von Sternen, Galaxien und unserer eigenen Existenz zu tun hat, zeigt das Video von »Urknall, Weltall und das Leben«.",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-die-quantenphysik-des-universums/2358594",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Video über Quantenphysik, Kosmologie und Sternentstehung. Kein paläontologischer Bezug."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/sternengeschichten-der-zwillingsquasar-und-sein-seltsames-zentrum/2358591",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Der Zwillingsquasar und sein seltsames Zentrum",
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-der-zwillingsquasar-und-sein-seltsames-zentrum/2358591",
+        "text": "Manchmal sehen wir doppelt in der Astronomie und das ist dann ganz besonders spannend. Was wir beim Zwillingsquasar lernen können, erfahren Sie in der Podcast-Folge. 🎙️",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-der-zwillingsquasar-und-sein-seltsames-zentrum/2358591",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie-Podcast über Quasare. Kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/nerds-at-work-godnose/2358581",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Godnose",
+        "url": "https://www.spektrum.de/podcast/nerds-at-work-godnose/2358581",
+        "text": "In dieser Folge des Podcasts »Nerds at Work« geht es um die Nationalflagge des Vatikan und die Fragen über das Leben. 🎙️",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/nerds-at-work-godnose/2358581",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Podcast über Vatikan-Flagge und allgemeine Lebensfragen. Kein paläontologischer Bezug."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-der-wundersame-bratapfel/2348412",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Der wundersame Bratapfel",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-wundersame-bratapfel/2348412",
+        "text": "Wie der Apfel zum Bratapfel wird und was dabei chemisch passiert, verrät unser 12. Türchen. Und nebenbei klären wir, warum er für Allergiker geeignet ist.",
+        "news_datum": "2026-12-12"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-wundersame-bratapfel/2348412",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulinarischer Artikel über Bratapfel und Chemie von Lebensmitteln. Kein paläontologischer Bezug."
+      },
+      "last_attempt": "2026-12-12"
+    },
+    {
+      "url": "https://doi.org/10.5575/geosoc.2026.0021",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-12",
+      "candidate": {
+        "quelle": "The Journal of the Geological Society of Japan",
+        "titel": "The Tetori Group: Early Cretaceous dinosaur-bearing strata and the latest Jurassic marine stratum in northern central Japan",
+        "url": "https://doi.org/10.5575/geosoc.2026.0021",
+        "doi": "10.5575/geosoc.2026.0021",
+        "news_datum": "2026-12-12",
+        "study_datum": "2026-12-12",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
-    "date": "2026-12-11",
-    "ready": 1,
-    "excluded": 16,
-    "pending": 16
+    "date": "2026-12-12",
+    "ready": 0,
+    "excluded": 10,
+    "pending": 17
   },
-  "last_successful_review": "2026-12-11"
+  "last_successful_review": "2026-12-12"
 }
