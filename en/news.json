@@ -1,6 +1,18 @@
 {
-  "stand": "2026-12-12",
+  "stand": "2026-12-13",
   "meldungen": [
+    {
+      "quelle": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "datum": "2026-12-13",
+      "news_datum": "2026-12-13",
+      "erstmals_angezeigt": "2026-12-13",
+      "relevant": true,
+      "relevanz_kategorie": "marine_reptile",
+      "publikation": "/en/publikationen/versteinertes-erbrochenes-gibt-einblick-in-das-leben-jurassischer-09fd3735bb/",
+      "titel": "Fossilised Vomit Sheds Light on the Lives of Jurassic Sea Monsters",
+      "zusammenfassung": "Palaeontological research suggests that plesiosaurs visited shallow coastal waters to expel indigestible shell remains. Fossilised vomit recovered from drill cores off the coast of Norway provides unexpected clues about the behaviour of these marine reptiles. The findings have been published in the journal Geological Magazine."
+    },
     {
       "quelle": "Phys.org",
       "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",

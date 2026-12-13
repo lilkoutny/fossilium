@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-12",
+  "stand": "2026-12-13",
   "meldungen": [
+    {
+      "titel": "Versteinertes Erbrochenes gibt Einblick in das Leben jurassischer Meeressaurier",
+      "zusammenfassung": "Paläontologische Forschung deutet darauf hin, dass Plesiosaurier flache Küstengewässer aufsuchten, um unverdauliche Schalenreste auszuwürgen. Fossilisiertes Erbrochenes, das vor der Küste Norwegens aus Tiefbohrkernen geborgen wurde, liefert unerwartete Hinweise auf das Verhalten dieser Meeresreptilien. Die Ergebnisse wurden in der Fachzeitschrift Geological Magazine veröffentlicht.",
+      "quelle": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "datum": "2026-12-13",
+      "erstmals_angezeigt": "2026-12-13",
+      "news_datum": "2026-12-13",
+      "relevant": true,
+      "relevanz_kategorie": "marine_reptile",
+      "relevanz_begruendung": "Zentrale Thema ist die Erforschung von fossilierten Plesiosauren (ausgestorbene Meeresreptilien) durch Analyse von fossilisiertem Erbrochenen, das Einblicke in deren Verhalten, Ernährung und Lebensweise bietet. Dies entspricht direkt der Fossilium-Policy für ausgestorbene Meeresreptilien.",
+      "publikation": "/publikationen/versteinertes-erbrochenes-gibt-einblick-in-das-leben-jurassischer-09fd3735bb/"
+    },
     {
       "titel": "Spondylosoma absconditum: Neubewertung eines brasilianischen Triassik-Reptils",
       "zusammenfassung": "Ein fast hundert Jahre altes Fossil aus Brasilien wird in einer neuen Studie erstmals seit mehr als 25 Jahren umfassend untersucht. Die Ergebnisse klären die stammesgeschichtliche Stellung des Reptils Spondylosoma absconditum neu – und werfen zugleich Fragen auf, die noch nicht abschließend beantwortet sind.",

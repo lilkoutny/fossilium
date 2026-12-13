@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 61,
+      "attempts": 62,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-12",
+      "last_attempt": "2026-12-13",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 53,
+      "attempts": 54,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-12",
+      "last_attempt": "2026-12-13",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 34,
+      "attempts": 35,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-12",
+      "last_attempt": "2026-12-13",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-12"
+      "last_source_check": "2026-12-13"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-12"
+      "last_source_check": "2026-12-13"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-12",
+      "last_attempt": "2026-12-13",
       "error": "classification:unknown"
     },
     {
@@ -16103,7 +16103,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16118,7 +16118,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-12",
+      "last_attempt": "2026-12-13",
       "error": "article:HTTPError"
     },
     {
@@ -16603,13 +16603,178 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-13",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+        "text": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+        "news_datum": "2026-12-13"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+        "relevant": true,
+        "category": "marine_reptile",
+        "reason": "Zentrale Thema ist die Erforschung von fossilierten Plesiosauren (ausgestorbene Meeresreptilien) durch Analyse von fossilisiertem Erbrochenen, das Einblicke in deren Verhalten, Ernährung und Lebensweise bietet. Dies entspricht direkt der Fossilium-Policy für ausgestorbene Meeresreptilien."
+      },
+      "last_attempt": "2026-12-13",
+      "publication": "/publikationen/versteinertes-erbrochenes-gibt-einblick-in-das-leben-jurassischer-09fd3735bb/"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/mathematik-ein-verblueffender-zahlen-trick-bringt-ordnung-ins-chaos/2358633",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-13",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Freistetters Formelwelt: Ein verblüffender Zahlentrick bringt Ordnung ins Chaos",
+        "url": "https://www.spektrum.de/kolumne/mathematik-ein-verblueffender-zahlen-trick-bringt-ordnung-ins-chaos/2358633",
+        "text": "Wie verteilt man Zahlen möglichst gleichmäßig, ohne zu wissen, wie viele es am Ende werden? Ein fast 100 Jahre alter mathematischer Kniff liefert eine überraschend elegante Lösung.",
+        "news_datum": "2026-12-13"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/mathematik-ein-verblueffender-zahlen-trick-bringt-ordnung-ins-chaos/2358633",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Reine Mathematik ohne Bezug zu Dinosauriern, Flugsauriern, Meeresreptilien oder frühen Vögeln. Thema ist nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-13"
+    },
+    {
+      "url": "https://www.spektrum.de/news/familienaufstellungen-warum-dabei-so-viele-traenen-fliessen/2263942",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-13",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Familienaufstellung: Esoterischer Humbug oder heilsames Schauspiel?",
+        "url": "https://www.spektrum.de/news/familienaufstellungen-warum-dabei-so-viele-traenen-fliessen/2263942",
+        "text": "Familienkonflikte mit wildfremden Personen nachstellen und darüber lösen: Sind Aufstellungen wirksam – oder eher gefährlich? Unser Autor hat zugeschaut.",
+        "news_datum": "2026-12-13"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/familienaufstellungen-warum-dabei-so-viele-traenen-fliessen/2263942",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologie und Esoterik. Kein Bezug zu Paläontologie oder den relevanten Tiergruppen."
+      },
+      "last_attempt": "2026-12-13"
+    },
+    {
+      "url": "https://www.spektrum.de/news/psychische-gesundheit-die-folgen-von-stigmatisierung/2337938",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-13",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Psychische Störungen: »Jeder hat das Recht, ohne Stigma zu leben«",
+        "url": "https://www.spektrum.de/news/psychische-gesundheit-die-folgen-von-stigmatisierung/2337938",
+        "text": "Laut Experten sind Vorurteile gegenüber Menschen mit psychischer Erkrankung nach wie vor verbreitet. Oder hat sich unser Begriff von Stigmatisierung nur verändert?",
+        "news_datum": "2026-12-13"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/psychische-gesundheit-die-folgen-von-stigmatisierung/2337938",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologie und Gesellschaftsthemen. Kein Bezug zu fossilen Tiergruppen oder Paläontologie."
+      },
+      "last_attempt": "2026-12-13"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/ist-die-summe-eine-primzahl/2266252",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-13",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Ist die Summe eine Primzahl?",
+        "url": "https://www.spektrum.de/raetsel/ist-die-summe-eine-primzahl/2266252",
+        "text": "Handelt es sich bei der Summe dieser vier Zahlen um eine Primzahl?",
+        "news_datum": "2026-12-13"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/ist-die-summe-eine-primzahl/2266252",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel ohne Bezug zu Paläontologie oder relevanten Tiergruppen."
+      },
+      "last_attempt": "2026-12-13"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-der-raffinierte-gaensebraten/2348410",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-13",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Der raffinierte Gänsebraten",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-raffinierte-gaensebraten/2348410",
+        "text": "Außen knusprig, innen saftig: Das Gericht hinter dem 13. Türchen erfordert Fingerspitzengefühl. Die Chemie dahinter zu kennen, garantiert kein optimales Ergebnis, hilft aber.",
+        "news_datum": "2026-12-13"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-raffinierte-gaensebraten/2348410",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulinarisches/Kochen-Artikel über Gänsebraten. Moderne Vögel und Küche sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-13"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag177",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-13",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Integrative taxonomy of Microcosmus Heller, 1877 (Stolidobranchia: Pyuridae) from the Northeast Atlantic–Mediterranean Sea reassesses exploited species, endemic taxa, and widespread invaders",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag177",
+        "news_datum": "2026-12-12",
+        "study_datum": "2026-12-12",
+        "doi": "10.1093/zoolinnean/zlag177",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag177",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Taxonomische Studie über Microcosmus, eine Ascidien-Gattung (Seescheiden). Meerestiere, aber nicht die ausgestorbenen Meeresreptilien (Ichthyosaurier, Plesiosaurier, Mosasaurier, marine Krokodile) der Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-13"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag189",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-13",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "A new Jurassic choristodere informs early skull diversification of the group",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag189",
+        "news_datum": "2026-12-12",
+        "study_datum": "2026-12-12",
+        "doi": "10.1093/zoolinnean/zlag189",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag189",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Choristodere sind Süßwasser-Reptilien, keine Dinosaurier, Flugsaurier, ausgestorbenen Meeresreptilien oder frühen fossilen Vögel. Sie gehören nicht zu den relevanten Gruppen der Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-13"
     }
   ],
   "last_run": {
-    "date": "2026-12-12",
-    "ready": 0,
-    "excluded": 10,
+    "date": "2026-12-13",
+    "ready": 1,
+    "excluded": 7,
     "pending": 17
   },
-  "last_successful_review": "2026-12-12"
+  "last_successful_review": "2026-12-13"
 }
