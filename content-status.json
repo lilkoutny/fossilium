@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-12T20:21:26.514514+00:00",
+  "updated": "2026-12-13T19:42:26.240453+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "ffef91e2d3120ff518323a22c86eb106",
+      "url": "https://phys.org/news/2026-10-dinosaur-blood-oldest-discovery-rewrites.html",
+      "title": "Dinosaurier-Blutspuren in versteinerten Knochen entdeckt",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "source_access_denied",
+      "updated": "2026-12-13T19:42:26.237922+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "09fd3735bb097736e1f2c292fa799b9c",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "title": "Versteinertes Erbrochenes gibt Einblick in das Leben jurassischer Meeressaurier",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-13T19:42:26.083835+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "9ad9c4695d7d3f88496385e8b893549e",
       "url": "https://www.sciencedaily.com/releases/2026/11/261105224542.htm",
@@ -641,19 +667,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-12-01T19:05:53.628085+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "ffef91e2d3120ff518323a22c86eb106",
-      "url": "https://phys.org/news/2026-10-dinosaur-blood-oldest-discovery-rewrites.html",
-      "title": "Dinosaurier-Blutspuren in versteinerten Knochen entdeckt",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-12-01T17:34:43.190267+00:00",
       "sources": [],
       "score": null,
       "script": null,
