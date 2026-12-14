@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-13T19:42:26.240453+00:00",
+  "updated": "2026-12-14T21:57:06.910052+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "742c7009345149d7d689962384e78a9e",
+      "url": "https://phys.org/news/2026-11-year-fossilized-termite-karoo-town.html",
+      "title": "400.000 Jahre alte Termitennester in Südafrika fosssilisiert",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "source_access_denied",
+      "updated": "2026-12-14T21:57:06.908432+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "a7a7fbbdadb2bf6d570c31647bda0e3f",
+      "url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
+      "title": "Vividavenatrix pandonyx: Ein großer Troodontide mit auffallend kurzen Armen",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-14T21:57:06.749699+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "ffef91e2d3120ff518323a22c86eb106",
       "url": "https://phys.org/news/2026-10-dinosaur-blood-oldest-discovery-rewrites.html",
@@ -654,19 +680,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-12-01T19:09:40.598638+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "742c7009345149d7d689962384e78a9e",
-      "url": "https://phys.org/news/2026-11-year-fossilized-termite-karoo-town.html",
-      "title": "400.000 Jahre alte Termitennester in Südafrika fosssilisiert",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-12-01T19:05:53.628085+00:00",
       "sources": [],
       "score": null,
       "script": null,
