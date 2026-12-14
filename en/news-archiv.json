@@ -1,6 +1,18 @@
 {
-  "stand": "2026-12-13",
+  "stand": "2026-12-14",
   "meldungen": [
+    {
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
+      "datum": "2026-12-14",
+      "news_datum": "2026-12-14",
+      "erstmals_angezeigt": "2026-12-14",
+      "relevant": true,
+      "relevanz_kategorie": "early_bird",
+      "publikation": "/en/publikationen/vividavenatrix-pandonyx-ein-gro-er-troodontide-mit-auffallend-kur-a7a7fbbdad/",
+      "titel": "Vividavenatrix pandonyx: A Large Troodontid with Notably Short Arms",
+      "zusammenfassung": "A newly described predatory dinosaur from Mongolia shows that the evolution of the forelimbs in close bird relatives did not follow a straight path. The nearly complete skeleton of Vividavenatrix pandonyx offers rare insight into the diversity of body plans among theropod dinosaurs. The findings were published in the Proceedings of the National Academy of Sciences."
+    },
     {
       "quelle": "ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",

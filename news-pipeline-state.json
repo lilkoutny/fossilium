@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 62,
+      "attempts": 63,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-13",
+      "last_attempt": "2026-12-14",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 54,
+      "attempts": 55,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-13",
+      "last_attempt": "2026-12-14",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 35,
+      "attempts": 36,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-13",
+      "last_attempt": "2026-12-14",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-13"
+      "last_source_check": "2026-12-14"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-13"
+      "last_source_check": "2026-12-14"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-13",
+      "last_attempt": "2026-12-14",
       "error": "classification:unknown"
     },
     {
@@ -16103,7 +16103,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16118,7 +16118,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-13",
+      "last_attempt": "2026-12-14",
       "error": "article:HTTPError"
     },
     {
@@ -16768,13 +16768,360 @@
         "reason": "Choristodere sind Süßwasser-Reptilien, keine Dinosaurier, Flugsaurier, ausgestorbenen Meeresreptilien oder frühen fossilen Vögel. Sie gehören nicht zu den relevanten Gruppen der Fossilium-Policy."
       },
       "last_attempt": "2026-12-13"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "New dinosaur discovery shows bird relatives evolved along different paths",
+        "url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
+        "text": "Over millions of years, the dinosaurs that gave rise to birds grew smaller, and their arms lengthened, evolving into wings. But a newly identified predatory dinosaur shows that this evolution did not follow a straight path. This dinosaur, named Vividavenatrix pandonyx, a close relative of modern birds that lived roughly 85 to 100 million years ago, was about the size of a small horse and had unexpectedly short arms.",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
+        "relevant": true,
+        "category": "early_bird",
+        "reason": "Vividavenatrix pandonyx ist ein Troodontid, eine Dinosauriergruppe in unmittelbarer evolutionärer Beziehung zu Vögeln. Der Artikel behandelt zentral die Evolution von Vogelvorfahren und die Entwicklung von Gliedmaßenproportionen bei frühen Vogelvorfahren - ein direkter Dinosaurier-Vogel-Übergangsbezug gemäß Policy."
+      },
+      "last_attempt": "2026-12-14",
+      "publication": "/publikationen/vividavenatrix-pandonyx-ein-gro-er-troodontide-mit-auffallend-kur-a7a7fbbdad/"
+    },
+    {
+      "url": "https://www.spektrum.de/news/kampf-gegen-herpesvirus-hindert-hirn-am-lernen/2358022",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Immunsystem: Kampf gegen Herpes hindert Hirn am Lernen",
+        "url": "https://www.spektrum.de/news/kampf-gegen-herpesvirus-hindert-hirn-am-lernen/2358022",
+        "text": "Ein aktives Immunsystem hat nicht nur Vorteile. Immunzellen im Gehirn halten zwar ruhende Herpesviren in Schach - behindern dabei aber fürs Lernen entscheidende Prozesse.",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/kampf-gegen-herpesvirus-hindert-hirn-am-lernen/2358022",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Immunsystem und Herpesviren im Gehirn – allgemeine Biologie, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://www.spektrum.de/news/endlich-angekommen-roman-erreicht-den-lagrange-punkt-l2/2358893",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Nancy-Grace-Roman-Weltraumteleskop: Roman erreicht den Lagrange-Punkt L2",
+        "url": "https://www.spektrum.de/news/endlich-angekommen-roman-erreicht-den-lagrange-punkt-l2/2358893",
+        "text": "Das Weltraumteleskop Roman ist an seinem finalen Arbeitsplatz angekommen. Dank Treibstoffeinsparungen könnte die Mission auf mehr als zwei Jahrzehnte verlängert werden.",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/endlich-angekommen-roman-erreicht-den-lagrange-punkt-l2/2358893",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel über das Nancy-Grace-Roman-Weltraumteleskop – Astronomie, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/springers-einwuerfe-regeln-fuer-das-spiel-des-lebens/2347600",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Springers Einwürfe: Regeln für das Spiel des Lebens",
+        "url": "https://www.spektrum.de/kolumne/springers-einwuerfe-regeln-fuer-das-spiel-des-lebens/2347600",
+        "text": "Vor einem halben Jahrhundert erschien »Das egoistische Gen« – ein populäres und radikales, umstrittenes und anregendes Meisterstück.",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/springers-einwuerfe-regeln-fuer-das-spiel-des-lebens/2347600",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kolumne über Richard Dawkins' Buch 'Das egoistische Gen' – Evolutionsbiologie, nicht Paläontologie, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://www.spektrum.de/news/ist-die-dunkle-energie-ein-trugbild/2282619",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Dunkle Energie: Größtes Mysterium der Kosmologie könnte ein Trugbild sein",
+        "url": "https://www.spektrum.de/news/ist-die-dunkle-energie-ein-trugbild/2282619",
+        "text": "Eine geheimnisvolle Kraft treibt alles im All immer schneller auseinander, und niemand weiß warum. An diesem Standardmodell regt sich Kritik, befeuert durch neue Vermessungen.",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/ist-die-dunkle-energie-ein-trugbild/2282619",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel über dunkle Energie und Kosmologie – Astrophysik, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://www.spektrum.de/news/geschenke-die-groessten-wuensche-und-streitpunkte-zu-weihnachten-2026/2358627",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Psychologie der Festtage: Die größten Wünsche und Streitpunkte zu Weihnachten",
+        "url": "https://www.spektrum.de/news/geschenke-die-groessten-wuensche-und-streitpunkte-zu-weihnachten-2026/2358627",
+        "text": "Was wünschen sich die Menschen in Deutschland zu Weihnachten 2026? Welche Geschenke sind besonders beliebt und worüber streiten Paare wohl an den Feiertagen?",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/geschenke-die-groessten-wuensche-und-streitpunkte-zu-weihnachten-2026/2358627",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel über Weihnachtsgeschenke und Psychologie – allgemeine Unterhaltung, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-das-universum-des-lebens/2358796",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "In die Vergangenheit eintauchen",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-das-universum-des-lebens/2358796",
+        "text": "Christophe Galfard gelingt ein echtes Kunststück, denn seine Geschichte irdischen Lebens bewegt sich schriftstellerisch und wissenschaftlich auf sehr hohem Niveau. Eine Rezension",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-das-universum-des-lebens/2358796",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Buchrezension zu 'Das Universum des Lebens' – allgemeine Lebensgeschichte ohne spezifischen Fokus auf die Fossilium-Kategorien."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://www.spektrum.de/news/die-dunkle-seite-der-galaxis-wo-sind-all-die-schwarzen-loecher-hin/2356516",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die dunkle Seite der Galaxis: Wo sind all die Schwarzen Löcher hin?",
+        "url": "https://www.spektrum.de/news/die-dunkle-seite-der-galaxis-wo-sind-all-die-schwarzen-loecher-hin/2356516",
+        "text": "In unserer Galaxis dürften mindestens 100 Millionen stellare Schwarze Löcher verborgen sein – weniger als Hundert sind bislang bekannt. Warum sind sie so schwer zu entdecken?",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/die-dunkle-seite-der-galaxis-wo-sind-all-die-schwarzen-loecher-hin/2356516",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel über schwarze Löcher in der Galaxis – Astrophysik, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-viel-prozent-der-flaeche-werden-verdeckt/2340549",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie viel Prozent der gelben Fläche werden verdeckt?",
+        "url": "https://www.spektrum.de/raetsel/wie-viel-prozent-der-flaeche-werden-verdeckt/2340549",
+        "text": "Wie viel Prozent der Gesamtfläche bedecken die blauen Dreiecke?",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-viel-prozent-der-flaeche-werden-verdeckt/2340549",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel – nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-lebkuchen-aus-dem-hexenhaus/2348408",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Lebkuchen aus dem Hexenhaus",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-lebkuchen-aus-dem-hexenhaus/2348408",
+        "text": "Wer Lebkuchen backt, scheint um Hirschhornsalz nicht herumzukommen. Was es damit auf sich hat und ob es ersetzbar ist, klären wir mit dem 14. Türchen.",
+        "news_datum": "2026-12-14"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-lebkuchen-aus-dem-hexenhaus/2348408",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel über Lebkuchen und Hirschhornsalz – Kochen und Chemie, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10316",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Journal of Paleontology",
+        "titel": "Novel microscopic taxonomic traits provided by fossils with preserved organic material: reclassification in the Cretaceous bivalve Trigonioidoidea (Palaeoheterodonta)",
+        "url": "https://doi.org/10.1017/jpa.2026.10316",
+        "news_datum": "2026-12-14",
+        "study_datum": "2026-12-14",
+        "doi": "10.1017/jpa.2026.10316",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1017/jpa.2026.10316",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Studie behandelt Trigonioidoidea, ausgestorbene Süßwassermuschelarten (Palaeoheterodonta, Bivalvia) – Mollusken, nicht zu den Fossilium-Kategorien gehörig."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10292",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Journal of Paleontology",
+        "titel": "Redescription and re-illustration of significant mid-Cretaceous agglutinated foraminifera from North-Central Texas, USA",
+        "url": "https://doi.org/10.1017/jpa.2026.10292",
+        "news_datum": "2026-12-14",
+        "study_datum": "2026-12-14",
+        "doi": "10.1017/jpa.2026.10292",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1017/jpa.2026.10292",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Studie behandelt agglutinierte Foraminiferen aus der Kreide – Mikrofossilien (Protisten), nicht zu den Fossilium-Kategorien gehörig."
+      },
+      "last_attempt": "2026-12-14"
+    },
+    {
+      "url": "https://doi.org/10.1134/s0012496626600831",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Doklady Biological Sciences",
+        "titel": "Balginbay, a New Dinosaur Locality in Kazakhstan",
+        "url": "https://doi.org/10.1134/s0012496626600831",
+        "doi": "10.1134/s0012496626600831",
+        "news_datum": "2026-12-14",
+        "study_datum": "2026-12-14",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.2614965123",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-14",
+      "candidate": {
+        "quelle": "Proceedings of the National Academy of Sciences",
+        "titel": "New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan",
+        "url": "https://doi.org/10.1073/pnas.2614965123",
+        "doi": "10.1073/pnas.2614965123",
+        "news_datum": "2026-12-14",
+        "study_datum": "2026-12-14",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1073/pnas.2614965123",
+        "relevant": true,
+        "category": "early_bird",
+        "reason": "Studie beschreibt Vividavenatrix pandonyx, einen Troodontiden (Theropode eng verwandt mit Vögeln) mit mosaikartiger Evolution theropoder Skelettproportionen und direktem Bezug zur Vogel-Dinosaurier-Evolution – zentral zur Fossilium-Politik."
+      },
+      "last_attempt": "2026-12-14",
+      "draft": {
+        "url": "https://doi.org/10.1073/pnas.2614965123",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Studie behandelt Troodontiden (Vividavenatrix pandonyx), eine Gruppe theropoder Dinosaurier mit direktem Bezug zur Vogelevolution. Der zentrale Fokus liegt auf der Skelettmorphologie und evolutionären Diversifizierung theropoder Dinosaurier, was ein Kernthema von Fossilium darstellt. Die phylogenetische Analyse von 247 Dinosauriern inklusive früher Vögel unterstreicht die primäre Relevanz für die Dinosaurierforschung.",
+        "article": {
+          "titel": "Vividavenatrix pandonyx – ein neuer Troodontide aus der Mongolei mit kurzen Vordergliedmaßen",
+          "untertitel": "Ein neuer Troodontide aus der Späten Kreide der Mongolei zeigt eine ungewöhnliche Kombination aus abgeleiteten und ursprünglichen Merkmalen, darunter auffällig kurze Vorderarme. Der fast vollständige postkraniale Skelettbefund erlaubt erstmals eine quantitative Analyse der Gliedmaßenproportionen innerhalb der Troodontidae.",
+          "abschnitte": [
+            {
+              "titel": "Beschreibung und Befund",
+              "absatz": [
+                "Der neue Troodontide trägt den Namen Vividavenatrix pandonyx gen. et sp. nov.[[S1]] und stammt aus der Späten Kreide der Mongolei.[[S1]] Das Fossil umfasst ein nahezu vollständiges postkraniales Skelett[[S1]], was für große Vertreter dieser Gruppe ungewöhnlich ist, da entsprechende Funde bislang meist fragmentarisch blieben.[[S1]]"
+              ]
+            },
+            {
+              "titel": "Gliedmaßenproportionen und Allometrie",
+              "absatz": [
+                "Auf Grundlage phylogenetisch-vergleichender Analysen an einem Datensatz von 247 nicht-avialen und avialen Dinosauriern fanden die Autorinnen und Autoren keine generelle Korrelation zwischen Gliedmaßenproportionen und Körpermasse innerhalb der Theropoden.[[S1]] Troodontidae zeigen dabei einen negativen allometrischen Trend der Vordergliedmaßenreduktion bei zunehmender Körpermasse, der konvergent auch bei Tyrannosauroidea, Alvarezsauriden und basalen Tetanurae auftritt – jeweils durch Reduktion unterschiedlicher Skelettelemente.[[S1]]"
+              ]
+            },
+            {
+              "titel": "Einordnung und Hypothese",
+              "absatz": [
+                "Die Ergebnisse sprechen laut Abstract für eine mosaikartige Evolution der Skelettproportion bei Theropoden, bestehend aus unabhängigen, nicht-direktionalen Erwerbungen kladenspezifischer Allometrien.[[S1]] Die Autorinnen und Autoren schlagen vor, dass Gliedmaßen-Modularität keine exklusive Neuigkeit der Vogelentstehung war, sondern bereits die Diversifikation der Theropoda insgesamt kennzeichnete.[[S1]] Da nur ein Abstract vorlag, bleiben methodische Details und Rohdaten ungeprüft."
+              ]
+            }
+          ]
+        },
+        "en": {
+          "titel": "Vividavenatrix pandonyx – a New Troodontid from Mongolia with Short Forelimbs",
+          "untertitel": "A new troodontid from the Late Cretaceous of Mongolia displays an unusual combination of derived and plesiomorphic features, including notably short forelimbs. The nearly complete postcranial skeletal material permits, for the first time, a quantitative analysis of limb proportions within the Troodontidae.",
+          "abschnitte": [
+            {
+              "titel": "Description and Findings",
+              "absatz": [
+                "The new troodontid has been named Vividavenatrix pandonyx gen. et sp. nov. [[S1]] and originates from the Late Cretaceous of Mongolia [[S1]]. The fossil comprises a nearly complete postcranial skeleton [[S1]], which is unusual for larger representatives of this group, as such finds have hitherto largely remained fragmentary [[S1]]."
+              ]
+            },
+            {
+              "titel": "Limb Proportions and Allometry",
+              "absatz": [
+                "Based on phylogenetic comparative analyses using a dataset of 247 non-avian and avian dinosaurs, the authors found no general correlation between limb proportions and body mass within theropods [[S1]]. Troodontidae exhibit a negative allometric trend of forelimb reduction associated with increasing body mass, converging convergently with Tyrannosauroidea, alvarezsaurids, and basal tetanurans – each through the reduction of different skeletal elements [[S1]]."
+              ]
+            },
+            {
+              "titel": "Interpretation and Hypothesis",
+              "absatz": [
+                "The results, according to the abstract, support a mosaic pattern in the evolution of theropod skeletal proportions, comprising independent, non-directional acquisitions of clade-specific limb allometries [[S1]]. The authors propose that limb modularity was not a novelty exclusive to the origin of birds, but rather characterised the diversification of Theropoda as a whole [[S1]]. As only an abstract was available, methodological details and raw data remain unverified."
+              ]
+            }
+          ]
+        }
+      },
+      "source_metadata": {
+        "id": "S1",
+        "url": "https://doi.org/10.1073/pnas.2614965123",
+        "titel": "New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan",
+        "date": "2026-12-14",
+        "study_doi": "10.1073/pnas.2614965123",
+        "word_count": 249,
+        "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+      },
+      "error": "article:ValueError:Inline-Belege fehlen oder stehen nicht am Satzende"
     }
   ],
   "last_run": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "ready": 1,
-    "excluded": 7,
-    "pending": 17
+    "excluded": 11,
+    "pending": 19
   },
-  "last_successful_review": "2026-12-13"
+  "last_successful_review": "2026-12-14"
 }

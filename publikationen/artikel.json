@@ -4155,6 +4155,108 @@
           }
         ]
       }
+    },
+    {
+      "slug": "vividavenatrix-pandonyx-ein-gro-er-troodontide-mit-auffallend-kur-a7a7fbbdad",
+      "titel": "Vividavenatrix pandonyx: Ein großer Troodontide mit auffallend kurzen Armen",
+      "untertitel": "Ein neu beschriebener Raubdinosaurier aus der Mongolei zeigt, dass die Evolution der Vordergliedmaßen bei nahen Vogelsverwandten keinem geradlinigen Pfad folgte. Das fast vollständige Skelett von Vividavenatrix pandonyx liefert seltene Einblicke in die Vielfalt der Körperbaupläne bei theropoden Dinosauriern. Die Ergebnisse wurden in den Proceedings of the National Academy of Sciences veröffentlicht.",
+      "abschnitte": [
+        {
+          "titel": "Fund und Bergung",
+          "absatz": [
+            "Das Fossil wurde im Jahr 2002 während einer gemeinsamen Expedition des American Museum of Natural History in New York und des Institute of Paleontology der Mongolischen Akademie der Wissenschaften in der Mongolei geborgen.[[S1]] Nach seiner Bergung verbrachte das Stück etwa 15 Jahre in einer schützenden Gipshülle, einem sogenannten Jacket, bevor Forschende es öffneten.[[S1]] Die anschließende Präparation, bei der umgebendes Sandmaterial sorgfältig entfernt wurde, beanspruchte weitere drei Jahre.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Erhaltungszustand des Skeletts",
+          "absatz": [
+            "Das geöffnete Jacket enthielt ein nahezu vollständiges Skelett, das vom Halsansatz bis zur Schwanzspitze erhalten ist; lediglich der Schädel fehlt.[[S1]] Besonders bemerkenswert ist der außergewöhnliche Erhaltungsgrad: Die Fußkrallen besitzen noch ihre harten Hornscheiden, die bei Fossilien aus der Mongolei nach Angaben der Meldung sonst selten beobachtet werden.[[S1]] Das Fossil gilt laut dem Bericht als eines der vollständigsten postkranialen Skelette, die je für einen Raubdinosaurier gefunden wurden.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Systematische Einordnung und Namensgebung",
+          "absatz": [
+            "Matteo Fabbri von der Johns Hopkins University School of Medicine und Sergio Martínez Nebreda leiteten ein internationales Team, das das Fossil beschrieb und analysierte.[[S1]] Die Art wurde als Troodontide identifiziert, einer Gruppe von Dinosauriern, die eng mit Vögeln verwandt sind und zur größeren Klade der Theropoda gehören, zu der auch Tyrannosaurus rex und andere fleischfressende Dinosaurier sowie moderne Vögel zählen.[[S1]] Der Artname ehrt Vivian Pan, eine Person, die als Mentorin und Freundin vieler Mitglieder und Studierender der internationalen Theropod Working Group beschrieben wird.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Körpergröße und Vordergliedmaßen",
+          "absatz": [
+            "V. pandonyx lebte ungefähr vor 85 bis 100 Millionen Jahren und erreichte etwa die Körpergröße eines kleinen Pferdes, was ihn zu einem der größten bekannten Troodontiden macht.[[S1]] Auffallend ist, dass diese Art trotz ihrer Größe ungewöhnlich kurze Arme besaß, was den Erwartungen widersprach, die auf der Grundlage der Körpergröße allein hätten aufgestellt werden können.[[S1]] Das Team verglich das Fossil mit Messungen und Körpermasseschätzungen von 247 Dinosauriern und stellte fest, dass die Körpergröße bei Theropoden insgesamt kein verlässlicher Vorhersager für die Proportionen der Vordergliedmaßen ist.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Evolutionäres Muster innerhalb der Troodontidae",
+          "absatz": [
+            "Innerhalb der Troodontidae zeigte die Analyse jedoch ein anderes Bild: Größere Arten dieser Gruppe neigten dazu, proportional kürzere Arme zu haben – ein Muster, das auch bei einigen anderen großen Theropoden wie den Tyrannosauriden beobachtet wurde.[[S1]] Die Mechanismen, durch die diese Gruppen ihre Arme verkürzten, unterschieden sich dabei: Manche reduzierten die Hand, andere verkürzten den Oberarmknochen.[[S1]] Dieser Befund zeigt laut der Meldung, dass eine extreme Armreduktion auch bei nahen Vogelsverwandten evolvierte, also in unmittelbarer zeitlicher und phylogenetischer Nähe zum Ursprung des Vogelflugs.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Bedeutung und Verfügbarkeit des Fossils",
+          "absatz": [
+            "Die Entdeckung illustriert nach Einschätzung der Forschenden eine Phase evolutionärer Experimentierfreude ohne einen einzigen vorgezeichneten Weg zu einem bestimmten Körperbauplan.[[S1]] Die Befunde legen nahe, dass diese Flexibilität zur bemerkenswerten Vielfalt der Raubdinosaurier beigetragen haben könnte, obwohl die Quelle diese Interpretation als Einschätzung der Beteiligten kennzeichnet.[[S1]] Das Fossil wird in die Mongolei zurückgegeben; es wurde vollständig digitalisiert, und die Daten sollen für Bildung und Forschung zugänglich gemacht werden.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-14",
+      "news_datum": "2026-12-14",
+      "study_datum": "Nicht unabhängig geprüft",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "Phys.org",
+      "original_url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
+          "titel": "New dinosaur discovery shows bird relatives evolved along different paths",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1073/pnas.2614965123",
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Vividavenatrix pandonyx: A Large Troodontid with Notably Short Arms",
+        "untertitel": "A newly described predatory dinosaur from Mongolia shows that the evolution of the forelimbs in close bird relatives did not follow a straight path. The nearly complete skeleton of Vividavenatrix pandonyx offers rare insight into the diversity of body plans among theropod dinosaurs. The findings were published in the Proceedings of the National Academy of Sciences.",
+        "abschnitte": [
+          {
+            "titel": "Discovery and Recovery",
+            "absatz": [
+              "The fossil was collected in 2002 during a joint expedition by the American Museum of Natural History in New York and the Institute of Paleontology of the Mongolian Academy of Sciences in Mongolia.[[S1]] After its recovery, the specimen spent approximately 15 years in a protective plaster casing known as a jacket before researchers opened it.[[S1]] The subsequent preparation, during which the surrounding sand was carefully removed, took a further three years.[[S1]]"
+            ]
+          },
+          {
+            "titel": "State of Preservation",
+            "absatz": [
+              "The opened jacket contained a nearly complete skeleton preserved from the base of the neck to the tip of the tail; only the skull is missing.[[S1]] Particularly noteworthy is the exceptional state of preservation: the foot claws still bear their hard horn sheaths, which according to the report are rarely observed in Mongolian fossils.[[S1]] The specimen is described in the report as one of the most complete postcranial skeletons ever found for a predatory dinosaur.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Systematic Classification and Naming",
+            "absatz": [
+              "Matteo Fabbri of the Johns Hopkins University School of Medicine and Sergio Martínez Nebreda led an international team that described and analysed the fossil.[[S1]] The species was identified as a troodontid, a group of dinosaurs closely related to birds and belonging to the broader clade Theropoda, which also includes Tyrannosaurus rex, other meat-eating dinosaurs, and modern birds.[[S1]] The species name honours Vivian Pan, a person described as a mentor and friend to many members and students of the international Theropod Working Group.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Body Size and Forelimbs",
+            "absatz": [
+              "V. pandonyx lived approximately 85 to 100 million years ago and reached roughly the size of a small horse, making it one of the largest known troodontids.[[S1]] Notably, despite its size, the species possessed unusually short arms, which contradicted the expectations that might have been formed on the basis of body size alone.[[S1]] The team compared the fossil with measurements and body-mass estimates from 247 dinosaurs and found that body size was not a consistent predictor of forelimb proportions across theropods as a whole.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Evolutionary Pattern within Troodontidae",
+            "absatz": [
+              "Within the Troodontidae, however, the analysis revealed a different picture: larger species in this group tended to have proportionally shorter arms — a pattern also observed in some other large theropods such as tyrannosaurids.[[S1]] The mechanisms by which these groups shortened their arms differed: some reduced the hand, while others shortened the upper arm bone.[[S1]] This finding shows, according to the report, that an extreme reduction of the arms also evolved in close relatives of birds, in close temporal and phylogenetic proximity to the origin of avian flight.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Significance and Availability of the Fossil",
+            "absatz": [
+              "The discovery illustrates, in the assessment of the researchers, a period of evolutionary experimentation without any single predetermined path towards a particular body plan.[[S1]] The findings suggest that this flexibility may have contributed to the remarkable diversity of predatory dinosaurs, though the source presents this as an interpretation put forward by those involved.[[S1]] The fossil will be returned to Mongolia; it has been fully digitised, and the data are to be made available for education and research.[[S1]]"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
