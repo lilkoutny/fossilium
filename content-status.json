@@ -1,9 +1,65 @@
 {
   "version": 1,
-  "updated": "2026-12-16T00:54:46.677230+00:00",
+  "updated": "2026-12-16T15:47:36.085477+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "f4af5b1661847f17f1b08f7f5c078656",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261106174535.htm",
+      "title": "Kolumbianische Fossilien zeigen Koexistenz alter und neuer Tiergruppen im Frühen Kreide-Ozean",
+      "state": "blocked",
+      "stage": "scoring",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-16T15:47:36.082994+00:00",
+      "sources": [
+        {
+          "url": "http://dx.doi.org/10.3389/fevo.2026.1848892"
+        }
+      ],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "29ac7ec34600a3a83813aab8f8e60505",
+      "url": "https://phys.org/news/2026-12-treetops-forest-floors-fossil-teeth.html",
+      "title": "Zahnmikroschliff zeigt Höhenstratifizierung im Jura-Ökosystem von Lourinhã",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-16T15:47:35.514963+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "613b3699f9607ac31b7702c1b5161ce2",
+      "url": "https://phys.org/news/2026-12-rare-fossils-pit-bull-raptors.html",
+      "title": "Neue Schädelknochen beleuchten den rätselhaften Raptor Atrociraptor marshalli",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-16T15:47:35.509573+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "4f72e18e084ae9ad4fb6c8f8c7155632",
+      "url": "https://doi.org/10.1038/s41559-026-03242-8",
+      "title": "Lewisuchus admixtus: Neues Skelettmaterial erhellt die Frühevolution der Dinosaurier",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-16T15:47:35.429793+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "68b90cd4d1213024de49f58aaf268dfa",
       "url": "https://phys.org/news/2026-10-dinosaur-fossil-mini-rex-sold.html",
@@ -677,23 +733,6 @@
       "reason": "technical_error",
       "updated": "2026-12-01T19:12:54.400830+00:00",
       "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "f4af5b1661847f17f1b08f7f5c078656",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261106174535.htm",
-      "title": "Kolumbianische Fossilien zeigen Koexistenz alter und neuer Tiergruppen im Frühen Kreide-Ozean",
-      "state": "blocked",
-      "stage": "scoring",
-      "reason": "api_not_enabled",
-      "updated": "2026-12-01T19:11:15.571170+00:00",
-      "sources": [
-        {
-          "url": "http://dx.doi.org/10.3389/fevo.2026.1848892"
-        }
-      ],
       "score": null,
       "script": null,
       "review": null
