@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 63,
+      "attempts": 64,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-14",
+      "last_attempt": "2026-12-16",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 55,
+      "attempts": 56,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-14",
+      "last_attempt": "2026-12-16",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 36,
+      "attempts": 37,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-14",
+      "last_attempt": "2026-12-16",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-14"
+      "last_source_check": "2026-12-16"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-14"
+      "last_source_check": "2026-12-16"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 8,
+      "attempts": 9,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-14",
+      "last_attempt": "2026-12-16",
       "error": "classification:unknown"
     },
     {
@@ -16103,7 +16103,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16118,7 +16118,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-14",
+      "last_attempt": "2026-12-16",
       "error": "article:HTTPError"
     },
     {
@@ -17032,8 +17032,8 @@
     },
     {
       "url": "https://doi.org/10.1073/pnas.2614965123",
-      "status": "pending",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "first_seen": "2026-12-14",
       "candidate": {
         "quelle": "Proceedings of the National Academy of Sciences",
@@ -17050,78 +17050,472 @@
         "category": "early_bird",
         "reason": "Studie beschreibt Vividavenatrix pandonyx, einen Troodontiden (Theropode eng verwandt mit Vögeln) mit mosaikartiger Evolution theropoder Skelettproportionen und direktem Bezug zur Vogel-Dinosaurier-Evolution – zentral zur Fossilium-Politik."
       },
-      "last_attempt": "2026-12-14",
-      "draft": {
-        "url": "https://doi.org/10.1073/pnas.2614965123",
+      "last_attempt": "2026-12-16",
+      "publication": "/publikationen/vividavenatrix-pandonyx-ein-gro-er-troodontide-mit-auffallend-kur-a7a7fbbdad/"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "A scorpion the size of a coffee table roamed Earth before trees existed",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+        "text": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Skorpione sind Arthropoden/Insekten und gehören nicht zu den behandelten Gruppen (Dinosaurier, frühe Vögel, Flugsaurier, ausgestorbene Meeresreptilien)."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "This bizarre snail has been rocking the same hairdo for 99 million years",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+        "text": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-shaped “trapdoor” unlike anything found in its known fossil relatives.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Schnecken sind Mollusken und gehören nicht zu den behandelten Gruppen; allgemeine Fossilien ohne Dinosaurier/Reptilienbezug sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-dino-stroll-lays-foundation-future.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "US dino's stroll in the park lays foundation for future studies",
+        "url": "https://phys.org/news/2026-12-dino-stroll-lays-foundation-future.html",
+        "text": "The longest documented trail of dinosaur footprints in Dinosaur Valley State Park in the U.S. state of Texas has been newly analyzed by a researcher in Australia using free tourist maps. Dr. Anthony Romilio from The University of Queensland's Dinosaur Lab examined the 158-meter (519-foot) Lone Ranger trackway made by a young meat-eating dinosaur 110 million years ago. The research is published in Geosciences.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-dino-stroll-lays-foundation-future.html",
         "relevant": true,
         "category": "dinosaur",
-        "reason": "Die Studie behandelt Troodontiden (Vividavenatrix pandonyx), eine Gruppe theropoder Dinosaurier mit direktem Bezug zur Vogelevolution. Der zentrale Fokus liegt auf der Skelettmorphologie und evolutionären Diversifizierung theropoder Dinosaurier, was ein Kernthema von Fossilium darstellt. Die phylogenetische Analyse von 247 Dinosauriern inklusive früher Vögel unterstreicht die primäre Relevanz für die Dinosaurierforschung.",
-        "article": {
-          "titel": "Vividavenatrix pandonyx – ein neuer Troodontide aus der Mongolei mit kurzen Vordergliedmaßen",
-          "untertitel": "Ein neuer Troodontide aus der Späten Kreide der Mongolei zeigt eine ungewöhnliche Kombination aus abgeleiteten und ursprünglichen Merkmalen, darunter auffällig kurze Vorderarme. Der fast vollständige postkraniale Skelettbefund erlaubt erstmals eine quantitative Analyse der Gliedmaßenproportionen innerhalb der Troodontidae.",
-          "abschnitte": [
-            {
-              "titel": "Beschreibung und Befund",
-              "absatz": [
-                "Der neue Troodontide trägt den Namen Vividavenatrix pandonyx gen. et sp. nov.[[S1]] und stammt aus der Späten Kreide der Mongolei.[[S1]] Das Fossil umfasst ein nahezu vollständiges postkraniales Skelett[[S1]], was für große Vertreter dieser Gruppe ungewöhnlich ist, da entsprechende Funde bislang meist fragmentarisch blieben.[[S1]]"
-              ]
-            },
-            {
-              "titel": "Gliedmaßenproportionen und Allometrie",
-              "absatz": [
-                "Auf Grundlage phylogenetisch-vergleichender Analysen an einem Datensatz von 247 nicht-avialen und avialen Dinosauriern fanden die Autorinnen und Autoren keine generelle Korrelation zwischen Gliedmaßenproportionen und Körpermasse innerhalb der Theropoden.[[S1]] Troodontidae zeigen dabei einen negativen allometrischen Trend der Vordergliedmaßenreduktion bei zunehmender Körpermasse, der konvergent auch bei Tyrannosauroidea, Alvarezsauriden und basalen Tetanurae auftritt – jeweils durch Reduktion unterschiedlicher Skelettelemente.[[S1]]"
-              ]
-            },
-            {
-              "titel": "Einordnung und Hypothese",
-              "absatz": [
-                "Die Ergebnisse sprechen laut Abstract für eine mosaikartige Evolution der Skelettproportion bei Theropoden, bestehend aus unabhängigen, nicht-direktionalen Erwerbungen kladenspezifischer Allometrien.[[S1]] Die Autorinnen und Autoren schlagen vor, dass Gliedmaßen-Modularität keine exklusive Neuigkeit der Vogelentstehung war, sondern bereits die Diversifikation der Theropoda insgesamt kennzeichnete.[[S1]] Da nur ein Abstract vorlag, bleiben methodische Details und Rohdaten ungeprüft."
-              ]
-            }
-          ]
-        },
-        "en": {
-          "titel": "Vividavenatrix pandonyx – a New Troodontid from Mongolia with Short Forelimbs",
-          "untertitel": "A new troodontid from the Late Cretaceous of Mongolia displays an unusual combination of derived and plesiomorphic features, including notably short forelimbs. The nearly complete postcranial skeletal material permits, for the first time, a quantitative analysis of limb proportions within the Troodontidae.",
-          "abschnitte": [
-            {
-              "titel": "Description and Findings",
-              "absatz": [
-                "The new troodontid has been named Vividavenatrix pandonyx gen. et sp. nov. [[S1]] and originates from the Late Cretaceous of Mongolia [[S1]]. The fossil comprises a nearly complete postcranial skeleton [[S1]], which is unusual for larger representatives of this group, as such finds have hitherto largely remained fragmentary [[S1]]."
-              ]
-            },
-            {
-              "titel": "Limb Proportions and Allometry",
-              "absatz": [
-                "Based on phylogenetic comparative analyses using a dataset of 247 non-avian and avian dinosaurs, the authors found no general correlation between limb proportions and body mass within theropods [[S1]]. Troodontidae exhibit a negative allometric trend of forelimb reduction associated with increasing body mass, converging convergently with Tyrannosauroidea, alvarezsaurids, and basal tetanurans – each through the reduction of different skeletal elements [[S1]]."
-              ]
-            },
-            {
-              "titel": "Interpretation and Hypothesis",
-              "absatz": [
-                "The results, according to the abstract, support a mosaic pattern in the evolution of theropod skeletal proportions, comprising independent, non-directional acquisitions of clade-specific limb allometries [[S1]]. The authors propose that limb modularity was not a novelty exclusive to the origin of birds, but rather characterised the diversification of Theropoda as a whole [[S1]]. As only an abstract was available, methodological details and raw data remain unverified."
-              ]
-            }
-          ]
-        }
+        "reason": "Die Meldung behandelt Dinosaurier-Fußabdrücke (Lone Ranger trackway) von einem fleischfressenden Dinosaurier vor 110 Millionen Jahren - zentrales Thema der Paläontologie."
       },
-      "source_metadata": {
-        "id": "S1",
-        "url": "https://doi.org/10.1073/pnas.2614965123",
-        "titel": "New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan",
-        "date": "2026-12-14",
-        "study_doi": "10.1073/pnas.2614965123",
-        "word_count": 249,
-        "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+      "last_attempt": "2026-12-16",
+      "publication": "/publikationen/die-lone-ranger-f-hrte-schrittweise-analyse-eines-158-meter-lange-fbd4fb0b8c/"
+    },
+    {
+      "url": "https://www.spektrum.de/news/das-sind-die-voegel-auf-unseren-neuen-banknoten/2359007",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Zukünftige Euro-Scheine: Das sind die Vögel auf unseren neuen Banknoten",
+        "url": "https://www.spektrum.de/news/das-sind-die-voegel-auf-unseren-neuen-banknoten/2359007",
+        "text": "Die Europäische Zentralbank hat bekannt gegeben, welche Motive künftig auf den Euro-Scheinen zu sehen sein werden. Wir stellen die sechs prominent abgebildeten Vogelarten vor.",
+        "news_datum": "2026-12-15"
       },
-      "error": "article:ValueError:Inline-Belege fehlen oder stehen nicht am Satzende"
+      "decision": {
+        "url": "https://www.spektrum.de/news/das-sind-die-voegel-auf-unseren-neuen-banknoten/2359007",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Vögel auf Euro-Scheinen haben keinen Bezug zu fossilen Vögeln oder Dinosauriern und gehören nicht zum Themenbereich."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "T-Rex Arme sorgen für Überraschung: Seltsamer Dinosaurier stellt Evolution der Vögel in Frage",
+        "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
+        "text": "Auf dem Weg vom Raubdinosaurier zum Vogel wurden aus Vorderbeinen Flügel. Ein ungewöhnlicher Fossilfund zeigt, dass die Entwicklung nicht so geradlinig verlief wie angenommen.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
+        "relevant": true,
+        "category": "early_bird",
+        "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
+      },
+      "last_attempt": "2026-12-16",
+      "error": "article:HTTPError"
+    },
+    {
+      "url": "https://www.spektrum.de/news/entzuendungen-was-herzkrankheiten-wirklich-vorantreibt/2319564",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Entzündungen: Der unterschätzte Auslöser von Herzinfarkt und Schlaganfall",
+        "url": "https://www.spektrum.de/news/entzuendungen-was-herzkrankheiten-wirklich-vorantreibt/2319564",
+        "text": "Viele Erkrankungen des Herz-Kreislauf-Systems könnten in erster Linie auf Überreaktionen des Immunsystems beruhen.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/entzuendungen-was-herzkrankheiten-wirklich-vorantreibt/2319564",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kardiologie und Immunologie haben keinen Bezug zu Dinosauriern, Reptilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/tierversuche-2025-erneut-weniger-versuchstiere-in-deutschland/2358972",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Tierversuche: Zahl der Versuchstiere in Deutschland weiter gesunken",
+        "url": "https://www.spektrum.de/news/tierversuche-2025-erneut-weniger-versuchstiere-in-deutschland/2358972",
+        "text": "Mäuse bleiben die am häufigsten verwendeten Versuchstiere, auch wenn ihre Zahl leicht sank. Bei Ratten und Kaninchen zeigt sich ein anderer Trend.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/tierversuche-2025-erneut-weniger-versuchstiere-in-deutschland/2358972",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Tierversuche mit modernen Säugetieren (Mäuse, Ratten, Kaninchen) sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/sternengeschichten-sternengeschichten-spezial-dezember-2026/2358886",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Sternengeschichten Spezial Dezember 2026",
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-sternengeschichten-spezial-dezember-2026/2358886",
+        "text": "In der Podcast-Folge geht es um die Entdeckung eines Himmelskörpers im Sonnensystem, die von einer KI gemacht wurde.  🎙️",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-sternengeschichten-spezial-dezember-2026/2358886",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Himmelskörper haben keinen Bezug zu Paläontologie oder ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/openai-neue-erkenntnisse-ueber-pi-und-die-eulersche-zahl/2358891",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Spektakuläre Resultate von OpenAI: KI knackt die größten Rätsel um Pi und die eulersche Zahl e",
+        "url": "https://www.spektrum.de/news/openai-neue-erkenntnisse-ueber-pi-und-die-eulersche-zahl/2358891",
+        "text": "Selbst über die berühmtesten Zahlen der Mathematik wissen Fachleute erstaunlich wenig. Nun scheint ein Sprachmodell von OpenAI einige ihrer größten Geheimnisse gelüftet zu haben.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/openai-neue-erkenntnisse-ueber-pi-und-die-eulersche-zahl/2358891",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und KI-Forschung haben keinen Bezug zu Dinosauriern oder verwandten Themen."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/video/doktor-whatson-wie-riskant-sind-tattoos-wirklich/2358874",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie riskant sind Tattoos wirklich?",
+        "url": "https://www.spektrum.de/video/doktor-whatson-wie-riskant-sind-tattoos-wirklich/2358874",
+        "text": "Fast jede vierte Person in Deutschland ist tätowiert. So schlimm kann das dann nicht sein, oder? Was die Wissenschaft dazu sagt, zeigt das Video von »Doktor Whatson«.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/doktor-whatson-wie-riskant-sind-tattoos-wirklich/2358874",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Fragen zu Tattoos haben keinen Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/warum-magersucht-nicht-nur-im-kopf-entsteht/1812539",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Essstörungen: Neue Wege aus der Magersucht",
+        "url": "https://www.spektrum.de/news/warum-magersucht-nicht-nur-im-kopf-entsteht/1812539",
+        "text": "Neben psychischen Faktoren rücken zunehmend Veranlagung und Stoffwechsel als mögliche Ursachen von Anorexia nervosa in den Vordergrund. Das hat Folgen für die Therapie.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/warum-magersucht-nicht-nur-im-kopf-entsteht/1812539",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychiatrie und Essstörungen gehören nicht zum Themenbereich der Paläontologie."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/alias/bilder-der-woche/hera-sieht-dimorphos-im-transit-ueber-didymos/2358883",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Bilder der Woche: Dimorphos im Transit über Didymos",
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/hera-sieht-dimorphos-im-transit-ueber-didymos/2358883",
+        "text": "Mit der europäischen Asteroidensonde Hera gelang dieser Schnappschuss von Dimorphos über der Oberfläche seines sehr viel größeren Mutterkörpers Didymos.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/hera-sieht-dimorphos-im-transit-ueber-didymos/2358883",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Asteroiden-Missionen haben keinen Bezug zu fossilen Reptilien oder Dinosauriern."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-zeitreisen-und-warp-antrieb/2358866",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Zeitreisen & Warp-Antrieb – Zwischen Einstein und Star Trek",
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-zeitreisen-und-warp-antrieb/2358866",
+        "text": "Sind Zeitreisen tatsächlich möglich oder bleiben sie für immer Science-Fiction? Dieser Frage widmet sich Dr. Hubert Zitt in diesem Video.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-zeitreisen-und-warp-antrieb/2358866",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Theoretische Physik und Kosmologie haben keinen Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/buckelwal-die-lehren-aus-dem-fall-timmy/2324839",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Gestrandeter Buckelwal: Was von Timmy übrig blieb",
+        "url": "https://www.spektrum.de/news/buckelwal-die-lehren-aus-dem-fall-timmy/2324839",
+        "text": "Wochenlang bangte Deutschland um den Buckelwal Timmy alias Hope. Die Rettungsmission war rückblickend vergeblich, ja sogar ein Fehler. Was hat man aus den Geschehnissen gelernt?",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/buckelwal-die-lehren-aus-dem-fall-timmy/2324839",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Meeressäugetiere (Wale) gehören nicht zu den ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/darm-hirn-achse-mikrobiom-wirkt-aufs-gehirn/2358869",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Darm-Hirn-Achse: Wie Darmbakterien auf das Gehirn wirken",
+        "url": "https://www.spektrum.de/news/darm-hirn-achse-mikrobiom-wirkt-aufs-gehirn/2358869",
+        "text": "Das Mikrobiom führt zu zwei Stoffwechselprodukten, die tief in die Genregulation im Gehirn eingreifen – und so die Entstehung von Alzheimer beeinflussen könnten.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/darm-hirn-achse-mikrobiom-wirkt-aufs-gehirn/2358869",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mikrobiologie und Neurowissenschaft haben keinen Bezug zu fossilen Reptilien."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/medusa/2358799",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Unterschätzte Jellies",
+        "url": "https://www.spektrum.de/rezension/medusa/2358799",
+        "text": "Quallen helfen in der Medizin und könnten eine Nahrungsquelle der Zukunft sein. Die »Jellies« haben enormes Potenzial, geben aber noch einige Rätsel auf. Eine Rezension",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/medusa/2358799",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Quallen gehören nicht zu den behandelten paläontologischen Gruppen."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2340223",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Welche Zahl ist gesucht?",
+        "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2340223",
+        "text": "Wie groß kann die gesuchte Zahl höchstens sein?",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2340223",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematische Rätsel haben keinen Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/hoergang-wer-bekommt-das-knappe-spenderorgan/2358854",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wer bekommt das knappe Spenderorgan?",
+        "url": "https://www.spektrum.de/podcast/hoergang-wer-bekommt-das-knappe-spenderorgan/2358854",
+        "text": "Transplantationschirurg Robert Öllinger spricht über Organmangel, Maschinenperfusion, Roboter-OPs und Lebertransplantation bei Krebs. 🎙️",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/hoergang-wer-bekommt-das-knappe-spenderorgan/2358854",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Transplantationsmedizin hat keinen Bezug zu Dinosauriern oder fossilen Reptilien."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/sprind-wie-wasserstoffgetriebene-mobilitaet/2358843",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die wasserstoffgetriebene Mobilität",
+        "url": "https://www.spektrum.de/podcast/sprind-wie-wasserstoffgetriebene-mobilitaet/2358843",
+        "text": "Warum die wasserstoffgetriebene Mobilität langsamer voran kommt als erhofft. Thomas Ramge spricht mit Tom Korn. 🎙️",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/sprind-wie-wasserstoffgetriebene-mobilitaet/2358843",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Energietechnik und Mobilität haben keinen Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-explosive-maroni/2348405",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Explosive Maroni",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-explosive-maroni/2348405",
+        "text": "Esskastanien lassen sich am besten zur Adventszeit genießen. Doch wehe, man vergisst einen Arbeitsschritt! Was dann passiert, offenbart das 15. Türchen.",
+        "news_datum": "2026-12-15"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-explosive-maroni/2348405",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel über Esskastanien und Adventszeit. Keine Verbindung zu Dinosauriern, fossilen Vögeln, Flugsauriern oder Meeresreptilien. Reine Kulinargeschichte."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://doi.org/10.1080/08912963.2026.2743531",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Historical Biology",
+        "titel": "Dinosaur Frontier: Utah at the Dawn of the Cretaceous",
+        "url": "https://doi.org/10.1080/08912963.2026.2743531",
+        "doi": "10.1080/08912963.2026.2743531",
+        "news_datum": "2026-12-15",
+        "study_datum": "2026-12-15",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1038/s42003-026-11373-8",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Communications Biology",
+        "titel": "New metriacanthosaurid theropod from the Middle Jurassic dinosaur graveyard of Yunyang, Chongqing, China",
+        "url": "https://doi.org/10.1038/s42003-026-11373-8",
+        "doi": "10.1038/s42003-026-11373-8",
+        "news_datum": "2026-12-15",
+        "study_datum": "2026-12-15",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1038/s42003-026-11373-8",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Beschreibung eines neuen Metriacanthosaurus-Theropoden (Jiangzhousaurus huacaii) aus dem mittleren Jura Chinas. Theropoden sind Dinosaurier und sind das zentrale Thema dieser Studie. Die phylogenetische Analyse und Verhaltensinterpretation (gregäres Verhalten) basieren auf Dinosaurierfossilien."
+      },
+      "last_attempt": "2026-12-16",
+      "publication": "/publikationen/jiangzhousaurus-huacaii-ein-neuer-metriacanthosauride-aus-dem-mit-0a12d96ffd/"
+    },
+    {
+      "url": "https://doi.org/10.1080/08912963.2026.2743529",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Historical Biology",
+        "titel": "Theropod remains from the Huincul Formation (?Albian, Lower Cretaceous) of the central Neuquén Basin, Patagonia, Argentina",
+        "url": "https://doi.org/10.1080/08912963.2026.2743529",
+        "doi": "10.1080/08912963.2026.2743529",
+        "news_datum": "2026-12-15",
+        "study_datum": "2026-12-15",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "ready": 1,
-    "excluded": 11,
-    "pending": 19
+    "excluded": 18,
+    "pending": 21
   },
-  "last_successful_review": "2026-12-14"
+  "last_successful_review": "2026-12-16"
 }

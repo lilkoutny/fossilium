@@ -3526,6 +3526,12 @@
           "url": "https://doi.org/10.3390/geosciences16120507",
           "titel": "Tracking the Lone Ranger: Continuous Locomotor Variation Along a 158 m Theropod Trackway",
           "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://phys.org/news/2026-12-dino-stroll-lays-foundation-future.html",
+          "titel": "US dino's stroll in the park lays foundation for future studies",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
         }
       ],
       "bilder": [],
@@ -4200,7 +4206,7 @@
       ],
       "datum": "2026-12-14",
       "news_datum": "2026-12-14",
-      "study_datum": "Nicht unabhängig geprüft",
+      "study_datum": "2026-12-14",
       "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
       "original_quelle": "Phys.org",
       "original_url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
@@ -4210,6 +4216,12 @@
           "url": "https://phys.org/news/2026-12-dinosaur-discovery-bird-evolved-paths.html",
           "titel": "New dinosaur discovery shows bird relatives evolved along different paths",
           "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://doi.org/10.1073/pnas.2614965123",
+          "titel": "New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
         }
       ],
       "bilder": [],
@@ -4253,6 +4265,72 @@
             "titel": "Significance and Availability of the Fossil",
             "absatz": [
               "The discovery illustrates, in the assessment of the researchers, a period of evolutionary experimentation without any single predetermined path towards a particular body plan.[[S1]] The findings suggest that this flexibility may have contributed to the remarkable diversity of predatory dinosaurs, though the source presents this as an interpretation put forward by those involved.[[S1]] The fossil will be returned to Mongolia; it has been fully digitised, and the data are to be made available for education and research.[[S1]]"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "jiangzhousaurus-huacaii-ein-neuer-metriacanthosauride-aus-dem-mit-0a12d96ffd",
+      "titel": "Jiangzhousaurus huacaii – ein neuer Metriacanthosauride aus dem mitteljurassischen China",
+      "untertitel": "Ein neu beschriebener Theropode aus der chinesischen Provinz Chongqing erweitert das Bild der mitteljurassischen Raubdinosaurier Ostasiens. Drei eng beieinander gefundene Skelette bilden die Grundlage der Beschreibung. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Fund und Material",
+          "absatz": [
+            "Die Fossilien stammen aus der unteren Mitgliedsformation der Shaximiao-Formation an der Fundstelle Laojun, Pu'an, Yunyang, Chongqing.[[S1]] Drei Individuen wurden geborgen, die anhand osteohistologischer Untersuchungen der Fibulae als Adult, Subadult und Juvenil eingestuft werden.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Systematik und Einordnung",
+          "absatz": [
+            "Die neue Art Jiangzhousaurus huacaii lässt sich auf Basis postkranialer Merkmale von anderen Tetanuren unterscheiden.[[S1]] Phylogenetische Analysen ordnen sie als früh abzweigendes Mitglied innerhalb der Metriacanthosauridae ein.[[S1]] Die Shaximiao-Formation gilt als bedeutsame Quelle großer tetanurer Theropoden, von denen bislang die meisten dieser Gruppe zugewiesen werden.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Bedeutung und Grenzen",
+          "absatz": [
+            "Nach Aussage des Abstracts liefert der Fund neue empirische Hinweise auf möglicherweise geselliges Verhalten bei großen räuberischen Theropoden.[[S1]] Ob die räumliche Nähe der Skelette tatsächlich ein solches Verhalten belegt oder andere Ursachen hat, lässt das Abstract offen. Der Volltext der Studie wurde hier nicht geprüft.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-16",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-12-15",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Communications Biology",
+      "original_url": "https://doi.org/10.1038/s42003-026-11373-8",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1038/s42003-026-11373-8",
+          "titel": "New metriacanthosaurid theropod from the Middle Jurassic dinosaur graveyard of Yunyang, Chongqing, China",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1038/s42003-026-11373-8",
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Jiangzhousaurus huacaii – a New Metriacanthosaurid from Middle Jurassic China",
+        "untertitel": "A newly described theropod from the Chinese municipality of Chongqing broadens our understanding of Middle Jurassic predatory dinosaurs in East Asia. Three closely preserved skeletons form the basis of the description. This account is based on the study’s published abstract.",
+        "abschnitte": [
+          {
+            "titel": "Discovery and Material",
+            "absatz": [
+              "The fossils originate from the Lower Member of the Shaximiao Formation at the site of Laojun, Pu'an, Yunyang, Chongqing .[[S1]] Three individuals were recovered and are interpreted, on the basis of osteohistological examination of the fibulae, as an adult, a subadult, and a juvenile .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Systematics and Classification",
+            "absatz": [
+              "The new species Jiangzhousaurus huacaii can be distinguished from other tetanurans on the basis of postcranial morphological characters .[[S1]] Phylogenetic analyses place it as an early-diverging member within Metriacanthosauridae .[[S1]] The Shaximiao Formation is regarded as a significant source of large tetanuran theropods, the majority of which have so far been assigned to this group .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Significance and Limitations",
+            "absatz": [
+              "According to the abstract, the find provides novel empirical evidence for potentially gregarious behaviour in large predatory theropods .[[S1]] Whether the spatial proximity of the skeletons genuinely reflects such behaviour or stems from other causes remains unresolved in the abstract. The full text of the study has not been examined here .[[S1]]"
             ]
           }
         ]
