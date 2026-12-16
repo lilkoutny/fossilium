@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 64,
+      "attempts": 65,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 56,
+      "attempts": 57,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 37,
+      "attempts": 38,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 9,
+      "attempts": 10,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -16103,7 +16103,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17137,7 +17137,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17509,12 +17509,277 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+        "text": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt ausschließlich frühe menschliche Technologie und Steinwerkzeuge. Menschen und allgemeine Ur- oder Vorgeschichte gehören nicht zum Fokus von Fossilium."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-rare-fossils-pit-bull-raptors.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Rare fossils of 'pit bull among raptors' found in southern Alberta",
+        "url": "https://phys.org/news/2026-12-rare-fossils-pit-bull-raptors.html",
+        "text": "Researchers have identified two fossil skull bones from a raptor in Alberta that likely belonged to Atrociraptor marshalli, a dinosaur previously known only from jaw fragments. The paper, published in the Canadian Journal of Earth Sciences, shows the predator had a broader, more robust skull than previously recognized. It also suggests these tough, heavily built raptors were more widespread across Alberta than scientists had realized.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-rare-fossils-pit-bull-raptors.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale Thematik: Neue Fossildaten zum Dromäosauriden Atrociraptor marshalli, ein theropoder Raubdinosaurier aus der Oberkreide Albertas. Die Studie behandelt Schädelmorphologie, Verbreitungsgeographie und ökologische Rolle in der Dinosaurier-Fauna – direkter Dinosaurierbezug ohne beiläufige Erwähnungen."
+      },
+      "last_attempt": "2026-12-16",
+      "publication": "/publikationen/neue-sch-delknochen-beleuchten-den-r-tselhaften-raptor-atrocirapt-613b3699f9/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-treetops-forest-floors-fossil-teeth.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "From treetops to forest floors: Fossil teeth reveal how dinosaurs fed at different heights",
+        "url": "https://phys.org/news/2026-12-treetops-forest-floors-fossil-teeth.html",
+        "text": "An international team of researchers, including scientists from Freie Universität Berlin, has shown that herbivorous giants divided their prehistoric buffet by feeding at different heights. Around 150 million years ago, during the Late Jurassic, the region of Lourinhã (Portugal) was home to a rich community of plant-eating dinosaurs—ranging from colossal, long-necked sauropods to smaller, ground-dwelling ornithischians. How so many massive herbivores managed to coexist in the same environment without exhausting their food supply has long fascinated paleontologists. The findings on the eating habits of these dinosaurs are published in the journal Proceedings of the Royal Society B: Biological Sciences.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-treetops-forest-floors-fossil-teeth.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale Behandlung von Dinosaurierfütterungsverhalten anhand von Fossilzahnmikroskopie bei Iguanodontianern und Sauropoden aus dem Spätjura von Portugal. Direkte Fokussierung auf Dinosaurierökologie und Ernährungsmechaniken als Hauptthema."
+      },
+      "last_attempt": "2026-12-16",
+      "publication": "/publikationen/zahnmikroschliff-zeigt-h-henstratifizierung-im-jura-kosystem-von-29ac7ec346/"
+    },
+    {
+      "url": "https://www.spektrum.de/news/atmosphaere-verteilt-mehr-reifenabrieb-als-gedacht/2359283",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Mikroplastik: Atmosphäre verteilt mehr Reifenabrieb als gedacht",
+        "url": "https://www.spektrum.de/news/atmosphaere-verteilt-mehr-reifenabrieb-als-gedacht/2359283",
+        "text": "Autoreifen verlieren beim Fahren ständig winzige Partikel. Wie weit sich dieser Abrieb über die Luft verbreitet, wurde bislang offenbar stark unterschätzt.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/atmosphaere-verteilt-mehr-reifenabrieb-als-gedacht/2359283",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mikroplastik und Reifenabrieb in der modernen Atmosphäre gehören zur Umweltwissenschaft und nicht zu Fossilium."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/frauengesundheit-hormone-einfach-messen-wie-den-puls/2348668",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hormonmessung in Echtzeit: Neue Sensoren sollen die Frauengesundheit revolutionieren",
+        "url": "https://www.spektrum.de/news/frauengesundheit-hormone-einfach-messen-wie-den-puls/2348668",
+        "text": "Was wäre, wenn Frauen ihre Hormone so einfach messen könnten wie den Puls? Neue Sensoren sollen die Dynamik der Botenstoffe entschlüsseln – und die Medizin grundlegend verändern.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/frauengesundheit-hormone-einfach-messen-wie-den-puls/2348668",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt moderne Sensortechnologie zur Hormonmessung. Dies ist medizinische Technologie ohne Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Humane Papillomviren: Deutlich weniger Krebserkrankungen nach Einführung der HPV-Impfung",
+        "url": "https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194",
+        "text": "Nur noch halb so viele junge Frauen erkranken an Gebärmutterhalskrebs wie früher. Fachleute sehen darin einen Erfolg der HPV-Impfung. Doch die Impfquoten bleiben niedrig.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "HPV-Impfung und Krebsprävention sind moderne medizinische Themen ohne Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/esa-will-eigenstaendig-ins-all-fliegen/2359145",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Raumfahrt: Europa will eigenständig ins All fliegen",
+        "url": "https://www.spektrum.de/news/esa-will-eigenstaendig-ins-all-fliegen/2359145",
+        "text": "Um in der Raumfahrt wirklich unabhängig zu werden, will Europa bald auch allein Astronauten ins All bringen. Erste Schritte sind gemacht, doch vieles ist noch ungewiss.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/esa-will-eigenstaendig-ins-all-fliegen/2359145",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Europäische Raumfahrtpolitik und Astronautik gehören nicht zu Fossilium."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-zusammenbleiben/2359116",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Freiheit durch Bindung",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-zusammenbleiben/2359116",
+        "text": "Was bedeutet es für Beziehungen, wenn Bindung und Treue optional geworden sind? Svenja Flaßpöhler geht dieser Frage auf den Grund. Eine Rezension",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-zusammenbleiben/2359116",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Buchbesprechung zu Beziehungsthemen in der Philosophie/Psychologie, kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/raumsonde-mmx-ist-auf-dem-weg-zu-den-marsmonden/2357022",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Erkundung des Roten Planeten: Raumsonde MMX ist auf dem Weg zu den Marsmonden",
+        "url": "https://www.spektrum.de/news/raumsonde-mmx-ist-auf-dem-weg-zu-den-marsmonden/2357022",
+        "text": "Phobos und Deimos, die beiden Begleiter des Roten Planeten, sind das Ziel der neuen japanischen Raumsonde Martian Moons eXploration (MMX).",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/raumsonde-mmx-ist-auf-dem-weg-zu-den-marsmonden/2357022",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Planetologie und Raumfahrtmissionen gehören nicht zu Fossilium."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-erreicht-der-wesir-sein-ziel/2340118",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Märchenschach: Wie erreicht der Wesir sein Ziel?",
+        "url": "https://www.spektrum.de/raetsel/wie-erreicht-der-wesir-sein-ziel/2340118",
+        "text": "Wie kann der Wesir im Märchenschach zur unteren rechten Ecke des Bretts gelangen?",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-erreicht-der-wesir-sein-ziel/2340118",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Schachpuzzle haben keinen Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/mission-energiewende-gut-essen-fuers-klima/2358985",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Gut essen für’s Klima?",
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-gut-essen-fuers-klima/2358985",
+        "text": "Wie kann Essen nachhaltig sein, dabei gleichzeitig gesund und unkompliziert? Der Journalist Sebastian H. Schroeder trifft Menschen, die etwas bewegen wollen. 🎙️",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-gut-essen-fuers-klima/2358985",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Nachhaltige Ernährung und Klimaschutz sind Umweltthemen ohne Paläontologie-Bezug."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-der-symboltraechtige-zimtstern/2348403",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Der symbolträchtige Zimtstern",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-symboltraechtige-zimtstern/2348403",
+        "text": "Nach dem markanten Duft von Zimt sind sogar Moleküle benannt. Das 16. Türchen klärt, warum der Geruch mit anderen weihnachtlichen Düften verwandt ist.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-symboltraechtige-zimtstern/2348403",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Chemie von Gewürzen und Weihnachtsbäckerei gehören nicht zu Fossilium."
+      },
+      "last_attempt": "2026-12-16"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41559-026-03242-8",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-16",
+      "candidate": {
+        "quelle": "Nature Ecology &amp; Evolution",
+        "titel": "Early evolution of dinosaur traits elucidated by a near-complete dinosauromorph",
+        "url": "https://doi.org/10.1038/s41559-026-03242-8",
+        "doi": "10.1038/s41559-026-03242-8",
+        "news_datum": "2026-12-16",
+        "study_datum": "2026-12-16",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1038/s41559-026-03242-8",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Studie behandelt Lewisuchus admixtus, einen frühen Dinosauromorphen und direkten Vorläufer der Dinosaurier. Sie untersucht die Evolution früher Dinosaurier-Merkmale und die Entstehung des Dinosaurier-Körperplans – zentrale Themen der unmittelbaren Dinosaurier-Evolution. Dies fällt direkt unter die redaktionelle Policy für relevante Dinosaurier-Forschung."
+      },
+      "last_attempt": "2026-12-16",
+      "publication": "/publikationen/lewisuchus-admixtus-neues-skelettmaterial-erhellt-die-fr-hevoluti-4f72e18e08/"
     }
   ],
   "last_run": {
     "date": "2026-12-16",
-    "ready": 1,
-    "excluded": 18,
+    "ready": 3,
+    "excluded": 10,
     "pending": 21
   },
   "last_successful_review": "2026-12-16"
