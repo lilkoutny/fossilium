@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict'),http=require('node:http'),crypto=require('node:crypto'),fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),out=path.join(root,'.content-state/dinodex-modern-2026-10-29');fs.mkdirSync(out,{recursive:true});
-const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writeHead(204).end();return;}const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname),file=path.resolve(root,'.'+(pathname==='/'?'/index.html':pathname));if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}fs.readFile(file,(err,data)=>{if(err){res.writeHead(404).end();return;}res.setHeader('Content-Type',({'.html':'text/html; charset=utf-8','.svg':'image/svg+xml','.json':'application/json','.png':'image/png','.css':'text/css','.js':'text/javascript'})[path.extname(file)]||'application/octet-stream');res.end(data);});});
+const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writeHead(204).end();return;}const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname),file=path.resolve(root,'.'+(pathname==='/'?'/index.html':pathname));if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}fs.readFile(file,(err,data)=>{if(err){res.writeHead(404).end();return;}res.setHeader('Content-Type',({'.html':'text/html; charset=utf-8','.svg':'image/svg+xml','.json':'application/json','.png':'image/png','.webp':'image/webp','.mp4':'video/mp4','.css':'text/css','.js':'text/javascript'})[path.extname(file)]||'application/octet-stream');res.end(data);});});
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
@@ -14,10 +14,24 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   assert.equal(await page.locator('#markerEbene .marker').count(),catalog.length);
   assert.equal(await page.locator('#raster .karte-dino').count(),catalog.length);
   await page.locator('#raster img').evaluateAll(imgs=>Promise.all(imgs.map(i=>i.decode())));
+  // A single, lazy preview must leave the image button and its original zoom target intact.
+  assert.equal(await page.locator('video.dino-video').count(),0);
+  async function checkPreview(button){
+   await button.hover();
+   const preview=button.locator('video.dino-video.spielt');
+   await preview.waitFor();
+   assert.ok(await preview.evaluate(v=>v.muted && v.loop && !v.paused && v.duration===10 && getComputedStyle(v).objectFit==='contain'));
+   await page.mouse.move(2,2);
+   await preview.waitFor({state:'detached'});
+   assert.ok(await button.locator('video').evaluate(v=>v.paused));
+   await button.hover();
+   await preview.waitFor();
+  }
   const portraitChecks=[];
   for(const d of dinos){
    const overview=page.locator('#raster .bild-oeffner[data-dino="'+d.id+'"]');
    assert.equal(await overview.getAttribute('aria-label'),'Artikel öffnen: '+d.name);
+   if(d.id==='stegosaurus') await checkPreview(overview);
    await overview.click();
    assert.equal((await page.locator('#artikel h1').innerText()).replace(/\s+/g,' ').trim(),d.name);
    assert.equal(await page.locator('#lightbox').isVisible(),false);
@@ -27,6 +41,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    const zoom=page.locator('#artikel .bild-oeffner');await zoom.locator('img').evaluate(i=>i.decode());
    assert.equal(await zoom.locator('img').evaluate(i=>getComputedStyle(i).objectFit),'contain');
    assert.equal(await page.locator('#artikel h1').evaluate(e=>e===document.activeElement),true);
+   if(d.id==='stegosaurus') await checkPreview(zoom);
    await zoom.click();await page.locator('#lightboxBild').evaluate(i=>i.decode());
    assert.equal(await page.locator('#lightbox').isVisible(),true);assert.match(await page.locator('#lightboxBild').getAttribute('src'),new RegExp(d.id));
    await page.keyboard.press('Tab');assert.equal(await page.locator('#lightboxSchliessen').evaluate(e=>e===document.activeElement),true);
@@ -65,6 +80,6 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   }
   assert.equal(await page.locator('button button, button a, a button').count(),0);assert.deepEqual(errors,[]);
   const hashes={};for(const id of ['majungasaurus','deinocheirus','therizinosaurus','triceratops'])hashes[id]=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'bilder',id+'.png'))).digest('hex');
-  const result={passed:true,portraits:portraitChecks,overviewImageOpensArticle:true,onlyDetailImageOpensLightbox:true,keyboardNavigation:true,focusReturn:true,noInfoboxTables:true,responsiveLayouts:layouts,imagesUnchanged:hashes,errors};fs.writeFileSync(path.join(out,'result.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result));
+  const result={passed:true,stegosaurusHover:true,portraits:portraitChecks,overviewImageOpensArticle:true,onlyDetailImageOpensLightbox:true,keyboardNavigation:true,focusReturn:true,noInfoboxTables:true,responsiveLayouts:layouts,imagesUnchanged:hashes,errors};fs.writeFileSync(path.join(out,'result.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result));
  }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);server.close();process.exit(1);});

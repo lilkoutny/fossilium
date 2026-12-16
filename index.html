@@ -314,12 +314,15 @@
   .entdecker-kicker{color:#9f442f}.news-karte time{color:#4a5b61}.news-archiv .news-publikation{color:#a54832}.news-archiv .news-publikation:hover,.news-archiv .news-publikation:focus-visible{color:#fff}.zeit-band{color:#000}
   @media (prefers-reduced-motion:reduce){.karte-dino:hover{transform:none}}
   .bild-oeffner{position:relative}
+  .dino-video{position:absolute;inset:0;width:100%;height:100%;box-sizing:border-box;padding:10px;object-fit:contain;pointer-events:none;z-index:2;opacity:0;transition:opacity .16s ease}
+  .entdecker-buehne>.dino-video{padding:20px 20px 82px}
+  .dino-video.spielt{opacity:1}
   .bild-oeffner img,.entdecker-buehne img{transition:opacity .16s ease}
   .bild-oeffner::after,.entdecker-buehne::after{content:"";position:absolute;inset:10px;background:var(--portraet-bild,none) center/contain no-repeat;opacity:0;pointer-events:none;transition:opacity .16s ease}
   .entdecker-buehne::after{inset:20px 20px 82px}
   .zeigt-portraet>img{opacity:0}
   .zeigt-portraet::after{opacity:1}
-  @media(prefers-reduced-motion:reduce){.bild-oeffner img,.entdecker-buehne img,.bild-oeffner::after,.entdecker-buehne::after{transition:none}}
+  @media(prefers-reduced-motion:reduce){.dino-video,.bild-oeffner img,.entdecker-buehne img,.bild-oeffner::after,.entdecker-buehne::after{transition:none}}
 </style>
 <link rel="canonical" href="https://fossilium.org/">
 <link rel="alternate" hreflang="de" href="https://fossilium.org/">
@@ -775,6 +778,8 @@ const DINOS = [
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
 const PORTRAITS = {acrocanthosaurus:"bilder/portraits/acrocanthosaurus.png",majungasaurus:"bilder/portraits/majungasaurus.png",spinosaurus:"bilder/portraits/spinosaurus.png",tarbosaurus:"bilder/portraits/tarbosaurus.png",triceratops:"bilder/portraits/triceratops.png",yutyrannus:"bilder/portraits/yutyrannus.png",tyrannosaurus:"bilder/portraits/tyrannosaurus.png?v=20261105"};
+const HOVER_VIDEOS = {stegosaurus:"bilder/stegosaurus-loop.mp4"};
+let hoverVideo;
 const portraetLadungen = new Map();
 function portraitFor(d){return PORTRAITS[d.id] || "";}
 const tagesDinoDatum = new Intl.DateTimeFormat("en-CA", {
@@ -796,11 +801,11 @@ function aktualisiereTagesDino(){
   buehne.setAttribute("aria-label",""+d.name+"-Porträt öffnen");
   const bild=buehne.querySelector("img");
   const warHover=buehne.dataset.portraitHovered==="true";
-  portraitHover(buehne,false);
+  bildHover(buehne,false);
   bild.src=d.bild;
   buehne.dataset.portrait=portraitFor(d);
   buehne.style.removeProperty("--portraet-bild");
-  if(warHover) portraitHover(buehne,true);
+  if(warHover) bildHover(buehne,true);
   bild.alt="Künstlerische Rekonstruktion: "+d.name;
   buehne.querySelector(".entdecker-label").textContent=d.name+" · "+d.zeit+"zeit";
 }
@@ -819,12 +824,45 @@ const platzhalterSVG = `
     <circle cx="44" cy="24" r="1.6" fill="currentColor"/>
   </svg>`;
 
-function portraitHover(flaeche,active){
+// Erst beim ersten Mausbesuch laden. Der Clip enthält bereits beide Laufrichtungen.
+function stoppeHoverVideo(flaeche){
+  if(!hoverVideo || (flaeche && hoverVideo.parentElement!==flaeche)) return;
+  hoverVideo.pause();
+  hoverVideo.classList.remove("spielt");
+}
+function spieleHoverVideo(flaeche,quelle){
+  if(!hoverVideo){
+    const video=document.createElement("video");
+    video.className="dino-video";
+    video.muted=true;
+    video.loop=true;
+    video.playsInline=true;
+    video.disablePictureInPicture=true;
+    video.setAttribute("aria-hidden","true");
+    video.addEventListener("playing",()=>{if(!video.paused) video.classList.add("spielt")});
+    video.addEventListener("error",()=>video.classList.remove("spielt"));
+    hoverVideo=video;
+  }
+  stoppeHoverVideo();
+  if(hoverVideo.parentElement!==flaeche) flaeche.append(hoverVideo);
+  if(hoverVideo.getAttribute("src")!==quelle || hoverVideo.error) hoverVideo.src=quelle;
+  else hoverVideo.currentTime=0;
+  hoverVideo.play().catch(()=>{if(hoverVideo.paused) hoverVideo.classList.remove("spielt")});
+}
+window.addEventListener("pagehide",()=>stoppeHoverVideo());
+
+function bildHover(flaeche,active){
   flaeche.dataset.portraitHovered=String(active);
   if(!active){
+    stoppeHoverVideo(flaeche);
     flaeche.classList.remove("zeigt-portraet");
     const bild=flaeche.querySelector("img");
     if(bild&&flaeche.hasAttribute("data-bild")) flaeche.dataset.bild=bild.getAttribute("src");
+    return;
+  }
+  const video=HOVER_VIDEOS[flaeche.dataset.dino];
+  if(video){
+    if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches) spieleHoverVideo(flaeche,video);
     return;
   }
   const portrait=flaeche.dataset.portrait;
@@ -857,6 +895,7 @@ function bildHTML(d,zoom=false){
 }
 let lightboxFokus = null;
 function oeffneBild(button){
+  stoppeHoverVideo();
   const box = document.getElementById("lightbox");
   const bild = document.getElementById("lightboxBild");
   const {bild: vorschau, bildName, original} = button.dataset;
@@ -916,6 +955,7 @@ function baueKarte(){
 let filterZeit = "alle", filterKost = "alle";
 
 function baueRaster(){
+  if(hoverVideo?.closest("#raster")) stoppeHoverVideo();
   const suchwort = document.getElementById("suche").value.trim().toLowerCase();
   const treffer = DINOS.filter(d =>
     (filterZeit==="alle" || d.zeit===filterZeit) &&
@@ -957,6 +997,7 @@ function textMitQuellen(absatz, quellen = []){
 }
 
 function zeigeArtikel(id){
+  stoppeHoverVideo();
   const d = DINOS.find(x=>x.id===id); if(!d) return;
   if(!document.getElementById("artikel").classList.contains("aktiv") && document.activeElement?.isConnected) artikelRueckTrigger=document.activeElement;
   const art = document.getElementById("artikel");
@@ -1013,6 +1054,7 @@ function zeigeArtikel(id){
 }
 
 function zeigeStart(zurueck=false){
+  stoppeHoverVideo();
   setProfileURL(null);
   document.getElementById("artikel").classList.remove("aktiv");
   document.getElementById("start").style.display = "block";
@@ -1032,13 +1074,13 @@ baueKarte();
 baueRaster();
 document.addEventListener("pointerover",e=>{
   if(e.pointerType!=="mouse") return;
-  const flaeche=e.target.closest(".bild-oeffner[data-portrait],#tagesDino[data-portrait]");
-  if(flaeche&&!flaeche.contains(e.relatedTarget)) portraitHover(flaeche,true);
+  const flaeche=e.target.closest(".bild-oeffner,#tagesDino");
+  if(flaeche&&!flaeche.contains(e.relatedTarget)) bildHover(flaeche,true);
 });
 document.addEventListener("pointerout",e=>{
   if(e.pointerType!=="mouse") return;
-  const flaeche=e.target.closest(".bild-oeffner[data-portrait],#tagesDino[data-portrait]");
-  if(flaeche&&!flaeche.contains(e.relatedTarget)) portraitHover(flaeche,false);
+  const flaeche=e.target.closest(".bild-oeffner,#tagesDino");
+  if(flaeche&&!flaeche.contains(e.relatedTarget)) bildHover(flaeche,false);
 });
 document.getElementById("raster").addEventListener("click",e=>{const b=e.target.closest(".bild-oeffner");if(b){e.preventDefault();zeigeArtikel(b.dataset.dino)}});
 document.getElementById("artikel").addEventListener("click",e=>{const b=e.target.closest(".bild-oeffner");if(b){e.preventDefault();oeffneBild(b)}});
