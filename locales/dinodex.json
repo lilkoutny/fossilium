@@ -421,5 +421,63 @@
         "Fossil skin impressions preserve small scales from parts of the body. The full-body image and head portrait are AI-assisted reconstructions. The colour pattern and precise shape of the soft tissues are artistic interpretations.[5]"
       ]
     }
+  },
+  {
+    "id": "stegosaurus",
+    "name": "Stegosaurus stenops",
+    "zeit": "Jura",
+    "kost": "Pflanzenfresser",
+    "lat": 44.63,
+    "lon": -107.81,
+    "bild": "bilder/stegosaurus.webp",
+    "bildGross": "bilder/stegosaurus.png",
+    "quellen": [
+      [
+        "Maidment, Brassey & Barrett (2015) · PLOS ONE 10, e0138352",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0138352"
+      ],
+      [
+        "Natural History Museum · World’s most complete Stegosaurus goes on show",
+        "https://www.nhm.ac.uk/press-office/press-releases/world_s-most-complete-stegosaurus-goes-on-show.html"
+      ],
+      [
+        "Brassey, Maidment & Barrett (2015) · Biology Letters 11, 20140984",
+        "https://doi.org/10.1098/rsbl.2014.0984"
+      ],
+      [
+        "Natural History Museum · Stegosaurus",
+        "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
+      ],
+      [
+        "Natural History Museum · A Stegosaurus brought to life",
+        "https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html"
+      ]
+    ],
+    "de": {
+      "bedeutung": "„Dachechse“",
+      "jahre": "vor rund 150 Mio. Jahren",
+      "laenge": "5,6 m bei „Sophie“",
+      "gewicht": "rund 1,6 t bei „Sophie“ (Schätzung)",
+      "fundort": "Red Canyon Ranch bei Shell, Wyoming, USA (Morrison-Formation)",
+      "text": [
+        "Wie viele Knochenplatten trug Stegosaurus? Beim fast vollständigen Skelett „Sophie“ aus Wyoming fanden Forschende 18 Platten und vier Schwanzstacheln.[1][2] Über dem Schwanzansatz klaffte eine Lücke. Dort saß vermutlich eine 19. Platte, die nach dem Tod des Tieres verloren ging.[1]",
+        "Stegosaurus stenops lebte im späten Jura vor rund 150 Millionen Jahren.[1][2] Das Skelett von „Sophie“ im Londoner Natural History Museum ist 5,6 Meter lang.[2] Mit einem 3D-Modell schätzten Forschende das Gewicht dieses jungen erwachsenen Tieres auf rund 1,6 Tonnen.[1][3]",
+        "Der Name Stegosaurus bedeutet „Dachechse“.[4] Die Zähne dieses Pflanzenfressers waren etwa so groß wie der Nagel eines kleinen Fingers.[5] Wie kräftig das Tier zubeißen konnte, berechneten Forschende anhand von CT-Aufnahmen des Schädels. Demnach konnte Stegosaurus wohl auch zähe Pflanzen wie Palmfarne fressen.[5]",
+        "Das Bild ist eine KI-gestützte Rekonstruktion für Fossilium. Die Farben von Haut und Platten sind künstlerisch gewählt."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Roof lizard”",
+      "jahre": "about 150 million years ago",
+      "laenge": "5.6 m for Sophie",
+      "gewicht": "about 1.6 tonnes for Sophie (estimate)",
+      "fundort": "Red Canyon Ranch near Shell, Wyoming, USA (Morrison Formation)",
+      "text": [
+        "How many bony plates did Stegosaurus have? Researchers found 18 plates and four tail spikes with Sophie, a nearly complete skeleton from Wyoming.[1][2] A gap above the base of the tail suggests that a 19th plate came loose after the animal died and was lost.[1]",
+        "Stegosaurus stenops lived in the Late Jurassic, about 150 million years ago.[1][2] Sophie’s mounted skeleton at London’s Natural History Museum measures 5.6 metres in length.[2] Using a 3D model of the skeleton, researchers estimated that this young adult weighed about 1.6 tonnes.[1][3]",
+        "The name Stegosaurus means “roof lizard”.[4] This plant-eater’s teeth were about the size of the nail on your little finger.[5] Researchers used CT scans of the skull to estimate the force of its bite. They found that Stegosaurus could probably tackle tough plants such as cycads.[5]",
+        "This image is an AI-assisted reconstruction created for Fossilium. The colours of the skin and plates are artistic choices."
+      ]
+    }
   }
 ]

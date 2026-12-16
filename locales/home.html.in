@@ -530,27 +530,47 @@ function portraitHover(flaeche,active){
 
 function bildHTML(d,zoom=false){
   const portrait=portraitFor(d);
+  const originalAttr = zoom && d.bildGross ? ` data-original="${d.bildGross}"` : "";
   const portraitAttr=zoom?'':` data-portrait="${portrait}"`;
-  return `<div class="bild-box"><button class="bild-oeffner${zoom?' detail-bild':''}" type="button" data-bild="${d.bild}"${portraitAttr} data-bild-name="${d.name}" data-dino="${d.id}" aria-label="${zoom?'@@zoom@@':'@@openProfile@@'}: ${d.name}">
+  return `<div class="bild-box"><button class="bild-oeffner${zoom?' detail-bild':''}" type="button" data-bild="${d.bild}"${portraitAttr}${originalAttr} data-bild-name="${d.name}" data-dino="${d.id}" aria-label="${zoom?'@@zoom@@':'@@openProfile@@'}: ${d.name}">
     <img src="${d.bild}" alt="@@art@@${d.name}"
          onerror="this.parentNode.classList.add('bild-fehlt');this.remove()">
     <div class="platzhalter">${platzhalterSVG}<span>@@missingImage@@<br><code>${d.bild}</code></span></div></button>
   </div>`;
 }
 let lightboxFokus = null;
-function oeffneBild(src,name){const box=document.getElementById("lightbox");lightboxFokus=document.activeElement;document.getElementById("lightboxBild").src=src;document.getElementById("lightboxBild").alt="@@art@@"+name;document.getElementById("lightboxTitel").textContent=name;box.hidden=false;document.body.classList.add("lightbox-offen");document.getElementById("lightboxSchliessen").focus();}
+function oeffneBild(button){
+  const box = document.getElementById("lightbox");
+  const bild = document.getElementById("lightboxBild");
+  const {bild: vorschau, bildName, original} = button.dataset;
+  lightboxFokus = document.activeElement;
+  bild.src = vorschau;
+  bild.alt = "@@art@@" + bildName;
+  document.getElementById("lightboxTitel").textContent = bildName;
+  box.hidden = false;
+  document.body.classList.add("lightbox-offen");
+  document.getElementById("lightboxSchliessen").focus();
+  if (original) {
+    // Die Vorschau bleibt sichtbar, bis das große Original geladen ist.
+    const gross = new Image();
+    gross.onload = () => {
+      if (!box.hidden && bild.getAttribute("src") === vorschau) bild.src = original;
+    };
+    gross.src = original;
+  }
+}
 function schliesseBild(){document.getElementById("lightbox").hidden=true;document.body.classList.remove("lightbox-offen");if(lightboxFokus&&lightboxFokus.focus)lightboxFokus.focus();}
 
 /* ---------- @@map@@ ---------- */
 
 function baueKarte(){
   const ebene=document.getElementById("markerEbene");
-  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33]};
+  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33],stegosaurus:[-35,-5]};
   ebene.innerHTML=DINOS.map(d=>{
     const basisX=(d.lon+180)/360*1000,basisY=(90-d.lat)/180*500;
     const [dx,dy]=markerVersatz[d.id] || [0,0];
     const x=(basisX+dx).toFixed(2), y=(basisY+dy).toFixed(2);
-    const rechts=Number(x)>780;
+    const labelLinks = Number(x) > 780 || dx < 0;
     return `<g class="marker" tabindex="0" role="button" data-dino="${d.id}" style="color:${HEXFARBEN[d.zeit]}"
       aria-label="${d.name}, ${d.zeit}@@siteAria@@${d.fundort}">
       <title>${d.name} · ${d.fundort}</title>
@@ -559,7 +579,7 @@ function baueKarte(){
       <circle class="marker-halo" cx="${x}" cy="${y}" r="14"/>
       <circle class="punkt" cx="${x}" cy="${y}" r="7"/>
       <circle class="marker-kern" cx="${x}" cy="${y}" r="2"/>
-      <text x="${rechts ? Number(x)-20 : Number(x)+20}" y="${Number(y)+4}" text-anchor="${rechts?'end':'start'}">${d.name}</text>
+      <text x="${labelLinks ? Number(x)-20 : Number(x)+20}" y="${Number(y)+4}" text-anchor="${labelLinks?'end':'start'}">${d.name}</text>
     </g>`;
   }).join("");
   ebene.querySelectorAll(".marker").forEach(marker=>{
@@ -704,7 +724,7 @@ document.addEventListener("pointerout",e=>{
   if(flaeche&&!flaeche.contains(e.relatedTarget)) portraitHover(flaeche,false);
 });
 document.getElementById("raster").addEventListener("click",e=>{const b=e.target.closest(".bild-oeffner");if(b){e.preventDefault();zeigeArtikel(b.dataset.dino)}});
-document.getElementById("artikel").addEventListener("click",e=>{const b=e.target.closest(".bild-oeffner");if(b){e.preventDefault();oeffneBild(b.dataset.bild,b.dataset.bildName)}});
+document.getElementById("artikel").addEventListener("click",e=>{const b=e.target.closest(".bild-oeffner");if(b){e.preventDefault();oeffneBild(b)}});
 document.getElementById("lightboxSchliessen").addEventListener("click",schliesseBild);
 document.getElementById("lightbox").addEventListener("click",e=>{if(e.target.id==="lightbox")schliesseBild()});
 document.addEventListener("keydown",e=>{const box=document.getElementById("lightbox");if(box.hidden)return;if(e.key==="Escape"){schliesseBild();return}if(e.key==="Tab"){e.preventDefault();document.getElementById("lightboxSchliessen").focus()}});

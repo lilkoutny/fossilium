@@ -356,7 +356,7 @@
 
     <div class="karten-rahmen">
       <div class="karten-bild">
-        <div class="karten-meta"><span>Fossil site atlas</span><span id="fundortZaehler">11 discoveries</span></div>
+        <div class="karten-meta"><span>Fossil site atlas</span><span id="fundortZaehler">12 discoveries</span></div>
         <svg id="fundortKarte" viewBox="0 35 1000 390" role="group" aria-labelledby="kartenTitel kartenBeschreibung">
           <title id="kartenTitel">Dinosaur fossil sites</title>
           <desc id="kartenBeschreibung">World map with selectable fossil sites. The names alongside the map open the same profiles.</desc>
@@ -723,6 +723,49 @@ const DINOS = [
       "Tarbosaurus lived in what is now Central Asia during the Late Cretaceous. Many fossils come from the Nemegt Formation in southern Mongolia. Large individuals are estimated to have measured about ten to twelve metres long. Weight depended on the individual and on how it was estimated.[2][4][5]",
       "Fossil skin impressions preserve small scales from parts of the body. The full-body image and head portrait are AI-assisted reconstructions. The colour pattern and precise shape of the soft tissues are artistic interpretations.[5]"
     ]
+  },
+  {
+    "id": "stegosaurus",
+    "name": "Stegosaurus stenops",
+    "zeit": "Jurassic",
+    "kost": "Herbivore",
+    "lat": 44.63,
+    "lon": -107.81,
+    "bild": "/bilder/stegosaurus.webp",
+    "bildGross": "/bilder/stegosaurus.png",
+    "quellen": [
+      [
+        "Maidment, Brassey & Barrett (2015) · PLOS ONE 10, e0138352",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0138352"
+      ],
+      [
+        "Natural History Museum · World’s most complete Stegosaurus goes on show",
+        "https://www.nhm.ac.uk/press-office/press-releases/world_s-most-complete-stegosaurus-goes-on-show.html"
+      ],
+      [
+        "Brassey, Maidment & Barrett (2015) · Biology Letters 11, 20140984",
+        "https://doi.org/10.1098/rsbl.2014.0984"
+      ],
+      [
+        "Natural History Museum · Stegosaurus",
+        "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
+      ],
+      [
+        "Natural History Museum · A Stegosaurus brought to life",
+        "https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html"
+      ]
+    ],
+    "bedeutung": "“Roof lizard”",
+    "jahre": "about 150 million years ago",
+    "laenge": "5.6 m for Sophie",
+    "gewicht": "about 1.6 tonnes for Sophie (estimate)",
+    "fundort": "Red Canyon Ranch near Shell, Wyoming, USA (Morrison Formation)",
+    "text": [
+      "How many bony plates did Stegosaurus have? Researchers found 18 plates and four tail spikes with Sophie, a nearly complete skeleton from Wyoming.[1][2] A gap above the base of the tail suggests that a 19th plate came loose after the animal died and was lost.[1]",
+      "Stegosaurus stenops lived in the Late Jurassic, about 150 million years ago.[1][2] Sophie’s mounted skeleton at London’s Natural History Museum measures 5.6 metres in length.[2] Using a 3D model of the skeleton, researchers estimated that this young adult weighed about 1.6 tonnes.[1][3]",
+      "The name Stegosaurus means “roof lizard”.[4] This plant-eater’s teeth were about the size of the nail on your little finger.[5] Researchers used CT scans of the skull to estimate the force of its bite. They found that Stegosaurus could probably tackle tough plants such as cycads.[5]",
+      "This image is an AI-assisted reconstruction created for Fossilium. The colours of the skin and plates are artistic choices."
+    ]
   }
 ];
 
@@ -804,27 +847,47 @@ function portraitHover(flaeche,active){
 
 function bildHTML(d,zoom=false){
   const portrait=portraitFor(d);
+  const originalAttr = zoom && d.bildGross ? ` data-original="${d.bildGross}"` : "";
   const portraitAttr=zoom?'':` data-portrait="${portrait}"`;
-  return `<div class="bild-box"><button class="bild-oeffner${zoom?' detail-bild':''}" type="button" data-bild="${d.bild}"${portraitAttr} data-bild-name="${d.name}" data-dino="${d.id}" aria-label="${zoom?'Enlarge image':'Open profile'}: ${d.name}">
+  return `<div class="bild-box"><button class="bild-oeffner${zoom?' detail-bild':''}" type="button" data-bild="${d.bild}"${portraitAttr}${originalAttr} data-bild-name="${d.name}" data-dino="${d.id}" aria-label="${zoom?'Enlarge image':'Open profile'}: ${d.name}">
     <img src="${d.bild}" alt="Artist’s reconstruction of ${d.name}"
          onerror="this.parentNode.classList.add('bild-fehlt');this.remove()">
     <div class="platzhalter">${platzhalterSVG}<span>Image unavailable<br><code>${d.bild}</code></span></div></button>
   </div>`;
 }
 let lightboxFokus = null;
-function oeffneBild(src,name){const box=document.getElementById("lightbox");lightboxFokus=document.activeElement;document.getElementById("lightboxBild").src=src;document.getElementById("lightboxBild").alt="Artist’s reconstruction of "+name;document.getElementById("lightboxTitel").textContent=name;box.hidden=false;document.body.classList.add("lightbox-offen");document.getElementById("lightboxSchliessen").focus();}
+function oeffneBild(button){
+  const box = document.getElementById("lightbox");
+  const bild = document.getElementById("lightboxBild");
+  const {bild: vorschau, bildName, original} = button.dataset;
+  lightboxFokus = document.activeElement;
+  bild.src = vorschau;
+  bild.alt = "Artist’s reconstruction of " + bildName;
+  document.getElementById("lightboxTitel").textContent = bildName;
+  box.hidden = false;
+  document.body.classList.add("lightbox-offen");
+  document.getElementById("lightboxSchliessen").focus();
+  if (original) {
+    // Die Vorschau bleibt sichtbar, bis das große Original geladen ist.
+    const gross = new Image();
+    gross.onload = () => {
+      if (!box.hidden && bild.getAttribute("src") === vorschau) bild.src = original;
+    };
+    gross.src = original;
+  }
+}
 function schliesseBild(){document.getElementById("lightbox").hidden=true;document.body.classList.remove("lightbox-offen");if(lightboxFokus&&lightboxFokus.focus)lightboxFokus.focus();}
 
 /* ---------- World map ---------- */
 
 function baueKarte(){
   const ebene=document.getElementById("markerEbene");
-  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33]};
+  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33],stegosaurus:[-35,-5]};
   ebene.innerHTML=DINOS.map(d=>{
     const basisX=(d.lon+180)/360*1000,basisY=(90-d.lat)/180*500;
     const [dx,dy]=markerVersatz[d.id] || [0,0];
     const x=(basisX+dx).toFixed(2), y=(basisY+dy).toFixed(2);
-    const rechts=Number(x)>780;
+    const labelLinks = Number(x) > 780 || dx < 0;
     return `<g class="marker" tabindex="0" role="button" data-dino="${d.id}" style="color:${HEXFARBEN[d.zeit]}"
       aria-label="${d.name}, ${d.zeit}, fossil site ${d.fundort}">
       <title>${d.name} · ${d.fundort}</title>
@@ -833,7 +896,7 @@ function baueKarte(){
       <circle class="marker-halo" cx="${x}" cy="${y}" r="14"/>
       <circle class="punkt" cx="${x}" cy="${y}" r="7"/>
       <circle class="marker-kern" cx="${x}" cy="${y}" r="2"/>
-      <text x="${rechts ? Number(x)-20 : Number(x)+20}" y="${Number(y)+4}" text-anchor="${rechts?'end':'start'}">${d.name}</text>
+      <text x="${labelLinks ? Number(x)-20 : Number(x)+20}" y="${Number(y)+4}" text-anchor="${labelLinks?'end':'start'}">${d.name}</text>
     </g>`;
   }).join("");
   ebene.querySelectorAll(".marker").forEach(marker=>{
@@ -978,7 +1041,7 @@ document.addEventListener("pointerout",e=>{
   if(flaeche&&!flaeche.contains(e.relatedTarget)) portraitHover(flaeche,false);
 });
 document.getElementById("raster").addEventListener("click",e=>{const b=e.target.closest(".bild-oeffner");if(b){e.preventDefault();zeigeArtikel(b.dataset.dino)}});
-document.getElementById("artikel").addEventListener("click",e=>{const b=e.target.closest(".bild-oeffner");if(b){e.preventDefault();oeffneBild(b.dataset.bild,b.dataset.bildName)}});
+document.getElementById("artikel").addEventListener("click",e=>{const b=e.target.closest(".bild-oeffner");if(b){e.preventDefault();oeffneBild(b)}});
 document.getElementById("lightboxSchliessen").addEventListener("click",schliesseBild);
 document.getElementById("lightbox").addEventListener("click",e=>{if(e.target.id==="lightbox")schliesseBild()});
 document.addEventListener("keydown",e=>{const box=document.getElementById("lightbox");if(box.hidden)return;if(e.key==="Escape"){schliesseBild();return}if(e.key==="Tab"){e.preventDefault();document.getElementById("lightboxSchliessen").focus()}});

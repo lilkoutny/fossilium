@@ -30,7 +30,9 @@ def home(lang):
         item = {key:value for key,value in d.items() if key not in languages.NAMES}
         item.update(values, zeit=terms[d["zeit"]], kost=terms[d["kost"]])
         if lang == "en":
-            item["bild"] = "/" + item["bild"].lstrip("/")
+            for image_key in ("bild", "bildGross"):
+                if image_key in item:
+                    item[image_key] = "/" + item[image_key].lstrip("/")
         data.append(item)
     ui.update(dinos=dump(data).strip().replace("<", r"\u003c"),
               locale=lang, head=languages.head(lang), switch=languages.switch(lang), legalLink=languages.legal_link(lang),
