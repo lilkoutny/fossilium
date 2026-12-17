@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 65,
+      "attempts": 66,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-16",
+      "last_attempt": "2026-12-17",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 57,
+      "attempts": 58,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-16",
+      "last_attempt": "2026-12-17",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 38,
+      "attempts": 39,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-16",
+      "last_attempt": "2026-12-17",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-16"
+      "last_source_check": "2026-12-17"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-16"
+      "last_source_check": "2026-12-17"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 10,
+      "attempts": 11,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-16",
+      "last_attempt": "2026-12-17",
       "error": "classification:unknown"
     },
     {
@@ -16103,7 +16103,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16118,7 +16118,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-16",
+      "last_attempt": "2026-12-17",
       "error": "article:HTTPError"
     },
     {
@@ -17137,7 +17137,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17152,7 +17152,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-16",
+      "last_attempt": "2026-12-17",
       "error": "article:HTTPError"
     },
     {
@@ -17774,13 +17774,275 @@
       },
       "last_attempt": "2026-12-16",
       "publication": "/publikationen/lewisuchus-admixtus-neues-skelettmaterial-erhellt-die-fr-hevoluti-4f72e18e08/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-recategorizing-boomerang-amphibian-fast-predator.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Recategorizing a boomerang-headed amphibian from fast predator to prey on the run",
+        "url": "https://phys.org/news/2026-12-recategorizing-boomerang-amphibian-fast-predator.html",
+        "text": "The history of life is full of extraordinary evolutionary adaptations that have allowed species to survive through constant changes in ecosystems over millions of years. A paradigmatic example is the skull of Diplocaulus, shaped like a boomerang. This genus of giant amphibians could grow up to 1 meter (3.3 feet) in length and lived during the Permian, around 290 million years ago, long before the appearance of any dinosaur. It is, therefore, a very distant relative of today's lissamphibians (salamanders and frogs, among others).",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-recategorizing-boomerang-amphibian-fast-predator.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Diplocaulus ist ein Amphibium aus dem Perm (290 Millionen Jahre), lange vor den Dinosauriern. Amphibien sind gemäß Policy ausgeschlossen, auch wenn sie fossil sind."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Taiwan discovery may be world's oldest known saltwater crocodile fossil",
+        "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html",
+        "text": "The saltwater crocodile (Crocodylus porosus) is the world's largest living reptile, a huge creature that can grow to more than 6 meters (20 feet) in length and weigh more than 1,000 kilograms (2,200 pounds). Despite their size, these reptiles have left surprisingly little evidence of their existence in the fossil record. But now, scientists report they have identified what could be the oldest saltwater crocodile fossil on record. And it was discovered on the island of Taiwan, where no wild crocodiles live today.",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt ein fossiles Salzwasserkrokodil (Crocodylus porosus). Obwohl marine Krokodile prinzipiell relevant sind, liegt der Fokus hier auf einer einzelnen modernen Art und ihrer Fossiliengeschichte ohne Dinosaurierbezug. Die Policy verlangt zentrales Thema mit Dinosaurierbezug; eine reine Krokodil-Fossiliengeschichte ist ausgeschlossen."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-als-berlin-elektrisch-essen-ging/2359252",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Als Berlin elektrisch essen ging",
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-als-berlin-elektrisch-essen-ging/2359252",
+        "text": "Eine Geschichte über die Erfindung der Automatenrestaurants und ihren Weg von Berlin nach New York. 🎙️",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-als-berlin-elektrisch-essen-ging/2359252",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Geschichte über Automatenrestaurants in Berlin – kein Bezug zu Paläontologie, Fossilien oder Dinosauriern."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/news/mathematik-openai-knackt-beal-vermutung-und-grossen-satz-von-fermat/2359408",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Berüchtigtster Mathematik-Beweis wird kürzer: KI knackt Millionen-Dollar-Rätsel der Mathematik",
+        "url": "https://www.spektrum.de/news/mathematik-openai-knackt-beal-vermutung-und-grossen-satz-von-fermat/2359408",
+        "text": "Schon lange beißen sich Forscher an der Beal-Vermutung die Zähne aus. OpenAI hat nun einen Beweis veröffentlicht – und dabei einen neuen Zugang zu Fermats berühmtem Satz eröffnet.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/mathematik-openai-knackt-beal-vermutung-und-grossen-satz-von-fermat/2359408",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematischer Beweis – kein Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/news/out-of-africa-these-praehistorische-siedler-scheiterten-am-klima/2359410",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Out-of-Africa-Hypothese: Steinzeit-Pioniere scheiterten am Klima",
+        "url": "https://www.spektrum.de/news/out-of-africa-these-praehistorische-siedler-scheiterten-am-klima/2359410",
+        "text": "Archäologische Funde auf der Arabischen Halbinsel bezeugen: Vor rund 100 000 Jahren waren dort Menschen aus Afrika eingewandert. Aber sie blieben wohl nicht lange.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/out-of-africa-these-praehistorische-siedler-scheiterten-am-klima/2359410",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Archäologische Funde zu menschlichen Migrationen – nicht paleontologisch relevant für Dinosaurier oder ausgestorbene Reptilien."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/news/hexenprozesse-in-wuerzburg-und-bamberg-ein-funke-tausend-feuer/2353335",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hexenprozesse in Bamberg und Würzburg: Ein Funke, tausend Feuer",
+        "url": "https://www.spektrum.de/news/hexenprozesse-in-wuerzburg-und-bamberg-ein-funke-tausend-feuer/2353335",
+        "text": "Vor 400 Jahren begann eine der schwersten Hexenverfolgungswellen in ganz Europa – auch, weil gedruckte Schauergeschichten überall im Reich neue Prozesse anstifteten.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/hexenprozesse-in-wuerzburg-und-bamberg-ein-funke-tausend-feuer/2353335",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Historischer Artikel über Hexenprozesse – kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-postliberalismus/2359332",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kommt nach dem Liberalismus wieder die Religion?",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-postliberalismus/2359332",
+        "text": "Liberale Freiheit nütze heute nur wenigen, kritisieren Postliberale. Postliberalismus fördere Autoritäres, so die Gegenthese. Ein Buch zu einer wichtigen Debatte. Eine Rezension",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-postliberalismus/2359332",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Philosophische Buchkritik zum Postliberalismus – kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-viele-streichhoelzer-muessen-entfernt-werden/2340096",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie viele Streichhölzer müssen weg, damit drei Quadrate übrig bleiben?",
+        "url": "https://www.spektrum.de/raetsel/wie-viele-streichhoelzer-muessen-entfernt-werden/2340096",
+        "text": "Wie viele Streichhölzer müssen der Figur entnommen werden, damit drei Quadrate übrig bleiben?",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-viele-streichhoelzer-muessen-entfernt-werden/2340096",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel – kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/wie-sicher-ist-oesterreichs-arzneimittelversorgung/2359211",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie sicher ist Österreichs Arzneimittelversorgung?",
+        "url": "https://www.spektrum.de/podcast/wie-sicher-ist-oesterreichs-arzneimittelversorgung/2359211",
+        "text": "Generika sichern die Versorgung mit leistbaren Medikamenten. Doch wie zuverlässig sind die Lieferketten, und wie unterscheiden sich Generika von Originalpräparaten? Zum 40-jährigen Bestehen von Genericon sprechen die Geschäftsführerinnen Dr. Katharina Neuwirth und Irene Stromer über Arzneimittelsicherheit, Lieferengpässe, den Preisdruck auf die Pharmaindustrie und die Zukunft der Medikamentenversorgung in Österreich. 🎙️",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/wie-sicher-ist-oesterreichs-arzneimittelversorgung/2359211",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Podcast über Arzneimittelversorgung – kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/geschichten-aus-der-mathematik-david-hilbert-und-der-weihnachtsmann/2359205",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "David Hilbert und der Weihnachtsmann",
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-mathematik-david-hilbert-und-der-weihnachtsmann/2359205",
+        "text": "David Hilbert hat die Mathematik verändert. Aber was hat er mit dem Weihnachtsmann zu tun? Eine neue Podcast-Folge von »Geschichten aus der Mathematik«. 🎙️",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-mathematik-david-hilbert-und-der-weihnachtsmann/2359205",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Podcast über Mathematiker David Hilbert – kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-geliebtes-gehasstes-rotkraut/2348401",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Geliebtes, gehasstes Rotkraut",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-geliebtes-gehasstes-rotkraut/2348401",
+        "text": "Hinter dem 17. Türchen kommen nicht nur Rotkraut-Fans auf ihre Kosten. Wer sich nur schwer für die Beilage begeistern kann, findet hier eine alternative Verwendungsidee.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-geliebtes-gehasstes-rotkraut/2348401",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulinarischer Artikel über Rotkraut – kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.spektrum.de/news/neandertaler-zerlegten-ihre-toten-aber-anders-als-ihre-beute/2359241",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Möglicher Totenkult: Warum Neandertaler ihre Toten zerlegten – und warum nicht",
+        "url": "https://www.spektrum.de/news/neandertaler-zerlegten-ihre-toten-aber-anders-als-ihre-beute/2359241",
+        "text": "Zahllose Schnittspuren an Knochen legen nahe, dass Kannibalismus zum Alltag der Neandertaler gehörte. Nun mahnen Forscher zur Vorsicht: Ist das nur ein großes Missverständnis?",
+        "news_datum": "2026-12-16"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/neandertaler-zerlegten-ihre-toten-aber-anders-als-ihre-beute/2359241",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Archäologischer Artikel über Neandertaler – nicht paleontologisch relevant für die definierten Kategorien (Dinosaurier, marine Reptilien, Pterosaurier, frühe Vögel)."
+      },
+      "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag199",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-17",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Reassessment of the taxonomic ranking of genus-group taxa of the tribe Culicini (Diptera: Culicidae) based on mitochondrial genomes, with a view to resolving the conundrum of Lutzia",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag199",
+        "news_datum": "2026-12-17",
+        "study_datum": "2026-12-17",
+        "doi": "10.1093/zoolinnean/zlag199",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag199",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Zoologische Studie zur Taxonomie von Stechmücken (Culicidae) – moderne Insekten sind ausgeschlossen, kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-17"
     }
   ],
   "last_run": {
-    "date": "2026-12-16",
-    "ready": 3,
-    "excluded": 10,
+    "date": "2026-12-17",
+    "ready": 0,
+    "excluded": 13,
     "pending": 21
   },
-  "last_successful_review": "2026-12-16"
+  "last_successful_review": "2026-12-17"
 }
