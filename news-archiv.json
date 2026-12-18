@@ -1,6 +1,32 @@
 {
-  "stand": "2026-12-17",
+  "stand": "2026-12-18",
   "meldungen": [
+    {
+      "titel": "Beinfedern von Dinosauriern bis zu Eulen: 170 Millionen Jahre Evolution",
+      "zusammenfassung": "Eine neue Studie verfolgt die Entwicklungsgeschichte der Beinfedern vom gemeinsamen Vorfahren der Vögel und Dinosaurier bis in die Gegenwart. Dabei zeigt sich, dass dieses Merkmal im Laufe der Evolution mehrfach verloren ging und unabhängig voneinander neu entstand. Die Untersuchung verbindet Fossiliendaten mit Informationen zu fast allen heute lebenden Vogelarten.",
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
+      "datum": "2026-12-18",
+      "erstmals_angezeigt": "2026-12-18",
+      "news_datum": "2026-12-17",
+      "relevant": true,
+      "relevanz_kategorie": "early_bird",
+      "relevanz_begruendung": "Die Studie behandelt die Evolutionsgeschichte von Beinfederungen über 170 Millionen Jahre hinweg, mit Fokus auf die Verbindung zwischen gefiederten Dinosauriern (wie Microraptor und Archaeopteryx) und modernen Vögeln als direkter Dinosaurierableger. Der zentrale Themenbezug liegt auf der Dinosaurier-zu-Vogel-Evolution mit fossilen Belegen von 44 ausgestorbenen gefiederten Dinosaurier- und frühen Vogelarten.",
+      "publikation": "/publikationen/beinfedern-von-dinosauriern-bis-zu-eulen-170-millionen-jahre-evol-77a29907ac/"
+    },
+    {
+      "titel": "Helveticosaurus: Rekonstruierter Schädel zeigt unerwartete Ähnlichkeit mit Seeelefant-Verwandten",
+      "zusammenfassung": "Ein internationales Forschungsteam hat erstmals den Schädel des triassischen Meeresreptils Helveticosaurus zollingeri dreidimensional rekonstruiert. Die Ergebnisse offenbaren eine überraschende Silhouette sowie neue Hinweise auf die Verbreitung der Tiergruppe. Die Studie ist in den Earth and Environmental Science Transactions of the Royal Society of Edinburgh erschienen.",
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
+      "datum": "2026-12-18",
+      "erstmals_angezeigt": "2026-12-18",
+      "news_datum": "2026-12-17",
+      "relevant": true,
+      "relevanz_kategorie": "marine_reptile",
+      "relevanz_begruendung": "Helveticosaurus ist ein ausgestorbenes marines Reptil aus dem Trias (242 Millionen Jahre alt). Der Artikel behandelt als zentrales Thema die Schädelrekonstruktion, Anatomie, Ernährungsweise und evolutionäre Beziehungen dieses marinen Reptils - ein direkter Themenbereich der Fossilium-Policy für ausgestorbene Meeresreptilien.",
+      "publikation": "/publikationen/helveticosaurus-rekonstruierter-sch-del-zeigt-unerwartete-hnlichk-df0348c23a/"
+    },
     {
       "titel": "Jiangzhousaurus huacaii – ein neuer Metriacanthosauride aus dem mitteljurassischen China",
       "zusammenfassung": "Ein neu beschriebener Theropode aus der chinesischen Provinz Chongqing erweitert das Bild der mitteljurassischen Raubdinosaurier Ostasiens. Drei eng beieinander gefundene Skelette bilden die Grundlage der Beschreibung. Grundlage ist das veröffentlichte Abstract der Studie.",

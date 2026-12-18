@@ -1,6 +1,30 @@
 {
-  "stand": "2026-12-17",
+  "stand": "2026-12-18",
   "meldungen": [
+    {
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
+      "datum": "2026-12-18",
+      "news_datum": "2026-12-17",
+      "erstmals_angezeigt": "2026-12-18",
+      "relevant": true,
+      "relevanz_kategorie": "early_bird",
+      "publikation": "/en/publikationen/beinfedern-von-dinosauriern-bis-zu-eulen-170-millionen-jahre-evol-77a29907ac/",
+      "titel": "Leg Feathers from Dinosaurs to Owls: 170 Million Years of Evolution",
+      "zusammenfassung": "A new study traces the evolutionary history of leg feathers from the common ancestor of birds and dinosaurs through to the present day. It reveals that this trait was lost and independently re-evolved multiple times over the course of evolution. The research combines fossil data with information on almost every living bird species."
+    },
+    {
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
+      "datum": "2026-12-18",
+      "news_datum": "2026-12-17",
+      "erstmals_angezeigt": "2026-12-18",
+      "relevant": true,
+      "relevanz_kategorie": "marine_reptile",
+      "publikation": "/en/publikationen/helveticosaurus-rekonstruierter-sch-del-zeigt-unerwartete-hnlichk-df0348c23a/",
+      "titel": "Helveticosaurus: Reconstructed Skull Reveals Unexpected Resemblance to Relatives of Leopard Seals",
+      "zusammenfassung": "An international research team has produced the first three-dimensional reconstruction of the skull of the Triassic marine reptile Helveticosaurus zollingeri. The findings reveal a surprising silhouette and offer new clues about the distribution of the group. The study has been published in the Earth and Environmental Science Transactions of the Royal Society of Edinburgh."
+    },
     {
       "quelle": "Communications Biology",
       "url": "https://doi.org/10.1038/s42003-026-11373-8",

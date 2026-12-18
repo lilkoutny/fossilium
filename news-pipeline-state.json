@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 66,
+      "attempts": 67,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-17",
+      "last_attempt": "2026-12-18",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 58,
+      "attempts": 59,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-17",
+      "last_attempt": "2026-12-18",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 39,
+      "attempts": 40,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-17",
+      "last_attempt": "2026-12-18",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-17"
+      "last_source_check": "2026-12-18"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-17"
+      "last_source_check": "2026-12-18"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 11,
+      "attempts": 12,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-17",
+      "last_attempt": "2026-12-18",
       "error": "classification:unknown"
     },
     {
@@ -16103,7 +16103,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16118,7 +16118,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-17",
+      "last_attempt": "2026-12-18",
       "error": "article:HTTPError"
     },
     {
@@ -17137,7 +17137,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17152,7 +17152,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-17",
+      "last_attempt": "2026-12-18",
       "error": "article:HTTPError"
     },
     {
@@ -18036,13 +18036,539 @@
         "reason": "Zoologische Studie zur Taxonomie von Stechmücken (Culicidae) – moderne Insekten sind ausgeschlossen, kein Bezug zu Fossilien oder Paläontologie."
       },
       "last_attempt": "2026-12-17"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Ancient cave walls have been hiding human DNA for thousands of years",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+        "text": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt prähistorische menschliche DNA und Höhlenmalerei – Anthropologie und Menschheitsgeschichte gehören nicht zum Fokus von Fossilium."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Fossil burrow in Germany yields nearly complete tetrapod skeleton from 294 million years ago",
+        "url": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
+        "text": "An extraordinary fossil discovery at the Bromacker fossil site in Thuringia offers new insights into the behavior of early tetrapods: the skeleton of an approximately one-meter-long Diadectes absitus was discovered in the fossilized fill of a burrow. The find shows that large terrestrial vertebrates were using burrows and underground chambers as early as 294 million years ago—around 40 million years earlier than previously documented by comparable fossils.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Diadectes ist ein Synapsid/Amphibium aus dem Karbon, nicht Teil der definierten relevanten Gruppen (Dinosaurier, frühe Vögel, Flugsaurier, marine Reptilien)."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "From dinosaurs to owls: The 170-million-year evolution of leg feathers",
+        "url": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
+        "text": "What do the feathered legs of an owl have in common with those of a dinosaur that lived millions of years ago? More than we might expect. Modern birds represent the only branch of dinosaurs to have survived the mass extinction that ended the Mesozoic Era. While most birds today have bare legs covered in scales, some, including owls, certain pigeons and terrestrial birds living in snowy regions, have feathers covering the lower parts of their legs.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
+        "relevant": true,
+        "category": "early_bird",
+        "reason": "Die Studie behandelt die Evolutionsgeschichte von Beinfederungen über 170 Millionen Jahre hinweg, mit Fokus auf die Verbindung zwischen gefiederten Dinosauriern (wie Microraptor und Archaeopteryx) und modernen Vögeln als direkter Dinosaurierableger. Der zentrale Themenbezug liegt auf der Dinosaurier-zu-Vogel-Evolution mit fossilen Belegen von 44 ausgestorbenen gefiederten Dinosaurier- und frühen Vogelarten."
+      },
+      "last_attempt": "2026-12-18",
+      "publication": "/publikationen/beinfedern-von-dinosauriern-bis-zu-eulen-170-millionen-jahre-evol-77a29907ac/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest",
+        "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
+        "text": "Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just achieved that. In a study published in Nature, researchers demonstrate that the glandular part of the pituitary originated as a paired structure on the roof of the mouth.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von Fischfossilien und anatomischer Evolution der Hypophyse – allgemeine Fischpaläontologie und Vertebraten-Morphologie ohne Dinosaurier-, Vogel- oder Meeresreptilien-Bezug."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile",
+        "url": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
+        "text": "More than 70 years ago, Bernhard Peyer, the University of Zurich's first professor of paleontology, described a fossil approximately 3 meters (10 feet) long discovered in 242-million-year-old lagoon deposits at the Monte San Giorgio World Heritage Site in Switzerland's southern canton of Ticino. The Triassic marine reptile was given the scientific name Helveticosaurus zollingeri. However, the poor preservation of the fossil has made it difficult to study its anatomy. The skull bones in particular are severely damaged, hindering efforts to reconstruct the skull's original shape.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html",
+        "relevant": true,
+        "category": "marine_reptile",
+        "reason": "Helveticosaurus ist ein ausgestorbenes marines Reptil aus dem Trias (242 Millionen Jahre alt). Der Artikel behandelt als zentrales Thema die Schädelrekonstruktion, Anatomie, Ernährungsweise und evolutionäre Beziehungen dieses marinen Reptils - ein direkter Themenbereich der Fossilium-Policy für ausgestorbene Meeresreptilien."
+      },
+      "last_attempt": "2026-12-18",
+      "publication": "/publikationen/helveticosaurus-rekonstruierter-sch-del-zeigt-unerwartete-hnlichk-df0348c23a/"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/auswanderungswelle-aus-afrika-wurde-wohl-vor-100-000-jahren-durch-trockenheit-gestoppt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Auswanderungswelle aus Afrika wurde wohl vor 100.000 Jahren durch Trockenheit gestoppt",
+        "url": "https://www.scinexx.de/news/archaeologie/auswanderungswelle-aus-afrika-wurde-wohl-vor-100-000-jahren-durch-trockenheit-gestoppt",
+        "text": "Steinwerkzeuge geben Aufschluss über die frühe Besiedlung Südarabiens",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/auswanderungswelle-aus-afrika-wurde-wohl-vor-100-000-jahren-durch-trockenheit-gestoppt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt die Ausbreitung früher Menschen in Süddarabien – Paläoanthropologie und Archäologie ohne Bezug zu relevanten fossilen Gruppen."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/34-meeresschneckenarten-im-hafen-von-syrakus-entdeckt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "34 Meeresschneckenarten im Hafen von Syrakus entdeckt",
+        "url": "https://www.scinexx.de/news/biowissen/34-meeresschneckenarten-im-hafen-von-syrakus-entdeckt",
+        "text": "Neun Arten wurden erstmals in italienischen Gewässern nachgewiesen",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/34-meeresschneckenarten-im-hafen-von-syrakus-entdeckt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von modernen Meeresschneckenarten – rezente Zoologie gehört nicht zum Fokus."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.scinexx.de/news/energie/ki-koennte-bis-2040-rund-54-milliarden-tonnen-zusaetzliches-co%e2%82%82-verursachen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "KI könnte bis 2040 rund 54 Milliarden Tonnen zusätzliches CO₂ verursachen",
+        "url": "https://www.scinexx.de/news/energie/ki-koennte-bis-2040-rund-54-milliarden-tonnen-zusaetzliches-co%e2%82%82-verursachen",
+        "text": "Im günstigsten Szenario könnten die CO₂-Emissionen hingegen um 6,7 Milliarden Tonnen sinken",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/energie/ki-koennte-bis-2040-rund-54-milliarden-tonnen-zusaetzliches-co%e2%82%82-verursachen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt KI-Emissionen und Klimafragen – keine Verbindung zu Paläontologie oder fossilen Gruppen."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/neu-entdeckte-gerichtsakten-enthuellen-shakespeares-fruehe-finanzielle-schwierigkeiten",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Neu entdeckte Gerichtsakten enthüllen Shakespeares frühe finanzielle Schwierigkeiten",
+        "url": "https://www.scinexx.de/news/archaeologie/neu-entdeckte-gerichtsakten-enthuellen-shakespeares-fruehe-finanzielle-schwierigkeiten",
+        "text": "Zwei Klagen aus den Jahren 1593 und 1594 liefern neue Hinweise auf seine Theaterkarriere",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/neu-entdeckte-gerichtsakten-enthuellen-shakespeares-fruehe-finanzielle-schwierigkeiten",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Shakespearforschung und Kulturgeschichte – völlig außerhalb des paläontologischen Fokus."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/schwerstes-ruhendes-schwarzes-loch-stammt-wohl-aus-der-jungen-milchstrasse",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Schwerstes ruhendes Schwarzes Loch stammt wohl aus der jungen Milchstraße",
+        "url": "https://www.scinexx.de/news/kosmos/schwerstes-ruhendes-schwarzes-loch-stammt-wohl-aus-der-jungen-milchstrasse",
+        "text": "Gaia BH15 und sein Begleitstern sind vermutlich mindestens 11,5 Milliarden Jahre alt",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/schwerstes-ruhendes-schwarzes-loch-stammt-wohl-aus-der-jungen-milchstrasse",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astrophysik und Kosmologie – keine Verbindung zu fossilen Organismengruppen."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/ursaurier-hat-schon-vor-294-millionen-jahren-unterirdische-bauten-genutzt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Ursaurier hat schon vor 294 Millionen Jahren unterirdische Bauten genutzt",
+        "url": "https://www.scinexx.de/news/biowissen/ursaurier-hat-schon-vor-294-millionen-jahren-unterirdische-bauten-genutzt",
+        "text": "Ob der Ursaurier die versteinerte Grabkammer selbst gegraben hat, bleibt offen",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/ursaurier-hat-schon-vor-294-millionen-jahren-unterirdische-bauten-genutzt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Bezieht sich auf Diadectes (Synapsid/Amphibium aus dem Karbon), nicht auf Dinosaurier, frühe Vögel, Flugsaurier oder marine Reptilien."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/eine-scheinbar-unmoegliche-galaxie-ist-wohl-juenger-als-gedacht",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Eine scheinbar unmögliche Galaxie ist wohl jünger als gedacht",
+        "url": "https://www.scinexx.de/news/kosmos/eine-scheinbar-unmoegliche-galaxie-ist-wohl-juenger-als-gedacht",
+        "text": "Neue Sternmodelle entschärfen ein Rätsel des frühen Universums",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/eine-scheinbar-unmoegliche-galaxie-ist-wohl-juenger-als-gedacht",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astrophysik und Sternentwicklung – außerhalb des paläontologischen Fokus."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/news/sauerheisser-schwefel-lappen-sulfolobus-ist-mikrobe-des-jahres-2027/2359450",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Mikrobe des Jahres 2027: Sulfolobus liebt es heiß und sauer",
+        "url": "https://www.spektrum.de/news/sauerheisser-schwefel-lappen-sulfolobus-ist-mikrobe-des-jahres-2027/2359450",
+        "text": "Die Mikrobe des Jahres 2027 ließe sich nutzen, um aus Abfällen wertvolle Rohstoffe herzustellen.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/sauerheisser-schwefel-lappen-sulfolobus-ist-mikrobe-des-jahres-2027/2359450",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mikrobiologie – rezente Mikroben gehören nicht zu den relevanten fossilen Gruppen."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/alias/bilder-der-woche/der-grosse-krater-aram-chaos-auf-dem-mars/2359433",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Bilder der Woche: Der Marskrater Aram Chaos",
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/der-grosse-krater-aram-chaos-auf-dem-mars/2359433",
+        "text": "Rund 280 Kilometer im Durchmesser und drei Kilometer tief ist der Einschlagkrater Aram Chaos auf dem Roten Planeten, der vor etwa vier Milliarden Jahren entstand.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/der-grosse-krater-aram-chaos-auf-dem-mars/2359433",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Planetologie und Marsgeologie – keine Verbindung zu fossilen Organismengruppen der Erde."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/news/mehr-als-6700-ebola-tote-in-der-demokratischen-republik-kongo/2359537",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Keine Entwarnung: Mehr als 6700 Ebola-Tote in der Demokratischen Republik Kongo",
+        "url": "https://www.spektrum.de/news/mehr-als-6700-ebola-tote-in-der-demokratischen-republik-kongo/2359537",
+        "text": "Tausende Menschen sind 2026 an Ebola gestorben. Ein Ende des Ausbruchs ist nicht in Sicht. Ausmaß und Todesrate in der DR Kongo seien beispiellos, sagt ein Experte.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/mehr-als-6700-ebola-tote-in-der-demokratischen-republik-kongo/2359537",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Epidemiologie und moderne Medizin – außerhalb des paläontologischen Fokus."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/news/patientenbeteiligung-in-der-krebsforschung-warum-sie-wichtig-ist/2358014",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Patienten als Forschungspartner: »Wir lösen uns vom Bild des allwissenden Mediziners«",
+        "url": "https://www.spektrum.de/news/patientenbeteiligung-in-der-krebsforschung-warum-sie-wichtig-ist/2358014",
+        "text": "Patienten an der Konzeption klinischer Studien zu beteiligen, soll für bessere Studiendesigns sorgen. Zwei Krebsforscher erklären, wie das geht.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/patientenbeteiligung-in-der-krebsforschung-warum-sie-wichtig-ist/2358014",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Krebsforschung und Medizin – keine Verbindung zu fossilen Gruppen."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/news/aelteste-tochter-wenn-verantwortung-zur-belastung-wird/2260036",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Parentifizierung: Über die Last, die Älteste zu sein",
+        "url": "https://www.spektrum.de/news/aelteste-tochter-wenn-verantwortung-zur-belastung-wird/2260036",
+        "text": "Streit schlichten, Geschwister trösten: Die älteste Tochter muss manchmal viel Verantwortung tragen. Was macht das mit einem Kind?",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/aelteste-tochter-wenn-verantwortung-zur-belastung-wird/2260036",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologie und Familienforschung – völlig außerhalb der Paläontologie."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/wie-spielen-unsere-welt-formt/2359413",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie Spielen unsere Welt formt",
+        "url": "https://www.spektrum.de/podcast/wie-spielen-unsere-welt-formt/2359413",
+        "text": "Ob im Regenwald, auf Brettspielplänen oder im Kinderzimmer: Spielen ist kein bloßer Zeitvertreib, sondern ein zentraler Motor von Evolution, Kultur und Sprachentwicklung. 🎙️",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/wie-spielen-unsere-welt-formt/2359413",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Verhaltenswissenschaft und Evolutionspsychologie allgemein – kein spezifischer Bezug zu relevanten fossilen Gruppen."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-wahrscheinlichkeit/2340092",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie groß ist die Wahrscheinlichkeit?",
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-wahrscheinlichkeit/2340092",
+        "text": "Wie hoch ist die Wahrscheinlichkeit, den Fluss auf unversehrten Brücken zu überqueren?",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-wahrscheinlichkeit/2340092",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel – keine Verbindung zu Paläontologie oder fossilen Organismengruppen."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/waldorfschule-die-sanfte-schule/2359402",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Waldorfschule - Die sanfte Schule?",
+        "url": "https://www.spektrum.de/podcast/waldorfschule-die-sanfte-schule/2359402",
+        "text": "In Folge 104 vom WTF- Talk diskutieren Holm Hümmler, Lydia Benecke und Annika Harrison mit Sarah Grundner, Lea Roth und Katharina, ob Waldorfschulen wirklich die »sanfte Schule« sind. Die Gäste bringen eigene Erfahrungen als ehemalige Waldorfschülerinnen und kritische Kennerinnen der Anthroposophie ein. Im Mittelpunkt stehen die Hintergründe der Waldorfphilosophie sowie eigene Erfahrungen. Sie berichten über zahlreiche Handwerksstunden, von Eurhythmie und Temperamenten, aber auch von einer geringen Mobilität hin zu Regelschulen. 🎙️",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/waldorfschule-die-sanfte-schule/2359402",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Waldorfpädagogik und Schulphilosophie haben keinen Bezug zu Dinosauriern, Flugsauriern oder Meeresreptilien. Thema vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/frau-im-all/2359399",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Frau im All",
+        "url": "https://www.spektrum.de/podcast/frau-im-all/2359399",
+        "text": "Frau im All 🎙️",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/frau-im-all/2359399",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrt ist nicht relevant für Paläontologie. Kein Bezug zu fossilen Organismen oder Dinosauriern."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-die-heilige-oblate/2348399",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Die heilige Oblate",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-die-heilige-oblate/2348399",
+        "text": "Die Speise hinter dem 18. Türchen geht beim Backen eine spannende chemisch-physikalische Verwandlung ein. Was Gluten damit zu tun hat, erfahren Sie heute.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-die-heilige-oblate/2348399",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Lebensmittelchemie und Backwissenschaft haben keinen Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/news/knall-aus-dem-all-kann-man-meteore-hoeren/2358705",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Sternschnuppen: Kann man Meteore hören?",
+        "url": "https://www.spektrum.de/news/knall-aus-dem-all-kann-man-meteore-hoeren/2358705",
+        "text": "Meteorerscheinungen können nicht nur blitzen, sondern auch tönen! Dahinter könnte auch ein überraschender elektrischer Effekt stecken.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/knall-aus-dem-all-kann-man-meteore-hoeren/2358705",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Meteorologie und Astronomie sind nicht relevant. Keine Verbindung zu fossilen Organismen, auch nicht zum Dinosaureraussterben."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.spektrum.de/news/rechenzentren-sind-zwei-teeloeffel-wasser-je-ki-anfrage-viel/2359231",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Ressourcenverbrauch von Rechenzentren: Sind zwei Teelöffel Wasser je KI-Anfrage viel?",
+        "url": "https://www.spektrum.de/news/rechenzentren-sind-zwei-teeloeffel-wasser-je-ki-anfrage-viel/2359231",
+        "text": "Rechenzentren verbrauchen Unmengen an Wasser und Energie. OpenAI berechnet die Mengen nun pro KI-Anfrage. Experten halten das Ergebnis für plausibel, aber auch für wenig hilfreich.",
+        "news_datum": "2026-12-17"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/rechenzentren-sind-zwei-teeloeffel-wasser-je-ki-anfrage-viel/2359231",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Energieverbrauch und Informatik haben keinen Bezug zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag207",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Re-description of the skeleton of the stem salamander Karaurus sharovi Ivachnenko, 1978 from the Upper Jurassic of Kazakhstan",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag207",
+        "news_datum": "2026-12-17",
+        "study_datum": "2026-12-17",
+        "doi": "10.1093/zoolinnean/zlag207",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag207",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Karaurus sharovi ist ein fossiler Lurch (Salamander). Amphibien sind explizit ausgeschlossen, auch marine Amphibien wie Gerrothorax. Keine Dinosaurier, Vögel oder Meeresreptilien."
+      },
+      "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://doi.org/10.1017/jpa.2026.10293",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-18",
+      "candidate": {
+        "quelle": "Journal of Paleontology",
+        "titel": "New records of Micropternodus and Cryptoryctes from the John Day Formation of Oregon, USA and the paleobiology of Micropternodontidae (Mammalia: Eulipotyphla)",
+        "url": "https://doi.org/10.1017/jpa.2026.10293",
+        "news_datum": "2026-12-18",
+        "study_datum": "2026-12-18",
+        "doi": "10.1017/jpa.2026.10293",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1017/jpa.2026.10293",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Micropternodontidae sind fossile Säugetiere (Eulipotyphla). Allgemeine Säugetiere und Mammalia außerhalb direkter Dinosaurierevolution sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-18"
     }
   ],
   "last_run": {
-    "date": "2026-12-17",
-    "ready": 0,
-    "excluded": 13,
+    "date": "2026-12-18",
+    "ready": 2,
+    "excluded": 24,
     "pending": 21
   },
-  "last_successful_review": "2026-12-17"
+  "last_successful_review": "2026-12-18"
 }
