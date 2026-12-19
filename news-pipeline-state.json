@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 67,
+      "attempts": 68,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-18",
+      "last_attempt": "2026-12-19",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 59,
+      "attempts": 60,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-18",
+      "last_attempt": "2026-12-19",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 40,
+      "attempts": 41,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-18",
+      "last_attempt": "2026-12-19",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-18"
+      "last_source_check": "2026-12-19"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-18"
+      "last_source_check": "2026-12-19"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -14654,7 +14654,7 @@
     {
       "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
       "status": "pending",
-      "attempts": 12,
+      "attempts": 13,
       "first_seen": "2026-12-07",
       "candidate": {
         "quelle": "Phys.org",
@@ -14663,7 +14663,7 @@
         "text": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
         "news_datum": "2026-12-06"
       },
-      "last_attempt": "2026-12-18",
+      "last_attempt": "2026-12-19",
       "error": "classification:unknown"
     },
     {
@@ -16103,7 +16103,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 8,
+      "attempts": 9,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16118,7 +16118,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-18",
+      "last_attempt": "2026-12-19",
       "error": "article:HTTPError"
     },
     {
@@ -17137,7 +17137,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17152,7 +17152,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-18",
+      "last_attempt": "2026-12-19",
       "error": "article:HTTPError"
     },
     {
@@ -18562,13 +18562,453 @@
         "reason": "Micropternodontidae sind fossile Säugetiere (Eulipotyphla). Allgemeine Säugetiere und Mammalia außerhalb direkter Dinosaurierevolution sind ausgeschlossen."
       },
       "last_attempt": "2026-12-18"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "How prehistoric poop may have changed life on Earth forever",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+        "text": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt die Cambrian Explosion vor 540 Millionen Jahren und allgemeine Tiergruppen. Dies liegt außerhalb des Fossilium-Fokus auf Dinosaurier, frühe Vögel, Flugsaurier und ausgestorbene Meeresreptilien."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Ancient Romans may have loved this mysterious plant into extinction",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+        "text": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually disappeared, possibly because of excessive demand, environmental changes, and overgrazing. A giant fennel found in modern-day Turkey bears a remarkable resemblance to the lost plant. Could one of antiquity’s most valuable commodities have survived unnoticed for nearly 2,000 years?",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Diese Meldung behandelt ein ausgestorbenes Kraut aus der Antike. Dies hat keinen Bezug zu Dinosauriern oder anderen Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/kann-schlamm-den-landverlust-in-flussdeltas-bremsen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Kann Schlamm den Landverlust in Flussdeltas bremsen?",
+        "url": "https://www.scinexx.de/news/geowissen/kann-schlamm-den-landverlust-in-flussdeltas-bremsen",
+        "text": "Ein natürlicher Rückkopplungseffekt könnte das Wachstum gefährdeter Küstenlandschaften fördern",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/kann-schlamm-den-landverlust-in-flussdeltas-bremsen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt moderne Geologie und Küstenschutz. Kein Bezug zu fossilen Organismen oder Paläontologie."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/weniger-luftschadstoffe-in-afrika-koennten-auch-in-europa-leben-retten",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Weniger Luftschadstoffe in Afrika könnten auch in Europa Leben retten",
+        "url": "https://www.scinexx.de/news/geowissen/weniger-luftschadstoffe-in-afrika-koennten-auch-in-europa-leben-retten",
+        "text": "Die Umsetzung von 37 Klimaschutzmaßnahmen könnte die Luftqualität weltweit verbessern",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/weniger-luftschadstoffe-in-afrika-koennten-auch-in-europa-leben-retten",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt moderne Luftqualität und Klimaschutz. Kein Bezug zu fossilen Organismen oder Paläontologie."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/spacex-will-1-000-starlink-satelliten-in-der-atmosphaere-vergluehen-lassen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "SpaceX will 1.000 Starlink-Satelliten in der Atmosphäre verglühen lassen",
+        "url": "https://www.scinexx.de/news/kosmos/spacex-will-1-000-starlink-satelliten-in-der-atmosphaere-vergluehen-lassen",
+        "text": "Die Maßnahme soll das Risiko künftiger Kollisionen in der Erdumlaufbahn verringern",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/spacex-will-1-000-starlink-satelliten-in-der-atmosphaere-vergluehen-lassen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt moderne Raumfahrttechnik und Satelliten. Kein Bezug zu Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.scinexx.de/news/psychologie/kann-ki-entscheidungen-in-einem-vertrauensspiel-vorhersagen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Kann KI Entscheidungen in einem Vertrauensspiel vorhersagen?",
+        "url": "https://www.scinexx.de/news/psychologie/kann-ki-entscheidungen-in-einem-vertrauensspiel-vorhersagen",
+        "text": "Digitale Zwillinge ermöglichen virtuelle Experimente mit widersprüchlichen sozialen Signalen",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/psychologie/kann-ki-entscheidungen-in-einem-vertrauensspiel-vorhersagen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt künstliche Intelligenz und Psychologie. Kein Bezug zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.scinexx.de/news/technik/zinkoxid-nanopartikel-lassen-sich-direkt-aus-zink-und-wasser-herstellen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Zinkoxid-Nanopartikel lassen sich direkt aus Zink und Wasser herstellen",
+        "url": "https://www.scinexx.de/news/technik/zinkoxid-nanopartikel-lassen-sich-direkt-aus-zink-und-wasser-herstellen",
+        "text": "Ultraschall und mechanisches Mahlen ermöglichen besonders hohe Partikelkonzentrationen",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/technik/zinkoxid-nanopartikel-lassen-sich-direkt-aus-zink-und-wasser-herstellen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Materialwissenschaft und Nanotechnologie. Kein Bezug zu Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/vor-40-jahren-vorhergesagte-auftriebskraft-erstmals-direkt-gemessen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Vor 40 Jahren vorhergesagte Auftriebskraft erstmals direkt gemessen",
+        "url": "https://www.scinexx.de/news/physik/vor-40-jahren-vorhergesagte-auftriebskraft-erstmals-direkt-gemessen",
+        "text": "Geladene Kugeln werden in Salzlösungen bei seitlicher Bewegung von geladenen Wänden abgestoßen",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/vor-40-jahren-vorhergesagte-auftriebskraft-erstmals-direkt-gemessen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Physik und Flüssigkeitsverhalten. Kein Bezug zu fossilen Organismen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.scinexx.de/news/technik/kunststoff-laesst-sich-bei-raumtemperatur-direkt-mit-co%e2%82%82-aus-der-luft-herstellen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Kunststoff lässt sich bei Raumtemperatur direkt mit CO₂ aus der Luft herstellen",
+        "url": "https://www.scinexx.de/news/technik/kunststoff-laesst-sich-bei-raumtemperatur-direkt-mit-co%e2%82%82-aus-der-luft-herstellen",
+        "text": "Eine Variante des Materials versteift sich bei einem plötzlichen Aufprall",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/technik/kunststoff-laesst-sich-bei-raumtemperatur-direkt-mit-co%e2%82%82-aus-der-luft-herstellen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt moderne Kunststofftechnologie. Kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/video/veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus-stefanie-kowar/2359564",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Veganer vs. Fleischesser: Wer scheidet mehr AGEs aus? | Stefanie Kowar",
+        "url": "https://www.spektrum.de/video/veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus-stefanie-kowar/2359564",
+        "text": "Low Carb, High Protein, Ayurveda, Pegan oder gar Pudding-Vegetarier? Im Dschungel der modernen Ernährungsempfehlungen blickt kaum noch jemand durch. Stefanie Ko",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus-stefanie-kowar/2359564",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt moderne Ernährung und Biochemie. Kein Bezug zu fossilen Organismen oder Dinosauriern."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2356475",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Welche Zahl ist gesucht?",
+        "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2356475",
+        "text": "Welche vierstellige natürliche Zahl hat eine Gemeinsamkeit mit diesen Zahlen?",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2356475",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Dies ist ein mathematisches Rätsel ohne Bezug zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/news/carl-sagan-eine-wuerdigung-zum-todestag/2355886",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Zu Ehren von Carl Sagan: Der Kosmos für alle",
+        "url": "https://www.spektrum.de/news/carl-sagan-eine-wuerdigung-zum-todestag/2355886",
+        "text": "Am 20. Dezember 1996 starb der Astronom, Kommunikator und TV-Moderator Carl Sagan mit nur 62 Jahren. Eine Würdigung zum 30. Todestag.",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/carl-sagan-eine-wuerdigung-zum-todestag/2355886",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung ist eine Würdigung des Astronomen Carl Sagan. Kein direkter Bezug zu Dinosauriern oder Fossilium-Kernthemen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/video/47-sekunden-zu-spaet-das-ungeloeste-raetsel-kosmischer-uhren-axel-sch/2359559",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "47 Sekunden zu spät • Das ungelöste Rätsel kosmischer Uhren | Axel Sch",
+        "url": "https://www.spektrum.de/video/47-sekunden-zu-spaet-das-ungeloeste-raetsel-kosmischer-uhren-axel-sch/2359559",
+        "text": "Wie genau gehen kosmische Uhren und was verraten uns ihre Abweichungen? Axel Schwope führt von den astronomischen Grundlagen unserer Zeitmessung über Atomuhren",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/47-sekunden-zu-spaet-das-ungeloeste-raetsel-kosmischer-uhren-axel-sch/2359559",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Astronomie und Zeitmessung. Kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/sternengeschichten-patroclus-und-die-entstehung-des-sonnensystems/2359556",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Patroclus und die Entstehung des Sonnensystems",
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-patroclus-und-die-entstehung-des-sonnensystems/2359556",
+        "text": "Zwei Asteroiden in der Umlaufbahn des Jupiters können uns verraten, wie die Planeten vor Milliarden Jahren gewandert sind. 🎙️",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/sternengeschichten-patroclus-und-die-entstehung-des-sonnensystems/2359556",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Asteroiden und die Entstehung des Sonnensystems. Kein Bezug zu fossilen Organismen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/nerds-at-work-smart-aber-fair/2359553",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Smart aber fair",
+        "url": "https://www.spektrum.de/podcast/nerds-at-work-smart-aber-fair/2359553",
+        "text": "In dieser Podcast-Folge von »Nerds at Work« diskutieren die Hosts darüber, ob konfrontative Diskussionsformate auch in der Wissenschaftskommunikation sinnvoll sein könnten. 🎙️",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/nerds-at-work-smart-aber-fair/2359553",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Wissenschaftskommunikation und Diskussionsformate. Kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/so-viel-chemie-steckt-im-geschmack-und-duft-von-weihnachten/2359550",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "So viel Chemie steckt im Geschmack und Duft von Weihnachten",
+        "url": "https://www.spektrum.de/podcast/so-viel-chemie-steckt-im-geschmack-und-duft-von-weihnachten/2359550",
+        "text": "Von Lebkuchen über Vanillekipferl bis zum Gänsebraten: Unsere liebsten Weihnachtsleckereien sind kleine chemische Wunderwerke. Wie entstehen der Geschmack und Duft von Weihnachten? 🎙️",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/so-viel-chemie-steckt-im-geschmack-und-duft-von-weihnachten/2359550",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Lebensmittelchemie und Weihnachtsaromen. Kein Bezug zu fossilen Organismen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-ein-hauch-von-printen/2348397",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Ein Hauch von Printen",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-ein-hauch-von-printen/2348397",
+        "text": "Kaum eine Weihnachtsleckerei ist so gewürzintensiv wie die Aachener Printe. Das 19. Türchen geht den Aromen auf den Grund und klärt, was harte und weiche Printen unterscheidet.",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-ein-hauch-von-printen/2348397",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt Lebensmittelchemie von Weihnachtsgebäck. Kein Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/news/zu-besuch-bei-der-esa-in-darmstadt-eine-nacht-mit-bepicolombo/2359059",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Raumfahrt in Darmstadt: Eine Nacht mit BepiColombo",
+        "url": "https://www.spektrum.de/news/zu-besuch-bei-der-esa-in-darmstadt-eine-nacht-mit-bepicolombo/2359059",
+        "text": "In der Nacht zum 10. Dezember 2026 teilte sich die europäisch-japanische Merkursonde. Ein Spektrum-Redakteur erlebte den Moment vor Ort im ESA-Kontrollzentrum in Darmstadt mit.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/zu-besuch-bei-der-esa-in-darmstadt-eine-nacht-mit-bepicolombo/2359059",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt die europäisch-japanische Merkursonde BepiColombo. Kein Bezug zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/alias/bilder-der-woche/verhaltensbiologie-schnecken-die-sich-schmuck-auf-die-schale-kleben/2359318",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Bilder der Woche: Schnecken, die sich Schmuck auf die Schale kleben",
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/verhaltensbiologie-schnecken-die-sich-schmuck-auf-die-schale-kleben/2359318",
+        "text": "Viele Tiere schmücken, tarnen oder schützen sich mit Dingen aus ihrer Umgebung. Einzig bestimmte Meeresschnecken kleben sich dauerhaft Objekte auf. Warum nur tun sie das?",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/verhaltensbiologie-schnecken-die-sich-schmuck-auf-die-schale-kleben/2359318",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt modernes Verhalten von Meeresschnecken. Dies fällt unter Zoologie moderner Tiere, nicht unter Paläontologie. Ausgestorbene Meeresreptilien sind Fossilium-Thema, aber nicht rezente Mollusken."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/news/babylons-zweitwichtigstes-epos-liest-sich-ploetzlich-ganz-anders/2359459",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "120 neuentdeckte Zeilen: Babylons zweitwichtigstes Epos liest sich plötzlich ganz anders",
+        "url": "https://www.spektrum.de/news/babylons-zweitwichtigstes-epos-liest-sich-ploetzlich-ganz-anders/2359459",
+        "text": "Das Erra-Epos erzählt von der Zerstörung Babylons durch einen Kriegsgott. Nur fehlte ein ganz erheblicher Teil des »babylonischen Gegenstücks zur Ilias«. Nun wurde er gefunden.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/babylons-zweitwichtigstes-epos-liest-sich-ploetzlich-ganz-anders/2359459",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Babylonische Literaturgeschichte und antike Epik haben keinen Bezug zu Dinosauriern, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/news/ursprung-des-lebens-vorstufe-von-biomolekuelen-auf-titan-gefunden/2359575",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Ursprung des Lebens: Vorstufe von Lebensmolekülen auf Titan gefunden",
+        "url": "https://www.spektrum.de/news/ursprung-des-lebens-vorstufe-von-biomolekuelen-auf-titan-gefunden/2359575",
+        "text": "Ein neu entdecktes Molekül bestätigt einen alten Verdacht. Und es zeigt, wie die Atmosphäre des Saturnmonds ein wichtiges Rätsel um den Ursprung des Lebens erhellen könnte.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/ursprung-des-lebens-vorstufe-von-biomolekuelen-auf-titan-gefunden/2359575",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Molekularbiologie auf Saturnmond Titan behandelt den Ursprung des Lebens allgemein, nicht Dinosaurier oder deren Evolution."
+      },
+      "last_attempt": "2026-12-19"
+    },
+    {
+      "url": "https://www.spektrum.de/alias/bilder-der-woche/haeschen-soll-grenzflaechen-entschluesseln/2359316",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-19",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Bilder der Woche: Dieses Häschen bringt Wasser in Form",
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/haeschen-soll-grenzflaechen-entschluesseln/2359316",
+        "text": "Was an der Grenze zwischen Gas und Wasser passiert, ist oft noch mysteriös. Das liegt auch daran, dass man die Form der Oberfläche bisher nicht steuern kann.",
+        "news_datum": "2026-12-18"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/alias/bilder-der-woche/haeschen-soll-grenzflaechen-entschluesseln/2359316",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physikalische Grenzflächenchemie zwischen Gas und Wasser ist allgemeine Naturwissenschaft ohne Bezug zu Paläontologie oder Fossilienforschung."
+      },
+      "last_attempt": "2026-12-19"
     }
   ],
   "last_run": {
-    "date": "2026-12-18",
-    "ready": 2,
-    "excluded": 24,
+    "date": "2026-12-19",
+    "ready": 0,
+    "excluded": 22,
     "pending": 21
   },
-  "last_successful_review": "2026-12-18"
+  "last_successful_review": "2026-12-19"
 }
