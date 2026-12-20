@@ -56,6 +56,10 @@ Bilder und dieselben Quellen. Für redaktionelle Änderungen gilt dieser Ablauf.
    und Bildpfad sowie vollständigen Feldern in `de` und `en` ergänzen.
    Ganztierbilder liegen in `bilder/`, Porträts in `bilder/portraits/`.
    Neue Porträts bei `PORTRAITS` in `locales/home.html.in` registrieren.
+   Ohne eigenes Porträt legt `kopfAusschnitt` im Dino-Eintrag den Kopf für die
+   Vorschau fest. Die drei Werte sind linke und obere Kante und Breite in Pixeln
+   des Originalbilds. Das Seitenverhältnis beträgt 16∶9. Die Lupe öffnet immer
+   das ganze Tier aus `bild` und lädt, falls vorhanden, `bildGross` nach.
 2. Die Vorlage für Karte, Suche und Nachrichten liegt in `locales/home.html.in`.
    Die Platzhalter beziehen sich auf Sprachpaare in `locales/ui.json`.
 3. Langartikel in `publikationen/artikel.json` enthalten unter `en` Titel,

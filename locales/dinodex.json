@@ -73,7 +73,6 @@
     "lat": 42,
     "lon": -106,
     "bild": "bilder/diplodocus.png?v=7143-7733a0e5",
-    "kopfZoom": true,
     "de": {
       "bedeutung": "„Doppelbalken“",
       "jahre": "vor 154–152 Mio. Jahren",
@@ -139,7 +138,7 @@
     "kost": "Fleischfresser",
     "lat": 38.5,
     "lon": -109.5,
-    "bild": "bilder/utahraptor.png",
+    "bild": "bilder/utahraptor-studio.png",
     "de": {
       "bedeutung": "„Räuber aus Utah“",
       "jahre": "vor 139–135 Mio. Jahren",
@@ -249,6 +248,7 @@
     "lat": 43.5,
     "lon": 101,
     "bild": "bilder/deinocheirus.png",
+    "kopfAusschnitt": [1265, 12, 432],
     "quellen": [
       [
         "Lee et al. (2014), Nature",
@@ -288,6 +288,7 @@
     "lat": 43.5,
     "lon": 101.8,
     "bild": "bilder/therizinosaurus.png",
+    "kopfAusschnitt": [50, 0, 272],
     "quellen": [
       [
         "Natural History Museum: Therizinosaurus",
@@ -431,6 +432,7 @@
     "lat": 44.63,
     "lon": -107.81,
     "bild": "bilder/stegosaurus.webp",
+    "kopfAusschnitt": [1896, 394, 480],
     "bildGross": "bilder/stegosaurus.png",
     "quellen": [
       [
@@ -489,7 +491,6 @@
     "lat": 39.07,
     "lon": -108.65,
     "bild": "bilder/brachiosaurus.png",
-    "kopfZoom": true,
     "quellen": [
       [
         "M. P. Taylor (2009) · Journal of Vertebrate Paleontology 29, 787–806",
@@ -539,7 +540,6 @@
     "lat": -38.92,
     "lon": -69.06,
     "bild": "bilder/argentinosaurus.png",
-    "kopfZoom": true,
     "quellen": [
       [
         "J. F. Bonaparte & R. A. Coria (1993) · Argentinosaurus huinculensis · Smithsonian Institution",

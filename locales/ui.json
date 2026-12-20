@@ -188,8 +188,8 @@
     "en": "Fossilium · Artistic reconstructions · Based on the best evidence available to us"
   },
   "zoom": {
-    "de": "Großansicht öffnen",
-    "en": "Enlarge image"
+    "de": "Ganzkörperbild vergrößern",
+    "en": "Enlarge full-body image"
   },
   "openProfile": {
     "de": "Artikel öffnen",
@@ -223,21 +223,41 @@
     "de": "Bild von ",
     "en": "Image of "
   },
-  "headZoom": {
-    "de": "Kopf vergrößern",
-    "en": "Zoom in on the head"
+  "showHead": {
+    "de": "Kopf zeigen",
+    "en": "Show head"
   },
-  "headOf": {
-    "de": "Kopf von ",
-    "en": "Head of "
+  "showBody": {
+    "de": "Ganzes Tier",
+    "en": "Full body"
   },
-  "headZoomHint": {
-    "de": "Bild auswählen, um den Kopf zu vergrößern",
-    "en": "Select the image for a close-up of the head"
+  "zoomControls": {
+    "de": "Bildzoom",
+    "en": "Image zoom"
+  },
+  "zoomLevel": {
+    "de": "Zoomstufe",
+    "en": "Zoom level"
+  },
+  "zoomIn": {
+    "de": "Vergrößern",
+    "en": "Zoom in"
+  },
+  "zoomOut": {
+    "de": "Verkleinern",
+    "en": "Zoom out"
+  },
+  "zoomFit": {
+    "de": "Ganzes Bild einpassen",
+    "en": "Fit full image"
+  },
+  "zoomFitShort": {
+    "de": "Einpassen",
+    "en": "Fit"
   },
   "zoomHint": {
-    "de": "Bild anklicken für Großansicht",
-    "en": "Select the image to enlarge it"
+    "de": "Mit der Lupe öffnest du das ganze Bild. Dort kannst du hineinzoomen und den Ausschnitt verschieben.",
+    "en": "Use the magnifier to open the full image, then zoom in and drag to explore."
   },
   "age": {
     "de": "Zeitalter",
