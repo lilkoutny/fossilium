@@ -52,6 +52,34 @@ class BilingualSiteTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             languages.check_prose(de,en)
 
+    def test_rejects_profile_with_genus_only_name(self):
+        original_load = site.load
+
+        def load_with_genus_only(path):
+            data = original_load(path)
+            if path == "locales/dinodex.json":
+                data = copy.deepcopy(data)
+                entry = next(entry for entry in data if entry["id"] == "tyrannosaurus")
+                entry["name"] = entry["name"].split()[0]
+            return data
+
+        with patch.object(site, "load", side_effect=load_with_genus_only):
+            with self.assertRaises(ValueError):
+                site.home("de")
+
+    def test_daily_dino_name_is_present_in_both_site_variants(self):
+        entry = next(item for item in site.load("locales/dinodex.json")
+                     if item["id"] == "triceratops")
+        name = entry["name"]
+        for lang in ("de", "en"):
+            page = site.home(lang)
+            marker = page.index('id="tagesDino"')
+            element = page[page.rfind("<a ", 0, marker):page.index("</a>", marker) + 4]
+            with self.subTest(lang=lang):
+                self.assertRegex(element, rf'class="entdecker-label">{re.escape(name)} ·')
+                self.assertRegex(element, rf'alt="[^"]*{re.escape(name)}[^"]*"')
+                self.assertRegex(element, rf'aria-label="[^"]*{re.escape(name)}[^"]*"')
+
     def test_daily_claude_response_builds_a_bilingual_article(self):
         candidate={'url':'https://example.org/fossil','quelle':'Journal','journal_abstract':True,'titel':'Fossil'}
         source={'text':'abstract '*80,'date':'2026-02-01','url':candidate['url'],'titel':'Fossil',

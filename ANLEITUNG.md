@@ -54,6 +54,10 @@ Bilder und dieselben Quellen. Für redaktionelle Änderungen gilt dieser Ablauf.
 
 1. Neue Dinos in `locales/dinodex.json` mit gemeinsamen Koordinaten, Quellen
    und Bildpfad sowie vollständigen Feldern in `de` und `en` ergänzen.
+   In `name` steht für beide Sprachen der anhand einer Fachquelle geprüfte
+   wissenschaftliche Artname, etwa `Triceratops horridus`. Auch im Profiltext
+   den Artnamen ausschreiben. Die `id` für bestehende Links bleibt unverändert.
+   Der Build prüft die Schreibform aus Gattungsname und Artepitheton.
    Ganztierbilder liegen in `bilder/`, Porträts in `bilder/portraits/`.
    Neue Porträts bei `PORTRAITS` in `locales/home.html.in` registrieren.
    Ohne eigenes Porträt legt `kopfAusschnitt` im Dino-Eintrag den Kopf für die

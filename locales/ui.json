@@ -35,12 +35,8 @@
     "de": "Forschung lesen",
     "en": "Explore the research"
   },
-  "daily": {
-    "de": "Triceratops-Porträt öffnen",
-    "en": "Open the Triceratops profile"
-  },
   "dailySuffix": {
-    "de": "-Porträt öffnen",
+    "de": " öffnen",
     "en": " profile"
   },
   "art": {
@@ -368,8 +364,8 @@
     "en": "The research feed is temporarily unavailable. Please try again later."
   },
   "dailyPrefix": {
-    "de": "",
-    "en": "Open "
+    "de": "Porträt von ",
+    "en": "Open the "
   },
   "mapEmpty": {
     "de": "Für diese Zeit gibt es noch keine Einträge.",

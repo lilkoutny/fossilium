@@ -404,7 +404,7 @@
   <div id="start">
     <section class="entdecker-hero" aria-labelledby="entdeckerTitel">
       <div><div class="entdecker-kicker">@@journey@@</div><h1 id="entdeckerTitel">@@hero@@</h1><p>@@intro@@</p><div class="entdecker-ctas"><a class="entdecker-cta" href="#lexikon">@@dexOpen@@</a><a class="entdecker-cta alt" href="#forschung">@@read@@</a></div></div>
-      <a id="tagesDino" class="entdecker-buehne" data-dino="triceratops" data-portrait="@@assetRoot@@bilder/portraits/triceratops.png" href="#artikel" onclick="zeigeArtikel(this.dataset.dino);return false" aria-label="@@daily@@"><img src="@@assetRoot@@bilder/triceratops.png" alt="@@art@@Triceratops"><span class="entdecker-label">Triceratops · @@period@@</span></a>
+      <a id="tagesDino" class="entdecker-buehne" data-dino="triceratops" data-portrait="@@assetRoot@@bilder/portraits/triceratops.png" href="#artikel" onclick="zeigeArtikel(this.dataset.dino);return false" aria-label="@@dailyPrefix@@@@dailyName@@@@dailySuffix@@"><img src="@@assetRoot@@bilder/triceratops.png" alt="@@art@@@@dailyName@@"><span class="entdecker-label">@@dailyName@@ · @@period@@</span></a>
     </section>
     <section class="karte-kopf" id="weltkarte">
       <h2>@@mapTitle@@</h2>

@@ -15,7 +15,7 @@
       "fundort": "Hell Creek, Montana (USA)",
       "text": [
         "Der Tyrannosaurus rex war einer der größten landlebenden Raubtiere aller Zeiten. Mit seinem massigen Schädel und bananengroßen Zähnen konnte er eine der stärksten Beißkräfte entwickeln, die je bei einem Landtier gemessen wurde – genug, um Knochen zu zermalmen.",
-        "Trotz seiner winzigen Arme war der T. rex kein plumper Riese: Analysen seiner Beinknochen deuten darauf hin, dass er sich zügig fortbewegen konnte. Ob er aktiv jagte oder auch Aas fraß, wird bis heute diskutiert – vermutlich tat er beides.",
+        "Trotz seiner winzigen Arme war der Tyrannosaurus rex kein plumper Riese: Analysen seiner Beinknochen deuten darauf hin, dass er sich zügig fortbewegen konnte. Ob er aktiv jagte oder auch Aas fraß, wird bis heute diskutiert – vermutlich tat er beides.",
         "Die meisten Funde stammen aus der Hell-Creek-Formation im Westen Nordamerikas. Das berühmteste Skelett trägt den Spitznamen „Sue“ und ist zu über 90 Prozent erhalten."
       ]
     },
@@ -27,14 +27,14 @@
       "fundort": "Hell Creek, Montana, USA",
       "text": [
         "Tyrannosaurus rex was one of the largest predators ever to live on land. Its massive skull and banana-sized teeth delivered one of the most powerful bites estimated for a land animal, strong enough to crush bone.",
-        "Despite its tiny arms, T. rex was far from lumbering. Analyses of its leg bones suggest that it could move briskly. Researchers still debate how much it hunted and how much it scavenged. It probably did both.",
+        "Despite its tiny arms, Tyrannosaurus rex was far from lumbering. Analyses of its leg bones suggest that it could move briskly. Researchers still debate how much it hunted and how much it scavenged. It probably did both.",
         "Most finds come from the Hell Creek Formation in western North America. More than 90 per cent of the best-known skeleton, nicknamed Sue, survives."
       ]
     }
   },
   {
     "id": "triceratops",
-    "name": "Triceratops",
+    "name": "Triceratops horridus",
     "zeit": "Kreide",
     "kost": "Pflanzenfresser",
     "lat": 45,
@@ -47,9 +47,9 @@
       "gewicht": "ca. 6–8 t",
       "fundort": "Montana / Wyoming (USA)",
       "text": [
-        "Der Triceratops ist an seinen drei Hörnern und dem großen Nackenschild sofort zu erkennen. Die beiden Brauenhörner konnten über einen Meter lang werden und dienten vermutlich der Verteidigung und dem Imponieren gegenüber Artgenossen.",
+        "Triceratops horridus ist an seinen drei Hörnern und dem großen Nackenschild sofort zu erkennen. Die beiden Brauenhörner konnten über einen Meter lang werden und dienten vermutlich der Verteidigung und dem Imponieren gegenüber Artgenossen.",
         "Mit seinem papageienartigen Schnabel schnitt er zähe Pflanzen ab, die er mit Batterien aus hunderten Zähnen zerkleinerte. Abgenutzte Zähne wurden ständig durch neue ersetzt.",
-        "Triceratops lebte zur selben Zeit und in derselben Region wie der Tyrannosaurus rex – an manchen Fossilien wurden sogar verheilte Bissspuren gefunden, die auf Kämpfe zwischen beiden hindeuten."
+        "Triceratops horridus lebte zur selben Zeit und in derselben Region wie der Tyrannosaurus rex – an manchen Fossilien wurden sogar verheilte Bissspuren gefunden, die auf Kämpfe zwischen beiden hindeuten."
       ]
     },
     "en": {
@@ -59,15 +59,15 @@
       "gewicht": "about 6–8 t",
       "fundort": "Montana and Wyoming, USA",
       "text": [
-        "Three horns and a large bony frill make Triceratops instantly recognisable. Its two brow horns could grow more than a metre long. They probably served both for defence and for display to other Triceratops.",
+        "Three horns and a large bony frill make Triceratops horridus instantly recognisable. Its two brow horns could grow more than a metre long. They probably served both for defence and for display to others of the same species.",
         "It clipped tough plants with a parrot-like beak, then sliced them up with batteries of hundreds of teeth. New teeth continually replaced worn ones.",
-        "Triceratops shared its range and its time with Tyrannosaurus rex. Healed bite marks on some fossils suggest that the two sometimes fought."
+        "Triceratops horridus shared its range and its time with Tyrannosaurus rex. Healed bite marks on some fossils suggest that the two sometimes fought."
       ]
     }
   },
   {
     "id": "diplodocus",
-    "name": "Diplodocus",
+    "name": "Diplodocus carnegii",
     "zeit": "Jura",
     "kost": "Pflanzenfresser",
     "lat": 42,
@@ -80,7 +80,7 @@
       "gewicht": "ca. 12–15 t",
       "fundort": "Wyoming (USA)",
       "text": [
-        "Der Diplodocus gehört zu den längsten vollständig bekannten Dinosauriern. Der größte Teil seiner Länge entfiel auf den peitschenartigen Schwanz und den langen, waagerecht getragenen Hals.",
+        "Diplodocus carnegii gehört zu den längsten vollständig bekannten Dinosauriern. Der größte Teil seiner Länge entfiel auf den peitschenartigen Schwanz und den langen, waagerecht getragenen Hals.",
         "Seine stiftförmigen Zähne saßen nur vorn im Maul – ideal, um Blätter und Farne wie mit einem Kamm abzustreifen. Gekaut hat er kaum; Magensteine halfen vermutlich bei der Verdauung.",
         "Manche Forschende vermuten, dass er seinen Schwanz mit Überschallgeschwindigkeit knallen lassen konnte – als Warnsignal oder zur Verteidigung."
       ]
@@ -92,7 +92,7 @@
       "gewicht": "about 12–15 t",
       "fundort": "Wyoming, USA",
       "text": [
-        "Diplodocus is among the longest dinosaurs known from complete skeletons. Its whip-like tail and long, horizontally held neck accounted for most of its length.",
+        "Diplodocus carnegii is among the longest dinosaurs known from complete skeletons. Its whip-like tail and long, horizontally held neck accounted for most of its length.",
         "Its peg-like teeth sat only at the front of its mouth, where they could strip leaves and fern fronds like a comb. It did little chewing. Stones in its stomach may have helped it digest its food.",
         "Some researchers have suggested that it could crack its tail at supersonic speed, perhaps as a warning or for defence."
       ]
@@ -100,7 +100,7 @@
   },
   {
     "id": "spinosaurus",
-    "name": "Spinosaurus",
+    "name": "Spinosaurus aegyptiacus",
     "zeit": "Kreide",
     "kost": "Fleischfresser",
     "lat": 31,
@@ -113,7 +113,7 @@
       "gewicht": "ca. 7 t",
       "fundort": "Kem-Kem-Region (Marokko)",
       "text": [
-        "Der Spinosaurus war wahrscheinlich länger als der Tyrannosaurus rex und trug ein bis zu 1,8 Meter hohes Rückensegel aus verlängerten Wirbelfortsätzen. Wozu es diente, ist umstritten – Schaustück, Wärmeregulator oder beides.",
+        "Spinosaurus aegyptiacus war wahrscheinlich länger als der Tyrannosaurus rex und trug ein bis zu 1,8 Meter hohes Rückensegel aus verlängerten Wirbelfortsätzen. Wozu es diente, ist umstritten – Schaustück, Wärmeregulator oder beides.",
         "Vieles an seinem Körperbau deutet auf ein Leben am und im Wasser hin: ein langes, krokodilartiges Maul, kegelförmige Zähne für glitschige Beute und dichte Knochen, wie man sie von tauchenden Tieren kennt. Er gilt als der erste bekannte weitgehend wasserlebende Dinosaurier.",
         "Das Originalskelett wurde 1944 bei einem Bombenangriff auf München zerstört – erst neue Funde in Marokko ab 2014 haben unser Bild dieses ungewöhnlichen Räubers grundlegend verändert."
       ]
@@ -125,7 +125,7 @@
       "gewicht": "about 7 t",
       "fundort": "Kem Kem region, Morocco",
       "text": [
-        "Spinosaurus was probably longer than Tyrannosaurus rex. Elongated spines on its vertebrae supported a sail up to 1.8 metres tall. Whether it was used for display, to regulate body temperature or both is still debated.",
+        "Spinosaurus aegyptiacus was probably longer than Tyrannosaurus rex. Elongated spines on its vertebrae supported a sail up to 1.8 metres tall. Whether it was used for display, to regulate body temperature or both is still debated.",
         "Several features suggest a life in and around water. It had long, crocodile-like jaws, conical teeth suited to gripping slippery prey and dense bones like those of diving animals. It has been described as the first known largely aquatic dinosaur.",
         "The original skeleton was destroyed in an air raid on Munich in 1944. Discoveries in Morocco from 2014 onwards radically changed our picture of this unusual predator."
       ]
@@ -133,7 +133,7 @@
   },
   {
     "id": "utahraptor",
-    "name": "Utahraptor",
+    "name": "Utahraptor ostrommaysi",
     "zeit": "Kreide",
     "kost": "Fleischfresser",
     "lat": 38.5,
@@ -146,9 +146,9 @@
       "gewicht": "ca. 300–500 kg",
       "fundort": "Cedar-Mountain-Formation, Utah (USA)",
       "text": [
-        "Der Utahraptor ist der größte bekannte Dromaeosauride – jene Familie schneller, gefiederter Räuber, zu der auch der viel kleinere Velociraptor zählt. Mit seinem massigen, kräftigen Körperbau war er eher ein Hinterhalt-Jäger als ein Langstreckenläufer und konnte es mit deutlich größerer Beute wie Iguanodontiern oder gepanzerten Ankylosauriern aufnehmen.",
+        "Utahraptor ostrommaysi ist der größte bekannte Dromaeosauride – jene Familie schneller, gefiederter Räuber, zu der auch der viel kleinere Velociraptor zählt. Mit seinem massigen, kräftigen Körperbau war er eher ein Hinterhalt-Jäger als ein Langstreckenläufer und konnte es mit deutlich größerer Beute wie Iguanodontiern oder gepanzerten Ankylosauriern aufnehmen.",
         "Seine wichtigste Waffe trug er an der zweiten Zehe: eine sichelförmige Kralle von etwa 24 Zentimetern Länge, die er beim Laufen angehoben hielt. Kräftige Griffpolster an den Zehenknochen deuten darauf hin, dass er sie mit erheblicher Kraft einsetzen konnte.",
-        "2001 entdeckte man in der Nähe von Moab einen neun Tonnen schweren Sandsteinblock mit den Überresten von mindestens sieben Tieren – von einem ausgewachsenen Exemplar bis zu einem frisch geschlüpften Jungtier. Vermutlich handelt es sich um eine natürliche Falle, in der mehrere Utahraptoren gemeinsam mit ihrer Beute stecken blieben."
+        "2001 entdeckte man in der Nähe von Moab einen neun Tonnen schweren Sandsteinblock mit den Überresten von mindestens sieben Tieren – von einem ausgewachsenen Exemplar bis zu einem frisch geschlüpften Jungtier. Vermutlich handelt es sich um eine natürliche Falle, in der mehrere Tiere gemeinsam mit ihrer Beute stecken blieben."
       ]
     },
     "en": {
@@ -158,9 +158,9 @@
       "gewicht": "about 300–500 kg",
       "fundort": "Cedar Mountain Formation, Utah, USA",
       "text": [
-        "Utahraptor is the largest known dromaeosaurid, a family of agile, feathered predators that includes the much smaller Velociraptor. Its heavy, powerful build was better suited to ambush than to a long chase. It could tackle much larger prey such as iguanodontians or armoured ankylosaurs.",
+        "Utahraptor ostrommaysi is the largest known dromaeosaurid, a family of agile, feathered predators that includes the much smaller Velociraptor. Its heavy, powerful build was better suited to ambush than to a long chase. It could tackle much larger prey such as iguanodontians or armoured ankylosaurs.",
         "On its second toe it carried a sickle-shaped claw about 24 centimetres long, held clear of the ground as it walked. Prominent gripping surfaces on the toe bones suggest it could exert considerable force with this claw.",
-        "In 2001, near Moab, researchers discovered a nine-tonne block of sandstone containing the remains of at least seven individuals, from an adult to a hatchling. Several Utahraptor may have become stuck in a natural trap along with their prey."
+        "In 2001, near Moab, researchers discovered a nine-tonne block of sandstone containing the remains of at least seven individuals, from an adult to a hatchling. Several individuals may have become stuck in a natural trap along with their prey."
       ]
     }
   },
@@ -179,7 +179,7 @@
       "gewicht": "ca. 1,4 t",
       "fundort": "Yixian-Formation, Liaoning (China)",
       "text": [
-        "Der Yutyrannus ist der größte bekannte Dinosaurier, von dem direkte Federspuren erhalten sind – rund vierzigmal schwerer als alle zuvor bekannten gefiederten Dinosaurier. Als früher Verwandter der Tyrannosaurier lebte er rund 60 Millionen Jahre vor seinem berühmten Cousin T. rex.",
+        "Yutyrannus huali ist der größte bekannte Dinosaurier, von dem direkte Federspuren erhalten sind – rund vierzigmal schwerer als alle zuvor bekannten gefiederten Dinosaurier. Als früher Verwandter der Tyrannosaurier lebte er rund 60 Millionen Jahre vor seinem berühmten Cousin Tyrannosaurus rex.",
         "Sein Körper war mit bis zu 20 Zentimeter langen, fadenartigen Federn bedeckt – vermutlich eher zur Wärmedämmung als zum Fliegen, da auch seine nächsten Verwandten flugunfähig waren. Auf der Schnauze trug er zudem eine wellenartige Knochenleiste, die wohl der Zurschaustellung diente.",
         "Drei nahezu vollständige Skelette wurden in der Yixian-Formation in der chinesischen Provinz Liaoning geborgen – einer Fundstätte, die für ihre außergewöhnlich gut erhaltenen gefiederten Dinosaurier und Urvögel berühmt ist."
       ]
@@ -191,7 +191,7 @@
       "gewicht": "about 1.4 t",
       "fundort": "Yixian Formation, Liaoning, China",
       "text": [
-        "Yutyrannus is the largest dinosaur for which direct traces of feathers survive. It was about forty times as heavy as any feathered dinosaur known before its discovery. An early relative of the tyrannosaurs, it lived about 60 million years before its famous cousin T. rex.",
+        "Yutyrannus huali is the largest dinosaur for which direct traces of feathers survive. It was about forty times as heavy as any feathered dinosaur known before its discovery. An early relative of the tyrannosaurs, it lived about 60 million years before its famous cousin Tyrannosaurus rex.",
         "Filament-like feathers up to 20 centimetres long covered its body. They probably provided insulation. Its closest relatives were also flightless. A wavy bony ridge on its snout may have served for display.",
         "Three nearly complete skeletons were recovered from the Yixian Formation in Liaoning Province, China, famous for its exceptionally well-preserved feathered dinosaurs and early birds."
       ]
@@ -222,7 +222,7 @@
       "gewicht": "nicht sicher bestimmt",
       "fundort": "Mahajanga-Becken / Maevarano-Formation, Nordwest-Madagaskar (schematische Fundregion)",
       "text": [
-        "Majungasaurus war ein Abelisaurier. Fossilien einschließlich Schädeln und ergänzenden Teilskeletten ergeben ein vergleichsweise umfassendes Skelettbild.",
+        "Majungasaurus crenatissimus war ein Abelisaurier. Fossilien einschließlich Schädeln und ergänzenden Teilskeletten ergeben ein vergleichsweise umfassendes Skelettbild.",
         "Der robuste, skulpturierte Schädel trug einen niedrigen mittigen Stirnfortsatz; eine hohe Hornspitze ist daraus nicht gesichert.",
         "Die Maevarano-Formation entstand in einer stark saisonalen Flussauenlandschaft. Hautfarben und Weichteile des Bildes sind Rekonstruktion."
       ]
@@ -234,7 +234,7 @@
       "gewicht": "uncertain",
       "fundort": "Mahajanga Basin, Maevarano Formation, north-western Madagascar (approximate location)",
       "text": [
-        "Majungasaurus was an abelisaurid. Skulls and several partial skeletons together give us a relatively complete picture of its skeleton.",
+        "Majungasaurus crenatissimus was an abelisaurid. Skulls and several partial skeletons together give us a relatively complete picture of its skeleton.",
         "Its stout, sculptured skull bore a low projection in the middle of the forehead. The bones alone do not establish that it had a tall, pointed horn.",
         "The Maevarano Formation was deposited on a floodplain with pronounced seasons. The colours and soft tissues shown here are a reconstruction."
       ]
@@ -263,7 +263,7 @@
       "fundort": "Nemegt-Formation, südliche Gobi, Mongolei (schematische Fundregion)",
       "text": [
         "1965 waren zunächst fast nur 2,4 m lange Vordergliedmaßen bekannt; 2006 und 2009 folgten weitere Skelette.",
-        "Deinocheirus hatte eine breite Schnauze, hohe Rückenwirbelfortsätze und relativ kurze Hinterbeine – kein spezialisierter Schnellläufer.",
+        "Deinocheirus mirificus hatte eine breite Schnauze, hohe Rückenwirbelfortsätze und relativ kurze Hinterbeine – kein spezialisierter Schnellläufer.",
         "Fischreste und mehr als 1000 Magensteine stützen die Interpretation als Allesfresser feuchter Lebensräume. Federkleid und Farbgebung im Bild sind künstlerisch."
       ]
     },
@@ -274,8 +274,8 @@
       "gewicht": "estimated at 6.4 t",
       "fundort": "Nemegt Formation, southern Gobi, Mongolia (approximate location)",
       "text": [
-        "When Deinocheirus was discovered in 1965, it was known almost entirely from forelimbs 2.4 metres long. More skeletons came to light in 2006 and 2009.",
-        "Deinocheirus had a broad snout, tall spines on its back vertebrae and relatively short hind legs. It was poorly suited to fast running.",
+        "When Deinocheirus mirificus was discovered in 1965, it was known almost entirely from forelimbs 2.4 metres long. More skeletons came to light in 2006 and 2009.",
+        "Deinocheirus mirificus had a broad snout, tall spines on its back vertebrae and relatively short hind legs. It was poorly suited to fast running.",
         "Fish remains and more than 1,000 stomach stones support the idea that it was an omnivore living in wetlands. The feathers and colours shown here are the artist’s interpretation."
       ]
     }
@@ -302,7 +302,7 @@
       "gewicht": "nicht sicher bestimmt",
       "fundort": "Nemegt-Region, Mongolei (schematische Fundregion)",
       "text": [
-        "Therizinosaurus war ein großer zweibeiniger Theropode mit drei Fingern und extrem verlängerten Handklauen.",
+        "Therizinosaurus cheloniformis war ein großer zweibeiniger Theropode mit drei Fingern und extrem verlängerten Handklauen.",
         "Die knöchernen Klauen waren etwa 50 cm lang. Funktionen wie Heranziehen von Vegetation oder Imponieren sind Hypothesen, nicht bewiesene Waffen.",
         "Bekannt sind nur Arm-, Bein- und Rippenmaterial; Körperform und Federkleid sind aus Verwandtschaft rekonstruiert. Das Bild zeigt daher kein vollständig fossil belegtes Äußeres."
       ]
@@ -314,7 +314,7 @@
       "gewicht": "uncertain",
       "fundort": "Nemegt region, Mongolia (approximate location)",
       "text": [
-        "Therizinosaurus was a large, two-legged theropod with three fingers and exceptionally long claws on its hands.",
+        "Therizinosaurus cheloniformis was a large, two-legged theropod with three fingers and exceptionally long claws on its hands.",
         "The bony claws were about 50 centimetres long. Pulling vegetation within reach and display are possible uses. Their use as weapons has not been demonstrated.",
         "Only parts of the arms, legs and ribs are known. The body shape and plumage in the illustration are inferred from related species. Fossils do not establish every aspect of its appearance."
       ]
@@ -349,7 +349,7 @@
       "gewicht": "rund 6,2 t (3D-Schätzung)",
       "fundort": "Antlers-Formation, Atoka County, Oklahoma, USA (ungefähre Lage)",
       "text": [
-        "Acrocanthosaurus lebte vor etwa 115 bis 110 Millionen Jahren im heutigen Süden der USA und ernährte sich von Fleisch.[1] Seinen Namen verdankt er den ungewöhnlich hohen Knochenfortsätzen an seinen Hals- und Rückenwirbeln.[1][2]",
+        "Acrocanthosaurus atokensis lebte vor etwa 115 bis 110 Millionen Jahren im heutigen Süden der USA und ernährte sich von Fleisch.[1] Seinen Namen verdankt er den ungewöhnlich hohen Knochenfortsätzen an seinen Hals- und Rückenwirbeln.[1][2]",
         "Als Stovall und Langston die Art 1950 beschrieben, kannten sie zwei Teilskelette aus der Antlers-Formation in Atoka County, Oklahoma.[2] In McCurtain County fand sich später ein Skelett mit fast vollständigem Schädel.[2]",
         "Für das Tier aus McCurtain County rekonstruierten Forschende eine Länge von etwa 11,5 Metern.[2] Ein anderes Team legte am Computer unterschiedlich viel Weichgewebe um einen Laserscan des Skeletts.[3] Für seine bevorzugte Rekonstruktion errechnete es rund 6,2 Tonnen.[3]"
       ]
@@ -361,7 +361,7 @@
       "gewicht": "about 6.2 tonnes (3D estimate)",
       "fundort": "Antlers Formation, Atoka County, Oklahoma, USA (approximate location)",
       "text": [
-        "Acrocanthosaurus was a meat-eater that lived in what is now the southern United States about 115 to 110 million years ago.[1] It owes its name to the unusually tall bony spines on the vertebrae of its neck and back.[1][2]",
+        "Acrocanthosaurus atokensis was a meat-eater that lived in what is now the southern United States about 115 to 110 million years ago.[1] It owes its name to the unusually tall bony spines on the vertebrae of its neck and back.[1][2]",
         "When Stovall and Langston described the species in 1950, they had two partial skeletons from the Antlers Formation in Atoka County, Oklahoma.[2] A later find in McCurtain County preserved a nearly complete skull.[2]",
         "Researchers estimated that the McCurtain County animal was about 11.5 metres long.[2] Another team used a laser scan of the skeleton to model how much soft tissue it might have carried.[3] Their preferred reconstruction weighed about 6.2 tonnes.[3]"
       ]
@@ -404,9 +404,9 @@
       "gewicht": "mehrere Tonnen (Schätzung)",
       "fundort": "Nemegt-Formation, Gobi, Mongolei (ungefähre Fundregion)",
       "text": [
-        "Winzige Rillen verraten, wer an einem riesigen Dinosaurier fraß. An zwei Bauchrippen von Deinocheirus aus der mongolischen Gobi fanden Forschende parallele Bissspuren. Ihre Form passt zu den gezähnten Kanten von Tarbosaurus-Zähnen. Tarbosaurus ist damit der wahrscheinlichste Verursacher. Wie Deinocheirus starb, bleibt offen.[1]",
+        "Winzige Rillen verraten, wer an einem riesigen Dinosaurier fraß. An zwei Bauchrippen von Deinocheirus mirificus aus der mongolischen Gobi fanden Forschende parallele Bissspuren. Ihre Form passt zu den gezähnten Schneidkanten der Zähne von Tarbosaurus bataar. Er ist damit der wahrscheinlichste Verursacher. Wie Deinocheirus mirificus starb, bleibt offen.[1]",
         "Tarbosaurus bataar war ein enger Verwandter von Tyrannosaurus rex. Sein Schädel war seitlich gesehen hoch gebaut und verbreiterte sich am Hinterkopf weniger abrupt. Die Vorderarme waren sehr kurz und trugen pro Hand zwei funktionsfähige Finger mit je einer Kralle.[2][3]",
-        "In der späten Kreidezeit lebte Tarbosaurus im heutigen Zentralasien. Aus der Nemegt-Formation in der südlichen Mongolei stammen zahlreiche Funde. Für große Tiere werden etwa zehn bis zwölf Meter Körperlänge angegeben. Das Gewicht hing vom einzelnen Tier und von der Schätzmethode ab.[2][4][5]",
+        "In der späten Kreidezeit lebte Tarbosaurus bataar im heutigen Zentralasien. Aus der Nemegt-Formation in der südlichen Mongolei stammen zahlreiche Funde. Für große Tiere werden etwa zehn bis zwölf Meter Körperlänge angegeben. Das Gewicht hing vom einzelnen Tier und von der Schätzmethode ab.[2][4][5]",
         "Fossile Hautabdrücke belegen kleine Schuppen an einzelnen Körperpartien. Die Ganzkörperansicht und das Kopfporträt sind KI-gestützte Rekonstruktionen. Das Farbmuster und die genaue Form der Weichteile sind gestalterische Annahmen.[5]"
       ]
     },
@@ -417,9 +417,9 @@
       "gewicht": "several tonnes (estimate)",
       "fundort": "Nemegt Formation, Gobi Desert, Mongolia (approximate fossil region)",
       "text": [
-        "Tiny grooves offer a clue to what fed on a giant dinosaur. Researchers found parallel bite marks on two belly ribs of Deinocheirus from Mongolia’s Gobi Desert. Their shape matches the serrated edges of Tarbosaurus teeth, making it the most likely source of the marks. How Deinocheirus died remains unknown.[1]",
+        "Tiny grooves offer a clue to what fed on a giant dinosaur. Researchers found parallel bite marks on two belly ribs of Deinocheirus mirificus from Mongolia’s Gobi Desert. The marks match the serrations on the teeth of Tarbosaurus bataar, the most likely source of the bites. How Deinocheirus mirificus died remains unknown.[1]",
         "Tarbosaurus bataar was a close relative of Tyrannosaurus rex. Its skull was deep in side view and widened less abruptly at the back. Its forelimbs were very short, with two functional fingers on each hand, each bearing a claw.[2][3]",
-        "Tarbosaurus lived in what is now Central Asia during the Late Cretaceous. Many fossils come from the Nemegt Formation in southern Mongolia. Large individuals are estimated to have measured about ten to twelve metres long. Weight depended on the individual and on how it was estimated.[2][4][5]",
+        "Tarbosaurus bataar lived in what is now Central Asia during the Late Cretaceous. Many fossils come from the Nemegt Formation in southern Mongolia. Large individuals are estimated to have measured about ten to twelve metres long. Weight depended on the individual and on how it was estimated.[2][4][5]",
         "Fossil skin impressions preserve small scales from parts of the body. The full-body image and head portrait are AI-assisted reconstructions. The colour pattern and precise shape of the soft tissues are artistic interpretations.[5]"
       ]
     }
@@ -463,9 +463,9 @@
       "gewicht": "rund 1,6 t bei „Sophie“ (Schätzung)",
       "fundort": "Red Canyon Ranch bei Shell, Wyoming, USA (Morrison-Formation)",
       "text": [
-        "Wie viele Knochenplatten trug Stegosaurus? Beim fast vollständigen Skelett „Sophie“ aus Wyoming fanden Forschende 18 Platten und vier Schwanzstacheln.[1][2] Über dem Schwanzansatz klaffte eine Lücke. Dort saß vermutlich eine 19. Platte, die nach dem Tod des Tieres verloren ging.[1]",
+        "Wie viele Knochenplatten trug Stegosaurus stenops? Beim fast vollständigen Skelett „Sophie“ aus Wyoming fanden Forschende 18 Platten und vier Schwanzstacheln.[1][2] Über dem Schwanzansatz klaffte eine Lücke. Dort saß vermutlich eine 19. Platte, die nach dem Tod des Tieres verloren ging.[1]",
         "Stegosaurus stenops lebte im späten Jura vor rund 150 Millionen Jahren.[1][2] Das Skelett von „Sophie“ im Londoner Natural History Museum ist 5,6 Meter lang.[2] Mit einem 3D-Modell schätzten Forschende das Gewicht dieses jungen erwachsenen Tieres auf rund 1,6 Tonnen.[1][3]",
-        "Der Name Stegosaurus bedeutet „Dachechse“.[4] Die Zähne dieses Pflanzenfressers waren etwa so groß wie der Nagel eines kleinen Fingers.[5] Wie kräftig das Tier zubeißen konnte, berechneten Forschende anhand von CT-Aufnahmen des Schädels. Demnach konnte Stegosaurus wohl auch zähe Pflanzen wie Palmfarne fressen.[5]",
+        "Der Gattungsname bedeutet „Dachechse“.[4] Die Zähne dieses Pflanzenfressers waren etwa so groß wie der Nagel eines kleinen Fingers.[5] Wie kräftig das Tier zubeißen konnte, berechneten Forschende anhand von CT-Aufnahmen des Schädels. Demnach konnte Stegosaurus stenops wohl auch zähe Pflanzen wie Palmfarne fressen.[5]",
         "Das Bild ist eine KI-gestützte Rekonstruktion für Fossilium. Die Farben von Haut und Platten sind künstlerisch gewählt."
       ]
     },
@@ -476,9 +476,9 @@
       "gewicht": "about 1.6 tonnes for Sophie (estimate)",
       "fundort": "Red Canyon Ranch near Shell, Wyoming, USA (Morrison Formation)",
       "text": [
-        "How many bony plates did Stegosaurus have? Researchers found 18 plates and four tail spikes with Sophie, a nearly complete skeleton from Wyoming.[1][2] A gap above the base of the tail suggests that a 19th plate came loose after the animal died and was lost.[1]",
+        "How many bony plates did Stegosaurus stenops have? Researchers found 18 plates and four tail spikes with Sophie, a nearly complete skeleton from Wyoming.[1][2] A gap above the base of the tail suggests that a 19th plate came loose after the animal died and was lost.[1]",
         "Stegosaurus stenops lived in the Late Jurassic, about 150 million years ago.[1][2] Sophie’s mounted skeleton at London’s Natural History Museum measures 5.6 metres in length.[2] Using a 3D model of the skeleton, researchers estimated that this young adult weighed about 1.6 tonnes.[1][3]",
-        "The name Stegosaurus means “roof lizard”.[4] This plant-eater’s teeth were about the size of the nail on your little finger.[5] Researchers used CT scans of the skull to estimate the force of its bite. They found that Stegosaurus could probably tackle tough plants such as cycads.[5]",
+        "The genus name means “roof lizard”.[4] This plant-eater’s teeth were about the size of the nail on your little finger.[5] Researchers used CT scans of the skull to estimate the force of its bite. They found that Stegosaurus stenops could probably tackle tough plants such as cycads.[5]",
         "This image is an AI-assisted reconstruction created for Fossilium. The colours of the skin and plates are artistic choices."
       ]
     }
@@ -512,9 +512,9 @@
       "gewicht": "je nach Schätzung 29–47 t",
       "fundort": "Riggs Hill bei Grand Junction, Colorado, USA (Morrison-Formation)",
       "text": [
-        "Schon der Oberarmknochen von Brachiosaurus war gut zwei Meter lang.[1] Seinen auffallend langen Vorderbeinen verdankt er den Namen „Armechse“. Sie hoben die Schultern weit über die Hüften. Mit seinem langen Hals erreichte dieser Pflanzenfresser so auch Zweige hoch in den Baumkronen.[2]",
+        "Schon der Oberarmknochen von Brachiosaurus altithorax war gut zwei Meter lang.[1] Seinen auffallend langen Vorderbeinen verdankt er den Namen „Armechse“. Sie hoben die Schultern weit über die Hüften. Mit seinem langen Hals erreichte dieser Pflanzenfresser so auch Zweige hoch in den Baumkronen.[2]",
         "Im Jahr 1900 grub das Team von Elmer Riggs in Colorado ein Teilskelett aus. Der Hügel, an dem es lag, heißt heute Riggs Hill.[1][3] Ausgerechnet der Hals und der Kopf fehlten bei diesem Fund. Um die Lücken zu füllen, ziehen Forschende auch Fossilien des afrikanischen Verwandten Giraffatitan heran.[1][2]",
-        "Wie schwer war der rund 22 Meter lange Riese? Das hängt unter anderem davon ab, wie breit man seinen Brustkorb rekonstruiert. Michael Taylor errechnete für das Tier aus Colorado knapp 29 Tonnen. Das Londoner Natural History Museum nennt für Brachiosaurus fast 47 Tonnen.[1][2]",
+        "Wie schwer war der rund 22 Meter lange Riese? Das hängt unter anderem davon ab, wie breit man seinen Brustkorb rekonstruiert. Michael Taylor errechnete für das Tier aus Colorado knapp 29 Tonnen. Das Londoner Natural History Museum nennt für Brachiosaurus altithorax fast 47 Tonnen.[1][2]",
         "Beide Bilder sind KI-gestützte Rekonstruktionen für Fossilium. Hautfarbe und Muster sind künstlerisch gewählt."
       ]
     },
@@ -525,9 +525,9 @@
       "gewicht": "estimates vary from 29 to 47 t",
       "fundort": "Riggs Hill near Grand Junction, Colorado, USA (Morrison Formation)",
       "text": [
-        "The upper arm bone of Brachiosaurus alone measured just over two metres.[1] Its unusually long front legs gave this dinosaur its name, “arm lizard”. They raised its shoulders well above its hips. With its long neck, this plant-eater could reach branches high in the treetops.[2]",
+        "The upper arm bone of Brachiosaurus altithorax alone measured just over two metres.[1] Its unusually long front legs gave this dinosaur its name, “arm lizard”. They raised its shoulders well above its hips. With its long neck, this plant-eater could reach branches high in the treetops.[2]",
         "In 1900, Elmer Riggs and his team dug up a partial skeleton in Colorado. The hill where they found it is now called Riggs Hill.[1][3] The neck and head were missing from the find. To fill in the gaps, researchers also study fossils of its African relative Giraffatitan.[1][2]",
-        "How much did this 22-metre giant weigh? The answer depends in part on how wide researchers think its ribcage was. Michael Taylor estimated that the Colorado animal weighed nearly 29 tonnes. London’s Natural History Museum puts the weight of Brachiosaurus at almost 47 tonnes.[1][2]",
+        "How much did this 22-metre giant weigh? The answer depends in part on how wide researchers think its ribcage was. Michael Taylor estimated that the Colorado animal weighed nearly 29 tonnes. London’s Natural History Museum puts the weight of Brachiosaurus altithorax at almost 47 tonnes.[1][2]",
         "Both images are AI-assisted reconstructions created for Fossilium. The skin colours and markings are artistic choices."
       ]
     }
@@ -561,10 +561,10 @@
       "gewicht": "etwa 70 t (Schätzung)",
       "fundort": "Las Overas bei Plaza Huincul, Neuquén, Argentinien (ungefähre Fundregion)",
       "text": [
-        "Wie hoch war ein einziger Rückenwirbel von Argentinosaurus? José Bonaparte und Rodolfo Coria kamen auf 1,59 Meter. Weil der untere Teil des Wirbels fehlte, rekonstruierten sie ihn anhand anderer Wirbel desselben Tieres.[1]",
+        "Wie hoch war ein einziger Rückenwirbel von Argentinosaurus huinculensis? José Bonaparte und Rodolfo Coria kamen auf 1,59 Meter. Weil der untere Teil des Wirbels fehlte, rekonstruierten sie ihn anhand anderer Wirbel desselben Tieres.[1]",
         "Guillermo Heredia meldete den Fund auf der Farm Las Overas in Patagonien. Dort, rund acht Kilometer östlich von Plaza Huincul, bargen die Forschenden unter anderem Teile von sechs Rückenwirbeln, des Kreuzbeins und einer Rippe. Der Artname huinculensis erinnert an die nahe gelegene Stadt.[1]",
-        "Argentinosaurus gehörte zu den Titanosauriern und fraß Pflanzen. Er zählt zu den größten bekannten Landtieren. Wie lang und schwer er war, lässt sich wegen der wenigen erhaltenen Knochen nur schätzen. Die Museen in La Plata und London gehen von etwa 35 Metern und 70 Tonnen aus.[2][3]",
-        "Ein Schädel von Argentinosaurus ist bislang unbekannt.[2] Die Kopfform in diesen KI-gestützten Rekonstruktionen für Fossilium ist daher eine Annäherung. Hautfarbe und Zeichnung sind künstlerisch gewählt."
+        "Argentinosaurus huinculensis gehörte zu den Titanosauriern und fraß Pflanzen. Er zählt zu den größten bekannten Landtieren. Wie lang und schwer er war, lässt sich wegen der wenigen erhaltenen Knochen nur schätzen. Die Museen in La Plata und London gehen von etwa 35 Metern und 70 Tonnen aus.[2][3]",
+        "Ein Schädel von Argentinosaurus huinculensis ist bislang unbekannt.[2] Die Kopfform in diesen KI-gestützten Rekonstruktionen für Fossilium ist daher eine Annäherung. Hautfarbe und Zeichnung sind künstlerisch gewählt."
       ]
     },
     "en": {
@@ -574,10 +574,10 @@
       "gewicht": "about 70 tonnes (estimate)",
       "fundort": "Las Overas near Plaza Huincul, Neuquén, Argentina (approximate area)",
       "text": [
-        "How tall was a single back vertebra of Argentinosaurus? José Bonaparte and Rodolfo Coria put its height at 1.59 metres. The lower part was missing, so they reconstructed it by comparing it with other vertebrae from the same animal.[1]",
+        "How tall was a single back vertebra of Argentinosaurus huinculensis? José Bonaparte and Rodolfo Coria put its height at 1.59 metres. The lower part was missing, so they reconstructed it by comparing it with other vertebrae from the same animal.[1]",
         "Guillermo Heredia reported the find on the Las Overas ranch in Patagonia. There, about eight kilometres east of Plaza Huincul, researchers recovered parts of six back vertebrae, the sacrum and a rib, among other bones. The species name huinculensis honours the nearby town.[1]",
-        "Argentinosaurus was a plant-eating titanosaur and one of the largest land animals known. With so few bones to go on, researchers can only estimate its size. The natural history museums in La Plata and London put its length at about 35 metres and its weight at about 70 tonnes.[2][3]",
-        "No skull of Argentinosaurus has yet been found.[2] The shape of the head in these AI-assisted reconstructions for Fossilium is therefore an approximation. The skin colours and markings are artistic choices."
+        "Argentinosaurus huinculensis was a plant-eating titanosaur and one of the largest land animals known. With so few bones to go on, researchers can only estimate its size. The natural history museums in La Plata and London put its length at about 35 metres and its weight at about 70 tonnes.[2][3]",
+        "No skull of Argentinosaurus huinculensis has yet been found.[2] The shape of the head in these AI-assisted reconstructions for Fossilium is therefore an approximation. The skin colours and markings are artistic choices."
       ]
     }
   }

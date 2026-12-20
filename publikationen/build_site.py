@@ -23,8 +23,13 @@ def home(lang):
     ui = {key: entry[lang] for key,entry in messages.items()}
     data = []
     terms = {messages[k]["de"]: ui[k] for k in ("triassic","jurassic","cretaceous","meat","plants","both")}
+    catalog = load("locales/dinodex.json")
+    for d in catalog:
+        name = d.get("name")
+        if not isinstance(name, str) or not re.fullmatch(r"[A-Z][a-z]+ [a-z]+", name):
+            raise ValueError(f'Expected a full scientific name (Genus species) for {d["id"]}: {name!r}')
     # One order for cards, filters, map locations and profile navigation in both languages.
-    for d in sorted(load("locales/dinodex.json"), key=lambda entry: entry["name"].casefold()):
+    for d in sorted(catalog, key=lambda entry: entry["name"].casefold()):
         values = d[lang]
         if values.keys() != d["de"].keys() or len(values["text"]) != len(d["de"]["text"]):
             raise ValueError(f'Incomplete profile {d["id"]}')
@@ -38,6 +43,7 @@ def home(lang):
     ui.update(dinos=dump(data).strip().replace("<", r"\u003c"),
               locale=lang, head=languages.head(lang), switch=languages.switch(lang), legalLink=languages.legal_link(lang),
               assetRoot="/" if lang == "en" else "", dinoTotal=str(len(data)),
+              dailyName=next(d["name"] for d in data if d["id"] == "triceratops"),
               newsRoot=r"en\/" if lang=="en" else "")
     template = (ROOT / "locales/home.html.in").read_text("utf-8")
     return re.sub(r"@@(\w+)@@", lambda m: ui[m[1]], template)
