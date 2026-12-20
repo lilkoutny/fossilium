@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-19T10:27:32.440007+00:00",
+  "updated": "2026-12-20T10:34:24.222879+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "8cbc5e7f2766ed418664ef3f52e3d36c",
+      "url": "https://www.sciencedaily.com/releases/2026/10/261030002922.htm",
+      "title": "Wie Krokodile den Dinosaurier-Asteroiden überlebten",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-20T10:34:24.220535+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "9491b3869fc35e738bc33bd6b9de2f84",
+      "url": "https://doi.org/10.1093/zoolinnean/zlag198",
+      "title": "Ältestes bekanntes Archosaurier-Schlüpfling-Fossil belegt ungewöhnliche Entwicklungsabfolge",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-20T10:34:22.819490+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "7eddf31ebfc913e5167162841e1d9475",
       "url": "https://phys.org/news/2026-10-fossils-brickworks-reveal-dinosaur-species.html",
@@ -745,19 +771,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-12-01T19:19:00.454649+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "8cbc5e7f2766ed418664ef3f52e3d36c",
-      "url": "https://www.sciencedaily.com/releases/2026/10/261030002922.htm",
-      "title": "Wie Krokodile den Dinosaurier-Asteroiden überlebten",
-      "state": "blocked",
-      "stage": "research",
-      "reason": "api_not_enabled",
-      "updated": "2026-12-01T19:17:08.239434+00:00",
       "sources": [],
       "score": null,
       "script": null,
