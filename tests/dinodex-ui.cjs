@@ -13,7 +13,6 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   assert.deepEqual(dinos.map(d=>d.id),catalog.map(d=>d.id));
   assert.equal(await page.locator('#markerEbene .marker').count(),catalog.length);
   assert.equal(await page.locator('#raster .karte-dino').count(),catalog.length);
-  await page.locator('#raster img').evaluateAll(imgs=>Promise.all(imgs.map(i=>i.decode())));
   // A single, lazy preview must leave the image button and its original zoom target intact.
   assert.equal(await page.locator('video.dino-video').count(),0);
   async function checkPreview(button){
@@ -31,8 +30,15 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   for(const d of dinos){
    const overview=page.locator('#raster .bild-oeffner[data-dino="'+d.id+'"]');
    assert.equal(await overview.getAttribute('aria-label'),'Artikel öffnen: '+d.name);
+   // Scroll each lazy thumbnail into view before asking the browser to decode it.
+   await overview.scrollIntoViewIfNeeded();
+   const thumb=overview.locator('img');
+   await thumb.waitFor({state:'visible'});
+   await thumb.evaluate(img=>img.decode());
+   assert.equal(await thumb.evaluate(img=>img.naturalWidth>0),true);
    if(d.id==='stegosaurus') await checkPreview(overview);
    if(d.id==='diplodocus'){
+    assert.equal(await overview.locator('img').getAttribute('loading'),'lazy');
     await overview.hover();
     await page.waitForFunction(()=>document.querySelector('#raster [data-dino="diplodocus"].zeigt-portraet'));
     assert.match(await overview.evaluate(el=>getComputedStyle(el,'::after').backgroundImage),/bilder\/portraits\/diplodocus\.png/);

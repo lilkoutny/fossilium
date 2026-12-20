@@ -893,7 +893,7 @@ function bildHTML(d,zoom=false){
   const zoomLabel = d.kopfZoom ? "Kopf vergrößern" : "Großansicht öffnen";
   const portraitAttr=zoom?'':` data-portrait="${portrait}"`;
   return `<div class="bild-box"><button class="bild-oeffner${zoom?' detail-bild':''}" type="button" data-bild="${d.bild}"${portraitAttr}${originalAttr} data-bild-name="${d.name}" data-dino="${d.id}" aria-label="${zoom?zoomLabel:'Artikel öffnen'}: ${d.name}">
-    <img src="${d.bild}" alt="Künstlerische Rekonstruktion: ${d.name}"
+    <img ${zoom?'fetchpriority="high"':'loading="lazy"'} src="${d.bild}" alt="Künstlerische Rekonstruktion: ${d.name}"
          onerror="this.parentNode.classList.add('bild-fehlt');this.remove()">
     <div class="platzhalter">${platzhalterSVG}<span>Bild nicht verfügbar:<br><code>${d.bild}</code></span></div></button>
   </div>`;
@@ -1011,6 +1011,12 @@ function zeigeArtikel(id){
   stoppeHoverVideo();
   const d = DINOS.find(x=>x.id===id); if(!d) return;
   if(!document.getElementById("artikel").classList.contains("aktiv") && document.activeElement?.isConnected) artikelRueckTrigger=document.activeElement;
+  // Das Kopfdetail lädt beim Öffnen des Profils schon für den ersten Klick.
+  if (d.kopfZoom) {
+    const kopf = new Image();
+    kopf.fetchPriority = "high";
+    kopf.src = portraitFor(d);
+  }
   const art = document.getElementById("artikel");
   const index=DINOS.indexOf(d), prev=DINOS[(index-1+DINOS.length)%DINOS.length], next=DINOS[(index+1)%DINOS.length];
   const weiterKarte=(tier,label)=>`<a href="#artikel" onclick="zeigeArtikel('${tier.id}');return false"><img src="${tier.bild}" alt=""><span><small>${label}</small><strong>${tier.name}</strong></span><span class="pfeil" aria-hidden="true">›</span></a>`;
