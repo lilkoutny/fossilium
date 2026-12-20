@@ -530,5 +530,55 @@
         "Both images are AI-assisted reconstructions created for Fossilium. The skin colours and markings are artistic choices."
       ]
     }
+  },
+  {
+    "id": "argentinosaurus",
+    "name": "Argentinosaurus huinculensis",
+    "zeit": "Kreide",
+    "kost": "Pflanzenfresser",
+    "lat": -38.92,
+    "lon": -69.06,
+    "bild": "bilder/argentinosaurus.png",
+    "kopfZoom": true,
+    "quellen": [
+      [
+        "J. F. Bonaparte & R. A. Coria (1993) · Argentinosaurus huinculensis · Smithsonian Institution",
+        "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/Bonaparte%26amp%3BCoria_93.pdf"
+      ],
+      [
+        "Museo de La Plata · Dinosaurios y reptiles voladores de Argentina",
+        "https://www.museo.fcnym.unlp.edu.ar/frontend/media/25/1225/3f9101e96909e1dd7b6c058fe3b9c9ef.pdf#page=1"
+      ],
+      [
+        "Natural History Museum · Argentinosaurus",
+        "https://www.nhm.ac.uk/discover/dino-directory/argentinosaurus.html"
+      ]
+    ],
+    "de": {
+      "bedeutung": "„Echse aus Argentinien“",
+      "jahre": "vor 97–90 Mio. Jahren",
+      "laenge": "etwa 35 m (Schätzung)",
+      "gewicht": "etwa 70 t (Schätzung)",
+      "fundort": "Las Overas bei Plaza Huincul, Neuquén, Argentinien (ungefähre Fundregion)",
+      "text": [
+        "Wie hoch war ein einziger Rückenwirbel von Argentinosaurus? José Bonaparte und Rodolfo Coria kamen auf 1,59 Meter. Weil der untere Teil des Wirbels fehlte, rekonstruierten sie ihn anhand anderer Wirbel desselben Tieres.[1]",
+        "Guillermo Heredia meldete den Fund auf der Farm Las Overas in Patagonien. Dort, rund acht Kilometer östlich von Plaza Huincul, bargen die Forschenden unter anderem Teile von sechs Rückenwirbeln, des Kreuzbeins und einer Rippe. Der Artname huinculensis erinnert an die nahe gelegene Stadt.[1]",
+        "Argentinosaurus gehörte zu den Titanosauriern und fraß Pflanzen. Er zählt zu den größten bekannten Landtieren. Wie lang und schwer er war, lässt sich wegen der wenigen erhaltenen Knochen nur schätzen. Die Museen in La Plata und London gehen von etwa 35 Metern und 70 Tonnen aus.[2][3]",
+        "Ein Schädel von Argentinosaurus ist bislang unbekannt.[2] Die Kopfform in diesen KI-gestützten Rekonstruktionen für Fossilium ist daher eine Annäherung. Hautfarbe und Zeichnung sind künstlerisch gewählt."
+      ]
+    },
+    "en": {
+      "bedeutung": "“Lizard from Argentina”",
+      "jahre": "97–90 million years ago",
+      "laenge": "about 35 m (estimate)",
+      "gewicht": "about 70 tonnes (estimate)",
+      "fundort": "Las Overas near Plaza Huincul, Neuquén, Argentina (approximate area)",
+      "text": [
+        "How tall was a single back vertebra of Argentinosaurus? José Bonaparte and Rodolfo Coria put its height at 1.59 metres. The lower part was missing, so they reconstructed it by comparing it with other vertebrae from the same animal.[1]",
+        "Guillermo Heredia reported the find on the Las Overas ranch in Patagonia. There, about eight kilometres east of Plaza Huincul, researchers recovered parts of six back vertebrae, the sacrum and a rib, among other bones. The species name huinculensis honours the nearby town.[1]",
+        "Argentinosaurus was a plant-eating titanosaur and one of the largest land animals known. With so few bones to go on, researchers can only estimate its size. The natural history museums in La Plata and London put its length at about 35 metres and its weight at about 70 tonnes.[2][3]",
+        "No skull of Argentinosaurus has yet been found.[2] The shape of the head in these AI-assisted reconstructions for Fossilium is therefore an approximation. The skin colours and markings are artistic choices."
+      ]
+    }
   }
 ]

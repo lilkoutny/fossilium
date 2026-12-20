@@ -361,7 +361,7 @@
 
     <div class="karten-rahmen">
       <div class="karten-bild">
-        <div class="karten-meta"><span>Fossil site atlas</span><span id="fundortZaehler">13 discoveries</span></div>
+        <div class="karten-meta"><span>Fossil site atlas</span><span id="fundortZaehler">14 discoveries</span></div>
         <svg id="fundortKarte" viewBox="0 35 1000 390" role="group" aria-labelledby="kartenTitel kartenBeschreibung">
           <title id="kartenTitel">Dinosaur fossil sites</title>
           <desc id="kartenBeschreibung">World map with selectable fossil sites. The names alongside the map open the same profiles.</desc>
@@ -492,6 +492,41 @@ const DINOS = [
       "Acrocanthosaurus was a meat-eater that lived in what is now the southern United States about 115 to 110 million years ago.[1] It owes its name to the unusually tall bony spines on the vertebrae of its neck and back.[1][2]",
       "When Stovall and Langston described the species in 1950, they had two partial skeletons from the Antlers Formation in Atoka County, Oklahoma.[2] A later find in McCurtain County preserved a nearly complete skull.[2]",
       "Researchers estimated that the McCurtain County animal was about 11.5 metres long.[2] Another team used a laser scan of the skeleton to model how much soft tissue it might have carried.[3] Their preferred reconstruction weighed about 6.2 tonnes.[3]"
+    ]
+  },
+  {
+    "id": "argentinosaurus",
+    "name": "Argentinosaurus huinculensis",
+    "zeit": "Cretaceous",
+    "kost": "Herbivore",
+    "lat": -38.92,
+    "lon": -69.06,
+    "bild": "/bilder/argentinosaurus.png",
+    "kopfZoom": true,
+    "quellen": [
+      [
+        "J. F. Bonaparte & R. A. Coria (1993) · Argentinosaurus huinculensis · Smithsonian Institution",
+        "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/Bonaparte%26amp%3BCoria_93.pdf"
+      ],
+      [
+        "Museo de La Plata · Dinosaurios y reptiles voladores de Argentina",
+        "https://www.museo.fcnym.unlp.edu.ar/frontend/media/25/1225/3f9101e96909e1dd7b6c058fe3b9c9ef.pdf#page=1"
+      ],
+      [
+        "Natural History Museum · Argentinosaurus",
+        "https://www.nhm.ac.uk/discover/dino-directory/argentinosaurus.html"
+      ]
+    ],
+    "bedeutung": "“Lizard from Argentina”",
+    "jahre": "97–90 million years ago",
+    "laenge": "about 35 m (estimate)",
+    "gewicht": "about 70 tonnes (estimate)",
+    "fundort": "Las Overas near Plaza Huincul, Neuquén, Argentina (approximate area)",
+    "text": [
+      "How tall was a single back vertebra of Argentinosaurus? José Bonaparte and Rodolfo Coria put its height at 1.59 metres. The lower part was missing, so they reconstructed it by comparing it with other vertebrae from the same animal.[1]",
+      "Guillermo Heredia reported the find on the Las Overas ranch in Patagonia. There, about eight kilometres east of Plaza Huincul, researchers recovered parts of six back vertebrae, the sacrum and a rib, among other bones. The species name huinculensis honours the nearby town.[1]",
+      "Argentinosaurus was a plant-eating titanosaur and one of the largest land animals known. With so few bones to go on, researchers can only estimate its size. The natural history museums in La Plata and London put its length at about 35 metres and its weight at about 70 tonnes.[2][3]",
+      "No skull of Argentinosaurus has yet been found.[2] The shape of the head in these AI-assisted reconstructions for Fossilium is therefore an approximation. The skin colours and markings are artistic choices."
     ]
   },
   {
@@ -815,7 +850,7 @@ const DINOS = [
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",brachiosaurus:"/bilder/portraits/brachiosaurus.png",diplodocus:"/bilder/portraits/diplodocus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",spinosaurus:"/bilder/portraits/spinosaurus.png",tarbosaurus:"/bilder/portraits/tarbosaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",argentinosaurus:"/bilder/portraits/argentinosaurus.png",brachiosaurus:"/bilder/portraits/brachiosaurus.png",diplodocus:"/bilder/portraits/diplodocus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",spinosaurus:"/bilder/portraits/spinosaurus.png",tarbosaurus:"/bilder/portraits/tarbosaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
 const HOVER_VIDEOS = {stegosaurus:"/bilder/stegosaurus-loop.mp4"};
 let hoverVideo;
 const portraetLadungen = new Map();

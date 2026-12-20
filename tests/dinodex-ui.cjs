@@ -28,6 +28,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    await button.hover();
    await preview.waitFor();
   }
+  const headZoomIds=['argentinosaurus','brachiosaurus','diplodocus'];
   const portraitChecks=[];
   for(const d of dinos){
    const overview=page.locator('#raster .bild-oeffner[data-dino="'+d.id+'"]');
@@ -39,7 +40,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    await thumb.evaluate(img=>img.decode());
    assert.equal(await thumb.evaluate(img=>img.naturalWidth>0),true);
    if(d.id==='stegosaurus') await checkPreview(overview);
-   if(d.id==='diplodocus' || d.id==='brachiosaurus'){
+   if(headZoomIds.includes(d.id)){
     assert.equal(await overview.locator('img').getAttribute('loading'),'lazy');
     await overview.hover();
     await page.waitForFunction(id=>document.querySelector('#raster [data-dino="'+id+'"].zeigt-portraet'),d.id);
@@ -59,7 +60,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    if(d.id==='stegosaurus') await checkPreview(zoom);
    assert.equal(await zoom.locator('img').getAttribute('src'),d.bild);
    await zoom.click();await page.locator('#lightboxBild').evaluate(i=>i.decode());
-   if(d.id==='diplodocus' || d.id==='brachiosaurus'){
+   if(headZoomIds.includes(d.id)){
     const head=page.locator('#lightboxBild[src*="bilder/portraits/'+d.id+'.png"]');
     await head.waitFor();
     await head.evaluate(img=>img.decode());
@@ -88,7 +89,7 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   for(const width of [820,390,320]){
    await page.setViewportSize({width,height:900});
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
-   for(const id of ['yutyrannus','therizinosaurus','diplodocus','brachiosaurus']){
+   for(const id of ['yutyrannus','therizinosaurus',...headZoomIds]){
     await page.locator('#raster .bild-oeffner[data-dino="'+id+'"]').click();
     assert.equal(await page.locator('#lightbox').isVisible(),false);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
