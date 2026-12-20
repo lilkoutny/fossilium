@@ -265,6 +265,8 @@
     .artikel-fakt{padding:16px 14px}
     .artikel-hero{padding:8px;border-radius:14px}
     .artikel-hero .bild-box{height:300px}
+    .artikel-hero .bild-box:has([data-dino="diplodocus"]){height:auto;aspect-ratio:2.35}
+    .artikel-hero [data-dino="diplodocus"] img{padding:0}
     .artikel-zoomhinweis{font-size:11px}
     .artikel-weltpanel{padding:20px}
     .artikel-weiter{grid-template-columns:1fr}
@@ -504,7 +506,8 @@ const DINOS = [
     "kost": "Herbivore",
     "lat": 42,
     "lon": -106,
-    "bild": "/bilder/diplodocus.png",
+    "bild": "/bilder/diplodocus.png?v=7143-7733a0e5",
+    "kopfZoom": true,
     "bedeutung": "“Double beam”",
     "jahre": "154–152 million years ago",
     "laenge": "up to 27 m",
@@ -777,7 +780,7 @@ const DINOS = [
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",spinosaurus:"/bilder/portraits/spinosaurus.png",tarbosaurus:"/bilder/portraits/tarbosaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"/bilder/portraits/acrocanthosaurus.png",diplodocus:"/bilder/portraits/diplodocus.png",majungasaurus:"/bilder/portraits/majungasaurus.png",spinosaurus:"/bilder/portraits/spinosaurus.png",tarbosaurus:"/bilder/portraits/tarbosaurus.png",triceratops:"/bilder/portraits/triceratops.png",yutyrannus:"/bilder/portraits/yutyrannus.png",tyrannosaurus:"/bilder/portraits/tyrannosaurus.png?v=20261105"};
 const HOVER_VIDEOS = {stegosaurus:"/bilder/stegosaurus-loop.mp4"};
 let hoverVideo;
 const portraetLadungen = new Map();
@@ -885,9 +888,11 @@ function bildHover(flaeche,active){
 
 function bildHTML(d,zoom=false){
   const portrait=portraitFor(d);
-  const originalAttr = zoom && d.bildGross ? ` data-original="${d.bildGross}"` : "";
+  const grossbild = d.kopfZoom ? portrait : d.bildGross;
+  const originalAttr = zoom && grossbild ? ` data-original="${grossbild}"` : "";
+  const zoomLabel = d.kopfZoom ? "Zoom in on the head" : "Enlarge image";
   const portraitAttr=zoom?'':` data-portrait="${portrait}"`;
-  return `<div class="bild-box"><button class="bild-oeffner${zoom?' detail-bild':''}" type="button" data-bild="${d.bild}"${portraitAttr}${originalAttr} data-bild-name="${d.name}" data-dino="${d.id}" aria-label="${zoom?'Enlarge image':'Open profile'}: ${d.name}">
+  return `<div class="bild-box"><button class="bild-oeffner${zoom?' detail-bild':''}" type="button" data-bild="${d.bild}"${portraitAttr}${originalAttr} data-bild-name="${d.name}" data-dino="${d.id}" aria-label="${zoom?zoomLabel:'Open profile'}: ${d.name}">
     <img src="${d.bild}" alt="Artist’s reconstruction of ${d.name}"
          onerror="this.parentNode.classList.add('bild-fehlt');this.remove()">
     <div class="platzhalter">${platzhalterSVG}<span>Image unavailable<br><code>${d.bild}</code></span></div></button>
@@ -907,10 +912,16 @@ function oeffneBild(button){
   document.body.classList.add("lightbox-offen");
   document.getElementById("lightboxSchliessen").focus();
   if (original) {
-    // Die Vorschau bleibt sichtbar, bis das große Original geladen ist.
+    // Bei langsamer Verbindung bleibt das ganze Tier bis zum Laden der Großansicht sichtbar.
     const gross = new Image();
     gross.onload = () => {
-      if (!box.hidden && bild.getAttribute("src") === vorschau) bild.src = original;
+      if (box.hidden || bild.getAttribute("src") !== vorschau) return;
+      bild.src = original;
+      if (original === PORTRAITS[button.dataset.dino]) {
+        const titel = "Head of " + bildName;
+        bild.alt = titel;
+        document.getElementById("lightboxTitel").textContent = titel;
+      }
     };
     gross.src = original;
   }
@@ -1012,7 +1023,7 @@ function zeigeArtikel(id){
         <p class="bedeutung"><span>${d.bedeutung}</span><span class="zeit-band" style="background:${FARBEN[d.zeit]}">${d.zeit}</span></p>
       </div>
       <section class="artikel-hero" aria-label="Image of ${d.name}">
-        ${bildHTML(d,true)}<p class="artikel-zoomhinweis">Select the image to enlarge it</p>
+        ${bildHTML(d,true)}<p class="artikel-zoomhinweis">${d.kopfZoom?"Select the image for a close-up of the head":"Select the image to enlarge it"}</p>
       </section>
       <div class="artikel-fakten">
         <div class="artikel-fakt"><strong>Period</strong><span>${d.jahre}</span></div>

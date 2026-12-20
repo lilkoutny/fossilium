@@ -32,6 +32,13 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    const overview=page.locator('#raster .bild-oeffner[data-dino="'+d.id+'"]');
    assert.equal(await overview.getAttribute('aria-label'),'Artikel öffnen: '+d.name);
    if(d.id==='stegosaurus') await checkPreview(overview);
+   if(d.id==='diplodocus'){
+    await overview.hover();
+    await page.waitForFunction(()=>document.querySelector('#raster [data-dino="diplodocus"].zeigt-portraet'));
+    assert.match(await overview.evaluate(el=>getComputedStyle(el,'::after').backgroundImage),/bilder\/portraits\/diplodocus\.png/);
+    await page.mouse.move(2,2);
+    assert.equal(await overview.evaluate(el=>el.classList.contains('zeigt-portraet')),false);
+   }
    await overview.click();
    assert.equal((await page.locator('#artikel h1').innerText()).replace(/\s+/g,' ').trim(),d.name);
    assert.equal(await page.locator('#lightbox').isVisible(),false);
@@ -42,7 +49,14 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    assert.equal(await zoom.locator('img').evaluate(i=>getComputedStyle(i).objectFit),'contain');
    assert.equal(await page.locator('#artikel h1').evaluate(e=>e===document.activeElement),true);
    if(d.id==='stegosaurus') await checkPreview(zoom);
+   if(d.id==='diplodocus') assert.match(await zoom.locator('img').getAttribute('src'),/^bilder\/diplodocus\.png(?:\?|$)/);
    await zoom.click();await page.locator('#lightboxBild').evaluate(i=>i.decode());
+   if(d.id==='diplodocus'){
+    const head=page.locator('#lightboxBild[src*="bilder/portraits/diplodocus.png"]');
+    await head.waitFor();
+    await head.evaluate(img=>img.decode());
+    assert.equal(await head.getAttribute('alt'),'Kopf von Diplodocus');
+   }
    assert.equal(await page.locator('#lightbox').isVisible(),true);assert.match(await page.locator('#lightboxBild').getAttribute('src'),new RegExp(d.id));
    await page.keyboard.press('Tab');assert.equal(await page.locator('#lightboxSchliessen').evaluate(e=>e===document.activeElement),true);
    await page.keyboard.press('Escape');assert.equal(await zoom.evaluate(e=>e===document.activeElement),true);

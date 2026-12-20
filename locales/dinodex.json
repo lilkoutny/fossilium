@@ -72,7 +72,8 @@
     "kost": "Pflanzenfresser",
     "lat": 42,
     "lon": -106,
-    "bild": "bilder/diplodocus.png",
+    "bild": "bilder/diplodocus.png?v=7143-7733a0e5",
+    "kopfZoom": true,
     "de": {
       "bedeutung": "„Doppelbalken“",
       "jahre": "vor 154–152 Mio. Jahren",

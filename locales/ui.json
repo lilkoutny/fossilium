@@ -223,6 +223,18 @@
     "de": "Bild von ",
     "en": "Image of "
   },
+  "headZoom": {
+    "de": "Kopf vergrößern",
+    "en": "Zoom in on the head"
+  },
+  "headOf": {
+    "de": "Kopf von ",
+    "en": "Head of "
+  },
+  "headZoomHint": {
+    "de": "Bild auswählen, um den Kopf zu vergrößern",
+    "en": "Select the image for a close-up of the head"
+  },
   "zoomHint": {
     "de": "Bild anklicken für Großansicht",
     "en": "Select the image to enlarge it"
