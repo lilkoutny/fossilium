@@ -361,7 +361,7 @@
 
     <div class="karten-rahmen">
       <div class="karten-bild">
-        <div class="karten-meta"><span>Atlas der Fundorte</span><span id="fundortZaehler">12 Entdeckungen</span></div>
+        <div class="karten-meta"><span>Atlas der Fundorte</span><span id="fundortZaehler">13 Entdeckungen</span></div>
         <svg id="fundortKarte" viewBox="0 35 1000 390" role="group" aria-labelledby="kartenTitel kartenBeschreibung">
           <title id="kartenTitel">Die Fundorte der Dinosaurier</title>
           <desc id="kartenBeschreibung">Weltkarte mit auswählbaren Fundorten. Die Namen neben der Karte öffnen dieselben Artikel.</desc>
@@ -462,41 +462,96 @@
 // Profiles are edited in locales/dinodex.json.
 const DINOS = [
   {
-    "id": "tyrannosaurus",
-    "name": "Tyrannosaurus rex",
+    "id": "acrocanthosaurus",
+    "name": "Acrocanthosaurus atokensis",
     "zeit": "Kreide",
     "kost": "Fleischfresser",
-    "lat": 47,
-    "lon": -107,
-    "bild": "bilder/tyrannosaurus.png?v=20261105",
-    "bedeutung": "„Königsechse der Tyrannen“",
-    "jahre": "vor 68–66 Mio. Jahren",
-    "laenge": "bis 12,5 m",
-    "gewicht": "ca. 8 t",
-    "fundort": "Hell Creek, Montana (USA)",
+    "lat": 34.4,
+    "lon": -96.1,
+    "bild": "bilder/acrocanthosaurus.png",
+    "quellen": [
+      [
+        "Carpenter (2016) · Acrocanthosaurus Inside and Out",
+        "https://www.oupress.com/9780806156361/acrocanthosaurus-inside-and-out/"
+      ],
+      [
+        "Currie & Carpenter (2000) · Geodiversitas 22, 207–246",
+        "https://zenodo.org/records/4664675"
+      ],
+      [
+        "Bates et al. (2009) · PLOS ONE 4, e4532",
+        "https://doi.org/10.1371/journal.pone.0004532"
+      ]
+    ],
+    "bedeutung": "„Echse mit hohen Dornfortsätzen“",
+    "jahre": "vor etwa 115–110 Mio. Jahren",
+    "laenge": "etwa 11,5 m (Schätzung)",
+    "gewicht": "rund 6,2 t (3D-Schätzung)",
+    "fundort": "Antlers-Formation, Atoka County, Oklahoma, USA (ungefähre Lage)",
     "text": [
-      "Der Tyrannosaurus rex war einer der größten landlebenden Raubtiere aller Zeiten. Mit seinem massigen Schädel und bananengroßen Zähnen konnte er eine der stärksten Beißkräfte entwickeln, die je bei einem Landtier gemessen wurde – genug, um Knochen zu zermalmen.",
-      "Trotz seiner winzigen Arme war der T. rex kein plumper Riese: Analysen seiner Beinknochen deuten darauf hin, dass er sich zügig fortbewegen konnte. Ob er aktiv jagte oder auch Aas fraß, wird bis heute diskutiert – vermutlich tat er beides.",
-      "Die meisten Funde stammen aus der Hell-Creek-Formation im Westen Nordamerikas. Das berühmteste Skelett trägt den Spitznamen „Sue“ und ist zu über 90 Prozent erhalten."
+      "Acrocanthosaurus lebte vor etwa 115 bis 110 Millionen Jahren im heutigen Süden der USA und ernährte sich von Fleisch.[1] Seinen Namen verdankt er den ungewöhnlich hohen Knochenfortsätzen an seinen Hals- und Rückenwirbeln.[1][2]",
+      "Als Stovall und Langston die Art 1950 beschrieben, kannten sie zwei Teilskelette aus der Antlers-Formation in Atoka County, Oklahoma.[2] In McCurtain County fand sich später ein Skelett mit fast vollständigem Schädel.[2]",
+      "Für das Tier aus McCurtain County rekonstruierten Forschende eine Länge von etwa 11,5 Metern.[2] Ein anderes Team legte am Computer unterschiedlich viel Weichgewebe um einen Laserscan des Skeletts.[3] Für seine bevorzugte Rekonstruktion errechnete es rund 6,2 Tonnen.[3]"
     ]
   },
   {
-    "id": "triceratops",
-    "name": "Triceratops",
-    "zeit": "Kreide",
+    "id": "brachiosaurus",
+    "name": "Brachiosaurus altithorax",
+    "zeit": "Jura",
     "kost": "Pflanzenfresser",
-    "lat": 45,
-    "lon": -104,
-    "bild": "bilder/triceratops.png",
-    "bedeutung": "„Dreihorngesicht“",
-    "jahre": "vor 68–66 Mio. Jahren",
-    "laenge": "bis 9 m",
-    "gewicht": "ca. 6–8 t",
-    "fundort": "Montana / Wyoming (USA)",
+    "lat": 39.07,
+    "lon": -108.65,
+    "bild": "bilder/brachiosaurus.png",
+    "kopfZoom": true,
+    "quellen": [
+      [
+        "M. P. Taylor (2009) · Journal of Vertebrate Paleontology 29, 787–806",
+        "https://doi.org/10.1671/039.029.0309"
+      ],
+      [
+        "Natural History Museum · Brachiosaurus",
+        "https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html"
+      ],
+      [
+        "U.S. Geological Survey · Geology and Artesian Water Supply, Grand Junction Area, Colorado · 54",
+        "https://pubs.usgs.gov/pp/0451/report.pdf#page=61"
+      ]
+    ],
+    "bedeutung": "„Armechse“",
+    "jahre": "vor rund 150 Mio. Jahren",
+    "laenge": "etwa 22 m",
+    "gewicht": "je nach Schätzung 29–47 t",
+    "fundort": "Riggs Hill bei Grand Junction, Colorado, USA (Morrison-Formation)",
     "text": [
-      "Der Triceratops ist an seinen drei Hörnern und dem großen Nackenschild sofort zu erkennen. Die beiden Brauenhörner konnten über einen Meter lang werden und dienten vermutlich der Verteidigung und dem Imponieren gegenüber Artgenossen.",
-      "Mit seinem papageienartigen Schnabel schnitt er zähe Pflanzen ab, die er mit Batterien aus hunderten Zähnen zerkleinerte. Abgenutzte Zähne wurden ständig durch neue ersetzt.",
-      "Triceratops lebte zur selben Zeit und in derselben Region wie der Tyrannosaurus rex – an manchen Fossilien wurden sogar verheilte Bissspuren gefunden, die auf Kämpfe zwischen beiden hindeuten."
+      "Schon der Oberarmknochen von Brachiosaurus war gut zwei Meter lang.[1] Seinen auffallend langen Vorderbeinen verdankt er den Namen „Armechse“. Sie hoben die Schultern weit über die Hüften. Mit seinem langen Hals erreichte dieser Pflanzenfresser so auch Zweige hoch in den Baumkronen.[2]",
+      "Im Jahr 1900 grub das Team von Elmer Riggs in Colorado ein Teilskelett aus. Der Hügel, an dem es lag, heißt heute Riggs Hill.[1][3] Ausgerechnet der Hals und der Kopf fehlten bei diesem Fund. Um die Lücken zu füllen, ziehen Forschende auch Fossilien des afrikanischen Verwandten Giraffatitan heran.[1][2]",
+      "Wie schwer war der rund 22 Meter lange Riese? Das hängt unter anderem davon ab, wie breit man seinen Brustkorb rekonstruiert. Michael Taylor errechnete für das Tier aus Colorado knapp 29 Tonnen. Das Londoner Natural History Museum nennt für Brachiosaurus fast 47 Tonnen.[1][2]",
+      "Beide Bilder sind KI-gestützte Rekonstruktionen für Fossilium. Hautfarbe und Muster sind künstlerisch gewählt."
+    ]
+  },
+  {
+    "id": "deinocheirus",
+    "name": "Deinocheirus mirificus",
+    "zeit": "Kreide",
+    "kost": "Allesfresser",
+    "lat": 43.5,
+    "lon": 101,
+    "bild": "bilder/deinocheirus.png",
+    "quellen": [
+      [
+        "Lee et al. (2014), Nature",
+        "https://doi.org/10.1038/nature13874"
+      ]
+    ],
+    "bedeutung": "„Schreckliche Hand“",
+    "jahre": "vor etwa 70 Mio. Jahren",
+    "laenge": "ca. 11 m",
+    "gewicht": "ca. 6,4 t (Schätzung)",
+    "fundort": "Nemegt-Formation, südliche Gobi, Mongolei (schematische Fundregion)",
+    "text": [
+      "1965 waren zunächst fast nur 2,4 m lange Vordergliedmaßen bekannt; 2006 und 2009 folgten weitere Skelette.",
+      "Deinocheirus hatte eine breite Schnauze, hohe Rückenwirbelfortsätze und relativ kurze Hinterbeine – kein spezialisierter Schnellläufer.",
+      "Fischreste und mehr als 1000 Magensteine stützen die Interpretation als Allesfresser feuchter Lebensräume. Federkleid und Farbgebung im Bild sind künstlerisch."
     ]
   },
   {
@@ -517,63 +572,6 @@ const DINOS = [
       "Der Diplodocus gehört zu den längsten vollständig bekannten Dinosauriern. Der größte Teil seiner Länge entfiel auf den peitschenartigen Schwanz und den langen, waagerecht getragenen Hals.",
       "Seine stiftförmigen Zähne saßen nur vorn im Maul – ideal, um Blätter und Farne wie mit einem Kamm abzustreifen. Gekaut hat er kaum; Magensteine halfen vermutlich bei der Verdauung.",
       "Manche Forschende vermuten, dass er seinen Schwanz mit Überschallgeschwindigkeit knallen lassen konnte – als Warnsignal oder zur Verteidigung."
-    ]
-  },
-  {
-    "id": "spinosaurus",
-    "name": "Spinosaurus",
-    "zeit": "Kreide",
-    "kost": "Fleischfresser",
-    "lat": 31,
-    "lon": -4,
-    "bild": "bilder/spinosaurus.png?v=20261205",
-    "bedeutung": "„Dornenechse“",
-    "jahre": "vor 99–93 Mio. Jahren",
-    "laenge": "bis 15 m",
-    "gewicht": "ca. 7 t",
-    "fundort": "Kem-Kem-Region (Marokko)",
-    "text": [
-      "Der Spinosaurus war wahrscheinlich länger als der Tyrannosaurus rex und trug ein bis zu 1,8 Meter hohes Rückensegel aus verlängerten Wirbelfortsätzen. Wozu es diente, ist umstritten – Schaustück, Wärmeregulator oder beides.",
-      "Vieles an seinem Körperbau deutet auf ein Leben am und im Wasser hin: ein langes, krokodilartiges Maul, kegelförmige Zähne für glitschige Beute und dichte Knochen, wie man sie von tauchenden Tieren kennt. Er gilt als der erste bekannte weitgehend wasserlebende Dinosaurier.",
-      "Das Originalskelett wurde 1944 bei einem Bombenangriff auf München zerstört – erst neue Funde in Marokko ab 2014 haben unser Bild dieses ungewöhnlichen Räubers grundlegend verändert."
-    ]
-  },
-  {
-    "id": "utahraptor",
-    "name": "Utahraptor",
-    "zeit": "Kreide",
-    "kost": "Fleischfresser",
-    "lat": 38.5,
-    "lon": -109.5,
-    "bild": "bilder/utahraptor.png",
-    "bedeutung": "„Räuber aus Utah“",
-    "jahre": "vor 139–135 Mio. Jahren",
-    "laenge": "bis 7 m",
-    "gewicht": "ca. 300–500 kg",
-    "fundort": "Cedar-Mountain-Formation, Utah (USA)",
-    "text": [
-      "Der Utahraptor ist der größte bekannte Dromaeosauride – jene Familie schneller, gefiederter Räuber, zu der auch der viel kleinere Velociraptor zählt. Mit seinem massigen, kräftigen Körperbau war er eher ein Hinterhalt-Jäger als ein Langstreckenläufer und konnte es mit deutlich größerer Beute wie Iguanodontiern oder gepanzerten Ankylosauriern aufnehmen.",
-      "Seine wichtigste Waffe trug er an der zweiten Zehe: eine sichelförmige Kralle von etwa 24 Zentimetern Länge, die er beim Laufen angehoben hielt. Kräftige Griffpolster an den Zehenknochen deuten darauf hin, dass er sie mit erheblicher Kraft einsetzen konnte.",
-      "2001 entdeckte man in der Nähe von Moab einen neun Tonnen schweren Sandsteinblock mit den Überresten von mindestens sieben Tieren – von einem ausgewachsenen Exemplar bis zu einem frisch geschlüpften Jungtier. Vermutlich handelt es sich um eine natürliche Falle, in der mehrere Utahraptoren gemeinsam mit ihrer Beute stecken blieben."
-    ]
-  },
-  {
-    "id": "yutyrannus",
-    "name": "Yutyrannus huali",
-    "zeit": "Kreide",
-    "kost": "Fleischfresser",
-    "lat": 41.5,
-    "lon": 122,
-    "bild": "bilder/yutyrannus.png?v=20261112-01cc1209",
-    "bedeutung": "„Schöner gefiederter Tyrann“",
-    "jahre": "vor rund 125 Mio. Jahren",
-    "laenge": "bis 9 m",
-    "gewicht": "ca. 1,4 t",
-    "fundort": "Yixian-Formation, Liaoning (China)",
-    "text": [
-      "Der Yutyrannus ist der größte bekannte Dinosaurier, von dem direkte Federspuren erhalten sind – rund vierzigmal schwerer als alle zuvor bekannten gefiederten Dinosaurier. Als früher Verwandter der Tyrannosaurier lebte er rund 60 Millionen Jahre vor seinem berühmten Cousin T. rex.",
-      "Sein Körper war mit bis zu 20 Zentimeter langen, fadenartigen Federn bedeckt – vermutlich eher zur Wärmedämmung als zum Fliegen, da auch seine nächsten Verwandten flugunfähig waren. Auf der Schnauze trug er zudem eine wellenartige Knochenleiste, die wohl der Zurschaustellung diente.",
-      "Drei nahezu vollständige Skelette wurden in der Yixian-Formation in der chinesischen Provinz Liaoning geborgen – einer Fundstätte, die für ihre außergewöhnlich gut erhaltenen gefiederten Dinosaurier und Urvögel berühmt ist."
     ]
   },
   {
@@ -606,86 +604,65 @@ const DINOS = [
     ]
   },
   {
-    "id": "deinocheirus",
-    "name": "Deinocheirus mirificus",
-    "zeit": "Kreide",
-    "kost": "Allesfresser",
-    "lat": 43.5,
-    "lon": 101,
-    "bild": "bilder/deinocheirus.png",
-    "quellen": [
-      [
-        "Lee et al. (2014), Nature",
-        "https://doi.org/10.1038/nature13874"
-      ]
-    ],
-    "bedeutung": "„Schreckliche Hand“",
-    "jahre": "vor etwa 70 Mio. Jahren",
-    "laenge": "ca. 11 m",
-    "gewicht": "ca. 6,4 t (Schätzung)",
-    "fundort": "Nemegt-Formation, südliche Gobi, Mongolei (schematische Fundregion)",
-    "text": [
-      "1965 waren zunächst fast nur 2,4 m lange Vordergliedmaßen bekannt; 2006 und 2009 folgten weitere Skelette.",
-      "Deinocheirus hatte eine breite Schnauze, hohe Rückenwirbelfortsätze und relativ kurze Hinterbeine – kein spezialisierter Schnellläufer.",
-      "Fischreste und mehr als 1000 Magensteine stützen die Interpretation als Allesfresser feuchter Lebensräume. Federkleid und Farbgebung im Bild sind künstlerisch."
-    ]
-  },
-  {
-    "id": "therizinosaurus",
-    "name": "Therizinosaurus cheloniformis",
-    "zeit": "Kreide",
-    "kost": "Pflanzenfresser",
-    "lat": 43.5,
-    "lon": 101.8,
-    "bild": "bilder/therizinosaurus.png",
-    "quellen": [
-      [
-        "Natural History Museum: Therizinosaurus",
-        "https://www.nhm.ac.uk/discover/dino-directory/therizinosaurus.html"
-      ]
-    ],
-    "bedeutung": "„Sichel-Echse“",
-    "jahre": "vor rund 70 Mio. Jahren",
-    "laenge": "rund 10 m (Schätzung)",
-    "gewicht": "nicht sicher bestimmt",
-    "fundort": "Nemegt-Region, Mongolei (schematische Fundregion)",
-    "text": [
-      "Therizinosaurus war ein großer zweibeiniger Theropode mit drei Fingern und extrem verlängerten Handklauen.",
-      "Die knöchernen Klauen waren etwa 50 cm lang. Funktionen wie Heranziehen von Vegetation oder Imponieren sind Hypothesen, nicht bewiesene Waffen.",
-      "Bekannt sind nur Arm-, Bein- und Rippenmaterial; Körperform und Federkleid sind aus Verwandtschaft rekonstruiert. Das Bild zeigt daher kein vollständig fossil belegtes Äußeres."
-    ]
-  },
-  {
-    "id": "acrocanthosaurus",
-    "name": "Acrocanthosaurus atokensis",
+    "id": "spinosaurus",
+    "name": "Spinosaurus",
     "zeit": "Kreide",
     "kost": "Fleischfresser",
-    "lat": 34.4,
-    "lon": -96.1,
-    "bild": "bilder/acrocanthosaurus.png",
+    "lat": 31,
+    "lon": -4,
+    "bild": "bilder/spinosaurus.png?v=20261205",
+    "bedeutung": "„Dornenechse“",
+    "jahre": "vor 99–93 Mio. Jahren",
+    "laenge": "bis 15 m",
+    "gewicht": "ca. 7 t",
+    "fundort": "Kem-Kem-Region (Marokko)",
+    "text": [
+      "Der Spinosaurus war wahrscheinlich länger als der Tyrannosaurus rex und trug ein bis zu 1,8 Meter hohes Rückensegel aus verlängerten Wirbelfortsätzen. Wozu es diente, ist umstritten – Schaustück, Wärmeregulator oder beides.",
+      "Vieles an seinem Körperbau deutet auf ein Leben am und im Wasser hin: ein langes, krokodilartiges Maul, kegelförmige Zähne für glitschige Beute und dichte Knochen, wie man sie von tauchenden Tieren kennt. Er gilt als der erste bekannte weitgehend wasserlebende Dinosaurier.",
+      "Das Originalskelett wurde 1944 bei einem Bombenangriff auf München zerstört – erst neue Funde in Marokko ab 2014 haben unser Bild dieses ungewöhnlichen Räubers grundlegend verändert."
+    ]
+  },
+  {
+    "id": "stegosaurus",
+    "name": "Stegosaurus stenops",
+    "zeit": "Jura",
+    "kost": "Pflanzenfresser",
+    "lat": 44.63,
+    "lon": -107.81,
+    "bild": "bilder/stegosaurus.webp",
+    "bildGross": "bilder/stegosaurus.png",
     "quellen": [
       [
-        "Carpenter (2016) · Acrocanthosaurus Inside and Out",
-        "https://www.oupress.com/9780806156361/acrocanthosaurus-inside-and-out/"
+        "Maidment, Brassey & Barrett (2015) · PLOS ONE 10, e0138352",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0138352"
       ],
       [
-        "Currie & Carpenter (2000) · Geodiversitas 22, 207–246",
-        "https://zenodo.org/records/4664675"
+        "Natural History Museum · World’s most complete Stegosaurus goes on show",
+        "https://www.nhm.ac.uk/press-office/press-releases/world_s-most-complete-stegosaurus-goes-on-show.html"
       ],
       [
-        "Bates et al. (2009) · PLOS ONE 4, e4532",
-        "https://doi.org/10.1371/journal.pone.0004532"
+        "Brassey, Maidment & Barrett (2015) · Biology Letters 11, 20140984",
+        "https://doi.org/10.1098/rsbl.2014.0984"
+      ],
+      [
+        "Natural History Museum · Stegosaurus",
+        "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
+      ],
+      [
+        "Natural History Museum · A Stegosaurus brought to life",
+        "https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html"
       ]
     ],
-    "bedeutung": "„Echse mit hohen Dornfortsätzen“",
-    "jahre": "vor etwa 115–110 Mio. Jahren",
-    "laenge": "etwa 11,5 m (Schätzung)",
-    "gewicht": "rund 6,2 t (3D-Schätzung)",
-    "fundort": "Antlers-Formation, Atoka County, Oklahoma, USA (ungefähre Lage)",
+    "bedeutung": "„Dachechse“",
+    "jahre": "vor rund 150 Mio. Jahren",
+    "laenge": "5,6 m bei „Sophie“",
+    "gewicht": "rund 1,6 t bei „Sophie“ (Schätzung)",
+    "fundort": "Red Canyon Ranch bei Shell, Wyoming, USA (Morrison-Formation)",
     "text": [
-      "Acrocanthosaurus lebte vor etwa 115 bis 110 Millionen Jahren im heutigen Süden der USA und ernährte sich von Fleisch.[1] Seinen Namen verdankt er den ungewöhnlich hohen Knochenfortsätzen an seinen Hals- und Rückenwirbeln.[1][2]",
-      "Als Stovall und Langston die Art 1950 beschrieben, kannten sie zwei Teilskelette aus der Antlers-Formation in Atoka County, Oklahoma.[2] In McCurtain County fand sich später ein Skelett mit fast vollständigem Schädel.[2]",
-      "Für das Tier aus McCurtain County rekonstruierten Forschende eine Länge von etwa 11,5 Metern.[2] Ein anderes Team legte am Computer unterschiedlich viel Weichgewebe um einen Laserscan des Skeletts.[3] Für seine bevorzugte Rekonstruktion errechnete es rund 6,2 Tonnen.[3]"
+      "Wie viele Knochenplatten trug Stegosaurus? Beim fast vollständigen Skelett „Sophie“ aus Wyoming fanden Forschende 18 Platten und vier Schwanzstacheln.[1][2] Über dem Schwanzansatz klaffte eine Lücke. Dort saß vermutlich eine 19. Platte, die nach dem Tod des Tieres verloren ging.[1]",
+      "Stegosaurus stenops lebte im späten Jura vor rund 150 Millionen Jahren.[1][2] Das Skelett von „Sophie“ im Londoner Natural History Museum ist 5,6 Meter lang.[2] Mit einem 3D-Modell schätzten Forschende das Gewicht dieses jungen erwachsenen Tieres auf rund 1,6 Tonnen.[1][3]",
+      "Der Name Stegosaurus bedeutet „Dachechse“.[4] Die Zähne dieses Pflanzenfressers waren etwa so groß wie der Nagel eines kleinen Fingers.[5] Wie kräftig das Tier zubeißen konnte, berechneten Forschende anhand von CT-Aufnahmen des Schädels. Demnach konnte Stegosaurus wohl auch zähe Pflanzen wie Palmfarne fressen.[5]",
+      "Das Bild ist eine KI-gestützte Rekonstruktion für Fossilium. Die Farben von Haut und Platten sind künstlerisch gewählt."
     ]
   },
   {
@@ -731,46 +708,104 @@ const DINOS = [
     ]
   },
   {
-    "id": "stegosaurus",
-    "name": "Stegosaurus stenops",
-    "zeit": "Jura",
+    "id": "therizinosaurus",
+    "name": "Therizinosaurus cheloniformis",
+    "zeit": "Kreide",
     "kost": "Pflanzenfresser",
-    "lat": 44.63,
-    "lon": -107.81,
-    "bild": "bilder/stegosaurus.webp",
-    "bildGross": "bilder/stegosaurus.png",
+    "lat": 43.5,
+    "lon": 101.8,
+    "bild": "bilder/therizinosaurus.png",
     "quellen": [
       [
-        "Maidment, Brassey & Barrett (2015) · PLOS ONE 10, e0138352",
-        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0138352"
-      ],
-      [
-        "Natural History Museum · World’s most complete Stegosaurus goes on show",
-        "https://www.nhm.ac.uk/press-office/press-releases/world_s-most-complete-stegosaurus-goes-on-show.html"
-      ],
-      [
-        "Brassey, Maidment & Barrett (2015) · Biology Letters 11, 20140984",
-        "https://doi.org/10.1098/rsbl.2014.0984"
-      ],
-      [
-        "Natural History Museum · Stegosaurus",
-        "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
-      ],
-      [
-        "Natural History Museum · A Stegosaurus brought to life",
-        "https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html"
+        "Natural History Museum: Therizinosaurus",
+        "https://www.nhm.ac.uk/discover/dino-directory/therizinosaurus.html"
       ]
     ],
-    "bedeutung": "„Dachechse“",
-    "jahre": "vor rund 150 Mio. Jahren",
-    "laenge": "5,6 m bei „Sophie“",
-    "gewicht": "rund 1,6 t bei „Sophie“ (Schätzung)",
-    "fundort": "Red Canyon Ranch bei Shell, Wyoming, USA (Morrison-Formation)",
+    "bedeutung": "„Sichel-Echse“",
+    "jahre": "vor rund 70 Mio. Jahren",
+    "laenge": "rund 10 m (Schätzung)",
+    "gewicht": "nicht sicher bestimmt",
+    "fundort": "Nemegt-Region, Mongolei (schematische Fundregion)",
     "text": [
-      "Wie viele Knochenplatten trug Stegosaurus? Beim fast vollständigen Skelett „Sophie“ aus Wyoming fanden Forschende 18 Platten und vier Schwanzstacheln.[1][2] Über dem Schwanzansatz klaffte eine Lücke. Dort saß vermutlich eine 19. Platte, die nach dem Tod des Tieres verloren ging.[1]",
-      "Stegosaurus stenops lebte im späten Jura vor rund 150 Millionen Jahren.[1][2] Das Skelett von „Sophie“ im Londoner Natural History Museum ist 5,6 Meter lang.[2] Mit einem 3D-Modell schätzten Forschende das Gewicht dieses jungen erwachsenen Tieres auf rund 1,6 Tonnen.[1][3]",
-      "Der Name Stegosaurus bedeutet „Dachechse“.[4] Die Zähne dieses Pflanzenfressers waren etwa so groß wie der Nagel eines kleinen Fingers.[5] Wie kräftig das Tier zubeißen konnte, berechneten Forschende anhand von CT-Aufnahmen des Schädels. Demnach konnte Stegosaurus wohl auch zähe Pflanzen wie Palmfarne fressen.[5]",
-      "Das Bild ist eine KI-gestützte Rekonstruktion für Fossilium. Die Farben von Haut und Platten sind künstlerisch gewählt."
+      "Therizinosaurus war ein großer zweibeiniger Theropode mit drei Fingern und extrem verlängerten Handklauen.",
+      "Die knöchernen Klauen waren etwa 50 cm lang. Funktionen wie Heranziehen von Vegetation oder Imponieren sind Hypothesen, nicht bewiesene Waffen.",
+      "Bekannt sind nur Arm-, Bein- und Rippenmaterial; Körperform und Federkleid sind aus Verwandtschaft rekonstruiert. Das Bild zeigt daher kein vollständig fossil belegtes Äußeres."
+    ]
+  },
+  {
+    "id": "triceratops",
+    "name": "Triceratops",
+    "zeit": "Kreide",
+    "kost": "Pflanzenfresser",
+    "lat": 45,
+    "lon": -104,
+    "bild": "bilder/triceratops.png",
+    "bedeutung": "„Dreihorngesicht“",
+    "jahre": "vor 68–66 Mio. Jahren",
+    "laenge": "bis 9 m",
+    "gewicht": "ca. 6–8 t",
+    "fundort": "Montana / Wyoming (USA)",
+    "text": [
+      "Der Triceratops ist an seinen drei Hörnern und dem großen Nackenschild sofort zu erkennen. Die beiden Brauenhörner konnten über einen Meter lang werden und dienten vermutlich der Verteidigung und dem Imponieren gegenüber Artgenossen.",
+      "Mit seinem papageienartigen Schnabel schnitt er zähe Pflanzen ab, die er mit Batterien aus hunderten Zähnen zerkleinerte. Abgenutzte Zähne wurden ständig durch neue ersetzt.",
+      "Triceratops lebte zur selben Zeit und in derselben Region wie der Tyrannosaurus rex – an manchen Fossilien wurden sogar verheilte Bissspuren gefunden, die auf Kämpfe zwischen beiden hindeuten."
+    ]
+  },
+  {
+    "id": "tyrannosaurus",
+    "name": "Tyrannosaurus rex",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 47,
+    "lon": -107,
+    "bild": "bilder/tyrannosaurus.png?v=20261105",
+    "bedeutung": "„Königsechse der Tyrannen“",
+    "jahre": "vor 68–66 Mio. Jahren",
+    "laenge": "bis 12,5 m",
+    "gewicht": "ca. 8 t",
+    "fundort": "Hell Creek, Montana (USA)",
+    "text": [
+      "Der Tyrannosaurus rex war einer der größten landlebenden Raubtiere aller Zeiten. Mit seinem massigen Schädel und bananengroßen Zähnen konnte er eine der stärksten Beißkräfte entwickeln, die je bei einem Landtier gemessen wurde – genug, um Knochen zu zermalmen.",
+      "Trotz seiner winzigen Arme war der T. rex kein plumper Riese: Analysen seiner Beinknochen deuten darauf hin, dass er sich zügig fortbewegen konnte. Ob er aktiv jagte oder auch Aas fraß, wird bis heute diskutiert – vermutlich tat er beides.",
+      "Die meisten Funde stammen aus der Hell-Creek-Formation im Westen Nordamerikas. Das berühmteste Skelett trägt den Spitznamen „Sue“ und ist zu über 90 Prozent erhalten."
+    ]
+  },
+  {
+    "id": "utahraptor",
+    "name": "Utahraptor",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 38.5,
+    "lon": -109.5,
+    "bild": "bilder/utahraptor.png",
+    "bedeutung": "„Räuber aus Utah“",
+    "jahre": "vor 139–135 Mio. Jahren",
+    "laenge": "bis 7 m",
+    "gewicht": "ca. 300–500 kg",
+    "fundort": "Cedar-Mountain-Formation, Utah (USA)",
+    "text": [
+      "Der Utahraptor ist der größte bekannte Dromaeosauride – jene Familie schneller, gefiederter Räuber, zu der auch der viel kleinere Velociraptor zählt. Mit seinem massigen, kräftigen Körperbau war er eher ein Hinterhalt-Jäger als ein Langstreckenläufer und konnte es mit deutlich größerer Beute wie Iguanodontiern oder gepanzerten Ankylosauriern aufnehmen.",
+      "Seine wichtigste Waffe trug er an der zweiten Zehe: eine sichelförmige Kralle von etwa 24 Zentimetern Länge, die er beim Laufen angehoben hielt. Kräftige Griffpolster an den Zehenknochen deuten darauf hin, dass er sie mit erheblicher Kraft einsetzen konnte.",
+      "2001 entdeckte man in der Nähe von Moab einen neun Tonnen schweren Sandsteinblock mit den Überresten von mindestens sieben Tieren – von einem ausgewachsenen Exemplar bis zu einem frisch geschlüpften Jungtier. Vermutlich handelt es sich um eine natürliche Falle, in der mehrere Utahraptoren gemeinsam mit ihrer Beute stecken blieben."
+    ]
+  },
+  {
+    "id": "yutyrannus",
+    "name": "Yutyrannus huali",
+    "zeit": "Kreide",
+    "kost": "Fleischfresser",
+    "lat": 41.5,
+    "lon": 122,
+    "bild": "bilder/yutyrannus.png?v=20261112-01cc1209",
+    "bedeutung": "„Schöner gefiederter Tyrann“",
+    "jahre": "vor rund 125 Mio. Jahren",
+    "laenge": "bis 9 m",
+    "gewicht": "ca. 1,4 t",
+    "fundort": "Yixian-Formation, Liaoning (China)",
+    "text": [
+      "Der Yutyrannus ist der größte bekannte Dinosaurier, von dem direkte Federspuren erhalten sind – rund vierzigmal schwerer als alle zuvor bekannten gefiederten Dinosaurier. Als früher Verwandter der Tyrannosaurier lebte er rund 60 Millionen Jahre vor seinem berühmten Cousin T. rex.",
+      "Sein Körper war mit bis zu 20 Zentimeter langen, fadenartigen Federn bedeckt – vermutlich eher zur Wärmedämmung als zum Fliegen, da auch seine nächsten Verwandten flugunfähig waren. Auf der Schnauze trug er zudem eine wellenartige Knochenleiste, die wohl der Zurschaustellung diente.",
+      "Drei nahezu vollständige Skelette wurden in der Yixian-Formation in der chinesischen Provinz Liaoning geborgen – einer Fundstätte, die für ihre außergewöhnlich gut erhaltenen gefiederten Dinosaurier und Urvögel berühmt ist."
     ]
   }
 ];
@@ -780,7 +815,7 @@ const DINOS = [
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"bilder/portraits/acrocanthosaurus.png",diplodocus:"bilder/portraits/diplodocus.png",majungasaurus:"bilder/portraits/majungasaurus.png",spinosaurus:"bilder/portraits/spinosaurus.png",tarbosaurus:"bilder/portraits/tarbosaurus.png",triceratops:"bilder/portraits/triceratops.png",yutyrannus:"bilder/portraits/yutyrannus.png",tyrannosaurus:"bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"bilder/portraits/acrocanthosaurus.png",brachiosaurus:"bilder/portraits/brachiosaurus.png",diplodocus:"bilder/portraits/diplodocus.png",majungasaurus:"bilder/portraits/majungasaurus.png",spinosaurus:"bilder/portraits/spinosaurus.png",tarbosaurus:"bilder/portraits/tarbosaurus.png",triceratops:"bilder/portraits/triceratops.png",yutyrannus:"bilder/portraits/yutyrannus.png",tyrannosaurus:"bilder/portraits/tyrannosaurus.png?v=20261105"};
 const HOVER_VIDEOS = {stegosaurus:"bilder/stegosaurus-loop.mp4"};
 let hoverVideo;
 const portraetLadungen = new Map();
@@ -932,7 +967,7 @@ function schliesseBild(){document.getElementById("lightbox").hidden=true;documen
 
 function baueKarte(){
   const ebene=document.getElementById("markerEbene");
-  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33],stegosaurus:[-35,-5]};
+  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33],stegosaurus:[-35,-5],brachiosaurus:[-36,22]};
   ebene.innerHTML=DINOS.map(d=>{
     const basisX=(d.lon+180)/360*1000,basisY=(90-d.lat)/180*500;
     const [dx,dy]=markerVersatz[d.id] || [0,0];

@@ -2,7 +2,8 @@ const assert=require('node:assert/strict'),http=require('node:http'),fs=require(
 const {chromium}=require('playwright');
 const root=path.resolve(__dirname,'..'),out=path.join(root,'.content-state',process.env.FOSSILIUM_MAP_QA_URL?'map-qa-live':'map-qa');
 fs.mkdirSync(out,{recursive:true});
-const catalog=JSON.parse(fs.readFileSync(path.join(root,'locales','dinodex.json'),'utf8'));
+const catalog=JSON.parse(fs.readFileSync(path.join(root,'locales','dinodex.json'),'utf8'))
+    .sort((a,b)=>a.name.localeCompare(b.name,'de',{sensitivity:'base'}));
 const server=http.createServer((req,res)=>{
   const u=new URL(req.url,'http://localhost'),file=path.resolve(root,'.'+(u.pathname==='/'?'/index.html':u.pathname));
   if(!file.startsWith(root+path.sep))return res.writeHead(403).end();
@@ -28,8 +29,8 @@ const server=http.createServer((req,res)=>{
       const bbox=await page.locator('.map-land').evaluate(el=>{const b=el.getBBox();return {w:b.width,h:b.height}});
       assert.ok(bbox.w>900 && bbox.h>400,'real coastline must render');
       // Original coordinates remain geographically exact.
-      const first=await page.locator('#markerEbene .marker').first().locator('.punkt').evaluate(c=>({x:+c.getAttribute('cx'),y:+c.getAttribute('cy')}));
-      assert.ok(Math.abs(first.x-(73/360*1000))<.01);assert.ok(Math.abs(first.y-(43/180*500))<.01);
+      const trex=await page.locator('#markerEbene .marker[data-dino="tyrannosaurus"] .punkt').evaluate(c=>({x:+c.getAttribute('cx'),y:+c.getAttribute('cy')}));
+      assert.ok(Math.abs(trex.x-(73/360*1000))<.01);assert.ok(Math.abs(trex.y-(43/180*500))<.01);
       // Every tightly grouped place is separately reachable through the list.
       for(let i=0;i<catalog.length;i++){
         const button=page.locator('.fundort-knopf').nth(i),dino=await button.getAttribute('data-dino');
@@ -41,7 +42,7 @@ const server=http.createServer((req,res)=>{
       }
       await page.locator('#markerEbene .marker').first().focus();
       await page.keyboard.press('Enter');
-      assert.equal(await page.locator('#artikel h1').textContent(),'Tyrannosaurus rex');
+      assert.equal(await page.locator('#artikel h1').textContent(),catalog[0].name);
       await page.getByRole('button',{name:'‹ Zurück zur Übersicht'}).click();
       await page.locator('#markerEbene .marker').last().focus();await page.keyboard.press('Space');
       assert.equal(await page.locator('#artikel h1').textContent(),catalog.at(-1).name);

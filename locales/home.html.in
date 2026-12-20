@@ -462,7 +462,7 @@ const DINOS = @@dinos@@;
    ============================================================ */
 // Ein gemeinsamer Dino pro Kalendertag, unabhängig von der Zeitzone des Besuchers.
 // Am 03.11.2026 beginnt die Runde mit dem bisherigen Titelmotiv Triceratops.
-const PORTRAITS = {acrocanthosaurus:"@@assetRoot@@bilder/portraits/acrocanthosaurus.png",diplodocus:"@@assetRoot@@bilder/portraits/diplodocus.png",majungasaurus:"@@assetRoot@@bilder/portraits/majungasaurus.png",spinosaurus:"@@assetRoot@@bilder/portraits/spinosaurus.png",tarbosaurus:"@@assetRoot@@bilder/portraits/tarbosaurus.png",triceratops:"@@assetRoot@@bilder/portraits/triceratops.png",yutyrannus:"@@assetRoot@@bilder/portraits/yutyrannus.png",tyrannosaurus:"@@assetRoot@@bilder/portraits/tyrannosaurus.png?v=20261105"};
+const PORTRAITS = {acrocanthosaurus:"@@assetRoot@@bilder/portraits/acrocanthosaurus.png",brachiosaurus:"@@assetRoot@@bilder/portraits/brachiosaurus.png",diplodocus:"@@assetRoot@@bilder/portraits/diplodocus.png",majungasaurus:"@@assetRoot@@bilder/portraits/majungasaurus.png",spinosaurus:"@@assetRoot@@bilder/portraits/spinosaurus.png",tarbosaurus:"@@assetRoot@@bilder/portraits/tarbosaurus.png",triceratops:"@@assetRoot@@bilder/portraits/triceratops.png",yutyrannus:"@@assetRoot@@bilder/portraits/yutyrannus.png",tyrannosaurus:"@@assetRoot@@bilder/portraits/tyrannosaurus.png?v=20261105"};
 const HOVER_VIDEOS = {stegosaurus:"@@assetRoot@@bilder/stegosaurus-loop.mp4"};
 let hoverVideo;
 const portraetLadungen = new Map();
@@ -614,7 +614,7 @@ function schliesseBild(){document.getElementById("lightbox").hidden=true;documen
 
 function baueKarte(){
   const ebene=document.getElementById("markerEbene");
-  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33],stegosaurus:[-35,-5]};
+  const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33],stegosaurus:[-35,-5],brachiosaurus:[-36,22]};
   ebene.innerHTML=DINOS.map(d=>{
     const basisX=(d.lon+180)/360*1000,basisY=(90-d.lat)/180*500;
     const [dx,dy]=markerVersatz[d.id] || [0,0];

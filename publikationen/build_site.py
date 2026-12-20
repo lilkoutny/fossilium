@@ -23,7 +23,8 @@ def home(lang):
     ui = {key: entry[lang] for key,entry in messages.items()}
     data = []
     terms = {messages[k]["de"]: ui[k] for k in ("triassic","jurassic","cretaceous","meat","plants","both")}
-    for d in load("locales/dinodex.json"):
+    # One order for cards, filters, map locations and profile navigation in both languages.
+    for d in sorted(load("locales/dinodex.json"), key=lambda entry: entry["name"].casefold()):
         values = d[lang]
         if values.keys() != d["de"].keys() or len(values["text"]) != len(d["de"]["text"]):
             raise ValueError(f'Incomplete profile {d["id"]}')

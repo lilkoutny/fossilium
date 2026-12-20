@@ -9,8 +9,10 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   const page=await browser.newPage({viewport:{width:1440,height:1100}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
   await page.goto('http://127.0.0.1:'+server.address().port,{waitUntil:'networkidle'});
   const dinos=await page.evaluate(()=>DINOS.map(d=>({id:d.id,name:d.name,bild:d.bild})));
-  const catalog=JSON.parse(fs.readFileSync(path.join(root,'locales','dinodex.json'),'utf8'));
+  const catalog=JSON.parse(fs.readFileSync(path.join(root,'locales','dinodex.json'),'utf8'))
+    .sort((a,b)=>a.name.localeCompare(b.name,'de',{sensitivity:'base'}));
   assert.deepEqual(dinos.map(d=>d.id),catalog.map(d=>d.id));
+  assert.deepEqual(await page.locator('#raster .karte-name').allTextContents(),catalog.map(d=>d.name));
   assert.equal(await page.locator('#markerEbene .marker').count(),catalog.length);
   assert.equal(await page.locator('#raster .karte-dino').count(),catalog.length);
   // A single, lazy preview must leave the image button and its original zoom target intact.
@@ -37,11 +39,11 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    await thumb.evaluate(img=>img.decode());
    assert.equal(await thumb.evaluate(img=>img.naturalWidth>0),true);
    if(d.id==='stegosaurus') await checkPreview(overview);
-   if(d.id==='diplodocus'){
+   if(d.id==='diplodocus' || d.id==='brachiosaurus'){
     assert.equal(await overview.locator('img').getAttribute('loading'),'lazy');
     await overview.hover();
-    await page.waitForFunction(()=>document.querySelector('#raster [data-dino="diplodocus"].zeigt-portraet'));
-    assert.match(await overview.evaluate(el=>getComputedStyle(el,'::after').backgroundImage),/bilder\/portraits\/diplodocus\.png/);
+    await page.waitForFunction(id=>document.querySelector('#raster [data-dino="'+id+'"].zeigt-portraet'),d.id);
+    assert.ok((await overview.evaluate(el=>getComputedStyle(el,'::after').backgroundImage)).includes('bilder/portraits/'+d.id+'.png'));
     await page.mouse.move(2,2);
     assert.equal(await overview.evaluate(el=>el.classList.contains('zeigt-portraet')),false);
    }
@@ -55,13 +57,13 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
    assert.equal(await zoom.locator('img').evaluate(i=>getComputedStyle(i).objectFit),'contain');
    assert.equal(await page.locator('#artikel h1').evaluate(e=>e===document.activeElement),true);
    if(d.id==='stegosaurus') await checkPreview(zoom);
-   if(d.id==='diplodocus') assert.match(await zoom.locator('img').getAttribute('src'),/^bilder\/diplodocus\.png(?:\?|$)/);
+   assert.equal(await zoom.locator('img').getAttribute('src'),d.bild);
    await zoom.click();await page.locator('#lightboxBild').evaluate(i=>i.decode());
-   if(d.id==='diplodocus'){
-    const head=page.locator('#lightboxBild[src*="bilder/portraits/diplodocus.png"]');
+   if(d.id==='diplodocus' || d.id==='brachiosaurus'){
+    const head=page.locator('#lightboxBild[src*="bilder/portraits/'+d.id+'.png"]');
     await head.waitFor();
     await head.evaluate(img=>img.decode());
-    assert.equal(await head.getAttribute('alt'),'Kopf von Diplodocus');
+    assert.equal(await head.getAttribute('alt'),'Kopf von '+d.name);
    }
    assert.equal(await page.locator('#lightbox').isVisible(),true);assert.match(await page.locator('#lightboxBild').getAttribute('src'),new RegExp(d.id));
    await page.keyboard.press('Tab');assert.equal(await page.locator('#lightboxSchliessen').evaluate(e=>e===document.activeElement),true);
@@ -76,16 +78,17 @@ const server=http.createServer((req,res)=>{if(req.url==='/favicon.ico'){res.writ
   const keyboardCard=page.locator('#raster .bild-oeffner[data-dino="deinocheirus"]');await keyboardCard.focus();await page.keyboard.press('Enter');
   assert.match(await page.locator('#artikel h1').innerText(),/Deinocheirus/);assert.equal(await page.locator('#lightbox').isVisible(),false);
   // Related portraits and the world-map link are real navigation controls.
-  await page.locator('#artikel .artikel-weiter a').last().click();assert.match(await page.locator('#artikel h1').innerText(),/Therizinosaurus/);
+  const next=(catalog.findIndex(d=>d.id==='deinocheirus')+1)%catalog.length;
+  await page.locator('#artikel .artikel-weiter a').last().click();assert.equal(await page.locator('#artikel h1').innerText(),catalog[next].name);
   await page.getByRole('link',{name:'Auf der Weltkarte entdecken'}).click();assert.equal(await page.locator('#start').isVisible(),true);
   await page.locator('.fundort-knopf[data-dino="majungasaurus"]').click();assert.match(await page.locator('#artikel h1').innerText(),/Majungasaurus/);await page.getByRole('button',{name:'‹ Zurück zur Übersicht',exact:true}).click();
   await page.locator('#filterKost button[data-wert="Allesfresser"]').click();assert.equal(await page.locator('#raster .karte-dino').count(),1);assert.match(await page.locator('#raster').innerText(),/Deinocheirus/);await page.locator('#filterKost button[data-wert="alle"]').click();
-  await page.locator('#raster .karte-text').first().click();assert.match(await page.locator('#artikel h1').innerText(),/Tyrannosaurus/);await page.getByRole('button',{name:'‹ Zurück zur Übersicht',exact:true}).click();
+  await page.locator('#raster .karte-text').first().click();assert.equal(await page.locator('#artikel h1').innerText(),catalog[0].name);await page.getByRole('button',{name:'‹ Zurück zur Übersicht',exact:true}).click();
   const layouts=[];
   for(const width of [820,390,320]){
    await page.setViewportSize({width,height:900});
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
-   for(const id of ['yutyrannus','therizinosaurus','diplodocus']){
+   for(const id of ['yutyrannus','therizinosaurus','diplodocus','brachiosaurus']){
     await page.locator('#raster .bild-oeffner[data-dino="'+id+'"]').click();
     assert.equal(await page.locator('#lightbox').isVisible(),false);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
