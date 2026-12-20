@@ -60,8 +60,8 @@
     "en": "Where dinosaur fossils were found"
   },
   "mapIntro": {
-    "de": "Von Montana bis Liaoning: Entdecke die schematischen Fundregionen hinter den Fossilien. Wähle einen Fundpunkt oder einen Namen und erfahre mehr über seine Geschichte.",
-    "en": "From Montana to Liaoning, explore the regions where the fossils came to light. Pick a point or a name to discover its story."
+    "de": "Wähle einen Fundpunkt oder einen Namen, um das Dinoprofil zu öffnen. Unter der Karte kannst du nach einer Periode filtern. Wähle sie erneut, um wieder alle Fundorte zu sehen.",
+    "en": "Select a marker or a name to open a dinosaur profile. Choose a period below the map to filter the sites. Select it again to show all sites."
   },
   "atlas": {
     "de": "Atlas der Fundorte",
@@ -350,5 +350,13 @@
   "dailyPrefix": {
     "de": "",
     "en": "Open "
+  },
+  "mapEmpty": {
+    "de": "Für diese Zeit gibt es noch keine Einträge.",
+    "en": "There are no entries for this period yet."
+  },
+  "oneSite": {
+    "de": " Entdeckung",
+    "en": " discovery"
   }
 }

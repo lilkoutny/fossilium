@@ -92,10 +92,16 @@
   .fundort-name{display:block;font-family:"Cormorant Garamond",serif;font-size:20px;font-weight:600;line-height:1.1}
   .fundort-ort{display:block;color:var(--bein-blass);font-size:11px;margin-top:4px;line-height:1.35}
   .fundort-pfeil{font-size:18px;color:var(--messing)}
-  .legende{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;padding:14px 24px;border-top:1px solid var(--linie);font-size:13px;color:var(--bein-blass)}
-  .legende .chip{display:flex;align-items:center;gap:8px}
-  .chip i{width:9px;height:9px;border-radius:50%;display:inline-block;border:1px solid var(--nacht);box-shadow:0 0 0 1px var(--messing-tief)}
+  .legende{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding:14px 24px;border-top:1px solid rgba(255,255,255,.16)}
+  #kartenFilter{display:flex;gap:10px;flex-wrap:wrap}
+  .legende .chip{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:6px 17px;border-radius:999px;border:1px solid #7694a2;background:transparent;color:#fffaf1;font-size:15px;font-weight:500;line-height:1.2}
+  .legende .chip i{width:10px;height:10px;flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.14)}
+  @media(hover:hover){.legende .chip:hover{background:#284e61;border-color:#fffaf1}}
+  .legende .chip[aria-pressed="true"]{background:#fffaf1;color:var(--nacht);border-color:#fffaf1}
+  .legende .chip:focus-visible{outline:2px solid #fffaf1;outline-offset:3px}
   .legende .hinweis{margin-left:auto;font-size:11px}
+  /* Keep the filters still when a short list replaces a scrolling list. */
+  @media(min-width:961px){.fundort-liste{height:440px;align-content:start}}
   @media(max-width:960px){
     .karten-rahmen{grid-template-columns:1fr}
     .fundorte-panel{border-left:0;border-top:1px solid var(--linie);padding:20px}
@@ -111,9 +117,13 @@
     .fundort-knopf{padding:10px 2px;gap:7px}
     .fundort-name{font-size:18px}
     .fundort-ort{font-size:10px}
-    .legende{padding:14px;gap:10px 18px}
+    .legende{padding:12px 10px;gap:8px}
+    #kartenFilter{width:100%;gap:6px}
+    .legende .chip{flex:1 0 auto;min-height:44px;padding:6px 7px;font-size:clamp(12px,3.55vw,15px);gap:5px}
+    .legende .chip i{width:8px;height:8px}
     .legende .hinweis{width:100%;margin-left:0}
   }
+  @media(max-width:380px){.fundort-liste{grid-template-columns:1fr}}
 
   /* ---------- Dinodex ---------- */
   .lexikon-kopf{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:64px 0 26px;border-bottom:1px solid var(--linie);padding-bottom:16px}
@@ -356,7 +366,7 @@
 
     <div class="karten-rahmen">
       <div class="karten-bild">
-        <div class="karten-meta"><span>@@atlas@@</span><span id="fundortZaehler">@@dinoTotal@@@@siteCount@@</span></div>
+        <div class="karten-meta"><span>@@atlas@@</span><span id="fundortZaehler" role="status" aria-atomic="true">@@dinoTotal@@@@siteCount@@</span></div>
         <svg id="fundortKarte" viewBox="0 35 1000 390" role="group" aria-labelledby="kartenTitel kartenBeschreibung">
           <title id="kartenTitel">@@sites@@</title>
           <desc id="kartenBeschreibung">@@mapDesc@@</desc>
@@ -384,17 +394,19 @@
         </svg>
         <div class="karten-fuss"><span>@@region@@</span><span>@@near@@</span></div>
       </div>
-      <aside class="fundorte-panel" aria-labelledby="fundorteTitel">
-        <h2 id="fundorteTitel">@@discoverSites@@</h2>
-        <p>@@chooseStory@@</p>
-        <ul class="fundort-liste" id="fundortListe"></ul>
-      </aside>
-      <div class="legende" aria-label="@@eras@@">
-        <div class="chip"><i style="background:var(--trias)"></i> @@triassic@@</div>
-        <div class="chip"><i style="background:var(--jura)"></i> @@jurassic@@</div>
-        <div class="chip"><i style="background:var(--kreide)"></i> @@cretaceous@@</div>
+      <div class="legende">
+        <div id="kartenFilter" role="group" aria-label="@@timeFilter@@">
+          <button type="button" class="chip" data-wert="@@triassic@@" aria-pressed="false" aria-controls="markerEbene fundortListe"><i aria-hidden="true" style="background:#C87F52"></i>@@triassic@@</button>
+          <button type="button" class="chip" data-wert="@@jurassic@@" aria-pressed="false" aria-controls="markerEbene fundortListe"><i aria-hidden="true" style="background:#8FAE7E"></i>@@jurassic@@</button>
+          <button type="button" class="chip" data-wert="@@cretaceous@@" aria-pressed="false" aria-controls="markerEbene fundortListe"><i aria-hidden="true" style="background:#8AA7C4"></i>@@cretaceous@@</button>
+        </div>
         <span class="hinweis">@@mapSource@@ <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a></span>
       </div>
+      <aside class="fundorte-panel" aria-labelledby="fundorteTitel">
+        <h2 id="fundorteTitel">@@discoverSites@@</h2>
+        <p id="fundortHinweis">@@chooseStory@@</p>
+        <ul class="fundort-liste" id="fundortListe"></ul>
+      </aside>
     </div>
 
     <!-- ============ AUS DER FORSCHUNG (automatische News) ============ -->
@@ -612,10 +624,15 @@ function schliesseBild(){document.getElementById("lightbox").hidden=true;documen
 
 /* ---------- @@map@@ ---------- */
 
-function baueKarte(){
+const kartenFilter=document.getElementById("kartenFilter");
+function baueKarte(zeit=""){
+  const fundorte=zeit ? DINOS.filter(d=>d.zeit===zeit) : DINOS;
+  kartenFilter.querySelectorAll("button").forEach(button=>{
+    button.setAttribute("aria-pressed",String(button.dataset.wert===zeit));
+  });
   const ebene=document.getElementById("markerEbene");
   const markerVersatz = {therizinosaurus:[26,24],tarbosaurus:[0,-33],stegosaurus:[-35,-5],brachiosaurus:[-36,22]};
-  ebene.innerHTML=DINOS.map(d=>{
+  ebene.innerHTML=fundorte.map(d=>{
     const basisX=(d.lon+180)/360*1000,basisY=(90-d.lat)/180*500;
     const [dx,dy]=markerVersatz[d.id] || [0,0];
     const x=(basisX+dx).toFixed(2), y=(basisY+dy).toFixed(2);
@@ -637,11 +654,19 @@ function baueKarte(){
       if(event.key==="Enter" || event.key===" "){event.preventDefault();zeigeArtikel(marker.dataset.dino)}
     });
   });
-  document.getElementById("fundortListe").innerHTML=DINOS.map(d=>`<li><button class="fundort-knopf" type="button" data-dino="${d.id}" style="--fundort-farbe:${HEXFARBEN[d.zeit]}" aria-label="@@openProfile@@: ${d.name}, ${d.fundort}">
+  const liste=document.getElementById("fundortListe");
+  liste.innerHTML=fundorte.map(d=>`<li><button class="fundort-knopf" type="button" data-dino="${d.id}" style="--fundort-farbe:${HEXFARBEN[d.zeit]}" aria-label="@@openProfile@@: ${d.name}, ${d.fundort}">
     <span class="fundort-punkt" aria-hidden="true"></span><span><span class="fundort-name">${d.name}</span><span class="fundort-ort">${d.fundort}</span></span><span class="fundort-pfeil" aria-hidden="true">›</span>
   </button></li>`).join("");
-  document.querySelectorAll(".fundort-knopf").forEach(button=>button.addEventListener("click",()=>zeigeArtikel(button.dataset.dino)));
-  document.getElementById("fundortZaehler").textContent=DINOS.length+"@@siteCount@@";
+  liste.scrollTop=0;
+  liste.querySelectorAll(".fundort-knopf").forEach(button=>button.addEventListener("click",()=>zeigeArtikel(button.dataset.dino)));
+  document.getElementById("fundortHinweis").textContent=fundorte.length ? "@@chooseStory@@" : "@@mapEmpty@@";
+  document.getElementById("fundortZaehler").textContent=fundorte.length+(fundorte.length===1 ? "@@oneSite@@" : "@@siteCount@@");
+}
+
+function zeigeFundort(id){
+  if(!document.querySelector('#markerEbene [data-dino="'+id+'"]')) baueKarte();
+  zeigeStart();
 }
 
 /* ---------- Lexikon-Raster ---------- */
@@ -733,7 +758,7 @@ function zeigeArtikel(id){
             <circle cx="${((d.lon+180)/360*1000).toFixed(1)}" cy="${((90-d.lat)/180*500).toFixed(1)}" r="22" fill="var(--messing)" opacity=".18"/>
             <circle class="mini-pin" cx="${((d.lon+180)/360*1000).toFixed(1)}" cy="${((90-d.lat)/180*500).toFixed(1)}" r="8"/>
           </svg></div>
-          <a class="artikel-kartenlink" href="#weltkarte" onclick="zeigeStart()">@@openMap@@</a>
+          <a class="artikel-kartenlink" href="#weltkarte" onclick="zeigeFundort('${d.id}')">@@openMap@@</a>
           <p class="artikel-zeitkopf">@@eras@@</p>
           <div class="artikel-zeitleiste">${["@@triassic@@","@@jurassic@@","@@cretaceous@@"].map(z=>`<span class="artikel-zeitalter ${z===d.zeit?'aktiv':''}">${z}</span>`).join("")}</div>
           <p>${d.jahre}</p>
@@ -769,6 +794,10 @@ function setProfileURL(id){
 }
 
 /* ---------- Start ---------- */
+kartenFilter.addEventListener("click",event=>{
+  const button=event.target.closest("button");
+  if(button) baueKarte(button.getAttribute("aria-pressed")==="true" ? "" : button.dataset.wert);
+});
 baueKarte();
 baueRaster();
 document.addEventListener("pointerover",e=>{

@@ -31,6 +31,33 @@ const server=http.createServer((req,res)=>{
       // Original coordinates remain geographically exact.
       const trex=await page.locator('#markerEbene .marker[data-dino="tyrannosaurus"] .punkt').evaluate(c=>({x:+c.getAttribute('cx'),y:+c.getAttribute('cy')}));
       assert.ok(Math.abs(trex.x-(73/360*1000))<.01);assert.ok(Math.abs(trex.y-(43/180*500))<.01);
+      // Period filters keep the map/list subset and leave the independent Dinodex grid untouched.
+      const periods=['Trias','Jura','Kreide'];
+      const periodIds=period=>(period?catalog.filter(d=>d.zeit===period):catalog).map(d=>d.id);
+      const visibleIds=selector=>page.locator(selector).evaluateAll(els=>els.map(e=>e.getAttribute('data-dino')).filter(Boolean));
+      const allCards=await page.locator('#raster .karte-dino').count();
+      const periodState=async period=>{
+        const ids=periodIds(period),expected=ids.length;
+        assert.equal(Number.parseInt(await page.locator('#fundortZaehler').innerText(),10),expected);
+        assert.deepEqual(await page.locator('#kartenFilter button.chip[aria-pressed="true"]').evaluateAll(els=>els.map(e=>e.dataset.wert)),period?[period]:[]);
+        assert.deepEqual(await visibleIds('#markerEbene .marker'),ids);
+        assert.deepEqual(await visibleIds('#fundortListe .fundort-knopf'),ids);
+        assert.equal(await page.locator('#raster .karte-dino').count(),allCards);
+        if(!expected)assert.match(await page.locator('#fundortHinweis').innerText(),/noch keine/i);
+      };
+      await periodState(null);
+      for(const period of periods){
+        await page.locator(`#kartenFilter button.chip[data-wert="${period}"]`).click();
+        await periodState(period);
+      }
+      const active=page.locator('#kartenFilter button.chip[data-wert="Kreide"]');
+      await active.click();
+      await periodState(null);
+      await page.locator('#kartenFilter button.chip[data-wert="Jura"]').focus();
+      await page.keyboard.press('Enter');
+      await periodState('Jura');
+      await page.keyboard.press('Space');
+      await periodState(null);
       // Every tightly grouped place is separately reachable through the list.
       for(let i=0;i<catalog.length;i++){
         const button=page.locator('.fundort-knopf').nth(i),dino=await button.getAttribute('data-dino');
@@ -57,7 +84,7 @@ const server=http.createServer((req,res)=>{
       });
       assert.equal(await page.locator('#newsArchivListe li').count(),expectedArchive);
       assert.deepEqual(errors,[]);
-      results.push({viewport:name,markers:catalog.length,placeButtons:catalog.length,newsCards:4,archive:expectedArchive,coastlineRendered:true,keyboard:true});
+      results.push({viewport:name,markers:catalog.length,placeButtons:catalog.length,newsCards:4,archive:expectedArchive,coastlineRendered:true,keyboard:true,periodFilters:{counts:Object.fromEntries(periods.map(period=>[period,periodIds(period).length])),toggleAndKeyboard:true,resetAll:true}});
       await page.close();
     }
     fs.writeFileSync(path.join(out,'result.json'),JSON.stringify({passed:true,results},null,2));
