@@ -1,6 +1,20 @@
 {
-  "stand": "2026-12-19",
+  "stand": "2026-12-20",
   "meldungen": [
+    {
+      "titel": "Ältestes bekanntes Archosaurier-Schlüpfling-Fossil belegt ungewöhnliche Entwicklungsabfolge",
+      "zusammenfassung": "Ein nahezu vollständiges Skelett eines Aetosauriers aus der Trias liefert neue Erkenntnisse zur frühen Entwicklung der Archosaurier.  Das Fossil gilt laut dem Abstract als ältester bekannter terrestrischer Archosaurier-Schlüpfling und wurde mittels Synchrotrontomographie untersucht. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "quelle": "Zoological Journal of the Linnean Society",
+      "url": "https://doi.org/10.1093/zoolinnean/zlag198",
+      "datum": "2026-12-20",
+      "erstmals_angezeigt": "2026-12-20",
+      "news_datum": "Nicht angegeben",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Die Studie behandelt Archosaurier (Aetosaurier) aus dem Trias, die zur Archosaurus-Gruppe gehören und evolutionär direkt mit Dinosauriern verwandt sind. Aetosaurier sind pseudosuchische Archosaurier, die eine wichtige Rolle in der Evolution der Dinosaurier-Stammlinie spielten. Die Entwicklungsmorphologie und das Wachstum dieser frühen Archosaurier sind zentral für das Verständnis der Dinosaurier-Evolution und fallen unter die Kategorie der unmittelbaren Dinosaurier-Evolution.",
+      "publikation": "/publikationen/ltestes-bekanntes-archosaurier-schl-pfling-fossil-belegt-ungew-hn-9491b3869f/",
+      "study_datum": "2026-12-19"
+    },
     {
       "titel": "Beinfedern von Dinosauriern bis zu Eulen: 170 Millionen Jahre Evolution",
       "zusammenfassung": "Eine neue Studie verfolgt die Entwicklungsgeschichte der Beinfedern vom gemeinsamen Vorfahren der Vögel und Dinosaurier bis in die Gegenwart. Dabei zeigt sich, dass dieses Merkmal im Laufe der Evolution mehrfach verloren ging und unabhängig voneinander neu entstand. Die Untersuchung verbindet Fossiliendaten mit Informationen zu fast allen heute lebenden Vogelarten.",

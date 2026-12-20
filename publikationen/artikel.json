@@ -4797,6 +4797,72 @@
           }
         ]
       }
+    },
+    {
+      "slug": "ltestes-bekanntes-archosaurier-schl-pfling-fossil-belegt-ungew-hn-9491b3869f",
+      "titel": "Ältestes bekanntes Archosaurier-Schlüpfling-Fossil belegt ungewöhnliche Entwicklungsabfolge",
+      "untertitel": "Ein nahezu vollständiges Skelett eines Aetosauriers aus der Trias liefert neue Erkenntnisse zur frühen Entwicklung der Archosaurier.  Das Fossil gilt laut dem Abstract als ältester bekannter terrestrischer Archosaurier-Schlüpfling und wurde mittels Synchrotrontomographie untersucht. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Fund und Altersschätzung",
+          "absatz": [
+            "Das Individuum maß bei der Untersuchung etwa 25 Zentimeter in der Gesamtlänge.[[S1]] Trotz dieser geringen Körpergröße deuten die Befunde darauf hin, dass das Tier zum Zeitpunkt seines Todes mindestens mehrere Monate alt war.[[S1]] Eine virtuelle Knochenhistologie stützt diese Einschätzung und weist auf ein bemerkenswert langsames Wachstum hin.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Entwicklungsmerkmale und Heterochronie",
+          "absatz": [
+            "Das Skelett bewahrte einige embryonale Merkmale, darunter den Notochordalkanal in den Halswirbeln – eine Eigenschaft, die bislang für Archosaurier der Trias nicht beschrieben worden war.[[S1]] Gleichzeitig besaß das Tier bereits eine gut entwickelte dermale Panzerung, was auf einen ausgeprägten heterochronen Versatz gegenüber bekannten rezenten und ausgestorbenen Archosauriern hindeutet.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Ökologische Interpretation",
+          "absatz": [
+            "Die frühe Verknöcherung des Hautskeletts wird im Abstract als möglicherweise konsistent mit erhöhtem Prädationsdruck interpretiert und könnte zum ökologischen Erfolg der Aetosaurier in spättriassischen Ökosystemen beigetragen haben.[[S1]] Die Autorenschaft sieht in diesen Befunden neue Einblicke in Aufstieg und Aussterben der triassischen Pseudosuchier; der Volltext der Studie wurde hier nicht geprüft.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-20",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-12-19",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Zoological Journal of the Linnean Society",
+      "original_url": "https://doi.org/10.1093/zoolinnean/zlag198",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1093/zoolinnean/zlag198",
+          "titel": "Unprecedented developmental sequence revealed by the oldest archosaur hatchling",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1093/zoolinnean/zlag198",
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "Oldest Known Archosaur Hatchling Fossil Reveals Unusual Developmental Sequence",
+        "untertitel": "A nearly complete skeleton of a Triassic aetosaur provides new insights into the early development of archosaurs.  According to the abstract, the fossil represents the oldest known terrestrial archosaur hatchling and was examined using synchrotron tomography. This account is based on the study’s published abstract.",
+        "abschnitte": [
+          {
+            "titel": "Discovery and Age Estimate",
+            "absatz": [
+              "The individual measured approximately 25 centimetres in total length at the time of study.[[S1]] Despite this small body size, the findings suggest that the animal was at least several months old at the time of death.[[S1]] Virtual bone histology supports this assessment and points to a remarkably slow growth rate.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Developmental Features and Heterochrony",
+            "absatz": [
+              "The skeleton retained certain embryonic characteristics, including the notochordal canal in the cervical vertebrae – a feature not previously reported in Triassic Archosauria.[[S1]] At the same time, the individual already possessed well-developed dermal armour, indicating a pronounced heterochronic shift relative to known extant and extinct archosaurs.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Ecological Interpretation",
+            "absatz": [
+              "The early ossification of the dermal skeleton is interpreted in the abstract as potentially consistent with elevated predation pressure, and may have contributed to the ecological success of aetosaurs in Late Triassic ecosystems.[[S1]] The authors regard these findings as offering new insights into the rise and extinction of Triassic pseudosuchians; the full text of the study has not been reviewed here.[[S1]]"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

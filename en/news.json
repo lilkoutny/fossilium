@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-19",
+  "stand": "2026-12-20",
   "meldungen": [
+    {
+      "quelle": "Zoological Journal of the Linnean Society",
+      "url": "https://doi.org/10.1093/zoolinnean/zlag198",
+      "datum": "2026-12-20",
+      "news_datum": "Not given",
+      "study_datum": "2026-12-19",
+      "erstmals_angezeigt": "2026-12-20",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "publikation": "/en/publikationen/ltestes-bekanntes-archosaurier-schl-pfling-fossil-belegt-ungew-hn-9491b3869f/",
+      "titel": "Oldest Known Archosaur Hatchling Fossil Reveals Unusual Developmental Sequence",
+      "zusammenfassung": "A nearly complete skeleton of a Triassic aetosaur provides new insights into the early development of archosaurs.  According to the abstract, the fossil represents the oldest known terrestrial archosaur hatchling and was examined using synchrotron tomography. This account is based on the study’s published abstract."
+    },
     {
       "quelle": "Phys.org",
       "url": "https://phys.org/news/2026-12-dinosaurs-owls-million-year-evolution.html",
