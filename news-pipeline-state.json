@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 69,
+      "attempts": 70,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-20",
+      "last_attempt": "2026-12-21",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 61,
+      "attempts": 62,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-20",
+      "last_attempt": "2026-12-21",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 42,
+      "attempts": 43,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-20",
+      "last_attempt": "2026-12-21",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-20"
+      "last_source_check": "2026-12-21"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-20"
+      "last_source_check": "2026-12-21"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -16108,7 +16108,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 10,
+      "attempts": 11,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16123,7 +16123,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-20",
+      "last_attempt": "2026-12-21",
       "error": "article:HTTPError"
     },
     {
@@ -17142,7 +17142,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 6,
+      "attempts": 7,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17157,7 +17157,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-20",
+      "last_attempt": "2026-12-21",
       "error": "article:HTTPError"
     },
     {
@@ -19270,13 +19270,373 @@
       },
       "last_attempt": "2026-12-20",
       "publication": "/publikationen/ltestes-bekanntes-archosaurier-schl-pfling-fossil-belegt-ungew-hn-9491b3869f/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Fossil hunters uncover Japan's oldest known mammal relative",
+        "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+        "text": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mammals.",
+        "news_datum": "2026-12-20"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Dicynodonten sind Synapsiden und frühe Säugetier-Verwandte, nicht Dinosaurier oder deren unmittelbare Evolution. Gehört nicht zur Policy von Fossilium."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.scinexx.de/news/technik/verborgene-schritte-beim-abbau-von-ewigkeitschemikalien-entdeckt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Verborgene Schritte beim Abbau von Ewigkeitschemikalien entdeckt",
+        "url": "https://www.scinexx.de/news/technik/verborgene-schritte-beim-abbau-von-ewigkeitschemikalien-entdeckt",
+        "text": "Experimente bei 1.200 bis 1.300 Grad Celsius geben Einblick in die Zersetzung von PFAS",
+        "news_datum": "2026-12-20"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/technik/verborgene-schritte-beim-abbau-von-ewigkeitschemikalien-entdeckt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Chemie und Materialwissenschaft ohne Paläontologie-Bezug. Vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.scinexx.de/news/medizin/lange-smartphone-nutzung-geht-mit-mehr-ruecken-und-kopfschmerzen-einher",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Lange Smartphone-Nutzung geht mit mehr Rücken- und Kopfschmerzen einher",
+        "url": "https://www.scinexx.de/news/medizin/lange-smartphone-nutzung-geht-mit-mehr-ruecken-und-kopfschmerzen-einher",
+        "text": "Eine gebeugte Körperhaltung könnte die Wirbelsäule mechanisch belasten",
+        "news_datum": "2026-12-20"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/medizin/lange-smartphone-nutzung-geht-mit-mehr-ruecken-und-kopfschmerzen-einher",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizin und moderne Gesundheitsforschung. Kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/wann-ist-englands-letzte-hinrichtung-wegen-hexerei-erfolgt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wann ist Englands letzte Hinrichtung wegen Hexerei erfolgt?",
+        "url": "https://www.scinexx.de/news/archaeologie/wann-ist-englands-letzte-hinrichtung-wegen-hexerei-erfolgt",
+        "text": "Richard Wallton könnte 1733 das letzte Opfer der englischen Hexenverfolgung gewesen sein",
+        "news_datum": "2026-12-20"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/wann-ist-englands-letzte-hinrichtung-wegen-hexerei-erfolgt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Archäologie und Rechtsgeschichte. Kein Bezug zu Dinosauriern oder ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/magnetfelder-veraendern-die-exzitonenenergien-eines-halbleiters-ungewoehnlich-stark",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Magnetfelder verändern die Exzitonenenergien eines Halbleiters ungewöhnlich stark",
+        "url": "https://www.scinexx.de/news/physik/magnetfelder-veraendern-die-exzitonenenergien-eines-halbleiters-ungewoehnlich-stark",
+        "text": "Zwei optische Übergänge verschieben sich bei einem Magnetfeld von zwei Tesla gegensätzlich",
+        "news_datum": "2026-12-20"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/magnetfelder-veraendern-die-exzitonenenergien-eines-halbleiters-ungewoehnlich-stark",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physik und Halbleitertechnologie ohne Paläontologie-Bezug. Vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/news/neurogenese-kann-das-erwachsene-gehirn-neue-nervenzellen-bilden/2352112",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Neurogenese: Der Streit um neue Nervenzellen",
+        "url": "https://www.spektrum.de/news/neurogenese-kann-das-erwachsene-gehirn-neue-nervenzellen-bilden/2352112",
+        "text": "Bildet das Gehirn im Erwachsenenalter noch neue Nervenzellen? Moderne Methoden liefern Hinweise, doch die Neurogenese bleibt umstritten.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/neurogenese-kann-das-erwachsene-gehirn-neue-nervenzellen-bilden/2352112",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Neurowissenschaften ohne Paläontologie-Bezug. Kein relevantes Thema für Fossilium."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/news/900-seiten-beweis-openai-ki-bringt-naechstes-millennium-problem-zu-fall/2359796",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "900 Seiten Beweis: OpenAI-KI bringt nächstes Millennium-Problem zu Fall",
+        "url": "https://www.spektrum.de/news/900-seiten-beweis-openai-ki-bringt-naechstes-millennium-problem-zu-fall/2359796",
+        "text": "Mehr als 60 Jahre lang trotzte die Birch-Swinnerton-Dyer-Vermutung allen Beweisversuchen. Doch nun holen Maschinen auf: Eine KI hat das Rätsel der elliptischen Kurven wohl gelöst.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/900-seiten-beweis-openai-ki-bringt-naechstes-millennium-problem-zu-fall/2359796",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und künstliche Intelligenz. Vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/news/qualle-wie-ein-unsterbliches-nesseltier-dem-tod-entkommt/2358527",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Altern: Wie die »unsterbliche« Qualle dem Tod entkommt",
+        "url": "https://www.spektrum.de/news/qualle-wie-ein-unsterbliches-nesseltier-dem-tod-entkommt/2358527",
+        "text": "Eine winzige Qualle kann dem Tod ein Schnippchen schlagen, indem sie sich in eine jüngere Version ihrer selbst zurückverwandelt.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/qualle-wie-ein-unsterbliches-nesseltier-dem-tod-entkommt/2358527",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne marine Zoologie. Korallen/Quallen sind rezente Nesseltiere, nicht ausgestorbene marine Reptilien im Sinne der Policy."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/news/ein-alter-stern-mit-seltsamer-zusammensetzung/2359570",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Sterne: Ein alter Stern mit seltsamer Zusammensetzung",
+        "url": "https://www.spektrum.de/news/ein-alter-stern-mit-seltsamer-zusammensetzung/2359570",
+        "text": "Der Stern mit der Bezeichnung DESI 1917 zeichnet sich durch einen äußerst geringen Eisengehalt aus, aber er ist reich an Elementen wie Barium und Strontium. Wie kam es dazu?",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/ein-alter-stern-mit-seltsamer-zusammensetzung/2359570",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Astrophysik ohne Paläontologie-Bezug. Vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/news/starship-testflug-abgesagt-problem-am-boden/2359763",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "SpaceX: Starship-Testflug abgesagt – Problem am Boden",
+        "url": "https://www.spektrum.de/news/starship-testflug-abgesagt-problem-am-boden/2359763",
+        "text": "Am 20. Dezember 2026 sollte die Starship-Rakete erneut zu einem Testflug aufbrechen. Doch die Pläne wurden durchkreuzt und der Start verschoben.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/starship-testflug-abgesagt-problem-am-boden/2359763",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrttechnik. Kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-geheimnisvolle-wale/2359744",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Abtauchen in eine Wunderwelt",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-geheimnisvolle-wale/2359744",
+        "text": "Vom einstigen Landtier bis zum faszinierenden Forschungsobjekt: Das fakten- und bilderreiche Kindersachbuch berichtet profund aus der Welt der Wale. Eine Rezension",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-geheimnisvolle-wale/2359744",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Wale sind rezente Säugetiere. Beiläufige Evolution-Erwähnung reicht nicht; zentrales Thema ist modernes Verhalten, nicht fossile marine Reptilien."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/kann-es-hier-eine-quadratzahl-geben/2340060",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kann es hier eine Quadratzahl geben?",
+        "url": "https://www.spektrum.de/raetsel/kann-es-hier-eine-quadratzahl-geben/2340060",
+        "text": "Kann zwischen diesen Zahlen eine Quadratzahl liegen?",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/kann-es-hier-eine-quadratzahl-geben/2340060",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel ohne Paläontologie-Bezug. Vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/news/zugvoegel-aufbruch-in-arktische-gefilde/2287089",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Vogelzug: Seit wann zieht es Vögel in die Arktis?",
+        "url": "https://www.spektrum.de/news/zugvoegel-aufbruch-in-arktische-gefilde/2287089",
+        "text": "Jedes Jahr ziehen Milliarden Vögel im Frühling nach Norden, um in polaren Regionen zu brüten. Fossilien verraten, seit wann sie die Strapazen einer solchen Reise auf sich nehmen.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/zugvoegel-aufbruch-in-arktische-gefilde/2287089",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Vögel und rezentes Zugverhalten. Policy schliesst moderne Vögel aus; fossile Hinweise auf historisches Verhalten sind nicht zentrales Thema."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-betoerender-eierlikoer/2348393",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Betörender Eierlikör",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-betoerender-eierlikoer/2348393",
+        "text": "An der Spezialität hinter dem 21. Türchen scheiden sich die Geister. Worauf man beim Herstellen von Eierlikör achten sollte, verraten wir heute.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-betoerender-eierlikoer/2348393",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulinarik und Lebensmittelwissenschaft. Vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/news/singen-multivitamin-aus-der-kehle/2352156",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Singen: Wohltat aus der Kehle",
+        "url": "https://www.spektrum.de/news/singen-multivitamin-aus-der-kehle/2352156",
+        "text": "Ob allein oder im Chor, in der Weihnachtszeit oder während des restlichen Jahres: Singen tut Menschen gut – körperlich und seelisch.",
+        "news_datum": "2026-12-20"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/singen-multivitamin-aus-der-kehle/2352156",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Medizin und Gesundheit. Kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/wenn-unendlich-viele-wurzeln-eine-ganze-zahl-ergeben/2359214",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Freistetters Formelwelt: Das verblüffende Geheimnis unendlicher Wurzeln",
+        "url": "https://www.spektrum.de/kolumne/wenn-unendlich-viele-wurzeln-eine-ganze-zahl-ergeben/2359214",
+        "text": "Unendlich viele verschachtelte Wurzeln können einfache Ergebnisse liefern. Dahinter steckt eine mathematische Welt voller Überraschungen, die von π bis zu Fraktalen reicht.",
+        "news_datum": "2026-12-20"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/wenn-unendlich-viele-wurzeln-eine-ganze-zahl-ergeben/2359214",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Zahlentheorie. Vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/video/science-slam-veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus/2359564",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Veganer vs. Fleischesser: Wer scheidet mehr AGEs aus?",
+        "url": "https://www.spektrum.de/video/science-slam-veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus/2359564",
+        "text": "Im Dschungel der modernen Ernährungsempfehlungen blickt kaum noch jemand durch. Stefanie Kowarschik nimmt uns mit hinter die Kulissen der Ernährungsforschung.",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/science-slam-veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus/2359564",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Ernährungswissenschaft und moderne Biologie. Kein Bezug zu Fossilien oder ausgestorbenen Organismen."
+      },
+      "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-das-ungeloeste-raetsel-kosmischer-uhren/2359559",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-21",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "47 Sekunden zu spät – Das ungelöste Rätsel kosmischer Uhren",
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-das-ungeloeste-raetsel-kosmischer-uhren/2359559",
+        "text": "Axel Schwope führt von den astronomischen Grundlagen unserer Zeitmessung über Atomuhren bis hin zu eng umlaufenden Doppelsternen.",
+        "news_datum": "2026-12-19"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-das-ungeloeste-raetsel-kosmischer-uhren/2359559",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kosmologie und Astronomie. Kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2026-12-21"
     }
   ],
   "last_run": {
-    "date": "2026-12-20",
-    "ready": 1,
-    "excluded": 13,
+    "date": "2026-12-21",
+    "ready": 0,
+    "excluded": 18,
     "pending": 20
   },
-  "last_successful_review": "2026-12-20"
+  "last_successful_review": "2026-12-21"
 }
