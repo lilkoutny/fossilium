@@ -1,6 +1,32 @@
 {
-  "stand": "2026-12-21",
+  "stand": "2026-12-22",
   "meldungen": [
+    {
+      "titel": "Neu entdeckte Fossilien erweitern das Bild einer vergessenen Kreidezeit-Vogelgruppe",
+      "zusammenfassung": "Eine internationale Forschungsgruppe hat nordamerikanische Fossilien den Palintropiformes zugeordnet – einer wenig bekannten Vogelgruppe der späten Kreidezeit. Die Funde zeigen, dass diese Urvögel auf mehreren Kontinenten verbreitet waren und eine erhebliche Größenvielfalt aufwiesen. Einige der neu zugeordneten Knochen galten zuvor als Überreste von Flugsauriern.",
+      "quelle": "scinexx",
+      "url": "https://www.scinexx.de/news/biowissen/vermeintliche-flugsaurierknochen-stammen-wohl-von-urvoegeln",
+      "datum": "2026-12-22",
+      "erstmals_angezeigt": "2026-12-22",
+      "news_datum": "2026-12-22",
+      "relevant": true,
+      "relevanz_kategorie": "early_bird",
+      "relevanz_begruendung": "Die Meldung behandelt Palintropiformes, eine ausgestorbene Vogelgruppe aus der späten Kreidezeit mit direktem evolutionärem Bezug zu frühen fossilen Vögeln. Die Studie untersucht fossile Knochen dieser Urvögel systematisch und trägt zur Rekonstruktion ihrer Vielfalt und Verbreitung bei. Dies fällt unter die Kategorie 'frühe fossile Vögel mit direktem Dinosaurierbezug', da diese Vögel unmittelbar vor dem Massenaussterben am Ende der Kreidezeit lebten und ihre Evolution eng mit der Dinosaurierzeit verknüpft ist.",
+      "publikation": "/publikationen/neu-entdeckte-fossilien-erweitern-das-bild-einer-vergessenen-krei-28ac92021d/"
+    },
+    {
+      "titel": "Willard: Ein Riesenexemplar von Triceratops unter der Lupe",
+      "zusammenfassung": "Ein außergewöhnlich großes Triceratops-Skelett namens „Willard\" wurde von einem internationalen Forschungsteam eingehend anatomisch und biomechanisch untersucht. Die Ergebnisse wurden im Swiss Journal of Palaeontology veröffentlicht und geben detaillierte Einblicke in Körpergröße, Körpermasse, Knochenreife und Körperhaltung des Tieres. Die Originalstudie lag dieser Darstellung nicht im Volltext vor; die folgenden Angaben stützen sich auf eine Nachrichtenmeldung vom 21. Dezember 2026.",
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html",
+      "datum": "2026-12-22",
+      "erstmals_angezeigt": "2026-12-22",
+      "news_datum": "2026-12-21",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Zentrale wissenschaftliche Studie zu Triceratops prorsus, einem großen Horndinosaurier der späten Kreidezeit. Die Meldung behandelt detailliert Anatomie, Biomechanik, Größe und Paläobiologie des Dinosauriers sowie Interaktionen mit Tyrannosaurus rex. Dies ist das primäre Forschungsthema, nicht beiläufig erwähnt.",
+      "publikation": "/publikationen/willard-ein-riesenexemplar-von-triceratops-unter-der-lupe-d879e69261/"
+    },
     {
       "titel": "Ältestes bekanntes Archosaurier-Schlüpfling-Fossil belegt ungewöhnliche Entwicklungsabfolge",
       "zusammenfassung": "Ein nahezu vollständiges Skelett eines Aetosauriers aus der Trias liefert neue Erkenntnisse zur frühen Entwicklung der Archosaurier.  Das Fossil gilt laut dem Abstract als ältester bekannter terrestrischer Archosaurier-Schlüpfling und wurde mittels Synchrotrontomographie untersucht. Grundlage ist das veröffentlichte Abstract der Studie.",

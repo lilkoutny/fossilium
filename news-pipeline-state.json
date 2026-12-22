@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 70,
+      "attempts": 71,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-21",
+      "last_attempt": "2026-12-22",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 62,
+      "attempts": 63,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-21",
+      "last_attempt": "2026-12-22",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 43,
+      "attempts": 44,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-21",
+      "last_attempt": "2026-12-22",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-21"
+      "last_source_check": "2026-12-22"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-21"
+      "last_source_check": "2026-12-22"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -16108,7 +16108,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 11,
+      "attempts": 12,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16123,7 +16123,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-21",
+      "last_attempt": "2026-12-22",
       "error": "article:HTTPError"
     },
     {
@@ -17142,7 +17142,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 7,
+      "attempts": 8,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17157,7 +17157,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-21",
+      "last_attempt": "2026-12-22",
       "error": "article:HTTPError"
     },
     {
@@ -19630,13 +19630,438 @@
         "reason": "Kosmologie und Astronomie. Kein Bezug zu Fossilien oder Paläontologie."
       },
       "last_attempt": "2026-12-21"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Giant Triceratops skeleton reveals why a healthy adult could be dangerous prey for T. rex",
+        "url": "https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html",
+        "text": "Even Tyrannosaurus rex did sometimes have reason to fear. Willard, the nickname given to an extraordinary specimen of Triceratops prorsus, one of the largest horned dinosaurs ever scientifically documented, is proof of this. Found in North Dakota (USA) and on display at the Sauriermuseum in Aathal, Switzerland, this Late Cretaceous giant is now the subject of a new study, published in Swiss Journal of Palaeontology, that reconstructs its anatomy, dimensions and biomechanical characteristics in detail.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale wissenschaftliche Studie zu Triceratops prorsus, einem großen Horndinosaurier der späten Kreidezeit. Die Meldung behandelt detailliert Anatomie, Biomechanik, Größe und Paläobiologie des Dinosauriers sowie Interaktionen mit Tyrannosaurus rex. Dies ist das primäre Forschungsthema, nicht beiläufig erwähnt."
+      },
+      "last_attempt": "2026-12-22",
+      "publication": "/publikationen/willard-ein-riesenexemplar-von-triceratops-unter-der-lupe-d879e69261/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-megalodon-north-arctic-fossil-tooth.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Did the megalodon swim as far north as the Arctic? A fossil tooth from more than 100 years ago may hold the key",
+        "url": "https://phys.org/news/2026-12-megalodon-north-arctic-fossil-tooth.html",
+        "text": "Megalodon is prehistory's largest and most formidable shark, with a mouth as wide as a barn door. Through documentaries, books and films, the idea of a shark large enough to use surfboards as toothpicks has captured the public imagination.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-megalodon-north-arctic-fossil-tooth.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Megalodon ist ein ausgestorbener Hai (Fisch), nicht Teil der relevanten Taxon-Gruppen (Dinosaurier, frühe Vögel, Flugsaurier, marine Reptilien)."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-mysterious-group-dinosaur-era-birds.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Mysterious group of dinosaur-era birds more widespread than thought",
+        "url": "https://phys.org/news/2026-12-mysterious-group-dinosaur-era-birds.html",
+        "text": "A group of prehistoric birds that lived alongside the dinosaurs was far more diverse and widespread than previously thought, according to new research published on Dec. 21 in the journal Proceedings of the National Academy of Sciences.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-mysterious-group-dinosaur-era-birds.html",
+        "relevant": true,
+        "category": "early_bird",
+        "reason": "Behandelt eine Gruppe prähistorischer Vögel, die zusammen mit Dinosauriern lebten - frühe fossile Vögel mit direktem Dinosaurierbezug."
+      },
+      "last_attempt": "2026-12-22",
+      "publication": "/publikationen/neu-entdeckte-fossilien-erweitern-das-bild-einer-vergessenen-krei-28ac92021d/"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/neue-radioaufnahmen-zeigen-das-ferne-universum-20-mal-schaerfer",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Neue Radioaufnahmen zeigen das ferne Universum 20-mal schärfer",
+        "url": "https://www.scinexx.de/news/kosmos/neue-radioaufnahmen-zeigen-das-ferne-universum-20-mal-schaerfer",
+        "text": "Über 4.000 Bilder enthüllen bislang verborgene Galaxienstrukturen",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/neue-radioaufnahmen-zeigen-das-ferne-universum-20-mal-schaerfer",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Fernuniversum haben keinen Bezug zu Dinosauriern oder ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/wasserfloehe-reagieren-je-nach-erbgut-unterschiedlich-auf-fressfeinde",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wasserflöhe reagieren je nach Erbgut unterschiedlich auf Fressfeinde",
+        "url": "https://www.scinexx.de/news/biowissen/wasserfloehe-reagieren-je-nach-erbgut-unterschiedlich-auf-fressfeinde",
+        "text": "Ein von Fischen ausgeschiedenes Gallensalz dient den kleinen Krebstieren als Warnsignal",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/wasserfloehe-reagieren-je-nach-erbgut-unterschiedlich-auf-fressfeinde",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Wasserflöhe sind moderne Krebstiere (Arthropoden), nicht relevant für Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/seltene-nova-in-der-milchstrasse-ist-in-weniger-als-zehn-jahren-zweimal-ausgebrochen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Seltene Nova in der Milchstraße ist in weniger als zehn Jahren zweimal ausgebrochen",
+        "url": "https://www.scinexx.de/news/kosmos/seltene-nova-in-der-milchstrasse-ist-in-weniger-als-zehn-jahren-zweimal-ausgebrochen",
+        "text": "AT 2026lck ist die elfte bekannte wiederkehrende Nova unserer Galaxie",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/seltene-nova-in-der-milchstrasse-ist-in-weniger-als-zehn-jahren-zweimal-ausgebrochen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomische Ereignisse ohne Bezug zu Paläontologie oder Dinosauriern."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/fruehmenschen-gingen-vor-300-000-jahren-wohl-wie-wir-aber-mit-beweglicheren-fuessen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Frühmenschen gingen vor 300.000 Jahren wohl wie wir, aber mit beweglicheren Füßen",
+        "url": "https://www.scinexx.de/news/archaeologie/fruehmenschen-gingen-vor-300-000-jahren-wohl-wie-wir-aber-mit-beweglicheren-fuessen",
+        "text": "Fossile Fußknochen deuten auf Vorteile beim Gehen auf unebenem Gelände hin",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/fruehmenschen-gingen-vor-300-000-jahren-wohl-wie-wir-aber-mit-beweglicheren-fuessen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Frühmenschliche Fossilien und Evolution von Säugetieren/Affen sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/pfeilschwanzkrebs-hat-seine-eigenen-eier-befruchtet",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Pfeilschwanzkrebs hat seine eigenen Eier befruchtet",
+        "url": "https://www.scinexx.de/news/biowissen/pfeilschwanzkrebs-hat-seine-eigenen-eier-befruchtet",
+        "text": "Genetische Analysen der Embryonen liefern keinen Hinweis auf einen weiteren Elternteil",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/pfeilschwanzkrebs-hat-seine-eigenen-eier-befruchtet",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Pfeilschwanzkrebse sind moderne Arthropoden, nicht Teil der relevanten ausgestorbenen Gruppen."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/vermeintliche-flugsaurierknochen-stammen-wohl-von-urvoegeln",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Vermeintliche Flugsaurierknochen stammen wohl von Urvögeln",
+        "url": "https://www.scinexx.de/news/biowissen/vermeintliche-flugsaurierknochen-stammen-wohl-von-urvoegeln",
+        "text": "Palintropiformes waren in der späten Kreidezeit in Asien und Nordamerika verbreitet",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/vermeintliche-flugsaurierknochen-stammen-wohl-von-urvoegeln",
+        "relevant": true,
+        "category": "early_bird",
+        "reason": "Die Meldung behandelt Palintropiformes, eine ausgestorbene Vogelgruppe aus der späten Kreidezeit mit direktem evolutionärem Bezug zu frühen fossilen Vögeln. Die Studie untersucht fossile Knochen dieser Urvögel systematisch und trägt zur Rekonstruktion ihrer Vielfalt und Verbreitung bei. Dies fällt unter die Kategorie 'frühe fossile Vögel mit direktem Dinosaurierbezug', da diese Vögel unmittelbar vor dem Massenaussterben am Ende der Kreidezeit lebten und ihre Evolution eng mit der Dinosaurierzeit verknüpft ist."
+      },
+      "last_attempt": "2026-12-22",
+      "publication": "/publikationen/neu-entdeckte-fossilien-erweitern-das-bild-einer-vergessenen-krei-28ac92021d/"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/megalodon-koennte-bis-in-die-arktis-geschwommen-sein",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Megalodon könnte bis in die Arktis geschwommen sein",
+        "url": "https://www.scinexx.de/news/biowissen/megalodon-koennte-bis-in-die-arktis-geschwommen-sein",
+        "text": "Die Herkunft und Artzugehörigkeit eines 1910 beschriebenen Haizahns sind ungeklärt",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/megalodon-koennte-bis-in-die-arktis-geschwommen-sein",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Megalodon ist ein ausgestorbener Hai (Fisch), nicht Dinosaurier oder marine Reptilien gemäß Policy."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/news/hochtemperatur-supraleiter-durchbruch-in-der-supraleitungsforschung/2359362",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Null Widerstand bei Raumtemperatur: Durchbruch in der Supraleitungsforschung",
+        "url": "https://www.spektrum.de/news/hochtemperatur-supraleiter-durchbruch-in-der-supraleitungsforschung/2359362",
+        "text": "Jahrzehntelang war es ein Traum, nun ist es gelungen: Ein Material leitet Strom nahe dem Gefrierpunkt von Wasser ohne Widerstand. Zwei weitere Labore haben den Rekord bestätigt.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/hochtemperatur-supraleiter-durchbruch-in-der-supraleitungsforschung/2359362",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physik und Supraleitung haben keinen Bezug zu Paläontologie oder ausgestorbenen Organismen."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/video/doktor-whatson-ersticken-wir-bald-in-solarmodul-muell/2359817",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Ersticken wir bald in Solarmodul-Müll?",
+        "url": "https://www.spektrum.de/video/doktor-whatson-ersticken-wir-bald-in-solarmodul-muell/2359817",
+        "text": "Giftiger Müllberg oder Rohstoffschatz? In Deutschland sind rund 5 Millionen Photovoltaikanlagen installiert und viele Module werden in den kommenden Jahren ausgetauscht.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/doktor-whatson-ersticken-wir-bald-in-solarmodul-muell/2359817",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Umweltthematik zu modernen Solaranlagen ohne paläontologischen Bezug."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/news/psychologie-der-vergebung-wann-sie-hilft-und-wann-nicht/2337771",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Loslassen: Die Kraft der Vergebung",
+        "url": "https://www.spektrum.de/news/psychologie-der-vergebung-wann-sie-hilft-und-wann-nicht/2337771",
+        "text": "Vergebung gilt als heilsam, kann Menschen aber auch in schädlichen Beziehungen festhalten. Wann Vergeben entlastet, wie es gelingt – und warum es nicht immer der richtige Weg ist.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/psychologie-der-vergebung-wann-sie-hilft-und-wann-nicht/2337771",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologie und Vergebung haben keinen Bezug zu Dinosauriern oder ausgestorbenen Organismen."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/news/persoenlichkeitsprofile-was-filme-ueber-ihr-publikum-verraten/2359886",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Persönlichkeitsprofile: Was Filme über ihr Publikum verraten",
+        "url": "https://www.spektrum.de/news/persoenlichkeitsprofile-was-filme-ueber-ihr-publikum-verraten/2359886",
+        "text": "Fantasy, Horror, Sciencefiction: Jedes Genre hat ein eigenes Publikum. Doch Vorlieben für Filme mit bestimmten Figuren und Motiven sagen noch mehr über die Persönlichkeit aus.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/persoenlichkeitsprofile-was-filme-ueber-ihr-publikum-verraten/2359886",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Filmgenres und Persönlichkeitsprofile sind nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-der-parkinson-plan/2359746",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Investition in die Hirngesundheit",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-der-parkinson-plan/2359746",
+        "text": "Ray Dorsey und Michael S. Okun sind überzeugt: Wenn wir jetzt die richtigen Entscheidungen treffen, können wir die drohende Parkinson-Pandemie noch aufhalten. Eine Rezension",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-der-parkinson-plan/2359746",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Thematik zu Parkinson ohne paläontologischen Bezug."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-viele-varianten-gibt-es/2087337",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie viele Varianten gibt es?",
+        "url": "https://www.spektrum.de/raetsel/wie-viele-varianten-gibt-es/2087337",
+        "text": "Der bunte Weihnachtsbaum – wie viele verschiedene Möglichkeiten, ihn zu zeichnen, gibt es?",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-viele-varianten-gibt-es/2087337",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel über Weihnachtsbäume ohne Bezug zu Dinosauriern oder Fossilien."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-was-ist-real/2359792",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Was ist real? • Verschränkung • Kontextabhängigkeit • Lag Einstein fal",
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-was-ist-real/2359792",
+        "text": "Was ist eigentlich real, wenn wir in die Welt der Quantenphysik blicken? Schauen Sie das Video von »Urknall, Weltall und das Leben«.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-was-ist-real/2359792",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Quantenphysik und Urknall-Kosmologie haben keinen Bezug zu Paläontologie."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/hoergang-protonentherapie-bei-krebs-wer-profitiert-wirklich/2359789",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Protonentherapie bei Krebs: Wer profitiert wirklich?",
+        "url": "https://www.spektrum.de/podcast/hoergang-protonentherapie-bei-krebs-wer-profitiert-wirklich/2359789",
+        "text": "Welche Tumoren sich für die hochpräzise Bestrahlung eignen, wann sie Vorteile gegenüber der konventionellen Strahlentherapie bietet und wo ihre Grenzen liegen. 🎙️",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/hoergang-protonentherapie-bei-krebs-wer-profitiert-wirklich/2359789",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Strahlentherapie ohne paläontologischen Bezug."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-fluffige-haselnussmakronen/2348388",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Fluffige Haselnussmakronen",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-fluffige-haselnussmakronen/2348388",
+        "text": "Zu hart oder zu weich - dieses Plätzchen perfekt hinzubekommen, ist gar nicht so leicht. Woran das liegt, enthüllt das 22. Türchen unseres Adventskalenders.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-fluffige-haselnussmakronen/2348388",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Backrezept und Lebensmittelwissenschaft ohne Bezug zu Dinosauriern oder Fossilien."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://www.spektrum.de/news/ki-anthropic-veroeffentlicht-vielversprechende-conjectures/2359904",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Molekularbiologie: Anthropic schickt sich an, die Biologie umzukrempeln",
+        "url": "https://www.spektrum.de/news/ki-anthropic-veroeffentlicht-vielversprechende-conjectures/2359904",
+        "text": "Die Firma hinter Claude hat ihre KI auf Gen- und Proteindatenbanken losgelassen: Suche nach Auffälligkeiten, die Grundsätze infrage stellen. Das kam dabei heraus.",
+        "news_datum": "2026-12-21"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/ki-anthropic-veroeffentlicht-vielversprechende-conjectures/2359904",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Künstliche Intelligenz in der Molekularbiologie ohne paläontologischen Bezug."
+      },
+      "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag194",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-22",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Moving on from the singles bar…code: guidelines for assessing matrilineal gene trees to prioritize genomic follow-up studies and a worked example for Australia’s freshwater fishes",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag194",
+        "news_datum": "2026-12-21",
+        "study_datum": "2026-12-21",
+        "doi": "10.1093/zoolinnean/zlag194",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag194",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Studie behandelt molekulargenetische Methoden zur Artbestimmung bei australischen Süßwasserfischen. Dies fällt unter allgemeine Ichthyologie und Fischbiologie, nicht unter die zentralen Themengebiete von Fossilium (Dinosaurier, frühe Vögel, Flugsaurier, ausgestorbene Meeresreptilien). Moderne Fische sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-22"
     }
   ],
   "last_run": {
-    "date": "2026-12-21",
-    "ready": 0,
+    "date": "2026-12-22",
+    "ready": 2,
     "excluded": 18,
     "pending": 20
   },
-  "last_successful_review": "2026-12-21"
+  "last_successful_review": "2026-12-22"
 }
