@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 71,
+      "attempts": 72,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-22",
+      "last_attempt": "2026-12-23",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 63,
+      "attempts": 64,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-22",
+      "last_attempt": "2026-12-23",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 44,
+      "attempts": 45,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-22",
+      "last_attempt": "2026-12-23",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-22"
+      "last_source_check": "2026-12-23"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-22"
+      "last_source_check": "2026-12-23"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -16108,7 +16108,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 12,
+      "attempts": 13,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16123,7 +16123,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-22",
+      "last_attempt": "2026-12-23",
       "error": "article:HTTPError"
     },
     {
@@ -16607,7 +16607,8 @@
         "study_datum": "2026-12-12",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-23"
     },
     {
       "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
@@ -17142,7 +17143,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 8,
+      "attempts": 9,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17157,7 +17158,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-22",
+      "last_attempt": "2026-12-23",
       "error": "article:HTTPError"
     },
     {
@@ -20055,13 +20056,602 @@
         "reason": "Die Studie behandelt molekulargenetische Methoden zur Artbestimmung bei australischen Süßwasserfischen. Dies fällt unter allgemeine Ichthyologie und Fischbiologie, nicht unter die zentralen Themengebiete von Fossilium (Dinosaurier, frühe Vögel, Flugsaurier, ausgestorbene Meeresreptilien). Moderne Fische sind ausgeschlossen."
       },
       "last_attempt": "2026-12-22"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Fossils help explain why cave bear bones piled up in Iberian caves",
+        "url": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
+        "text": "Cave bears inhabited much of Europe for hundreds of thousands of years, leaving abundant fossil remains in numerous caves. But why did so many of their skeletons accumulate in certain caves? Did the bears die during hibernation or become accidentally trapped, or were other carnivores responsible for these accumulations?",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt Höhlenbären (Pleistozän-Säugetiere), nicht Dinosaurier, frühe Vögel, Flugsaurier oder ausgestorbene Meeresreptilien. Säugetiere sind gemäß Policy ausgeschlossen."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Giant Carboniferous arthropods may have arisen from a lack of predators, not an excess of oxygen",
+        "url": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html",
+        "text": "Millipedes larger than crocodiles (Arthropleura) and dragonflies with wingspans like those of seagulls (Meganeura) inhabited Earth between 360 million and 300 million years ago. These and other giant arthropods—ancestors of today's insects, spiders and crustaceans—did not arise because of an oxygen-rich atmosphere, as previously thought, but probably because of the absence of predators capable of hunting them. That is the conclusion of a study published in the journal Earth-Science Reviews.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt riesige Arthropoden des Karbons (Arthropleura, Meganeura) und deren evolutive Ursprünge. Obwohl die Carboniferous-Zeit lange vor den Dinosauriern liegt und beiläufig Krokodile zum Größenvergleich erwähnt werden, ist das zentrale Thema die Arthropoden-Evolution und Ökologie, nicht Dinosaurier oder ihre unmittelbare Evolution. Dies fällt unter die ausgeschlossene Kategorie 'allgemeine Fossilien'."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Brain imprint offers clues to how Cretaceous flying reptiles sensed their wings during flight",
+        "url": "https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html",
+        "text": "The identification in England of a new species of tapejarid—a group of pterosaurs, flying reptiles of the dinosaur era—has reshaped scientists' understanding of the group's evolutionary history. The study, published in the Zoological Journal of the Linnean Society, was led by an international team from Brazilian, British and Catalan research centers, including the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA).",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html",
+        "relevant": true,
+        "category": "pterosaur",
+        "reason": "Die Meldung behandelt zentral eine neue Pterosaurier-Art (Tapejaridae) aus der Kreidezeit und ihre evolutionsgeschichtliche Einordnung. Pterosaurier gehören zu Fossiliums Kernthemen. Die neuroanatomischen Befunde sind direkt auf die Flugsaurierforschung bezogen."
+      },
+      "last_attempt": "2026-12-23",
+      "publication": "/publikationen/hintighernia-edingerae-ein-alter-sch-delrest-bekommt-einen-neuen-cd303c8be2/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "The dinosaur body plan began evolving before dinosaurs walked the Earth",
+        "url": "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html",
+        "text": "Dinosaurs evolved from a group of ancient reptiles known as archosaurs during the Triassic Period. However, exactly when and in what order they acquired their distinctive anatomical features is still the subject of considerable scientific debate. Now, a study of a 236-million-year-old reptile from Argentina suggests that some physical traits long thought to be unique to dinosaurs evolved before they ever walked the Earth.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Meldung behandelt die Evolution des Dinosaurier-Körperbaus und die Entstehung charakteristischer anatomischer Merkmale von Dinosauriern. Dies ist zentral für das Verständnis der Dinosaurierevolution und fällt unmittelbar unter das Kernthema der Dinosaurierforschung."
+      },
+      "last_attempt": "2026-12-23",
+      "publication": "/publikationen/lewisuchus-admixtus-neues-skelettmaterial-erhellt-die-fr-hevoluti-4f72e18e08/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
+        "url": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+        "text": "Genetic material dating back approximately 300,000 years and recovered from a site in northern Germany has revealed details of the evolutionary history of four mammal species: the red deer, the roe deer, and the extinct aurochs and straight-tusked elephant.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt die evolutionäre Geschichte von Säugetieren (Hirsche, Rinder, Elefanten). Säugetiere und deren Evolution gehören nicht zum Fossilium-Fokus auf Dinosaurier, frühe Vögel, Flugsaurier und ausgestorbene Meeresreptilien. Dies ist allgemeine Paläontologie, nicht das zentrale Thema."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Dinosaur tail preserves tooth marks from a Pyrenees predator's meal",
+        "url": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
+        "text": "A research team led by the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described one of the most unusual dinosaur fossils discovered in the Pyrenees. It is a semiarticulated fragment of the tail of a herbivorous dinosaur from the hadrosaur group, whose members are popularly known as \"duck-billed\" dinosaurs. The study, published in Scientific Reports, shows that the carcass was consumed by a predator shortly after the animal's death.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale Thematik: Detaillierte Analyse eines Hadrosauren-Schwanzfossils mit Bissspuren eines großen Raubsauriers (Abelisauride) aus der späten Maastrichtium-Stufe, unmittelbar vor der Kreide-Paläogen-Extinction. Die Studie dokumentiert direkte trophische Interaktionen zwischen herbivoren und karnivoren Dinosauriern sowie Fossilisationsprozesse in der spätkretazischen Ibero-Armorischen Inselwelt – eindeutig kernthematisches dinosaurisches Material."
+      },
+      "last_attempt": "2026-12-23",
+      "publication": "/publikationen/hadrosaurier-schwanz-aus-den-pyren-en-tr-gt-bissspuren-eines-raub-d574587d89/"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/kristall-kann-saturnsonden-unter-extremem-druck-mit-energie-versorgen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Kristall kann Saturnsonden unter extremem Druck mit Energie versorgen",
+        "url": "https://www.scinexx.de/news/physik/kristall-kann-saturnsonden-unter-extremem-druck-mit-energie-versorgen",
+        "text": "Der bleifreie Kristall wandelt wechselnde mechanische Belastungen in elektrische Spannung um",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/kristall-kann-saturnsonden-unter-extremem-druck-mit-energie-versorgen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Kristallphysik und Energieversorgungstechnologie für Raumsonden. Kein Bezug zu Dinosauriern, fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thematisch vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/geologische-kettenreaktion-hat-tausende-erdbeben-bei-santorini-ausgeloest",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Geologische Kettenreaktion hat Tausende Erdbeben bei Santorini ausgelöst",
+        "url": "https://www.scinexx.de/news/geowissen/geologische-kettenreaktion-hat-tausende-erdbeben-bei-santorini-ausgeloest",
+        "text": "Steigender Magmadruck unter Santorini könnte einen Riss am Unterwasservulkan Kolumbo geöffnet",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/geologische-kettenreaktion-hat-tausende-erdbeben-bei-santorini-ausgeloest",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Vulkanologie und Erdbeben bei Santorini. Kein Bezug zu Dinosauriern, frühen fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Gehört nicht zum Themenbereich von Fossilium."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.scinexx.de/news/medizin/kleinkinder-koennen-nikotin-ueber-die-haut-aufnehmen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Kleinkinder können Nikotin über die Haut aufnehmen",
+        "url": "https://www.scinexx.de/news/medizin/kleinkinder-koennen-nikotin-ueber-die-haut-aufnehmen",
+        "text": "Bei hoher Rauchbelastung ging eine schwächere Hautbarriere mit höheren Cotininwerten einher",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/medizin/kleinkinder-koennen-nikotin-ueber-die-haut-aufnehmen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinischer Artikel über Nikotinaufnahme bei Kleinkindern. Kein Bezug zu Dinosauriern, frühen fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thema fällt unter allgemeine Biologie und Medizin, nicht unter Paläontologie."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/typische-dinosauriermerkmale-entwickelten-sich-bereits-bevor-es-dinosaurier-gab",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Typische Dinosauriermerkmale entwickelten sich bereits, bevor es Dinosaurier gab",
+        "url": "https://www.scinexx.de/news/biowissen/typische-dinosauriermerkmale-entwickelten-sich-bereits-bevor-es-dinosaurier-gab",
+        "text": "Fossilien eines 236 Millionen Jahre alten Reptils geben Einblicke in die Evolution der Dinosaurier",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/typische-dinosauriermerkmale-entwickelten-sich-bereits-bevor-es-dinosaurier-gab",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Artikel behandelt die evolutionäre Entwicklung von Dinosauriermerkmalen anhand von 236 Millionen Jahre alten Fossilienresten. Dies ist zentral für das Verständnis der Dinosaurierevolution und fällt unter die unmittelbare Evolution der Dinosaurier als Kernthema von Fossilium."
+      },
+      "last_attempt": "2026-12-23",
+      "publication": "/publikationen/lewisuchus-admixtus-neues-skelettmaterial-erhellt-die-fr-hevoluti-4f72e18e08/"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/300-000-jahre-alte-knochen-beleuchten-die-evolution-von-vier-saeugetierlinien",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "300.000 Jahre alte Knochen beleuchten die Evolution von vier Säugetierlinien",
+        "url": "https://www.scinexx.de/news/biowissen/300-000-jahre-alte-knochen-beleuchten-die-evolution-von-vier-saeugetierlinien",
+        "text": "Das älteste bekannte Erbgut von Auerochse, Waldelefant, Rothirsch und Reh wurde gewonnen",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/300-000-jahre-alte-knochen-beleuchten-die-evolution-von-vier-saeugetierlinien",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt die Evolution von Säugetieren (Auerochse, Waldelefant, Rothirsch, Reh) aus dem Pleistozän. Säugetiere sind gemäß Policy ausgeschlossen, auch wenn sie fossil sind. Kein Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.scinexx.de/news/technik/zu-viele-internetsatelliten-koennen-die-empfangsqualitaet-verschlechtern",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Zu viele Internetsatelliten können die Empfangsqualität verschlechtern",
+        "url": "https://www.scinexx.de/news/technik/zu-viele-internetsatelliten-koennen-die-empfangsqualitaet-verschlechtern",
+        "text": "Funksignale auf derselben Frequenz können sich gegenseitig stören",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/technik/zu-viele-internetsatelliten-koennen-die-empfangsqualitaet-verschlechtern",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Internetsatelliten und Funksignaltechnik - kein Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thematisch vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/warum-wurden-manche-gliederfuesser-vor-360-millionen-jahren-so-gross",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Warum wurden manche Gliederfüßer vor 360 Millionen Jahren so groß?",
+        "url": "https://www.scinexx.de/news/biowissen/warum-wurden-manche-gliederfuesser-vor-360-millionen-jahren-so-gross",
+        "text": "Ein Mangel an natürlichen Fressfeinden könnte die Entwicklung begünstigt haben",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/warum-wurden-manche-gliederfuesser-vor-360-millionen-jahren-so-gross",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Gliederfüßer (Arthropoden) vor 360 Millionen Jahren. Insekten und allgemeine Fossilien sind ausdrücklich ausgeschlossen. Kein direkter Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder Meeresreptilien."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/mittelsteinzeit-der-schaedelkult-der-jaeger-und-sammler-von-ruegen/2360177",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Mittelsteinzeit in Deutschland: Der Schädelkult der Jäger und Sammler von Rügen",
+        "url": "https://www.spektrum.de/news/mittelsteinzeit-der-schaedelkult-der-jaeger-und-sammler-von-ruegen/2360177",
+        "text": "Die letzten Wildbeuter Europas hantierten häufiger mit menschlichen Schädeln. Ein etwa 7000 Jahre altes Exemplar liefert nun Hinweise darauf, was sie mit den Schädeln bezweckten.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/mittelsteinzeit-der-schaedelkult-der-jaeger-und-sammler-von-ruegen/2360177",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Archäologie und Kulturgeschichte der Mittelsteinzeit mit menschlichen Schädeln. Kein Bezug zu Dinosauriern, fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Fällt unter allgemeine menschliche Kulturgeschichte und ist ausgeschlossen."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/schoene-bescherung-iss-besatzung-muss-kuehlung-reparieren/2360107",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Internationale Raumstation: ISS-Besatzung muss an Weihnachten Kühlung reparieren",
+        "url": "https://www.spektrum.de/news/schoene-bescherung-iss-besatzung-muss-kuehlung-reparieren/2360107",
+        "text": "Ein Kühlkreislauf auf der Internationalen Raumstation ISS ist ausgefallen. Um das Problem zu beheben, könnte ein Außeneinsatz nötig werden – ausgerechnet an Weihnachten.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/schoene-bescherung-iss-besatzung-muss-kuehlung-reparieren/2360107",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Reparaturarbeiten an der Internationalen Raumstation. Kein Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thema fällt vollständig außerhalb der Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/die-mathematik-des-katzenschnurrens/2359915",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Feline Phonetik: Die Mathematik des Katzenschnurrens",
+        "url": "https://www.spektrum.de/news/die-mathematik-des-katzenschnurrens/2359915",
+        "text": "Was steckt hinter dem Schnurren von Katzen: neuronale Steuerung oder Mechanik des Kehlkopfs? Ein neues mathematisches Modell führt beide Erklärungen zusammen.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/die-mathematik-des-katzenschnurrens/2359915",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt das Schnurren von Hauskatzen und deren Kehlkopfmechanik. Dies fällt unter moderne Säugetierbiologie und hat keinen Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Keine relevanten fossilen oder prähistorischen Themen vorhanden."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/o-tannenbaum-wer-hatte-die-idee-vom-weihnachtsbaum/2321012",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "O Tannenbaum!: Wer hatte die Idee vom Weihnachtsbaum?",
+        "url": "https://www.spektrum.de/news/o-tannenbaum-wer-hatte-die-idee-vom-weihnachtsbaum/2321012",
+        "text": "Der Weihnachtsbaum symbolisiert Frieden und Familienglück. Seine Geschichte dagegen ist voll von Krieg, politischer Propaganda und einträglichen Geschäften.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/o-tannenbaum-wer-hatte-die-idee-vom-weihnachtsbaum/2321012",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt die kulturhistorische Herkunft des Weihnachtsbaums. Keine Verbindung zu Dinosauriern, Flugsauriern, frühen Vögeln oder ausgestorbenen Meeresreptilien. Fällt unter allgemeine Geschichte und Kulturwissenschaft und ist für Fossilium nicht relevant."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/voyager-1-wieder-in-voller-funktion/2360163",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Daten aus dem interstellaren Weltraum: Voyager 1 wieder in voller Funktion",
+        "url": "https://www.spektrum.de/news/voyager-1-wieder-in-voller-funktion/2360163",
+        "text": "Seit dem 17. Dezember 2026 sendet die NASA-Sonde Voyager 1 wieder wissenschaftliche Daten über den interstellaren Weltraum zur Erde.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/voyager-1-wieder-in-voller-funktion/2360163",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt die NASA-Sonde Voyager 1 und interstellaren Weltraum. Kein Bezug zu Dinosauriern, frühen fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thema liegt vollständig außerhalb der Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-code-und-kosmos/2359999",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine andere Welt",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-code-und-kosmos/2359999",
+        "text": "Don Eyles gehörte zum Team der Programmierer, das die erste bemannte Mondlandung möglich machte. Sein Bericht ist eine spannende Zeitreise – nicht nur für IT‑Freaks. Eine Rezension",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-code-und-kosmos/2359999",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt die Geschichte der Mondlandungsprogrammierung und hat keinen Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thema liegt vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/weihnachten-worueber-paare-streiten-und-was-sie-sich-wuenschen/2358627",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Psychologie des Schenkens: Die größten Wünsche und Streitpunkte zu Weihnachten",
+        "url": "https://www.spektrum.de/news/weihnachten-worueber-paare-streiten-und-was-sie-sich-wuenschen/2358627",
+        "text": "Welche Geschenke sind Weihnachten 2026 besonders beliebt und worüber streiten Paare an den Feiertagen?",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/weihnachten-worueber-paare-streiten-und-was-sie-sich-wuenschen/2358627",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Weihnachtsgeschenke und Paarpscychologie. Kein Bezug zu Dinosauriern, fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thema fällt nicht unter die Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-winkel/2340290",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie groß ist der blaue Winkel, wenn der grüne 77° beträgt?",
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-winkel/2340290",
+        "text": "Wie lässt sich die Größe des blau markierten Winkels bestimmen?",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-winkel/2340290",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel über Geometrie, kein Bezug zu Paläontologie oder Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/starship-erstmals-beide-raketenstufen-aufgefangen/2360161",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Starship: Starship: Erstmals beide Raketenstufen aufgefangen",
+        "url": "https://www.spektrum.de/news/starship-erstmals-beide-raketenstufen-aufgefangen/2360161",
+        "text": "Am 22. Dezember 2026 absolvierte das Starship erneut einen Testflug – und erstmals konnten sowohl die Rakete als auch der Booster aufgefangen werden.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/starship-erstmals-beide-raketenstufen-aufgefangen/2360161",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrttechnik und Starship-Testflug, kein Bezug zu Dinosauriern, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/riffreporter-podcast-wie-wir-die-artenvielfalt-und-uns-selbst-retten/2359994",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie retten wir die Artenvielfalt und uns selbst, Matthias Glaubrecht?",
+        "url": "https://www.spektrum.de/podcast/riffreporter-podcast-wie-wir-die-artenvielfalt-und-uns-selbst-retten/2359994",
+        "text": "In dieser Podcast-Folge befragt Carina Frey den renommierten Evolutionsbiologen und Biosystematiker, Matthias Glaubrecht, zum Thema Artenschwund und Biodiversität.  🎙️",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/riffreporter-podcast-wie-wir-die-artenvielfalt-und-uns-selbst-retten/2359994",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Biodiversität und moderner Artenschwund, kein fokussierter Bezug zu Fossilium-Themen wie Dinosaurier oder ausgestorbene Reptilien."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/mission-energiewende-warum-wale-zu-schuetzen-gut-fuers-klima-ist/2359992",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Warum Wale zu schützen gut fürs Klima ist",
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-warum-wale-zu-schuetzen-gut-fuers-klima-ist/2359992",
+        "text": "Pottwal, Finnwal und Co sind im Mittelmeer und anderswo verschiedenen Bedrohungen ausgesetzt. Was hilft Walen und gleichzeitig dem Klima? 🎙️",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-warum-wale-zu-schuetzen-gut-fuers-klima-ist/2359992",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Wale und Klimaschutz, kein Bezug zu ausgestorbenen Meeresreptilien wie Ichthyosauriern, Plesiosauriern oder Mosasauriern."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-der-geheimnisvollle-duft-von-weihrauch/2348391",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Das lang gehütete Geheimnis des Weihrauchs",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-geheimnisvollle-duft-von-weihrauch/2348391",
+        "text": "Sein Geruch ist unverwechselbar - und erst 2016 fand man heraus, warum. Wie der Weihrauch sein Geheimnis so lange wahren konnte, klären wir mit dem 23. Türchen.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-der-geheimnisvollle-duft-von-weihrauch/2348391",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Chemie und Botanik des Weihrauchs, vollständig außerhalb der Fossilium-Thematik."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/familienstreit-an-weihnachten-wie-sie-richtig-reagieren/2299147",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Gebrauchsanweisung für die nächste Familienfeier: So erreicht man Menschen mit fragwürdigen Ansichten",
+        "url": "https://www.spektrum.de/news/familienstreit-an-weihnachten-wie-sie-richtig-reagieren/2299147",
+        "text": "Impfen, Klima, Stadtbild – bald werden neben Rotkohl und Klößen wieder heiße Themen aufgetischt. Wer sich nicht daran verbrennen will, sollte eine Sache beachten.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/familienstreit-an-weihnachten-wie-sie-richtig-reagieren/2299147",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Gesellschaftliche Themen und Kommunikation, kein Bezug zu Paläontologie oder Fossilium-Inhalten."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://www.spektrum.de/news/little-red-dots-die-frau-die-nach-kosmischen-rubinen-sucht/2352903",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Fünf Jahre James-Webb-Weltraumteleskop: Die Frau, die kosmische Rubine sucht",
+        "url": "https://www.spektrum.de/news/little-red-dots-die-frau-die-nach-kosmischen-rubinen-sucht/2352903",
+        "text": "Anna de Graaff will das Rätsel um die mysteriösen »Little Red Dots« lösen. Die fernen Lichtquellen könnten dabei helfen, die Vorgänge im frühen Universum besser zu verstehen.",
+        "news_datum": "2026-12-22"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/little-red-dots-die-frau-die-nach-kosmischen-rubinen-sucht/2352903",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und kosmische Objekte, kein Bezug zu Dinosauriern oder Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag192",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Phylogenetic and anatomical evidence reveal hidden evolutionary diversity in Iberian Alzoniella spring snails (Gastropoda: Truncatelloidea: Hydrobiidae)",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag192",
+        "news_datum": "2026-12-22",
+        "study_datum": "2026-12-22",
+        "doi": "10.1093/zoolinnean/zlag192",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag192",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Süßwasserschnecken (Gastropoden) der Gattung Alzoniella, rezente Mollusken-Systematik und Biogeographie. Ausgeschlossen als allgemeine Fossilien ohne Dinosaurier-, Vögel-, Flugsaurier- oder Meeresreptilien-Fokus."
+      },
+      "last_attempt": "2026-12-23"
+    },
+    {
+      "url": "https://doi.org/10.4202/app.01325.2025",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-23",
+      "candidate": {
+        "quelle": "Acta Palaeontologica Polonica",
+        "titel": "First record of juvenile spinosaurid dinosaur in Asia and its co-occurrence with young sauropods",
+        "url": "https://doi.org/10.4202/app.01325.2025",
+        "doi": "10.4202/app.01325.2025",
+        "news_datum": "2026-12-22",
+        "study_datum": "2026-12-22",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.4202/app.01325.2025",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Zentrale Thematik: Erste Beschreibung von juvenilen Spinosauriden-Dinosauriern in Asien mit direktem Fokus auf Theropoden-Morphologie und paläontologische Rekonstruktion. Ko-Vorkommen mit jungen Sauropoden dokumentiert. Kerntopic des Artikels ist die Dinosaurier-Paläobiologie, nicht beiläufige Erwähnung."
+      },
+      "last_attempt": "2026-12-23",
+      "publication": "/publikationen/erster-nachweis-juveniler-spinosauriden-in-asien-aus-der-sao-khua-980ab061de/"
     }
   ],
   "last_run": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "ready": 2,
-    "excluded": 18,
+    "excluded": 24,
     "pending": 20
   },
-  "last_successful_review": "2026-12-22"
+  "last_successful_review": "2026-12-23"
 }

@@ -1,6 +1,33 @@
 {
-  "stand": "2026-12-22",
+  "stand": "2026-12-23",
   "meldungen": [
+    {
+      "titel": "Erster Nachweis juveniler Spinosauriden in Asien aus der Sao-Khua-Formation Thailands",
+      "zusammenfassung": "Fossilienmaterial kleiner Theropoden aus der Sao-Khua-Formation (Untere Kreide) vom Phu-Wiang-Gebirge in der Provinz Khon Kaen, Nordostthailand, wurde als juvenile Spinosauriden identifiziert.  Es handelt sich laut Abstract um den ersten Beleg juveniler Spinosauriden in Asien. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "quelle": "Acta Palaeontologica Polonica",
+      "url": "https://doi.org/10.4202/app.01325.2025",
+      "datum": "2026-12-23",
+      "erstmals_angezeigt": "2026-12-23",
+      "news_datum": "Nicht angegeben",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Zentrale Thematik: Erste Beschreibung von juvenilen Spinosauriden-Dinosauriern in Asien mit direktem Fokus auf Theropoden-Morphologie und paläontologische Rekonstruktion. Ko-Vorkommen mit jungen Sauropoden dokumentiert. Kerntopic des Artikels ist die Dinosaurier-Paläobiologie, nicht beiläufige Erwähnung.",
+      "publikation": "/publikationen/erster-nachweis-juveniler-spinosauriden-in-asien-aus-der-sao-khua-980ab061de/",
+      "study_datum": "2026-12-22"
+    },
+    {
+      "titel": "Hadrosaurier-Schwanz aus den Pyrenäen trägt Bissspuren eines Raubsauriers",
+      "zusammenfassung": "Ein teilartikulierter Schwanz eines pflanzenfressenden Dinosauriers aus den spanischen Pyrenäen zeigt Bissspuren, die auf eine fleischfressende Art hindeuten. Der Fund stammt aus einem Zeitraum kurz vor dem Massenaussterben am Ende der Kreidezeit und liefert seltene Belege für Wechselwirkungen zwischen Raub- und Pflanzenfressern. Die Studie wurde in Scientific Reports veröffentlicht.",
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
+      "datum": "2026-12-23",
+      "erstmals_angezeigt": "2026-12-23",
+      "news_datum": "2026-12-22",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Zentrale Thematik: Detaillierte Analyse eines Hadrosauren-Schwanzfossils mit Bissspuren eines großen Raubsauriers (Abelisauride) aus der späten Maastrichtium-Stufe, unmittelbar vor der Kreide-Paläogen-Extinction. Die Studie dokumentiert direkte trophische Interaktionen zwischen herbivoren und karnivoren Dinosauriern sowie Fossilisationsprozesse in der spätkretazischen Ibero-Armorischen Inselwelt – eindeutig kernthematisches dinosaurisches Material.",
+      "publikation": "/publikationen/hadrosaurier-schwanz-aus-den-pyren-en-tr-gt-bissspuren-eines-raub-d574587d89/"
+    },
     {
       "titel": "Neu entdeckte Fossilien erweitern das Bild einer vergessenen Kreidezeit-Vogelgruppe",
       "zusammenfassung": "Eine internationale Forschungsgruppe hat nordamerikanische Fossilien den Palintropiformes zugeordnet – einer wenig bekannten Vogelgruppe der späten Kreidezeit. Die Funde zeigen, dass diese Urvögel auf mehreren Kontinenten verbreitet waren und eine erhebliche Größenvielfalt aufwiesen. Einige der neu zugeordneten Knochen galten zuvor als Überreste von Flugsauriern.",

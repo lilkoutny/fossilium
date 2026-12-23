@@ -1,6 +1,31 @@
 {
-  "stand": "2026-12-22",
+  "stand": "2026-12-23",
   "meldungen": [
+    {
+      "quelle": "Acta Palaeontologica Polonica",
+      "url": "https://doi.org/10.4202/app.01325.2025",
+      "datum": "2026-12-23",
+      "news_datum": "Not given",
+      "study_datum": "2026-12-22",
+      "erstmals_angezeigt": "2026-12-23",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "publikation": "/en/publikationen/erster-nachweis-juveniler-spinosauriden-in-asien-aus-der-sao-khua-980ab061de/",
+      "titel": "First Record of Juvenile Spinosaurids in Asia from the Sao Khua Formation of Thailand",
+      "zusammenfassung": "Fossil material of small theropods from the Sao Khua Formation (Lower Cretaceous) of the Phu Wiang Mountains in Khon Kaen Province, northeastern Thailand, has been identified as juvenile spinosaurids.  According to the abstract, this constitutes the first record of juvenile spinosaurids in Asia. This account is based on the study’s published abstract."
+    },
+    {
+      "quelle": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
+      "datum": "2026-12-23",
+      "news_datum": "2026-12-22",
+      "erstmals_angezeigt": "2026-12-23",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "publikation": "/en/publikationen/hadrosaurier-schwanz-aus-den-pyren-en-tr-gt-bissspuren-eines-raub-d574587d89/",
+      "titel": "Hadrosaur Tail from the Pyrenees Bears Bite Marks of a Predatory Dinosaur",
+      "zusammenfassung": "A partially articulated tail of a herbivorous dinosaur from the Spanish Pyrenees displays bite marks consistent with a large carnivorous species. The specimen dates to a period shortly before the end-Cretaceous mass extinction and provides rare evidence of interactions between predatory and plant-eating dinosaurs. The study was published in Scientific Reports."
+    },
     {
       "quelle": "scinexx",
       "url": "https://www.scinexx.de/news/biowissen/vermeintliche-flugsaurierknochen-stammen-wohl-von-urvoegeln",

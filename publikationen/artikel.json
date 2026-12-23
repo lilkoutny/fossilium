@@ -2429,6 +2429,12 @@
           "url": "https://doi.org/10.1093/zoolinnean/zlag162",
           "titel": "A tapejarid pterosaur from the Cambridge Greensand (Cretaceous of England), with comments on its neuroanatomy and the biogeography of the group",
           "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html",
+          "titel": "Brain imprint offers clues to how Cretaceous flying reptiles sensed their wings during flight",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
         }
       ],
       "bilder": [],
@@ -4372,6 +4378,18 @@
           "url": "https://doi.org/10.1038/s41559-026-03242-8",
           "titel": "Early evolution of dinosaur traits elucidated by a near-complete dinosauromorph",
           "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        },
+        {
+          "id": "S2",
+          "url": "https://www.scinexx.de/news/biowissen/typische-dinosauriermerkmale-entwickelten-sich-bereits-bevor-es-dinosaurier-gab",
+          "titel": "Typische Dinosauriermerkmale entwickelten sich bereits, bevor es Dinosaurier gab",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        },
+        {
+          "id": "S3",
+          "url": "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html",
+          "titel": "The dinosaur body plan began evolving before dinosaurs walked the Earth",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
         }
       ],
       "bilder": [],
@@ -5069,6 +5087,174 @@
             "titel": "Ecological Context and Limits of Interpretation",
             "absatz": [
               "The news report notes that Willard's body size and the robust construction of its nasal horn suggest that healthy adult individuals could have been particularly formidable opponents for members of their own species as well as extremely challenging and dangerous prey for large carnivorous dinosaurs such as Tyrannosaurus rex.[[S1]] Ibrahim is cited in the report as noting that encountering an adult Triceratops of this size would have represented a considerable risk for a predator.[[S1]] As the underlying study was not reviewed in full text here, methodology, statistical robustness, and all detailed findings can only be assessed to the extent reported in the news article; any further conclusions would be speculative.[[S1]]"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "erster-nachweis-juveniler-spinosauriden-in-asien-aus-der-sao-khua-980ab061de",
+      "titel": "Erster Nachweis juveniler Spinosauriden in Asien aus der Sao-Khua-Formation Thailands",
+      "untertitel": "Fossilienmaterial kleiner Theropoden aus der Sao-Khua-Formation (Untere Kreide) vom Phu-Wiang-Gebirge in der Provinz Khon Kaen, Nordostthailand, wurde als juvenile Spinosauriden identifiziert.  Es handelt sich laut Abstract um den ersten Beleg juveniler Spinosauriden in Asien. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Fossilmaterial und Zuordnung",
+          "absatz": [
+            "Die beschriebenen Exemplare werden aufgrund der Morphologie von Zähnen und eines Dorsalwirbels der Familie Spinosauridae zugewiesen.[[S1]] Die Zähne zeigen konische Form mit Rillen; der vordere Dorsalwirbel ist langgestreckt, opisthocöl und stark eingeschnürt mit sanduhrförmigem Querschnitt sowie einem scharf ausgeprägten Ventralkiel.[[S1]] Ein kleines Caudalzentrum mit tiefer Ventralrinne und zwei ausgeprägten Längskämmen wird den Megalosauroidea zugeordnet.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Gemeinsames Vorkommen mit juvenilen Sauropoden",
+          "absatz": [
+            "An der Fundstelle Phu Wiang Site 5 (Sum Ya Ka) wurden neben den Theropoden auch mehrere juvenile Sauropoden geborgen.[[S1]] Dies führte die Autoren zur Hypothese, dass juvenile Spinosauriden und Sauropoden in bestimmten Lebensräumen während der frühen Ontogenese gemeinsam vorgekommen sein könnten.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Interpretation und Grenzen",
+          "absatz": [
+            "Der Abstract selbst hält fest, dass Alternativerklärungen wie Zufall oder taphonomische Akkumulation auf Basis der vorliegenden Belege nicht ausgeschlossen werden können.[[S1]] Da hier ausschließlich ein Abstract vorliegt, sind weitergehende Aussagen zum ökologischen oder taphonomischen Kontext nicht möglich."
+          ]
+        }
+      ],
+      "datum": "2026-12-23",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-12-22",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Acta Palaeontologica Polonica",
+      "original_url": "https://doi.org/10.4202/app.01325.2025",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.4202/app.01325.2025",
+          "titel": "First record of juvenile spinosaurid dinosaur in Asia and its co-occurrence with young sauropods",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.4202/app.01325.2025",
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "First Record of Juvenile Spinosaurids in Asia from the Sao Khua Formation of Thailand",
+        "untertitel": "Fossil material of small theropods from the Sao Khua Formation (Lower Cretaceous) of the Phu Wiang Mountains in Khon Kaen Province, northeastern Thailand, has been identified as juvenile spinosaurids.  According to the abstract, this constitutes the first record of juvenile spinosaurids in Asia. This account is based on the study’s published abstract.",
+        "abschnitte": [
+          {
+            "titel": "Fossil Material and Assignment",
+            "absatz": [
+              "The described specimens are referred to the family Spinosauridae on the basis of tooth and dorsal vertebra morphology.[[S1]] The teeth are conical with flutes; the anterior dorsal vertebra is elongate, opisthocoelous, and strongly constricted with an hourglass-shaped cross-section and a sharply defined ventral keel.[[S1]] A small caudal centrum with a deep ventral groove and two well-developed longitudinal ridges is referred to Megalosauroidea.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Co-occurrence with Juvenile Sauropods",
+            "absatz": [
+              "At the locality Phu Wiang Site 5 (Sum Ya Ka), several juvenile sauropod dinosaurs were recovered alongside the theropod remains.[[S1]] This led the authors to the hypothesis that juvenile spinosaurids and sauropods may have co-occurred in certain habitats during early ontogeny.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Interpretation and Limitations",
+            "absatz": [
+              "The abstract itself states that alternative explanations such as random chance or taphonomic accumulation cannot be ruled out on the basis of current evidence.[[S1]] As only an abstract is available here, no further claims regarding the ecological or taphonomic context are possible."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hadrosaurier-schwanz-aus-den-pyren-en-tr-gt-bissspuren-eines-raub-d574587d89",
+      "titel": "Hadrosaurier-Schwanz aus den Pyrenäen trägt Bissspuren eines Raubsauriers",
+      "untertitel": "Ein teilartikulierter Schwanz eines pflanzenfressenden Dinosauriers aus den spanischen Pyrenäen zeigt Bissspuren, die auf eine fleischfressende Art hindeuten. Der Fund stammt aus einem Zeitraum kurz vor dem Massenaussterben am Ende der Kreidezeit und liefert seltene Belege für Wechselwirkungen zwischen Raub- und Pflanzenfressern. Die Studie wurde in Scientific Reports veröffentlicht.",
+      "abschnitte": [
+        {
+          "titel": "Fund und Bergungsgeschichte",
+          "absatz": [
+            "Das Fossil wurde 2003 in der Nähe von Abella de la Conca im katalanischen Landkreis Pallars Jussà entdeckt.[[S1]] Der Zugang zur Fundstelle blieb bis 2016 nicht möglich, sodass eine detaillierte wissenschaftliche Untersuchung erst in jüngster Zeit durchgeführt werden konnte.[[S1]] Die zeitliche Einordnung des Stücks stellt es in die letzten 300.000 Jahre vor dem Massenaussterben der Kreidezeit, das vor etwa 66 Millionen Jahren das Ende der Dinosaurierzeit markierte.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Der Hadrosaurier und sein Schwanzfragment",
+          "absatz": [
+            "Bei dem Fossil handelt es sich um einen teilweise im Verbund erhaltenen Schwanzabschnitt eines Hadrosauriers, einer Gruppe pflanzenfressender Dinosaurier, deren Mitglieder umgangssprachlich als „Entenschnabel-Dinosaurier\" bezeichnet werden.[[S1]] Ein Forschungsteam des Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) hat diesen Fund als einen der ungewöhnlichsten Dinosaurierfunde aus den Pyrenäen beschrieben.[[S1]] Artikulierte Dinosaurierreste gelten in Flusssedimentumgebungen als ausgesprochen selten, da Skelette in solchen Milieus meist auseinanderfallen, bevor sie fossilisieren.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Bissspuren und möglicher Verursacher",
+          "absatz": [
+            "Die Wirbel des Schwanzes tragen mehrere Bissspuren, die aufgrund von Form, Tiefe und Anordnung mit denen eines großen fleischfressenden Dinosauriers vereinbar sind, wahrscheinlich eines Abelisauriden.[[S1]] Abelisauriden waren eine Gruppe von Raubsauriern mit einer Körperlänge von mehr als fünf Metern, die am Ende des Maastrichtiums in der Region lebten.[[S1]] Da die Bissspuren keine Heilungszeichen aufweisen, deuten sie darauf hin, dass das Tier bereits tot war, als es gefressen wurde – es handelt sich also um Aasfraß.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Erhaltung und Einbettungsprozess",
+          "absatz": [
+            "Die außergewöhnliche Erhaltung des Schwanzes geht nach Einschätzung der Forschenden auf eine rasche Einbettung durch Flusssedimente zurück, die verhinderte, dass die Schwanzwirbel auseinandertrieben.[[S1]] Damit zeigt der Fund, dass auch in Flussmilieus, die für die Überlieferung fragiler anatomischer Strukturen grundsätzlich ungünstig sind, sehr lokale Fossilisationsprozesse Fenster außergewöhnlicher Erhaltung erzeugen können.[[S1]] Marc Torrent vom ICP-CERCA ist als Erstautor der Studie genannt.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Bedeutung für das Ökosystem der späten Kreidezeit",
+          "absatz": [
+            "Der Fund trägt zum Verständnis der Ökosysteme der Pyrenäenregion am Ende der Kreidezeit bei.[[S1]] Er liefert neue Belege für trophische Wechselwirkungen zwischen pflanzenfressenden und fleischfressenden Dinosauriern und ergänzt das Wissen darüber, wie Fossilreste in den küstennahen Schwemmlandebenen der damaligen Ibero-Armorikanischen Insel erhalten blieben.[[S1]] Diese Region gehörte zu den letzten Teilen Europas, die vor dem Massenaussterben noch von Dinosauriern bewohnt wurden.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Einschränkungen der Quellenlage",
+          "absatz": [
+            "Der vorliegende Artikel stützt sich ausschließlich auf eine Pressemitteilung; der Volltext der zugrundeliegenden Studie wurde nicht geprüft.[[S1]] Aussagen über die genaue Artzugehörigkeit des Hadrosauriers oder die sichere Bestimmung des Raubsauriers lassen sich auf dieser Grundlage nicht weiter spezifizieren.[[S1]] Die Zuordnung der Bissspuren zu einem Abelisauriden wird in der Quelle als wahrscheinlich, nicht als gesichert dargestellt.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-23",
+      "news_datum": "2026-12-22",
+      "study_datum": "Nicht unabhängig geprüft",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "Phys.org",
+      "original_url": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
+          "titel": "Dinosaur tail preserves tooth marks from a Pyrenees predator's meal",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1038/s41598-026-76308-z",
+      "mindestwoerter": 300,
+      "en": {
+        "titel": "Hadrosaur Tail from the Pyrenees Bears Bite Marks of a Predatory Dinosaur",
+        "untertitel": "A partially articulated tail of a herbivorous dinosaur from the Spanish Pyrenees displays bite marks consistent with a large carnivorous species. The specimen dates to a period shortly before the end-Cretaceous mass extinction and provides rare evidence of interactions between predatory and plant-eating dinosaurs. The study was published in Scientific Reports.",
+        "abschnitte": [
+          {
+            "titel": "Discovery and Recovery History",
+            "absatz": [
+              "The fossil was discovered in 2003 near Abella de la Conca in the Catalan comarca of Pallars Jussà .[[S1]] Access to the site remained impossible until 2016, meaning that detailed scientific examination was only carried out in recent years .[[S1]] Current dating places the specimen within the 300,000 years before the Cretaceous mass extinction, which marked the end of the dinosaur era approximately 66 million years ago .[[S1]]"
+            ]
+          },
+          {
+            "titel": "The Hadrosaur and Its Tail Fragment",
+            "absatz": [
+              "The fossil consists of a partially articulated tail section belonging to a hadrosaur, a group of herbivorous dinosaurs whose members are popularly known as \"duck-billed\" dinosaurs .[[S1]] A research team from the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described this find as one of the most unusual dinosaur fossils discovered in the Pyrenees .[[S1]] Articulated dinosaur remains are considered exceptionally rare in fluvial environments, as skeletons in such settings tend to disperse before fossilisation can occur .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Bite Marks and Likely Perpetrator",
+            "absatz": [
+              "The vertebrae of the tail bear several bite marks that, owing to their shape, depth, and arrangement, are consistent with those of a large carnivorous dinosaur, probably an abelisaurid .[[S1]] Abelisaurids were a group of predators more than five metres in length that inhabited the region towards the end of the Maastrichtian .[[S1]] As the bite marks show no signs of healing, they suggest the animal was already dead when it was fed upon — indicating scavenging behaviour .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Preservation and Burial Process",
+            "absatz": [
+              "The exceptional preservation of the tail is attributed by the researchers to rapid burial by fluvial sediments, which prevented the tail vertebrae from dispersing .[[S1]] The find thus demonstrates that even in river environments, which are generally unfavourable for the preservation of fragile anatomical structures, very localised fossilisation processes can produce windows of exceptional preservation .[[S1]] Marc Torrent of ICP-CERCA is listed as the lead author of the study .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Significance for the Late Cretaceous Ecosystem",
+            "absatz": [
+              "The find contributes to understanding the ecosystems of the Pyrenean region at the end of the Cretaceous .[[S1]] It provides new evidence of trophic interactions between herbivorous and carnivorous dinosaurs, and adds to knowledge of how fossil remains were preserved in the coastal alluvial plains of the ancient Ibero-Armorican island .[[S1]] This region was among the last parts of Europe still inhabited by dinosaurs before the mass extinction .[[S1]]"
+            ]
+          },
+          {
+            "titel": "Limitations of the Source Material",
+            "absatz": [
+              "This article is based solely on a press report; the full text of the underlying study has not been examined .[[S1]] Assertions regarding the precise species identity of the hadrosaur or a definitive determination of the predatory dinosaur cannot be elaborated further on this basis .[[S1]] The attribution of the bite marks to an abelisaurid is presented in the source as probable, not certain .[[S1]]"
             ]
           }
         ]
