@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-23",
+  "stand": "2026-12-24",
   "meldungen": [
+    {
+      "quelle": "Zoological Journal of the Linnean Society",
+      "url": "https://doi.org/10.1093/zoolinnean/zlag208",
+      "datum": "2026-12-24",
+      "news_datum": "Not given",
+      "study_datum": "2026-12-23",
+      "erstmals_angezeigt": "2026-12-24",
+      "relevant": true,
+      "relevanz_kategorie": "pterosaur",
+      "publikation": "/en/publikationen/neuer-pterosaurier-aus-der-crato-formation-belegt-fr-he-diversifi-41855adc7e/",
+      "titel": "New Pterosaur from the Crato Formation Evidences Early Diversification of the Anhanguerinae",
+      "zusammenfassung": "A newly described pterosaur from Brazil provides evidence that an important group of flying reptiles diversified earlier than previously assumed. The specimen originates from the Aptian Crato Formation of the Araripe Basin in north-eastern Brazil. This account is based on the study’s published abstract."
+    },
     {
       "quelle": "Acta Palaeontologica Polonica",
       "url": "https://doi.org/10.4202/app.01325.2025",

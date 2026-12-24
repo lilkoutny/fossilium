@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 72,
+      "attempts": 73,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-23",
+      "last_attempt": "2026-12-24",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 64,
+      "attempts": 65,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-23",
+      "last_attempt": "2026-12-24",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 45,
+      "attempts": 46,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-23",
+      "last_attempt": "2026-12-24",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-23"
+      "last_source_check": "2026-12-24"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-23"
+      "last_source_check": "2026-12-24"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -16108,7 +16108,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 13,
+      "attempts": 14,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16123,7 +16123,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-23",
+      "last_attempt": "2026-12-24",
       "error": "article:HTTPError"
     },
     {
@@ -17143,7 +17143,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 9,
+      "attempts": 10,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17158,7 +17158,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-23",
+      "last_attempt": "2026-12-24",
       "error": "article:HTTPError"
     },
     {
@@ -20645,13 +20645,415 @@
       },
       "last_attempt": "2026-12-23",
       "publication": "/publikationen/erster-nachweis-juveniler-spinosauriden-in-asien-aus-der-sao-khua-980ab061de/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago",
+        "url": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
+        "text": "Approximately 4.5 million years ago, Earth was experiencing a period of global warming during which temperatures were higher than they are today, polar ice caps were smaller and ecosystems were undergoing major transformations. At that time, in what is now the municipality of Caldes de Malavella (la Selva, Catalonia, Spain), a lake formed within a volcanic crater was surrounded by humid woodland inhabited by tapirs, rhinoceroses, bovids and a wide diversity of fish, amphibians and reptiles. The sediments that accumulated at the bottom of this lake have preserved an exceptional record of these environmental changes to the present day.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt Ökosystemveränderungen vor 4,5 Millionen Jahren mit Tapiren, Nashörnern und modernen Tiergruppen. Dinosaurier sind 66 Millionen Jahre ausgestorben; beiläufige Erwähnung der Dinosaurierzeit reicht nicht aus."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say",
+        "url": "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
+        "text": "A fossilized tooth found on a beach by a Suffolk schoolgirl likely came from a prehistoric steppe mammoth, according to analysis at the University of East Anglia. The fossil was discovered at Covehithe, near Southwold, by 12-year-old Jess Davey of Halesworth in Suffolk.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von einem Mammut-Fossilzahn, ein Säugetier der Eiszeit. Nicht relevant für Dinosaurier oder ausgestorbene Meeresreptilien."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/schwefel-aus-vulkanausbruechen-kann-die-langfristige-erderwaermung-abschwaechen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Schwefel aus Vulkanausbrüchen kann die langfristige Erderwärmung abschwächen",
+        "url": "https://www.scinexx.de/news/geowissen/schwefel-aus-vulkanausbruechen-kann-die-langfristige-erderwaermung-abschwaechen",
+        "text": "Abgekühltes Meerwasser nimmt mehr CO₂ aus der Atmosphäre auf",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/schwefel-aus-vulkanausbruechen-kann-die-langfristige-erderwaermung-abschwaechen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Vulkanologie und Klimawissenschaft ohne Bezug zu Dinosauriern oder verwandten Taxa."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/grosse-meeresraeuber-kehrten-nach-dem-massenaussterben-schnell-zurueck",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Große Meeresräuber kehrten nach dem Massenaussterben schnell zurück",
+        "url": "https://www.scinexx.de/news/biowissen/grosse-meeresraeuber-kehrten-nach-dem-massenaussterben-schnell-zurueck",
+        "text": "Ein rund 249 Millionen Jahre altes Fossil aus den Dolomiten liefert neue Hinweise",
+        "news_datum": "2026-12-24"
+      },
+      "last_attempt": "2026-12-24",
+      "error": "classification:unknown"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/wie-gelangten-loewenknochen-in-die-ruinen-eines-kubanischen-folterzentrums",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wie gelangten Löwenknochen in die Ruinen eines kubanischen Folterzentrums?",
+        "url": "https://www.scinexx.de/news/archaeologie/wie-gelangten-loewenknochen-in-die-ruinen-eines-kubanischen-folterzentrums",
+        "text": "Die sechs entdeckten Knochen stammen vermutlich von einem Zirkustier",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/wie-gelangten-loewenknochen-in-die-ruinen-eines-kubanischen-folterzentrums",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von Löwenknochen in historischen Ruinen. Keine Relevanz für Fossilien von Dinosauriern oder ausgestorbenen Reptilien."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/haben-elektrische-funken-in-vulkanwolken-den-ursprung-des-lebens-beguenstigt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Haben elektrische Funken in Vulkanwolken den Ursprung des Lebens begünstigt?",
+        "url": "https://www.scinexx.de/news/physik/haben-elektrische-funken-in-vulkanwolken-den-ursprung-des-lebens-beguenstigt",
+        "text": "Kohlenstoffhaltige Moleküle beeinflussen den Ladungsaustausch zwischen Quarzglaskörpern",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/haben-elektrische-funken-in-vulkanwolken-den-ursprung-des-lebens-beguenstigt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Frage zum Ursprung des Lebens durch geochemische Prozesse. Keine spezifische Relevanz zu Dinosauriern oder verwandten Taxa."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/wie-kann-eine-mondsonde-jahrzehntelang-mit-einer-tankfuellung-auskommen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wie kann eine Mondsonde jahrzehntelang mit einer Tankfüllung auskommen?",
+        "url": "https://www.scinexx.de/news/kosmos/wie-kann-eine-mondsonde-jahrzehntelang-mit-einer-tankfuellung-auskommen",
+        "text": "Sonnenlicht und die Schwerkraft des Mondes helfen, die Reaktionsräder der Sonde abzubremsen",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/wie-kann-eine-mondsonde-jahrzehntelang-mit-einer-tankfuellung-auskommen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Raumfahrttechnik. Vollständig außerhalb des thematischen Bereichs von Paläontologie."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/kollisionen-nahe-der-sonne-koennen-staubteilchen-auf-fluchtkurs-bringen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Kollisionen nahe der Sonne können Staubteilchen auf Fluchtkurs bringen",
+        "url": "https://www.scinexx.de/news/kosmos/kollisionen-nahe-der-sonne-koennen-staubteilchen-auf-fluchtkurs-bringen",
+        "text": "Sechs Staubeinschläge in der Erdumlaufbahn liefern Hinweise auf den Ursprung der Teilchen",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/kollisionen-nahe-der-sonne-koennen-staubteilchen-auf-fluchtkurs-bringen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Kosmologie. Keine Relevanz für Fossilienforschung oder ausgestorbene Taxa."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/kuegelchen-vom-pazifikgrund-koennten-aus-einem-anderen-sternsystem-stammen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Kügelchen vom Pazifikgrund könnten aus einem anderen Sternsystem stammen",
+        "url": "https://www.scinexx.de/news/kosmos/kuegelchen-vom-pazifikgrund-koennten-aus-einem-anderen-sternsystem-stammen",
+        "text": "Kügelchen vom Pazifikgrund könnten aus einem anderen Sternsystem stammen",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/kuegelchen-vom-pazifikgrund-koennten-aus-einem-anderen-sternsystem-stammen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Kosmologie. Keine Relevanz für Fossilienforschung oder Dinosaurier."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.spektrum.de/news/zaehler-fuer-gravitationswellen-steht-auf-490/2360081",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Schwarze Löcher lassen die Raumzeit beben: Zähler für Gravitationswellen steht auf 490",
+        "url": "https://www.spektrum.de/news/zaehler-fuer-gravitationswellen-steht-auf-490/2360081",
+        "text": "Zwischen den Jahren 2015 und 2026 sind mit den Gravitationswellen-Laserinterferometern von LIGO, Virgo und KAGRA insgesamt 490 Signale entdeckt worden.",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/zaehler-fuer-gravitationswellen-steht-auf-490/2360081",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Gravitationswellenastronomie. Vollständig außerhalb des thematischen Bereichs von Paläontologie und Fossilienforschung."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.spektrum.de/rezension/buchkritik-zu-kompass-kind/2360005",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Orientierung und Gelassenheit",
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-kompass-kind/2360005",
+        "text": "Der Kinderarzt Oskar Jenni beantwortet unaufgeregt und mit einem wertschätzenden Blick 99 Fragen, die Eltern mitunter umtreiben. Eine Rezension",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/rezension/buchkritik-zu-kompass-kind/2360005",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kinderratgeber zur Erziehung. Keine Relevanz für Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.spektrum.de/news/die-ersten-sterne-direkte-hinweise-auf-population-iii-sterne-gefunden/2359806",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Population-III-Sterne: Direkte Hinweise auf die ersten Sterne des Universums gefunden",
+        "url": "https://www.spektrum.de/news/die-ersten-sterne-direkte-hinweise-auf-population-iii-sterne-gefunden/2359806",
+        "text": "Beobachtungen mit dem James-Webb-Weltraumteleskop liefern starke Hinweise auf die Anwesenheit von Population-III-Sternen in einer unscheinbaren Gasregion nahe der Galaxie GN‑z11.",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/die-ersten-sterne-direkte-hinweise-auf-population-iii-sterne-gefunden/2359806",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und frühe Universumsgeschichte. Keine Relevanz für Fossilienforschung oder Dinosaurier."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-muss-das-achteck-zerteilt-werden/2340285",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Lässt sich das Achteck in deckungsgleiche Hälften zerschneiden?",
+        "url": "https://www.spektrum.de/raetsel/wie-muss-das-achteck-zerteilt-werden/2340285",
+        "text": "Lässt sich das Achteck in deckungsgleiche Hälften zerschneiden?",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-muss-das-achteck-zerteilt-werden/2340285",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel. Keine Relevanz für Paläontologie oder Fossilienforschung."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-der-zauberer-vom-cobenzl/2360173",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Der Zauberer vom Cobenzl",
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-der-zauberer-vom-cobenzl/2360173",
+        "text": "In dieser Podcast-Folge von »Geschichten aus der Geschichte« geht es um eine Geschichte über Karl von Reichenbach und die Lehre vom Od. 🎙️",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-der-zauberer-vom-cobenzl/2360173",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Geschichtspodcast über Karl von Reichenbach und Od-Lehre. Keine Relevanz für Paläontologie."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-prise-advent-die-legendaere-feuerzangenbowle/2348384",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Advent: Die legendäre Feuerzangenbowle",
+        "url": "https://www.spektrum.de/news/eine-prise-advent-die-legendaere-feuerzangenbowle/2348384",
+        "text": "Der König der Punschgetränke funktioniert nur, wenn man die Zutaten gut aufeinander abstimmt. Schauen Sie hinter das 24. Türchen unseres Adventskalenders!",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-prise-advent-die-legendaere-feuerzangenbowle/2348384",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulinarisches Adventskalender-Artikel. Keine Relevanz für Fossilienforschung oder Dinosaurier."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "500 Unterschriften gegen Anthropic-Forscher: Er knackt Jahrhundertprobleme. Nun rufen Mathematiker zum Boykott auf",
+        "url": "https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002",
+        "text": "Der Anthropic-Mathematiker Levent Alpöge hat die Mathematik-Welt gegen sich aufgebracht. Nun eskaliert der Streit um seine KI-generierten Beweise.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und KI-generierte Beweise. Keine Relevanz für Paläontologie oder Fossilienforschung."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/kleine-geschichte-von-beefsteak-aus-automaten-und-besseren-broetchen/2335424",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hemmer und Meßner erzählen: Kleine Geschichte von Beefsteak aus Automaten und besseren Brötchen",
+        "url": "https://www.spektrum.de/kolumne/kleine-geschichte-von-beefsteak-aus-automaten-und-besseren-broetchen/2335424",
+        "text": "Um 1900 waren Restaurants mit Essensautomaten angesagt. Doch am Ende aß man lieber von Menschen gereichte Brötchen. An der Technik allein, so unsere Kolumnisten, lag es aber nicht.",
+        "news_datum": "2026-12-23"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/kleine-geschichte-von-beefsteak-aus-automaten-und-besseren-broetchen/2335424",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulturhistorischer Artikel über Restaurants und Automaten. Keine Relevanz für Paläontologie."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag173",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Phenotypic divergence and hybridization in isolated populations of Chorthippus biguttulus superspecies (Orthoptera: Acrididae) in Southern France",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag173",
+        "news_datum": "2026-12-23",
+        "study_datum": "2026-12-23",
+        "doi": "10.1093/zoolinnean/zlag173",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag173",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Phylogenetische Studie über Heupferde (Orthoptera: Acrididae), moderne Insekten. Ausgeschlossen: Insekten sind nicht in der Fossilium-Policy enthalten."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag178",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "Cryptic diversity in African bush snakes ( Philothamnus semivariegatus ) with the description of three new species, and molecular systematics of P. heterolepidotus (Squamata: Colubridae)",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag178",
+        "news_datum": "2026-12-23",
+        "study_datum": "2026-12-23",
+        "doi": "10.1093/zoolinnean/zlag178",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag178",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Molekulare Systematik und Taxonomie moderner afrikanischer Schlangen (Colubridae). Ausgeschlossen: moderne Reptilien/Amphibien gehören nicht zum Themenbereich."
+      },
+      "last_attempt": "2026-12-24"
+    },
+    {
+      "url": "https://doi.org/10.1093/zoolinnean/zlag208",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-24",
+      "candidate": {
+        "quelle": "Zoological Journal of the Linnean Society",
+        "titel": "A new anhanguerid pterosaur (Pterosauria: Pterodactyloidea) from the Crato Formation, Brazil, reveals early Anhanguerinae diversification within the Santana Group",
+        "url": "https://doi.org/10.1093/zoolinnean/zlag208",
+        "doi": "10.1093/zoolinnean/zlag208",
+        "news_datum": "2026-12-23",
+        "study_datum": "2026-12-23",
+        "journal_abstract": true
+      },
+      "decision": {
+        "url": "https://doi.org/10.1093/zoolinnean/zlag208",
+        "relevant": true,
+        "category": "pterosaur",
+        "reason": "Beschreibung eines neuen Anhangueriden-Flugsauriers (Anhykenhe smaugi) aus der Unterkreide-Formation Brasiliens. Pterosauren sind gemäß Policy zentrale Thematik von Fossilium. Die Studie behandelt Evolution und Diversifikation innerhalb der Anhangueridae als Hauptthema."
+      },
+      "last_attempt": "2026-12-24",
+      "publication": "/publikationen/neuer-pterosaurier-aus-der-crato-formation-belegt-fr-he-diversifi-41855adc7e/"
     }
   ],
   "last_run": {
-    "date": "2026-12-23",
-    "ready": 2,
-    "excluded": 24,
-    "pending": 20
+    "date": "2026-12-24",
+    "ready": 1,
+    "excluded": 18,
+    "pending": 21
   },
-  "last_successful_review": "2026-12-23"
+  "last_successful_review": "2026-12-24"
 }

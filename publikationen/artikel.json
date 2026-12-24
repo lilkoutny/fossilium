@@ -5259,6 +5259,72 @@
           }
         ]
       }
+    },
+    {
+      "slug": "neuer-pterosaurier-aus-der-crato-formation-belegt-fr-he-diversifi-41855adc7e",
+      "titel": "Neuer Pterosaurier aus der Crato-Formation belegt frühe Diversifizierung der Anhanguerinae",
+      "untertitel": "Ein neu beschriebener Pterosaurier aus Brasilien liefert Hinweise darauf, dass sich eine wichtige Gruppe fliegender Reptilien früher auffächerte als bisher angenommen. Der Fund stammt aus der aptischen Crato-Formation des Araripe-Beckens im Nordosten Brasiliens. Grundlage ist das veröffentlichte Abstract der Studie.",
+      "abschnitte": [
+        {
+          "titel": "Fund und Beschreibung",
+          "absatz": [
+            "Nascimento, Pêgas und Ribeiro beschreiben auf Grundlage eines nahezu vollständigen Schädels mitsamt Unterkiefer (Exemplar CCNH 801) die neue Art Anhykenhe smaugi gen. et sp. nov.[[S1]] Die Diagnose stützt sich auf eine einzigartige Kombination kranialer Merkmale, darunter Besonderheiten, die bislang unter ornithocheiriften Pterosauriern nicht bekannt waren.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Systematische Einordnung",
+          "absatz": [
+            "Eine phylogenetische Analyse ordnet Anhykenhe smaugi als Schwestertaxon einer Gruppe ein, die die Anhanguerinae der jüngeren Romualdo-Formation umfasst.[[S1]] Dieser Befund deutet darauf hin, dass innerhalb der Santana-Gruppe bereits im späten Aptium eine erhebliche Diversifizierung stattgefunden hatte und die Crato-Formation mindestens zwei distinkte Linien überliefert.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Bedeutung und Grenzen",
+          "absatz": [
+            "Der Fund legt nahe, dass der artenreiche Anhanguerinae-Komplex der Romualdo-Formation eine spätere Ausweitung einer bereits bestehenden Vielfalt widerspiegelt.[[S1]] Da hier lediglich ein Abstract vorliegt, können weiterführende Aussagen zu Ökologie oder Verbreitung nicht belegt werden."
+          ]
+        }
+      ],
+      "datum": "2026-12-24",
+      "news_datum": "Nicht angegeben",
+      "study_datum": "2026-12-23",
+      "lesestand": "Crossref-Abstract; Volltext der Studie nicht geprüft",
+      "original_quelle": "Zoological Journal of the Linnean Society",
+      "original_url": "https://doi.org/10.1093/zoolinnean/zlag208",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://doi.org/10.1093/zoolinnean/zlag208",
+          "titel": "A new anhanguerid pterosaur (Pterosauria: Pterodactyloidea) from the Crato Formation, Brazil, reveals early Anhanguerinae diversification within the Santana Group",
+          "umfang": "Crossref-Abstract; Volltext der Studie nicht geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1093/zoolinnean/zlag208",
+      "mindestwoerter": 110,
+      "en": {
+        "titel": "New Pterosaur from the Crato Formation Evidences Early Diversification of the Anhanguerinae",
+        "untertitel": "A newly described pterosaur from Brazil provides evidence that an important group of flying reptiles diversified earlier than previously assumed. The specimen originates from the Aptian Crato Formation of the Araripe Basin in north-eastern Brazil. This account is based on the study’s published abstract.",
+        "abschnitte": [
+          {
+            "titel": "Discovery and Description",
+            "absatz": [
+              "Nascimento, Pêgas, and Ribeiro describe the new species Anhykenhe smaugi gen. et sp. nov. on the basis of an almost complete skull associated with a lower jaw (specimen CCNH 801).[[S1]] The diagnosis rests on a unique combination of cranial characters, including features previously unrecognised among ornithocheiriform pterosaurs.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Systematic Placement",
+            "absatz": [
+              "A phylogenetic analysis places Anhykenhe smaugi as the sister taxon to a clade comprising the Anhanguerinae of the younger Romualdo Formation.[[S1]] This result suggests that substantial diversification within Santana Group anhanguerines had already taken place by the late Aptian, with the Crato Formation preserving at least two distinct lineages.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Significance and Limitations",
+            "absatz": [
+              "The find suggests that the taxonomically rich anhanguerine assemblage of the Romualdo Formation reflects a subsequent expansion of a diversity that was already present.[[S1]] As only an abstract is available here, further statements regarding ecology or distribution cannot be substantiated."
+            ]
+          }
+        ]
+      }
     }
   ]
 }
