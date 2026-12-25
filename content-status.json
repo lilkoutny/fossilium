@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-24T12:06:08.383615+00:00",
+  "updated": "2026-12-25T11:56:58.622797+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "f2861d0434c3b1ac0d2e84a3ee976a27",
+      "url": "https://doi.org/10.1016/j.jop.2026.100448",
+      "title": "130 Fußspuren auf neun Steinplatten: Wer lief am Seeufer von Gansu?",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-25T11:56:58.619384+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "33b494f88174a3a404fc5014289d4594",
+      "url": "https://www.scinexx.de/news/biowissen/grosse-meeresraeuber-kehrten-nach-dem-massenaussterben-schnell-zurueck",
+      "title": "Meeresreptil aus den Dolomiten wirft neues Licht auf die Erholung nach dem Perm-Trias-Massenaussterben",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-25T11:56:57.760985+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "a24c79c990baf892ac09b02d90a27906",
       "url": "https://phys.org/news/2026-10-rare-fossil-discovery-reveals-dinosaur.html",
@@ -823,19 +849,6 @@
       "stage": "research",
       "reason": "",
       "updated": "2026-12-01T21:26:17.244298+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "f2861d0434c3b1ac0d2e84a3ee976a27",
-      "url": "https://doi.org/10.1016/j.jop.2026.100448",
-      "title": "130 Fußspuren auf neun Steinplatten: Wer lief am Seeufer von Gansu?",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-12-01T21:26:17.242819+00:00",
       "sources": [],
       "score": null,
       "script": null,
