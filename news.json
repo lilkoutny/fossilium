@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "meldungen": [
+    {
+      "titel": "Meeresreptil aus den Dolomiten wirft neues Licht auf die Erholung nach dem Perm-Trias-Massenaussterben",
+      "zusammenfassung": "Rund 249 Millionen Jahre alte Fossilien aus den Dolomiten in Norditalien liefern neue Erkenntnisse darüber, wie sich die Meereslebewelt nach dem größten Massenaussterben der Erdgeschichte neu ordnete. Ein einzelner Wirbelknochen deutet darauf hin, dass große gepanzerte Meeresreptilien die Ozeane besiedelten, noch bevor sich die Bodenfauna vollständig erholt hatte. Die Funde erschienen im Journal of Vertebrate Paleontology.",
+      "quelle": "scinexx",
+      "url": "https://www.scinexx.de/news/biowissen/grosse-meeresraeuber-kehrten-nach-dem-massenaussterben-schnell-zurueck",
+      "datum": "2026-12-25",
+      "erstmals_angezeigt": "2026-12-25",
+      "news_datum": "2026-12-24",
+      "relevant": true,
+      "relevanz_kategorie": "marine_reptile",
+      "relevanz_begruendung": "Der Artikel behandelt zentral ausgestorbene Meeresreptilien (Saurosphargiden, frühe Verwandte der Plesiosaurier) aus der frühen Trias und deren Rückkehr nach dem Perm-Trias-Massenaussterben. Dies fällt unter die Fossilium-Policy für ausgestorbene Meeresreptilien als primäres Thema.",
+      "publikation": "/publikationen/meeresreptil-aus-den-dolomiten-wirft-neues-licht-auf-die-erholung-33b494f881/"
+    },
     {
       "titel": "Neuer Pterosaurier aus der Crato-Formation belegt frühe Diversifizierung der Anhanguerinae",
       "zusammenfassung": "Ein neu beschriebener Pterosaurier aus Brasilien liefert Hinweise darauf, dass sich eine wichtige Gruppe fliegender Reptilien früher auffächerte als bisher angenommen. Der Fund stammt aus der aptischen Crato-Formation des Araripe-Beckens im Nordosten Brasiliens. Grundlage ist das veröffentlichte Abstract der Studie.",

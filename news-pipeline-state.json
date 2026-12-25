@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 73,
+      "attempts": 74,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-24",
+      "last_attempt": "2026-12-25",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 65,
+      "attempts": 66,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-24",
+      "last_attempt": "2026-12-25",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 46,
+      "attempts": 47,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-24",
+      "last_attempt": "2026-12-25",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-24"
+      "last_source_check": "2026-12-25"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-24"
+      "last_source_check": "2026-12-25"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -16108,7 +16108,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 14,
+      "attempts": 15,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16123,7 +16123,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-24",
+      "last_attempt": "2026-12-25",
       "error": "article:HTTPError"
     },
     {
@@ -17143,7 +17143,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 10,
+      "attempts": 11,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17158,7 +17158,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-24",
+      "last_attempt": "2026-12-25",
       "error": "article:HTTPError"
     },
     {
@@ -20708,8 +20708,8 @@
     },
     {
       "url": "https://www.scinexx.de/news/biowissen/grosse-meeresraeuber-kehrten-nach-dem-massenaussterben-schnell-zurueck",
-      "status": "pending",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "first_seen": "2026-12-24",
       "candidate": {
         "quelle": "scinexx",
@@ -20718,8 +20718,14 @@
         "text": "Ein rund 249 Millionen Jahre altes Fossil aus den Dolomiten liefert neue Hinweise",
         "news_datum": "2026-12-24"
       },
-      "last_attempt": "2026-12-24",
-      "error": "classification:unknown"
+      "last_attempt": "2026-12-25",
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/grosse-meeresraeuber-kehrten-nach-dem-massenaussterben-schnell-zurueck",
+        "relevant": true,
+        "category": "marine_reptile",
+        "reason": "Der Artikel behandelt zentral ausgestorbene Meeresreptilien (Saurosphargiden, frühe Verwandte der Plesiosaurier) aus der frühen Trias und deren Rückkehr nach dem Perm-Trias-Massenaussterben. Dies fällt unter die Fossilium-Policy für ausgestorbene Meeresreptilien als primäres Thema."
+      },
+      "publication": "/publikationen/meeresreptil-aus-den-dolomiten-wirft-neues-licht-auf-die-erholung-33b494f881/"
     },
     {
       "url": "https://www.scinexx.de/news/archaeologie/wie-gelangten-loewenknochen-in-die-ruinen-eines-kubanischen-folterzentrums",
@@ -21047,13 +21053,363 @@
       },
       "last_attempt": "2026-12-24",
       "publication": "/publikationen/neuer-pterosaurier-aus-der-crato-formation-belegt-fr-he-diversifi-41855adc7e/"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/riesenwuermer-besiedeln-garnelenhaeute-in-der-tiefsee",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Riesenwürmer besiedeln Garnelenhäute in der Tiefsee",
+        "url": "https://www.scinexx.de/news/biowissen/riesenwuermer-besiedeln-garnelenhaeute-in-der-tiefsee",
+        "text": "Die bis zu 30 Zentimeter langen Borstenwürmer könnten einer bislang unbekannten Art angehören",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/riesenwuermer-besiedeln-garnelenhaeute-in-der-tiefsee",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Borstenwürmer in der rezenten Tiefsee – moderne Wirbellose, nicht relevant für Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/nasa-erprobt-erste-tankstelle-im-weltraum",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "NASA erprobt erste Tankstelle im Weltraum",
+        "url": "https://www.scinexx.de/news/kosmos/nasa-erprobt-erste-tankstelle-im-weltraum",
+        "text": "Die Versuchsanlage soll neun Monate lang in rund 450 Kilometern Höhe arbeiten",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/nasa-erprobt-erste-tankstelle-im-weltraum",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Weltraumprojekt der NASA – keine Verbindung zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/ein-junger-stern-scheint-die-atmosphaere-seines-planeten-abzusaugen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Ein junger Stern scheint die Atmosphäre seines Planeten abzusaugen",
+        "url": "https://www.scinexx.de/news/kosmos/ein-junger-stern-scheint-die-atmosphaere-seines-planeten-abzusaugen",
+        "text": "Wasserstoff strömt offenbar mit bis zu 400 Kilometern pro Sekunde auf den Stern zu",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/ein-junger-stern-scheint-die-atmosphaere-seines-planeten-abzusaugen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Exoplanetensystem – keine Relevanz für Paläontologie oder fossile Organismen."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/fossilien-aus-einem-spanischen-kratersee-sind-132-millionen-jahre-aelter-als-gedacht",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Fossilien aus einem spanischen Kratersee sind 1,32 Millionen Jahre älter als gedacht",
+        "url": "https://www.scinexx.de/news/biowissen/fossilien-aus-einem-spanischen-kratersee-sind-132-millionen-jahre-aelter-als-gedacht",
+        "text": "Eine Gesteinsprobe aus 132 Metern Tiefe ermöglicht die neue Datierung der Fossilien",
+        "news_datum": "2026-12-25"
+      },
+      "last_attempt": "2026-12-25",
+      "error": "classification:unknown"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/magnetbakterien-besiedeln-global-kalte-quellen-der-tiefsee",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Magnetbakterien besiedeln global kalte Quellen der Tiefsee",
+        "url": "https://www.scinexx.de/news/biowissen/magnetbakterien-besiedeln-global-kalte-quellen-der-tiefsee",
+        "text": "Genetische Hinweise deuten auf eine Beteiligung der Mikroben am Methanabbau hin",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/magnetbakterien-besiedeln-global-kalte-quellen-der-tiefsee",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Rezente Magnetbakterien in Tiefseequellen – moderne Mikrobiologie, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.scinexx.de/news/technik/blaue-kristalle-schliessen-chemisch-gebundenes-co%e2%82%82-ein",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Blaue Kristalle schließen chemisch gebundenes CO₂ ein",
+        "url": "https://www.scinexx.de/news/technik/blaue-kristalle-schliessen-chemisch-gebundenes-co%e2%82%82-ein",
+        "text": "Das Auskristallisieren von Wasser könnte den Energiebedarf der CO₂-Abscheidung senken",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/technik/blaue-kristalle-schliessen-chemisch-gebundenes-co%e2%82%82-ein",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "CO₂-Abscheidungstechnik – keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/superkontinente-koennten-riesige-strukturen-tief-im-erdmantel-immer-wieder-veraendern",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Superkontinente könnten riesige Strukturen tief im Erdmantel immer wieder verändern",
+        "url": "https://www.scinexx.de/news/geowissen/superkontinente-koennten-riesige-strukturen-tief-im-erdmantel-immer-wieder-veraendern",
+        "text": "Uralte Vulkangesteine liefern Hinweise auf eine gewaltige Mantelanomalie unter Rodinia",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/superkontinente-koennten-riesige-strukturen-tief-im-erdmantel-immer-wieder-veraendern",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Geologie von Superkontinenten und Erdmantel – allgemeine Geologie ohne Bezug zu fossilen Organismen."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/fuehrt-ki-zum-ende-der-mathematik-goedel-sagt-nein/2357377",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die fabelhafte Welt der Mathematik: Die Mathematik hat kein Ende – diese Kolumne leider schon",
+        "url": "https://www.spektrum.de/kolumne/fuehrt-ki-zum-ende-der-mathematik-goedel-sagt-nein/2357377",
+        "text": "Könnte KI die Mathematik irgendwann vollständig gelöst haben? Eine 100 Jahre alte Erkenntnis von Kurt Gödel zeigt, warum uns die Rätsel niemals ausgehen werden.",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/fuehrt-ki-zum-ende-der-mathematik-goedel-sagt-nein/2357377",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Künstliche Intelligenz – keine Verbindung zu Paläontologie."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/eine-prise-chemie-warum-schmeckt-riesling-immer-oefter-nach-benzin/2304956",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Prise Chemie: Warum Riesling immer öfter nach Sprit schmeckt",
+        "url": "https://www.spektrum.de/kolumne/eine-prise-chemie-warum-schmeckt-riesling-immer-oefter-nach-benzin/2304956",
+        "text": "Schmeckt der Wein nach Benzin, ist es vermutlich ein Riesling. Und er hat zu viel Sonne gesehen. Das Fehlaroma ist nur teilweise verstanden, doch es gibt bereits Abhilfe.",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/eine-prise-chemie-warum-schmeckt-riesling-immer-oefter-nach-benzin/2304956",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Weinchemie – nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/news/exakte-vorhersage-wie-der-wind-vor-der-eigenen-haustuer-weht/2360076",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hyperlokale Windvorhersage: Wie der Wind vor der eigenen Haustür weht",
+        "url": "https://www.spektrum.de/news/exakte-vorhersage-wie-der-wind-vor-der-eigenen-haustuer-weht/2360076",
+        "text": "An manchen Tagen stürmt es in einer Straße, während es hinter dem nächsten Haus windstill ist. Eine neue Windkarte kann diese Luftbewegungen straßengenau vorhersagen.",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/exakte-vorhersage-wie-der-wind-vor-der-eigenen-haustuer-weht/2360076",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Meteorologie und Windvorhersage – keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/video/rainer-goebel-high-res-fmri-in-clinical-application/2360298",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Rainer Goebel: High-Res fMRI in Clinical Application",
+        "url": "https://www.spektrum.de/video/rainer-goebel-high-res-fmri-in-clinical-application/2360298",
+        "text": "Rainer Goebel gab beim Ehrensymposium für Henning Scheich am LIN in Magdeburg einen beeindruckenden Einblick in die Forschung zum Einsatz von fMRI zB bei Depres",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/rainer-goebel-high-res-fmri-in-clinical-application/2360298",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Neurowissenschaftliche Bildgebung (fMRI) – moderne Medizin, nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/news/smart-speaker-gegen-einsamkeit-bei-hochbetagten/2355399",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Gerontopsychologie: Ein Lautsprecher gegen die Einsamkeit?",
+        "url": "https://www.spektrum.de/news/smart-speaker-gegen-einsamkeit-bei-hochbetagten/2355399",
+        "text": "Einsamkeit ist ein in Pflegeheimen weitverbreitetes Problem. In einer Studie halfen Smart Speaker Menschen über 80 Jahren dabei, sich emotional besser aufgehoben zu fühlen.",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/smart-speaker-gegen-einsamkeit-bei-hochbetagten/2355399",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Gerontopsychologie und Technologie in Pflegeheimen – keine Verbindung zu Paläontologie."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-wird-hier-ein-spiegelsymmetrisches-muster-gebildet/2340239",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie wird hier ein spiegelsymmetrisches Muster gebildet?",
+        "url": "https://www.spektrum.de/raetsel/wie-wird-hier-ein-spiegelsymmetrisches-muster-gebildet/2340239",
+        "text": "Wie kann aus den drei Polyominos ein spiegelsymmetrisches Muster entstehen?",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-wird-hier-ein-spiegelsymmetrisches-muster-gebildet/2340239",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel zu Polyominos – nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/hinter-den-kulissen-der-wissenschaftspodcasts/2360296",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hinter den Kulissen der Wissenschaftspodcasts",
+        "url": "https://www.spektrum.de/podcast/hinter-den-kulissen-der-wissenschaftspodcasts/2360296",
+        "text": "Wir blicken mit den Hosts von »Die großen Fragen der Wissenschaft« und dem »Spektrum-Podcast« auf das Jahr zurück. Neben persönlichen Highlights teilen sie wissenschaftliche Funfacts. 🎙️",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/hinter-den-kulissen-der-wissenschaftspodcasts/2360296",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Metapodcast über Wissenschaftspodcasts – keine paläontologische Inhalte."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/frohe-weihnachten/2360294",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Frohe Weihnachten!",
+        "url": "https://www.spektrum.de/podcast/frohe-weihnachten/2360294",
+        "text": "Frohe Weihnachten! 🎙️",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/frohe-weihnachten/2360294",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Weihnachtsgruß – kein wissenschaftlicher Inhalt relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/news/cybersicherheit-tetris-pong-und-co-erschweren-hackerangriffe/2360179",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Arcade-Spiele für die Cybersicherheit: Tetris, Pong und Co. erschweren Hackerangriffe",
+        "url": "https://www.spektrum.de/news/cybersicherheit-tetris-pong-und-co-erschweren-hackerangriffe/2360179",
+        "text": "Statt Computersysteme zu knacken, spielen KI-Agenten plötzlich Tetris. Ein kurioses Experiment zeigt, wie sich Cyberangriffe dadurch verzögern und verteuern lassen.",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/cybersicherheit-tetris-pong-und-co-erschweren-hackerangriffe/2360179",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Cybersicherheit mit Arcade-Spielen – keine Verbindung zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://www.spektrum.de/news/weihnachten-wie-das-christkind-ins-wohnzimmer-kam/2305717",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Weihnachten: Wie das Christkind ins Wohnzimmer kam",
+        "url": "https://www.spektrum.de/news/weihnachten-wie-das-christkind-ins-wohnzimmer-kam/2305717",
+        "text": "Eine erstaunliche Karriere: Aus bescheidenen Anfängen ist Weihnachten zum Höhepunkt im Festkalender aufgestiegen – weil Martin Luther ein zentrales theologisches Rädchen drehte.",
+        "news_datum": "2026-12-24"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/weihnachten-wie-das-christkind-ins-wohnzimmer-kam/2305717",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulturgeschichte von Weihnachten – keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-25"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114454",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-25",
+      "candidate": {
+        "quelle": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+        "titel": "Geochemistry and geochronology of the Upper Cretaceous red beds in the Zhengyang Basin, Chongqing, SW China: implications for dinosaur mass mortality",
+        "url": "https://doi.org/10.1016/j.palaeo.2026.114454",
+        "doi": "10.1016/j.palaeo.2026.114454",
+        "study_period": "2026-12",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "ready": 1,
-    "excluded": 18,
-    "pending": 21
+    "excluded": 16,
+    "pending": 22
   },
-  "last_successful_review": "2026-12-24"
+  "last_successful_review": "2026-12-25"
 }

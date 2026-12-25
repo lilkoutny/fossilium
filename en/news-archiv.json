@@ -1,6 +1,18 @@
 {
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "meldungen": [
+    {
+      "quelle": "scinexx",
+      "url": "https://www.scinexx.de/news/biowissen/grosse-meeresraeuber-kehrten-nach-dem-massenaussterben-schnell-zurueck",
+      "datum": "2026-12-25",
+      "news_datum": "2026-12-24",
+      "erstmals_angezeigt": "2026-12-25",
+      "relevant": true,
+      "relevanz_kategorie": "marine_reptile",
+      "publikation": "/en/publikationen/meeresreptil-aus-den-dolomiten-wirft-neues-licht-auf-die-erholung-33b494f881/",
+      "titel": "Marine Reptile from the Dolomites Sheds New Light on Recovery after the Permo-Triassic Mass Extinction",
+      "zusammenfassung": "Fossils approximately 249 million years old from the Dolomites in northern Italy are providing new insights into how marine communities reorganised themselves after the largest mass extinction in Earth's history. A single vertebra suggests that large armoured marine reptiles colonised the oceans before the seafloor fauna had fully recovered. The findings appeared in the Journal of Vertebrate Paleontology."
+    },
     {
       "quelle": "Zoological Journal of the Linnean Society",
       "url": "https://doi.org/10.1093/zoolinnean/zlag208",
