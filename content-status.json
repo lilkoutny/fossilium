@@ -1,9 +1,29 @@
 {
   "version": 1,
-  "updated": "2026-12-25T11:56:58.622797+00:00",
+  "updated": "2026-12-26T11:26:13.676908+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "938a3edf2bec6e056c0ea1bcb4086be4",
+      "url": "https://doi.org/10.3390/geosciences16110482",
+      "title": "Dinosaurierspuren aus dem Mittleren Jura im östlichen Tibet entdeckt",
+      "state": "blocked",
+      "stage": "scoring",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-26T11:26:13.674429+00:00",
+      "sources": [
+        {
+          "url": "https://doi.org/10.3390/geosciences16110482"
+        },
+        {
+          "url": "https://doi.org/10.1017/s0016756806002500"
+        }
+      ],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "f2861d0434c3b1ac0d2e84a3ee976a27",
       "url": "https://doi.org/10.1016/j.jop.2026.100448",
@@ -836,19 +856,6 @@
       "stage": "research",
       "reason": "",
       "updated": "2026-12-01T21:26:17.245048+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "938a3edf2bec6e056c0ea1bcb4086be4",
-      "url": "https://doi.org/10.3390/geosciences16110482",
-      "title": "Dinosaurierspuren aus dem Mittleren Jura im östlichen Tibet entdeckt",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-12-01T21:26:17.244298+00:00",
       "sources": [],
       "score": null,
       "script": null,
