@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 74,
+      "attempts": 75,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-25",
+      "last_attempt": "2026-12-26",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 66,
+      "attempts": 67,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-25",
+      "last_attempt": "2026-12-26",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 47,
+      "attempts": 48,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-25",
+      "last_attempt": "2026-12-26",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-25"
+      "last_source_check": "2026-12-26"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-25"
+      "last_source_check": "2026-12-26"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -13282,7 +13282,8 @@
         "study_datum": "2026-11-26",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-26"
     },
     {
       "url": "https://doi.org/10.1111/pala.70096",
@@ -16108,7 +16109,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 15,
+      "attempts": 16,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16123,7 +16124,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-25",
+      "last_attempt": "2026-12-26",
       "error": "article:HTTPError"
     },
     {
@@ -17143,7 +17144,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 11,
+      "attempts": 12,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17158,7 +17159,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-25",
+      "last_attempt": "2026-12-26",
       "error": "article:HTTPError"
     },
     {
@@ -21117,7 +21118,7 @@
     {
       "url": "https://www.scinexx.de/news/biowissen/fossilien-aus-einem-spanischen-kratersee-sind-132-millionen-jahre-aelter-als-gedacht",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-25",
       "candidate": {
         "quelle": "scinexx",
@@ -21126,7 +21127,7 @@
         "text": "Eine Gesteinsprobe aus 132 Metern Tiefe ermöglicht die neue Datierung der Fossilien",
         "news_datum": "2026-12-25"
       },
-      "last_attempt": "2026-12-25",
+      "last_attempt": "2026-12-26",
       "error": "classification:unknown"
     },
     {
@@ -21403,13 +21404,348 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+        "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+        "text": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von Artiodactylen (Huftiere/Säugetiere) - nicht Teil des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/saeugetiere-lebten-schon-vor-dem-dinosauriersterben-zunehmend-am-boden",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Säugetiere lebten schon vor dem Dinosauriersterben zunehmend am Boden",
+        "url": "https://www.scinexx.de/news/biowissen/saeugetiere-lebten-schon-vor-dem-dinosauriersterben-zunehmend-am-boden",
+        "text": "Ein Leben am Boden könnte die Überlebenschancen beim Massenaussterben erhöht haben",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/saeugetiere-lebten-schon-vor-dem-dinosauriersterben-zunehmend-am-boden",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Fokus auf Säugetierevolution vor K/T-Aussterben; beiläufige Dinosauriererwähnung reicht nicht - Säugetiere sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/ki-hilft-bei-der-auswertung-antiker-astronomischer-tagebuecher-aus-babylon",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "KI hilft bei der Auswertung antiker astronomischer Tagebücher aus Babylon",
+        "url": "https://www.scinexx.de/news/archaeologie/ki-hilft-bei-der-auswertung-antiker-astronomischer-tagebuecher-aus-babylon",
+        "text": "Astronomische Berechnungen helfen dabei, Fehler in den ausgelesenen Daten zu erkennen",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/ki-hilft-bei-der-auswertung-antiker-astronomischer-tagebuecher-aus-babylon",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Babylonische Astronomiegeschichte - nicht paläontologischer oder fossiler Natur, kein Bezug zu relevanten Organismen."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/neue-baumskorpionart-nach-ueber-120-jahren-auf-sri-lanka-entdeckt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Neue Baumskorpionart nach über 120 Jahren auf Sri Lanka entdeckt",
+        "url": "https://www.scinexx.de/news/biowissen/neue-baumskorpionart-nach-ueber-120-jahren-auf-sri-lanka-entdeckt",
+        "text": "Die nachtaktiven Spinnentiere verstecken sich tagsüber in eingerollten Blättern",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/neue-baumskorpionart-nach-ueber-120-jahren-auf-sri-lanka-entdeckt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Skorpionart - nicht fossil, nicht Teil der relevanten Taxa."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.scinexx.de/news/technik/proteine-lenken-das-kristallwachstum-mit-atomarer-praezision",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Proteine lenken das Kristallwachstum mit atomarer Präzision",
+        "url": "https://www.scinexx.de/news/technik/proteine-lenken-das-kristallwachstum-mit-atomarer-praezision",
+        "text": "Maßgeschneiderte Proteinringe dienen als Vorlage für das Wachstum von Knochenmineral",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/technik/proteine-lenken-das-kristallwachstum-mit-atomarer-praezision",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeine Proteinforschung und Kristallwachstum - keine paläontologische oder fossile Relevanz."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/steinmangel-hat-wohl-die-ausbreitung-frueher-menschen-in-arabien-begrenzt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Steinmangel hat wohl die Ausbreitung früher Menschen in Arabien begrenzt",
+        "url": "https://www.scinexx.de/news/archaeologie/steinmangel-hat-wohl-die-ausbreitung-frueher-menschen-in-arabien-begrenzt",
+        "text": "Selbst während feuchter Klimaphasen waren große Teile der Halbinsel wohl kaum bewohnbar",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/steinmangel-hat-wohl-die-ausbreitung-frueher-menschen-in-arabien-begrenzt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Humane Migrationsgeschichte - nicht Teil der relevanten fossilen Organismen (Dinosaurier, marine Reptilien, Pterosaurier, frühe Vögel)."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Was löste die globale Umweltkrise vor rund 183 Millionen Jahren aus?",
+        "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
+        "text": "Quecksilberspuren in urzeitlichen Seesedimenten deuten auf großflächigen Vulkanismus hin",
+        "news_datum": "2026-12-25"
+      },
+      "last_attempt": "2026-12-26",
+      "error": "classification:unknown"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/weltraumstrahlung-koennte-die-besatzung-von-generationenschiffen-gefaehrden",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Weltraumstrahlung könnte die Besatzung von Generationenschiffen gefährden",
+        "url": "https://www.scinexx.de/news/kosmos/weltraumstrahlung-koennte-die-besatzung-von-generationenschiffen-gefaehrden",
+        "text": "Hohe Strahlenbelastung könnte zu mehr Unfruchtbarkeit und häufigeren Fehlgeburten führen.",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/weltraumstrahlung-koennte-die-besatzung-von-generationenschiffen-gefaehrden",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Theoretische Weltraumstrahlung und zukünftige Raumfahrt - nicht paläontologisch relevant."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.spektrum.de/news/ki-findet-quanten-trick-fuer-bessere-teleskope/2360187",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Schärferer Blick ins All: KI findet Quanten-Trick für bessere Teleskope",
+        "url": "https://www.spektrum.de/news/ki-findet-quanten-trick-fuer-bessere-teleskope/2360187",
+        "text": "Verschränkte Photonen könnten Teleskope über große Distanzen verbinden. Ein Algorithmus hat nun entdeckt, wie sich dabei bisher verlorene Information retten lässt.",
+        "news_datum": "2026-12-26"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/ki-findet-quanten-trick-fuer-bessere-teleskope/2360187",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Teleskoptechnologie und Quantenphysik - nicht paläontologisch relevant."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/eine-hoehle-voller-toedlichen-viren-und-liebe-gruesse-vom-rotkehlchen/2360393",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Eine Höhle voller tödlichen Viren - und liebe Grüße vom Rotkehlchen",
+        "url": "https://www.spektrum.de/podcast/eine-hoehle-voller-toedlichen-viren-und-liebe-gruesse-vom-rotkehlchen/2360393",
+        "text": "Eine Höhle voller tödlichen Viren - und liebe Grüße vom Rotkehlchen  🎙️",
+        "news_datum": "2026-12-26"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/eine-hoehle-voller-toedlichen-viren-und-liebe-gruesse-vom-rotkehlchen/2360393",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Viren und moderner Vogel (Rotkehlchen) - nicht Teil der relevanten Taxa."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.spektrum.de/video/gehirnwaesche-im-tiefschlaf-schutz-vor-alzheimer-verena-dzialas-sc/2360388",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Gehirnwäsche im Tiefschlaf: Schutz vor Alzheimer? | Verena Dzialas (Sc",
+        "url": "https://www.spektrum.de/video/gehirnwaesche-im-tiefschlaf-schutz-vor-alzheimer-verena-dzialas-sc/2360388",
+        "text": "Wie wird unser Gehirn eigentlich seinen »Müll« wieder los? Die Science Slam Meistern des Jahres 2025, Verena Dzialas, erzählt es euch. In ihrem Auftaktvortrag b",
+        "news_datum": "2026-12-26"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/gehirnwaesche-im-tiefschlaf-schutz-vor-alzheimer-verena-dzialas-sc/2360388",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne neurowissenschaftliche Forschung - nicht paläontologisch relevant."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-umkreisradius/2356472",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie groß ist der Umkreisradius?",
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-umkreisradius/2356472",
+        "text": "Wie lässt sich der Umkreisradius des Schwimmbeckens errechnen?",
+        "news_datum": "2026-12-26"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-umkreisradius/2356472",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel - nicht paläontologisch relevant."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wissenschaftlicher Jahresrückblick: Die eindrucksvollste Forschung aus 2026",
+        "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
+        "text": "Das Jahr bot viele bemerkenswerte wissenschaftliche Entdeckungen und Entwicklungen. Hier präsentiert die »Spektrum«-Redaktion ihre Favoriten.",
+        "news_datum": "2026-12-26"
+      },
+      "last_attempt": "2026-12-26",
+      "error": "classification:unknown"
+    },
+    {
+      "url": "https://www.spektrum.de/video/outtakes-2026-urknall-weltall-und-das-leben-uwudl-team/2360384",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Outtakes 2026 • Urknall Weltall und das Leben | UWudL-Team",
+        "url": "https://www.spektrum.de/video/outtakes-2026-urknall-weltall-und-das-leben-uwudl-team/2360384",
+        "text": "Harald Lesch, Josef M. Gaßner, Andreas Müller, Axel Schwope, Peter Kroll, Stefan Heusler, Axel Kleidon &amp; das UWudL-Team präsentieren die Outtakes des Jahres 202",
+        "news_datum": "2026-12-26"
+      },
+      "last_attempt": "2026-12-26",
+      "error": "classification:unknown"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/die-tragische-geschichte-von-beagle-2/2360381",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die tragische Geschichte von Beagle 2",
+        "url": "https://www.spektrum.de/podcast/die-tragische-geschichte-von-beagle-2/2360381",
+        "text": "Weihnachten 2003 sollte eine britische Raumsonde auf dem Mars landen. Sie blieb 12 Jahre lang verschollen, bis sie in einem überraschenden Zustand wieder gefunden wurde. Mehr dazu erfahrt ihr in der neuen Folge der Sternengeschichten.  🎙️",
+        "news_datum": "2026-12-26"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/die-tragische-geschichte-von-beagle-2/2360381",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mars-Raumschiff-Geschichte - nicht paläontologisch relevant."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/der-nerdige-jahresrueckblick-2026/2360376",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Der nerdige Jahresrückblick 2026",
+        "url": "https://www.spektrum.de/podcast/der-nerdige-jahresrueckblick-2026/2360376",
+        "text": "Es weihnachtet sehr im Nerdbüro! Für Christian und Jens ist diese Jahreszeit eine Gelegenheit, auf die Wissenschafts-Highlights des Jahres zurück zu blicken. Darunter natürlich die historische Artemis II Mission, aber auch ein spannendes Experiment mit winzigen RNA-Molekülen. Weihnachten ist aber natürlich auch eine Zeit der Geschenke, daher sprechen die Nerds darüber, wann genau nach Geschenkideen gegoogelt wird und sie machen sich sogar selbst ein Geschenk: ein einzigartiges adoptiertes Pixel im Weltall. Zusätzlich zu den Highlights wird auch ein kritischer Blick darauf geworfen, wie es um das Vertrauen in die Wissenschaft in Deutschland steht. Auch woher die Deutschen ihre Fakten zum Thema Gesundheit nehmen, wird genau unter die Lupe genommen. Zuletzt gibt es eine Nerds at Work Premiere: Zum ersten Mal endet die Folge nicht mit einem überraschenden Anruf, sondern mit weihnachtlicher Musik von Moritz Reiser.\nDie Nerd 🎙️",
+        "news_datum": "2026-12-26"
+      },
+      "last_attempt": "2026-12-26",
+      "error": "classification:unknown"
+    },
+    {
+      "url": "https://www.spektrum.de/frage/wie-entstehen-absorptionslinien/2278115",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Leser fragen – Experten antworten: Wie entstehen Absorptionslinien?",
+        "url": "https://www.spektrum.de/frage/wie-entstehen-absorptionslinien/2278115",
+        "text": "Warum gibt es dunkle Linien im Sonnenspektrum? Welche Vorgänge stecken dahinter?",
+        "news_datum": "2026-12-25"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/frage/wie-entstehen-absorptionslinien/2278115",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physik des Sonnenspektrums - nicht paläontologisch relevant."
+      },
+      "last_attempt": "2026-12-26"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cretres.2026.106548",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-26",
+      "candidate": {
+        "quelle": "Cretaceous Research",
+        "titel": "Turonian (Upper Cretaceous) non-avian dinosaur remains from a new fossil locality in Western Bulgaria",
+        "url": "https://doi.org/10.1016/j.cretres.2026.106548",
+        "doi": "10.1016/j.cretres.2026.106548",
+        "study_period": "2026-12",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
-    "date": "2026-12-25",
-    "ready": 1,
-    "excluded": 16,
-    "pending": 22
+    "date": "2026-12-26",
+    "ready": 0,
+    "excluded": 13,
+    "pending": 27
   },
-  "last_successful_review": "2026-12-25"
+  "last_successful_review": "2026-12-26"
 }
