@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-26T11:26:13.676908+00:00",
+  "updated": "2026-12-27T11:35:19.699709+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "4458f74389b4c2ca153fc96a58af4006",
+      "url": "https://doi.org/10.1098/rsos.261002",
+      "title": "Nyana rooiwalensis: Früher Sauropodomorpher mit gut erhaltenem Schädel aus Südafrika",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "source_access_denied",
+      "updated": "2026-12-27T11:35:19.697962+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
+    {
+      "id": "121f82875740fda020380f5086cce747",
+      "url": "https://www.scinexx.de/news/geowissen/sauerstoffmangel-hat-zum-massenaussterben-vor-200-millionen-jahren-beigetragen",
+      "title": "Sauerstoffmangel im Trias-Jura-Übergang: Was Schwefelisotope über das Massenaussterben verraten",
+      "state": "queued",
+      "stage": "research",
+      "reason": "",
+      "updated": "2026-12-27T11:35:19.505106+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "938a3edf2bec6e056c0ea1bcb4086be4",
       "url": "https://doi.org/10.3390/geosciences16110482",
@@ -843,19 +869,6 @@
       "stage": "research",
       "reason": "",
       "updated": "2026-12-01T21:26:17.245778+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "4458f74389b4c2ca153fc96a58af4006",
-      "url": "https://doi.org/10.1098/rsos.261002",
-      "title": "Nyana rooiwalensis: Früher Sauropodomorpher mit gut erhaltenem Schädel aus Südafrika",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-12-01T21:26:17.245048+00:00",
       "sources": [],
       "score": null,
       "script": null,
