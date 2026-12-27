@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 75,
+      "attempts": 76,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-26",
+      "last_attempt": "2026-12-27",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 67,
+      "attempts": 68,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-26",
+      "last_attempt": "2026-12-27",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 48,
+      "attempts": 49,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-26",
+      "last_attempt": "2026-12-27",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-26"
+      "last_source_check": "2026-12-27"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-26"
+      "last_source_check": "2026-12-27"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -13283,7 +13283,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-26"
+      "last_source_check": "2026-12-27"
     },
     {
       "url": "https://doi.org/10.1111/pala.70096",
@@ -16109,7 +16109,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 16,
+      "attempts": 17,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16124,7 +16124,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-26",
+      "last_attempt": "2026-12-27",
       "error": "article:HTTPError"
     },
     {
@@ -17144,7 +17144,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 12,
+      "attempts": 13,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17159,7 +17159,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-26",
+      "last_attempt": "2026-12-27",
       "error": "article:HTTPError"
     },
     {
@@ -21117,8 +21117,8 @@
     },
     {
       "url": "https://www.scinexx.de/news/biowissen/fossilien-aus-einem-spanischen-kratersee-sind-132-millionen-jahre-aelter-als-gedacht",
-      "status": "pending",
-      "attempts": 2,
+      "status": "excluded",
+      "attempts": 3,
       "first_seen": "2026-12-25",
       "candidate": {
         "quelle": "scinexx",
@@ -21127,8 +21127,13 @@
         "text": "Eine Gesteinsprobe aus 132 Metern Tiefe ermöglicht die neue Datierung der Fossilien",
         "news_datum": "2026-12-25"
       },
-      "last_attempt": "2026-12-26",
-      "error": "classification:unknown"
+      "last_attempt": "2026-12-27",
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/fossilien-aus-einem-spanischen-kratersee-sind-132-millionen-jahre-aelter-als-gedacht",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt allgemeine Fossilien aus einem spanischen Kratersee ohne Angabe des spezifischen taxonomischen Fokus. Es gibt keine Hinweise auf Dinosaurier, frühe Vögel, Flugsaurier oder Meeresreptilien als zentrales Thema. Die bloße chronologische Neueinordnung von Fossilien ohne inhaltlichen Bezug zu den relevanten Gruppen fällt nicht unter die Fossilium-Policy."
+      }
     },
     {
       "url": "https://www.scinexx.de/news/biowissen/magnetbakterien-besiedeln-global-kalte-quellen-der-tiefsee",
@@ -21528,7 +21533,7 @@
     {
       "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "scinexx",
@@ -21537,7 +21542,7 @@
         "text": "Quecksilberspuren in urzeitlichen Seesedimenten deuten auf großflächigen Vulkanismus hin",
         "news_datum": "2026-12-25"
       },
-      "last_attempt": "2026-12-26",
+      "last_attempt": "2026-12-27",
       "error": "classification:unknown"
     },
     {
@@ -21643,7 +21648,7 @@
     {
       "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -21652,13 +21657,13 @@
         "text": "Das Jahr bot viele bemerkenswerte wissenschaftliche Entdeckungen und Entwicklungen. Hier präsentiert die »Spektrum«-Redaktion ihre Favoriten.",
         "news_datum": "2026-12-26"
       },
-      "last_attempt": "2026-12-26",
+      "last_attempt": "2026-12-27",
       "error": "classification:unknown"
     },
     {
       "url": "https://www.spektrum.de/video/outtakes-2026-urknall-weltall-und-das-leben-uwudl-team/2360384",
-      "status": "pending",
-      "attempts": 1,
+      "status": "excluded",
+      "attempts": 2,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -21667,8 +21672,13 @@
         "text": "Harald Lesch, Josef M. Gaßner, Andreas Müller, Axel Schwope, Peter Kroll, Stefan Heusler, Axel Kleidon &amp; das UWudL-Team präsentieren die Outtakes des Jahres 202",
         "news_datum": "2026-12-26"
       },
-      "last_attempt": "2026-12-26",
-      "error": "classification:unknown"
+      "last_attempt": "2026-12-27",
+      "decision": {
+        "url": "https://www.spektrum.de/video/outtakes-2026-urknall-weltall-und-das-leben-uwudl-team/2360384",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt 'Outtakes' einer Wissenschaftssendung über Urknall, Weltall und Leben. Es gibt keinen Hinweis auf einen zentralen Themenbezug zu Dinosauriern, frühen fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Der Text deutet auf allgemeine Astronomie und Kosmologie hin, nicht auf Paläontologie oder Evolution der genannten Taxa."
+      }
     },
     {
       "url": "https://www.spektrum.de/podcast/die-tragische-geschichte-von-beagle-2/2360381",
@@ -21692,8 +21702,8 @@
     },
     {
       "url": "https://www.spektrum.de/podcast/der-nerdige-jahresrueckblick-2026/2360376",
-      "status": "pending",
-      "attempts": 1,
+      "status": "excluded",
+      "attempts": 2,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -21702,8 +21712,13 @@
         "text": "Es weihnachtet sehr im Nerdbüro! Für Christian und Jens ist diese Jahreszeit eine Gelegenheit, auf die Wissenschafts-Highlights des Jahres zurück zu blicken. Darunter natürlich die historische Artemis II Mission, aber auch ein spannendes Experiment mit winzigen RNA-Molekülen. Weihnachten ist aber natürlich auch eine Zeit der Geschenke, daher sprechen die Nerds darüber, wann genau nach Geschenkideen gegoogelt wird und sie machen sich sogar selbst ein Geschenk: ein einzigartiges adoptiertes Pixel im Weltall. Zusätzlich zu den Highlights wird auch ein kritischer Blick darauf geworfen, wie es um das Vertrauen in die Wissenschaft in Deutschland steht. Auch woher die Deutschen ihre Fakten zum Thema Gesundheit nehmen, wird genau unter die Lupe genommen. Zuletzt gibt es eine Nerds at Work Premiere: Zum ersten Mal endet die Folge nicht mit einem überraschenden Anruf, sondern mit weihnachtlicher Musik von Moritz Reiser.\nDie Nerd 🎙️",
         "news_datum": "2026-12-26"
       },
-      "last_attempt": "2026-12-26",
-      "error": "classification:unknown"
+      "last_attempt": "2026-12-27",
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/der-nerdige-jahresrueckblick-2026/2360376",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Podcast ist ein allgemeiner Jahresrückblick zu verschiedenen wissenschaftlichen Themen (Artemis II Mission, RNA-Moleküle, Vertrauen in Wissenschaft). Es gibt keine Hinweise auf zentrale Inhalte zu Dinosauriern, frühen fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Dinosaurier werden nicht erwähnt."
+      }
     },
     {
       "url": "https://www.spektrum.de/frage/wie-entstehen-absorptionslinien/2278115",
@@ -21739,13 +21754,274 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+        "text": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+        "news_datum": "2026-12-26"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Die Meldung behandelt zentral eine fossile Blüte (Tomlinsoniella pedicellata) aus der Dinosaurierzeit. Obwohl sie zeitlich in die Ära der Dinosaurier fällt, ist das Thema eine botanische Entdeckung. Dinosaurier werden nur beiläufig als zeitlicher Kontext erwähnt, nicht als zentrales Forschungsobjekt. Dies entspricht nicht der Fossilium-Policy, die nur Dinosaurier und ihre unmittelbare Evolution als Hauptthema akzeptiert."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+        "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+        "text": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
+        "news_datum": "2026-12-26"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt sich um ein ausgestorbenes Antilopen-Fossil (Spirocerus kiakhtensis), ein Säugetier. Fossilien von Säugetieren und Affen fallen nicht unter das Fossilium-Themenspektrum, das sich auf Dinosaurier, frühe Vögel, Flugsaurier und marine Reptilien beschränkt."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/hubble-zeigt-eine-spiralgalaxie-die-einen-teil-ihres-gases-zuruecklaesst",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Hubble zeigt eine Spiralgalaxie, die einen Teil ihres Gases zurücklässt",
+        "url": "https://www.scinexx.de/news/kosmos/hubble-zeigt-eine-spiralgalaxie-die-einen-teil-ihres-gases-zuruecklaesst",
+        "text": "Staudruck im Virgohaufen könnte die bläulich leuchtende Gasfahne erzeugen",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/hubble-zeigt-eine-spiralgalaxie-die-einen-teil-ihres-gases-zuruecklaesst",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Galaxien haben keinen Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Das Thema liegt vollständig außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/fruehmenschen-waehlten-das-gestein-fuer-ihre-werkzeuge-je-nach-aufgabe",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Frühmenschen wählten das Gestein für ihre Werkzeuge je nach Aufgabe",
+        "url": "https://www.scinexx.de/news/archaeologie/fruehmenschen-waehlten-das-gestein-fuer-ihre-werkzeuge-je-nach-aufgabe",
+        "text": "Schärfe und Haltbarkeit könnten schon vor über einer Million Jahren eine Rolle gespielt haben",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/fruehmenschen-waehlten-das-gestein-fuer-ihre-werkzeuge-je-nach-aufgabe",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Archäologie und Frühmenschen-Werkzeugkultur. Kein Bezug zu Dinosauriern, fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thema fällt außerhalb der Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/wie-tief-sind-die-fuenf-ozeane-an-ihrer-tiefsten-stelle",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wie tief sind die fünf Ozeane an ihrer tiefsten Stelle?",
+        "url": "https://www.scinexx.de/news/geowissen/wie-tief-sind-die-fuenf-ozeane-an-ihrer-tiefsten-stelle",
+        "text": "Die Messwerte reichen von 5.551 Metern im Arktischen Ozean bis zu 10.924 Metern im Pazifik",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/wie-tief-sind-die-fuenf-ozeane-an-ihrer-tiefsten-stelle",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Ozeanografie und Meerestiefen. Kein Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Allgemeine Geowissenschaft ohne paläontologischen Inhalt."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/neandertaler-und-homo-sapiens-waren-genetisch-und-kulturell-eng-verflochten",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Neandertaler und Homo sapiens waren genetisch und kulturell eng verflochten",
+        "url": "https://www.scinexx.de/news/archaeologie/neandertaler-und-homo-sapiens-waren-genetisch-und-kulturell-eng-verflochten",
+        "text": "In Westeurasien näherten sich die Kulturen beider Gruppen über rund 10.000 Jahre an",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/neandertaler-und-homo-sapiens-waren-genetisch-und-kulturell-eng-verflochten",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Neandertaler und moderne Menschen (Homo sapiens) - Thema ist Anthropologie und menschliche Evolution, nicht Dinosaurier, frühe Vögel, Flugsaurier oder ausgestorbene Meeresreptilien. Keine relevanz für Fossilium-Schwerpunkte."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/wie-konnten-neandertaler-im-eiszeitlichen-winter-ueberleben",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wie konnten Neandertaler im eiszeitlichen Winter überleben?",
+        "url": "https://www.scinexx.de/news/archaeologie/wie-konnten-neandertaler-im-eiszeitlichen-winter-ueberleben",
+        "text": "Feuer und Kleidung boten den Neandertalern wohl den besten Schutz vor der Kälte",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/wie-konnten-neandertaler-im-eiszeitlichen-winter-ueberleben",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Neandertaler und ihre Anpassung an Eiszeitbedingungen. Dies fällt unter Paläoanthropologie/Archäologie von modernen Menschen und Menschenaffenverwandten, nicht unter die Themenbereiche von Fossilium (Dinosaurier, frühe Vögel, Flugsaurier, ausgestorbene Meeresreptilien)."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/das-magnetfeld-des-jungen-mondes-blieb-millionen-jahre-lang-stabil",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Das Magnetfeld des jungen Mondes blieb Millionen Jahre lang stabil",
+        "url": "https://www.scinexx.de/news/kosmos/das-magnetfeld-des-jungen-mondes-blieb-millionen-jahre-lang-stabil",
+        "text": "Eine Gesteinsprobe von Apollo 17 deutet auf einen Dynamo im Mondkern vor 4,2 Milliarden Jahren hin",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/das-magnetfeld-des-jungen-mondes-blieb-millionen-jahre-lang-stabil",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt das Magnetfeld des Mondes und geologische Prozesse. Kein Bezug zu Dinosauriern, fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Thema liegt außerhalb des Fossilium-Fokus."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/sauerstoffmangel-hat-zum-massenaussterben-vor-200-millionen-jahren-beigetragen",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Sauerstoffmangel hat zum Massenaussterben vor 200 Millionen Jahren beigetragen",
+        "url": "https://www.scinexx.de/news/geowissen/sauerstoffmangel-hat-zum-massenaussterben-vor-200-millionen-jahren-beigetragen",
+        "text": "Der Abbau von Methan könnte dem Meerwasser zusätzlich Sauerstoff entzogen haben",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/sauerstoffmangel-hat-zum-massenaussterben-vor-200-millionen-jahren-beigetragen",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Artikel behandelt das Massenaussterben an der Trias-Jura-Grenze vor 201,5 Millionen Jahren, das zentral für das Dinosaurieraussterben und die Evolution der Dinosaurier relevant ist. Die Untersuchung der Umweltbedingungen (Sauerstoffmangel, Methankreislauf) während dieser Krise ist Forschung zum Dinosaurieraussterben und damit erlaubtes Thema gemäß Policy."
+      },
+      "last_attempt": "2026-12-27",
+      "publication": "/publikationen/sauerstoffmangel-im-trias-jura-bergang-was-schwefelisotope-ber-da-121f828757/"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/kann-man-einem-thermometer-trauen/2359215",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Freistetters Formelwelt: Kann man einem Thermometer trauen?",
+        "url": "https://www.spektrum.de/kolumne/kann-man-einem-thermometer-trauen/2359215",
+        "text": "Wie kalt ist es draußen? Das kann man durch einen Blick auf ein Thermometer erfahren. Aber um sicherzustellen, dass die Temperatur korrekt ist, braucht es die richtige Mathematik.",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/kann-man-einem-thermometer-trauen/2359215",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt Thermometer und Mathematik. Kein Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Allgemeine Physik und Metrologie fallen unter die ausgeschlossenen Themen."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.spektrum.de/news/vagusnerv-erste-umfassende-karte-des-wichtigen-nervs/2339050",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Anatomie: Erste umfassende Karte des menschlichen Vagusnervs",
+        "url": "https://www.spektrum.de/news/vagusnerv-erste-umfassende-karte-des-wichtigen-nervs/2339050",
+        "text": "Der Vagusnerv verbindet das Gehirn und innere Organe miteinander. Forschende haben seinen Verlauf nun im Detail kartiert. Das könnte präzisere Behandlungen ermöglichen.",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/vagusnerv-erste-umfassende-karte-des-wichtigen-nervs/2339050",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt die Anatomie des menschlichen Vagusnervs. Dies ist allgemeine Biologie/Anatomie mit keinerlei Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Nicht relevant für Fossilium."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.spektrum.de/news/observatorium-himmelsforschung-an-der-cote-dazur/2349110",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Observatorium: Himmelsforschung an der Côte d'Azur",
+        "url": "https://www.spektrum.de/news/observatorium-himmelsforschung-an-der-cote-dazur/2349110",
+        "text": "Das Observatoire de Nice ist Europas erste Sternwarte, die auf einem Berg errichtet wurde. Gemeinsam mit weiteren Einrichtungen entstand das Observatoire de la Côte d'Azur.",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/observatorium-himmelsforschung-an-der-cote-dazur/2349110",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Artikel behandelt ein astronomisches Observatorium und Himmelsforschung. Kein Bezug zu Dinosauriern, Flugsauriern, marinen Reptilien oder frühen fossilen Vögeln. Fällt vollständig außerhalb des thematischen Fokus von Fossilium."
+      },
+      "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/philosophie-2027-ein-jahr-mit-vielen-grossen-jubilaeen/2359226",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-27",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Warkus’ Welt: 2027 – ein Jubeljahr der Philosophie",
+        "url": "https://www.spektrum.de/kolumne/philosophie-2027-ein-jahr-mit-vielen-grossen-jubilaeen/2359226",
+        "text": "100 Jahre »Sein und Zeit«, 500. Todestag von Machiavelli und Jubiläen von Karl Popper und Niklas Luhmann: Das neue Jahr bietet manchen Anlass, über große Fragen nachzudenken.",
+        "news_datum": "2026-12-26"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/philosophie-2027-ein-jahr-mit-vielen-grossen-jubilaeen/2359226",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Der Artikel behandelt Philosophie-Jubiläen (Heidegger, Machiavelli, Popper, Luhmann) und hat keinen Bezug zu Dinosauriern, Flugsauriern, frühen fossilen Vögeln oder ausgestorbenen Meeresreptilien. Es handelt sich um reine Philosophiegeschichte ohne paläontologischen Inhalt."
+      },
+      "last_attempt": "2026-12-27"
     }
   ],
   "last_run": {
-    "date": "2026-12-26",
-    "ready": 0,
-    "excluded": 13,
-    "pending": 27
+    "date": "2026-12-27",
+    "ready": 1,
+    "excluded": 15,
+    "pending": 24
   },
-  "last_successful_review": "2026-12-26"
+  "last_successful_review": "2026-12-27"
 }

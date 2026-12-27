@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-26",
+  "stand": "2026-12-27",
   "meldungen": [
+    {
+      "titel": "Sauerstoffmangel im Trias-Jura-Übergang: Was Schwefelisotope über das Massenaussterben verraten",
+      "zusammenfassung": "Vor rund 201,5 Millionen Jahren verschwanden an der Grenze zwischen Trias und Jura zahlreiche Meeresorganismen. Schwefelisotopenmessungen aus drei verschiedenen Meeresregionen liefern nun Hinweise darauf, dass sich innerhalb von rund 50.000 Jahren großräumig sauerstoffarme Zonen im Meer ausbreiteten. Ob Sauerstoffmangel allein das Massenaussterben verursachte, lässt sich aus den Daten jedoch nicht ableiten.",
+      "quelle": "scinexx",
+      "url": "https://www.scinexx.de/news/geowissen/sauerstoffmangel-hat-zum-massenaussterben-vor-200-millionen-jahren-beigetragen",
+      "datum": "2026-12-27",
+      "erstmals_angezeigt": "2026-12-27",
+      "news_datum": "2026-12-27",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Artikel behandelt das Massenaussterben an der Trias-Jura-Grenze vor 201,5 Millionen Jahren, das zentral für das Dinosaurieraussterben und die Evolution der Dinosaurier relevant ist. Die Untersuchung der Umweltbedingungen (Sauerstoffmangel, Methankreislauf) während dieser Krise ist Forschung zum Dinosaurieraussterben und damit erlaubtes Thema gemäß Policy.",
+      "publikation": "/publikationen/sauerstoffmangel-im-trias-jura-bergang-was-schwefelisotope-ber-da-121f828757/"
+    },
     {
       "titel": "Meeresreptil aus den Dolomiten wirft neues Licht auf die Erholung nach dem Perm-Trias-Massenaussterben",
       "zusammenfassung": "Rund 249 Millionen Jahre alte Fossilien aus den Dolomiten in Norditalien liefern neue Erkenntnisse darüber, wie sich die Meereslebewelt nach dem größten Massenaussterben der Erdgeschichte neu ordnete. Ein einzelner Wirbelknochen deutet darauf hin, dass große gepanzerte Meeresreptilien die Ozeane besiedelten, noch bevor sich die Bodenfauna vollständig erholt hatte. Die Funde erschienen im Journal of Vertebrate Paleontology.",

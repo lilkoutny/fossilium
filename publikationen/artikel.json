@@ -5427,6 +5427,108 @@
           }
         ]
       }
+    },
+    {
+      "slug": "sauerstoffmangel-im-trias-jura-bergang-was-schwefelisotope-ber-da-121f828757",
+      "titel": "Sauerstoffmangel im Trias-Jura-Übergang: Was Schwefelisotope über das Massenaussterben verraten",
+      "untertitel": "Vor rund 201,5 Millionen Jahren verschwanden an der Grenze zwischen Trias und Jura zahlreiche Meeresorganismen. Schwefelisotopenmessungen aus drei verschiedenen Meeresregionen liefern nun Hinweise darauf, dass sich innerhalb von rund 50.000 Jahren großräumig sauerstoffarme Zonen im Meer ausbreiteten. Ob Sauerstoffmangel allein das Massenaussterben verursachte, lässt sich aus den Daten jedoch nicht ableiten.",
+      "abschnitte": [
+        {
+          "titel": "Hintergrund: Eine Krise am Ende der Trias",
+          "absatz": [
+            "An der Grenze zwischen Trias und Jura verschwanden vor etwa 201,5 Millionen Jahren viele Meeresorganismen in kurzer Zeit.[[S1]] Zu den diskutierten Auslösern dieser Krise zählen der massive Vulkanismus der Zentralatlantischen Magmenprovinz sowie die damit verbundene Erwärmung.[[S1]] Ob gleichzeitig auch sauerstoffarme Bedingungen in den Meeren verbreitet waren, blieb in der Forschung lange umstritten.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Drei Gesteinsprofile aus verschiedenen Meeresregionen",
+          "absatz": [
+            "Ein Team um Tianchen He von der University of Leeds wertete Schwefelisotope in karbonatgebundenem Sulfat aus drei Gesteinsprofilen aus.[[S1]] Die Proben stammen aus Karbonatgesteinen und Schalenmaterial aus Sizilien, Nordirland und British Columbia, die einst in flachen Bereichen des Tethysmeeres sowie auf einem offenen Schelf des Panthalassa-Ozeans abgelagert wurden.[[S1]] Das Verhältnis der Schwefelisotope ³⁴S und ³²S im karbonatgebundenen Sulfat bildet die damalige Zusammensetzung des Meerwassersulfats ab und reagiert unter anderem auf Veränderungen im globalen Schwefelkreislauf.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Ein markanter Ausschlag im Schwefelisotopensignal",
+          "absatz": [
+            "In allen drei Profilen stieg der δ³⁴S-Wert im späten Rhaetium um mehr als zehn Promille an, und dieser Ausschlag fiel mit dem Aussterbehorizont zusammen.[[S1]] Die absoluten Ausgangswerte unterschieden sich dabei zwischen den europäischen und dem nordamerikanischen Profil.[[S1]] Im vollständigsten Profil am Mount Sparagio auf Sizilien stieg der Wert von etwa 16 bis 17 auf rund 31 Promille; der Anstieg bis zum ersten Höhepunkt dauerte nach dem verwendeten Altersmodell rund 50.000 Jahre.[[S1]] Dieses Modell setzt eine gleichmäßige Sedimentationsrate und eine Dauer des Rhaetiums von 4,1 Millionen Jahren voraus.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Pyritablagerung und ein ungewöhnlich sulfatarmes Meer",
+          "absatz": [
+            "Die in Science Advances veröffentlichte Arbeit deutet den Isotopenausschlag als Folge einer verstärkten Pyritablagerung.[[S1]] Ein vereinfachtes Ein-Box-Modell des Schwefelkreislaufs bildet die Messwerte am besten ab, wenn die globale Pyritbegräbnisrate etwa auf das Fünffache steigt und der Sulfatvorrat des Ozeans unter einem Millimol pro Liter liegt.[[S1]] Das Modell passt am besten zu einem Sulfatgehalt von etwa 0,33 Millimol pro Liter im damaligen Meerwasser, verglichen mit rund 29 Millimol pro Liter im heutigen Ozean.[[S1]] Wahrscheinlich hatten zuvor vermehrte Ablagerungen von Evaporiten wie Gips und Steinsalz Sulfat aus dem Meerwasser entfernt.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Möglicher Mechanismus: Methan und Sauerstoffverbrauch",
+          "absatz": [
+            "Als möglichen Mechanismus schlagen die Forschenden vor, dass bei niedrigem Sulfatgehalt weniger organisches Material durch Sulfatreduktion abgebaut wird, sodass mehr Material für die Methanbildung zur Verfügung steht.[[S1]] Gleichzeitig verbraucht die anaerobe Methanoxidation bei wenig Sulfat weniger Methan, was bedeutet, dass mehr Methan in die Wassersäule entweichen kann; bei dessen Oxidation wird dann zusätzlicher Sauerstoff verbraucht.[[S1]] Die Schwefelisotopenkurven sprechen für eine starke Zunahme von Anoxie am Rand des Panthalassa-Ozeans und in den Schelfmeeren Westeuropas, belegen jedoch nicht, dass auch der gesamte tiefe Ozeanboden sauerstofffrei war.[[S1]]"
+          ]
+        },
+        {
+          "titel": "Ergänzende Belege und Einordnung",
+          "absatz": [
+            "Die Schwefelstudie selbst fand am flachen Mount Sparagio zunächst keine direkten Anzeichen für Anoxie.[[S1]] Eine spätere Analyse derselben Gesteinsabfolge nutzte zusätzlich das Verhältnis von Jod zu Calcium und Magnesium im Karbonat als Sauerstoffanzeiger; dieses Signal sank am Aussterbehorizont deutlich ab und deutet darauf hin, dass auch das flache Wasser zeitweise sauerstoffarm war.[[S1]] Diese Bedingungen hielten nach der späteren Untersuchung in den frühen Jura hinein an.[[S1]] Zusammengenommen sprechen beide Befundreihen dafür, dass Sauerstoffmangel ein wichtiger Faktor der marinen Krise gewesen sein könnte, ohne dass er als alleinige Ursache des Massenaussterbens gelten kann.[[S1]]"
+          ]
+        }
+      ],
+      "datum": "2026-12-27",
+      "news_datum": "2026-12-27",
+      "study_datum": "Nicht unabhängig geprüft",
+      "lesestand": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft",
+      "original_quelle": "scinexx",
+      "original_url": "https://www.scinexx.de/news/geowissen/sauerstoffmangel-hat-zum-massenaussterben-vor-200-millionen-jahren-beigetragen",
+      "quellen": [
+        {
+          "id": "S1",
+          "url": "https://www.scinexx.de/news/geowissen/sauerstoffmangel-hat-zum-massenaussterben-vor-200-millionen-jahren-beigetragen",
+          "titel": "Sauerstoffmangel hat zum Massenaussterben vor 200 Millionen Jahren beigetragen",
+          "umfang": "Originalmeldung abgerufen; zugrunde liegende Studie nicht im Volltext geprüft"
+        }
+      ],
+      "bilder": [],
+      "doi": "10.1126/sciadv.abb6704",
+      "mindestwoerter": 450,
+      "en": {
+        "titel": "Oxygen Depletion at the Triassic–Jurassic Boundary: What Sulphur Isotopes Reveal About the Mass Extinction",
+        "untertitel": "Around 201.5 million years ago, numerous marine organisms disappeared at the boundary between the Triassic and Jurassic periods. Sulphur isotope measurements from three different marine regions now provide evidence that oxygen-depleted zones spread widely through the oceans within roughly 50,000 years. Whether oxygen deficiency alone caused the mass extinction cannot, however, be concluded from the data.",
+        "abschnitte": [
+          {
+            "titel": "Background: A Crisis at the End of the Triassic",
+            "absatz": [
+              "At the Triassic–Jurassic boundary, many marine organisms disappeared approximately 201.5 million years ago within a short space of time.[[S1]] Among the discussed triggers of this crisis are the massive volcanism of the Central Atlantic Magmatic Province and the warming associated with it.[[S1]] Whether oxygen-poor conditions were simultaneously widespread in the oceans remained long disputed in research.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Three Rock Sections from Different Marine Regions",
+            "absatz": [
+              "A team led by Tianchen He at the University of Leeds evaluated sulphur isotopes in carbonate-associated sulphate from three rock sections.[[S1]] The samples originate from carbonate rocks and shell material from Sicily, Northern Ireland, and British Columbia, once deposited in shallow areas of the Tethys Sea and on an open shelf of the Panthalassa Ocean.[[S1]] The ratio of sulphur isotopes ³⁴S and ³²S in carbonate-associated sulphate reflects the former composition of seawater sulphate and responds, among other things, to changes in the global sulphur cycle.[[S1]]"
+            ]
+          },
+          {
+            "titel": "A Marked Excursion in the Sulphur Isotope Signal",
+            "absatz": [
+              "In all three sections, the δ³⁴S value rose by more than ten per mil during the late Rhaetian, and this excursion coincided with the extinction horizon.[[S1]] The absolute baseline values differed between the European and the North American sections.[[S1]] In the most complete section at Monte Sparagio in Sicily, the value rose from approximately 16 to 17 to around 31 per mil; the rise to the first peak took roughly 50,000 years according to the age model used.[[S1]] This model assumes a uniform sedimentation rate and a duration of the Rhaetian of 4.1 million years.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Pyrite Burial and an Unusually Sulphate-Poor Ocean",
+            "absatz": [
+              "The study published in Science Advances interprets the isotope excursion as a consequence of enhanced pyrite burial.[[S1]] A simplified one-box model of the sulphur cycle reproduces the measurements most accurately when the global pyrite burial rate rises approximately fivefold and the ocean's sulphate reservoir falls below one millimole per litre.[[S1]] The model fits best with a sulphate content of approximately 0.33 millimoles per litre in the seawater of the time, compared with around 29 millimoles per litre in the modern ocean.[[S1]] It is likely that prior increased deposition of evaporites such as gypsum and rock salt had removed sulphate from the seawater.[[S1]]"
+            ]
+          },
+          {
+            "titel": "A Possible Mechanism: Methane and Oxygen Consumption",
+            "absatz": [
+              "As a possible mechanism, the researchers propose that at low sulphate concentrations less organic material is broken down by sulphate reduction, leaving more material available for methane formation.[[S1]] At the same time, anaerobic methane oxidation consumes less methane when sulphate is scarce, meaning more methane can escape into the water column; its subsequent oxidation then consumes additional oxygen.[[S1]] The sulphur isotope curves point to a marked increase in anoxia at the margin of the Panthalassa Ocean and in the shelf seas of western Europe, but do not demonstrate that the entire deep ocean floor was also devoid of oxygen.[[S1]]"
+            ]
+          },
+          {
+            "titel": "Supplementary Evidence and Assessment",
+            "absatz": [
+              "The sulphur study itself found no direct evidence of anoxia in the shallow waters at Monte Sparagio.[[S1]] A later analysis of the same rock sequence additionally used the ratio of iodine to calcium and magnesium in the carbonate as an oxygen indicator; this signal fell markedly at the extinction horizon and suggests that even the shallow waters were periodically oxygen-depleted.[[S1]] According to the later study, these conditions persisted into the early Jurassic.[[S1]] Taken together, both lines of evidence suggest that oxygen deficiency may have been an important factor in the marine crisis, without it being possible to regard it as the sole cause of the mass extinction.[[S1]]"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
