@@ -1,9 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-27T11:35:19.699709+00:00",
+  "updated": "2026-12-28T13:54:28.512153+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "0f1da87ed14842f4d822a97fa84b30d8",
+      "url": "https://doi.org/10.3897/fr.29.208273",
+      "title": "Ein Kiefer schließt eine Lücke im Fossilbericht der Inneren Mongolei",
+      "state": "blocked",
+      "stage": "scoring",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-28T13:54:28.509231+00:00",
+      "sources": [
+        {
+          "url": "https://fr.pensoft.net/article/208273"
+        },
+        {
+          "url": "https://pensoft.net/register.php?register=1&gotourl=fr.pensoft.net%2Farticle%2F208273%2F"
+        },
+        {
+          "url": "https://doi.org/10.3897/fr.29.208273"
+        },
+        {
+          "url": "https://pensoft.net/editorial-policies"
+        }
+      ],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "4458f74389b4c2ca153fc96a58af4006",
       "url": "https://doi.org/10.1098/rsos.261002",
@@ -856,19 +882,6 @@
       "stage": "research",
       "reason": "technical_error",
       "updated": "2026-12-01T21:26:17.374635+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "0f1da87ed14842f4d822a97fa84b30d8",
-      "url": "https://doi.org/10.3897/fr.29.208273",
-      "title": "Ein Kiefer schließt eine Lücke im Fossilbericht der Inneren Mongolei",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-12-01T21:26:17.245778+00:00",
       "sources": [],
       "score": null,
       "script": null,
