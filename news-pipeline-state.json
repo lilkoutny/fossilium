@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 76,
+      "attempts": 77,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-27",
+      "last_attempt": "2026-12-28",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 68,
+      "attempts": 69,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-27",
+      "last_attempt": "2026-12-28",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 49,
+      "attempts": 50,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-27",
+      "last_attempt": "2026-12-28",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-27"
+      "last_source_check": "2026-12-28"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-27"
+      "last_source_check": "2026-12-28"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -13283,7 +13283,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-27"
+      "last_source_check": "2026-12-28"
     },
     {
       "url": "https://doi.org/10.1111/pala.70096",
@@ -16109,7 +16109,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 17,
+      "attempts": 18,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16124,7 +16124,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-27",
+      "last_attempt": "2026-12-28",
       "error": "article:HTTPError"
     },
     {
@@ -17144,7 +17144,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 13,
+      "attempts": 14,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17159,7 +17159,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-27",
+      "last_attempt": "2026-12-28",
       "error": "article:HTTPError"
     },
     {
@@ -21533,7 +21533,7 @@
     {
       "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "scinexx",
@@ -21542,7 +21542,7 @@
         "text": "Quecksilberspuren in urzeitlichen Seesedimenten deuten auf großflächigen Vulkanismus hin",
         "news_datum": "2026-12-25"
       },
-      "last_attempt": "2026-12-27",
+      "last_attempt": "2026-12-28",
       "error": "classification:unknown"
     },
     {
@@ -21648,7 +21648,7 @@
     {
       "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
       "status": "pending",
-      "attempts": 2,
+      "attempts": 3,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -21657,7 +21657,7 @@
         "text": "Das Jahr bot viele bemerkenswerte wissenschaftliche Entdeckungen und Entwicklungen. Hier präsentiert die »Spektrum«-Redaktion ihre Favoriten.",
         "news_datum": "2026-12-26"
       },
-      "last_attempt": "2026-12-27",
+      "last_attempt": "2026-12-28",
       "error": "classification:unknown"
     },
     {
@@ -22015,13 +22015,273 @@
         "reason": "Der Artikel behandelt Philosophie-Jubiläen (Heidegger, Machiavelli, Popper, Luhmann) und hat keinen Bezug zu Dinosauriern, Flugsauriern, frühen fossilen Vögeln oder ausgestorbenen Meeresreptilien. Es handelt sich um reine Philosophiegeschichte ohne paläontologischen Inhalt."
       },
       "last_attempt": "2026-12-27"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/in-gewitterwolken-bleibt-wasser-selbst-bei-minus-375-grad-fluessig",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "In Gewitterwolken bleibt Wasser selbst bei minus 37,5 Grad flüssig",
+        "url": "https://www.scinexx.de/news/geowissen/in-gewitterwolken-bleibt-wasser-selbst-bei-minus-375-grad-fluessig",
+        "text": "Bei rund minus 38 Grad sank der Anteil an flüssigem Wasser in der Wolke abrupt",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/in-gewitterwolken-bleibt-wasser-selbst-bei-minus-375-grad-fluessig",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt physikalische Eigenschaften von Wasser in Gewitterwolken. Keine Verbindung zu Dinosauriern, fossilen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/der-groesste-wasserfall-der-erde-liegt-unter-dem-meeresspiegel",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Der größte Wasserfall der Erde liegt unter dem Meeresspiegel",
+        "url": "https://www.scinexx.de/news/geowissen/der-groesste-wasserfall-der-erde-liegt-unter-dem-meeresspiegel",
+        "text": "Zwischen Grönland und Island strömen jede Sekunde Millionen Kubikmeter Wasser in die Tiefe",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/der-groesste-wasserfall-der-erde-liegt-unter-dem-meeresspiegel",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Thematisiert einen submarine Wasserfallbildung zwischen Grönland und Island. Keine Verbindung zu paläontologischen Fossilienthemen."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/besteht-einsteins-relativitaetstheorie-den-neutrinotest-am-grund-des-mittelmeers",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Besteht Einsteins Relativitätstheorie den Neutrinotest am Grund des Mittelmeers",
+        "url": "https://www.scinexx.de/news/physik/besteht-einsteins-relativitaetstheorie-den-neutrinotest-am-grund-des-mittelmeers",
+        "text": "5.828 mutmaßliche Neutrinoereignisse zeigen keine auffällige Abweichung von den Vorhersagen",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/besteht-einsteins-relativitaetstheorie-den-neutrinotest-am-grund-des-mittelmeers",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physikalischer Test von Einsteins Relativitätstheorie mit Neutrinos. Keine Relevanz für Dinosaurier- oder Fossilienforschung."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/groesster-suesswassersee-erlebt-nach-22-trockenen-jahren-deutlichen-wasserzuwachs",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Größter Süßwassersee erlebt nach 22 trockenen Jahren deutlichen Wasserzuwachs",
+        "url": "https://www.scinexx.de/news/geowissen/groesster-suesswassersee-erlebt-nach-22-trockenen-jahren-deutlichen-wasserzuwachs",
+        "text": "Jahrringe von Kiefern zeigen, wie stark der Durchfluss am Baikalsee seit 1682 schwankte",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/groesster-suesswassersee-erlebt-nach-22-trockenen-jahren-deutlichen-wasserzuwachs",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt aktuelle Wasserstände des Baikalsees und historische Klimaschwankungen. Keine direkten Bezug zu fossilen Themen der Fossilium-Policy."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/war-die-lichtgeschwindigkeit-frueher-hoeher-oder-niedriger-als-heute",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "War die Lichtgeschwindigkeit früher höher oder niedriger als heute?",
+        "url": "https://www.scinexx.de/news/kosmos/war-die-lichtgeschwindigkeit-frueher-hoeher-oder-niedriger-als-heute",
+        "text": "Daten von Galaxien und Supernovae sind mit einer konstanten Lichtgeschwindigkeit vereinbar",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/war-die-lichtgeschwindigkeit-frueher-hoeher-oder-niedriger-als-heute",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kosmologische Frage zur Konstanz der Lichtgeschwindigkeit. Keine Verbindung zu Paläontologie oder Fossilienforschung."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/1-200-kilometer-langer-53-millionen-jahre-alter-walfriedhof-in-der-tiefsee-entdeckt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "1.200 Kilometer langer, 5,3 Millionen Jahre alter Walfriedhof in der Tiefsee entdeckt",
+        "url": "https://www.scinexx.de/news/biowissen/1-200-kilometer-langer-53-millionen-jahre-alter-walfriedhof-in-der-tiefsee-entdeckt",
+        "text": "Krusten aus Eisen- und Manganoxiden könnten die Walknochen über Jahrmillionen geschützt haben",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/1-200-kilometer-langer-53-millionen-jahre-alter-walfriedhof-in-der-tiefsee-entdeckt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt einen fossilen Walfriedhof. Wale sind Säugetiere und fallen nicht unter die Fossilium-Kategorien Dinosaurier, frühe Vögel, Flugsaurier oder Meeresreptilien."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/gewitter-auf-der-erde-schleudern-antimaterie-in-den-weltraum",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Gewitter auf der Erde schleudern Antimaterie in den Weltraum",
+        "url": "https://www.scinexx.de/news/geowissen/gewitter-auf-der-erde-schleudern-antimaterie-in-den-weltraum",
+        "text": "Das Erdmagnetfeld wirkt wie ein Spiegel für die geladenen Teilchen",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/gewitter-auf-der-erde-schleudern-antimaterie-in-den-weltraum",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt Antimaterie und Erdmagnetfeld. Keine Relevanz für paläontologische Forschung."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.spektrum.de/news/weihnachtseinsatz-auf-der-iss/2360542",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Reparatur des Kühlsystems: Weihnachtseinsatz auf der Raumstation",
+        "url": "https://www.spektrum.de/news/weihnachtseinsatz-auf-der-iss/2360542",
+        "text": "Defekt am Kühlkreislauf: Zwei Astronauten absolvierten an Weihnachten Außenbordeinsätze an der Internationalen Raumstation.",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/weihnachtseinsatz-auf-der-iss/2360542",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Berichtet über Reparaturarbeiten auf der Internationalen Raumstation. Keine Verbindung zu fossilen Organismen oder Paläontologie."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.spektrum.de/news/artenschutz-gewinner-und-verlierer-im-tierreich-2026/2360510",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Jahresbilanz für Artenschutz 2026: Gewinner und Verlierer im Tierreich",
+        "url": "https://www.spektrum.de/news/artenschutz-gewinner-und-verlierer-im-tierreich-2026/2360510",
+        "text": "Im Schwarzwald wurden nach langer Zeit erstmals wieder Luchsjungtiere entdeckt. Auch bei weiteren Tierarten gibt es Erfolge. Für andere verschärft sich die Lage.",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/artenschutz-gewinner-und-verlierer-im-tierreich-2026/2360510",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt modernen Artenschutz und rezente Tierarten wie Luchse. Modern lebende Tiere sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.spektrum.de/news/astroteilchenphysik-von-neutrino-metamorphosen-und-sternexplosionen/2326339",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Astroteilchenphysik: Von Neutrino-Metamorphosen und Sternexplosionen",
+        "url": "https://www.spektrum.de/news/astroteilchenphysik-von-neutrino-metamorphosen-und-sternexplosionen/2326339",
+        "text": "Die geisterhaften Neutrinos können zwischen drei Teilchenvarianten wechseln. Unter den Bedingungen eines Sternkollapses kann das die Supernova-Explosion fördern oder hemmen.",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/astroteilchenphysik-von-neutrino-metamorphosen-und-sternexplosionen/2326339",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt Astrophysik und Neutrino-Verhalten bei Sternexplosionen. Keine Verbindung zu Paläontologie oder Fossilienforschung."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-flaecheninhalt/2340236",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie groß ist der Flächeninhalt?",
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-flaecheninhalt/2340236",
+        "text": "Wie lässt sich die Fläche des blauen Quadrats berechnen?",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-der-flaecheninhalt/2340236",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel zur Flächenberechnung. Keine Relevanz für Fossilienforschung."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/little-red-dots-geheimnisvolle-kosmische-rubine/2360373",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Auf der Suche nach geheimnisvollen kosmischen Rubinen",
+        "url": "https://www.spektrum.de/podcast/little-red-dots-geheimnisvolle-kosmische-rubine/2360373",
+        "text": "Sie leuchten rot und sind Zeugen des frühen Universums: Seit sie mit dem James Webb Space Telescope erstmals entdeckt wurden, geben die Little Red Dots der Forschung Rätsel auf. 🎙️",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/little-red-dots-geheimnisvolle-kosmische-rubine/2360373",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie-Podcast über frühe Galaxien ('Little Red Dots'). Keine Verbindung zu terrestrischer Paläontologie."
+      },
+      "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.spektrum.de/news/ki-beweist-das-dreikoerperproblem-ist-noch-schwerer-als-gedacht/2360212",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-28",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "147 Seiten KI-Beweis: Das Dreikörperproblem ist noch schwerer als gedacht",
+        "url": "https://www.spektrum.de/news/ki-beweist-das-dreikoerperproblem-ist-noch-schwerer-als-gedacht/2360212",
+        "text": "Jahrhundertelang suchten Fachleute nach einem Weg, die Bewegung dreier Himmelskörper vorherzusagen. Ein KI-gestützter Beweis legt nun nahe: Eine schnelle Methode gibt es nicht.",
+        "news_datum": "2026-12-27"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/ki-beweist-das-dreikoerperproblem-ist-noch-schwerer-als-gedacht/2360212",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt KI-gestützte Lösungen des Dreikörperproblems in der Himmelsmechanik. Keine Relevanz für Fossilienforschung."
+      },
+      "last_attempt": "2026-12-28"
     }
   ],
   "last_run": {
-    "date": "2026-12-27",
-    "ready": 1,
-    "excluded": 15,
+    "date": "2026-12-28",
+    "ready": 0,
+    "excluded": 13,
     "pending": 24
   },
-  "last_successful_review": "2026-12-27"
+  "last_successful_review": "2026-12-28"
 }
