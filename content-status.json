@@ -1,9 +1,22 @@
 {
   "version": 1,
-  "updated": "2026-12-28T13:54:28.512153+00:00",
+  "updated": "2026-12-29T13:18:57.899121+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "63b222534bd0eb9f0a17604522458ba6",
+      "url": "https://phys.org/news/2026-10-isle-wight-fossil-europe-clawed.html",
+      "title": "Invictibellatrix amberina: Erstes europäisches Megaraptor-Fossil auf der Isle of Wight identifiziert",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "source_access_denied",
+      "updated": "2026-12-29T13:18:57.895927+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "0f1da87ed14842f4d822a97fa84b30d8",
       "url": "https://doi.org/10.3897/fr.29.208273",
@@ -869,19 +882,6 @@
       "stage": "research",
       "reason": "",
       "updated": "2026-12-01T21:29:54.932467+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "63b222534bd0eb9f0a17604522458ba6",
-      "url": "https://phys.org/news/2026-10-isle-wight-fossil-europe-clawed.html",
-      "title": "Invictibellatrix amberina: Erstes europäisches Megaraptor-Fossil auf der Isle of Wight identifiziert",
-      "state": "failed",
-      "stage": "research",
-      "reason": "technical_error",
-      "updated": "2026-12-01T21:26:17.374635+00:00",
       "sources": [],
       "score": null,
       "script": null,
