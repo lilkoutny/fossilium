@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 77,
+      "attempts": 78,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-28",
+      "last_attempt": "2026-12-29",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 69,
+      "attempts": 70,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-28",
+      "last_attempt": "2026-12-29",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 50,
+      "attempts": 51,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-28",
+      "last_attempt": "2026-12-29",
       "error": "article:HTTPError"
     },
     {
@@ -13205,7 +13205,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-28"
+      "last_source_check": "2026-12-29"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13236,7 +13236,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-28"
+      "last_source_check": "2026-12-29"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -13283,7 +13283,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-28"
+      "last_source_check": "2026-12-29"
     },
     {
       "url": "https://doi.org/10.1111/pala.70096",
@@ -16109,7 +16109,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 18,
+      "attempts": 19,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16124,7 +16124,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-28",
+      "last_attempt": "2026-12-29",
       "error": "article:HTTPError"
     },
     {
@@ -17144,7 +17144,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 14,
+      "attempts": 15,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17159,7 +17159,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-28",
+      "last_attempt": "2026-12-29",
       "error": "article:HTTPError"
     },
     {
@@ -21533,7 +21533,7 @@
     {
       "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "scinexx",
@@ -21542,7 +21542,7 @@
         "text": "Quecksilberspuren in urzeitlichen Seesedimenten deuten auf großflächigen Vulkanismus hin",
         "news_datum": "2026-12-25"
       },
-      "last_attempt": "2026-12-28",
+      "last_attempt": "2026-12-29",
       "error": "classification:unknown"
     },
     {
@@ -21648,7 +21648,7 @@
     {
       "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
       "status": "pending",
-      "attempts": 3,
+      "attempts": 4,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -21657,7 +21657,7 @@
         "text": "Das Jahr bot viele bemerkenswerte wissenschaftliche Entdeckungen und Entwicklungen. Hier präsentiert die »Spektrum«-Redaktion ihre Favoriten.",
         "news_datum": "2026-12-26"
       },
-      "last_attempt": "2026-12-28",
+      "last_attempt": "2026-12-29",
       "error": "classification:unknown"
     },
     {
@@ -22275,13 +22275,424 @@
         "reason": "Behandelt KI-gestützte Lösungen des Dreikörperproblems in der Himmelsmechanik. Keine Relevanz für Fossilienforschung."
       },
       "last_attempt": "2026-12-28"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "text": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von Denisova-Menschen, einem ausgestorbenen menschlichen Verwandten. Gehört nicht zum definierten Themenbereich von Dinosauriern und deren direkter Evolution."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Dental wear reveals new insights into the feeding behavior of Pleistocene primates in Ethiopia",
+        "url": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
+        "text": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the Pleistocene through the analysis of dental wear in two fossil populations of vervet monkeys (cf. Chlorocebus) from the Middle Awash region of Ethiopia, highlighting the potential of combining different dental analytical techniques to reconstruct the ecology of fossil species.",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt Zahnabrieb bei pleistozänen Primaten (Meerkatzen) in Äthiopien. Affen und Säugetiere sind explizit ausgeschlossen."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/zombie-ameisen-bleiben-nach-ihrem-tod-monatelang-an-blaettern-haengen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Zombie-Ameisen bleiben nach ihrem Tod monatelang an Blättern hängen",
+        "url": "https://www.scinexx.de/news/biowissen/zombie-ameisen-bleiben-nach-ihrem-tod-monatelang-an-blaettern-haengen",
+        "text": "Der letzte Biss in ein Blatt könnte den pilzbefallenen Ameisen dauerhaft Halt geben",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/zombie-ameisen-bleiben-nach-ihrem-tod-monatelang-an-blaettern-haengen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von pilzbefallenen Ameisen. Insekten sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/strohstueckchen-zeigen-wann-chinas-bibliothekshoehle-versiegelt-wurde",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Strohstückchen zeigen, wann Chinas Bibliothekshöhle versiegelt wurde",
+        "url": "https://www.scinexx.de/news/archaeologie/strohstueckchen-zeigen-wann-chinas-bibliothekshoehle-versiegelt-wurde",
+        "text": "Radiokarbondaten und eine Handschrift sprechen für einen Verschluss zwischen 1002 und 1022",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/strohstueckchen-zeigen-wann-chinas-bibliothekshoehle-versiegelt-wurde",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Archäologische Datierung einer chinesischen Höhle. Kein Bezug zu Paläontologie oder fossilen Organismen des definierten Themenbereichs."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/warum-braucht-eis-zum-schweben-so-viel-mehr-hitze-als-wasser",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Warum braucht Eis zum Schweben so viel mehr Hitze als Wasser?",
+        "url": "https://www.scinexx.de/news/physik/warum-braucht-eis-zum-schweben-so-viel-mehr-hitze-als-wasser",
+        "text": "Auf Aluminium schweben Wassertropfen schon bei rund 150 Grad, Eisscheiben erst bei etwa 550 Grad",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/warum-braucht-eis-zum-schweben-so-viel-mehr-hitze-als-wasser",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physikalisches Experiment zur Thermodynamik von Wasser und Eis. Keine Relevanz für Dinosaurier oder ausgestorbene Tiere."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/2-600-jahre-alte-wehrtuerme-unter-einer-duene-in-spanien-entdeckt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "2.600 Jahre alte Wehrtürme unter einer Düne in Spanien entdeckt",
+        "url": "https://www.scinexx.de/news/archaeologie/2-600-jahre-alte-wehrtuerme-unter-einer-duene-in-spanien-entdeckt",
+        "text": "Die beiden Bauten gehörten zur Befestigung der phönizischen Handelsstadt La Fonteta",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/2-600-jahre-alte-wehrtuerme-unter-einer-duene-in-spanien-entdeckt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Archäologischer Fund phönizischer Wehrtürme. Kein Bezug zur Paläontologie."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/vor-90-millionen-jahren-wuchs-nur-900-kilometer-vom-suedpol-entfernt-ein-regenwald",
+      "status": "pending",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Vor 90 Millionen Jahren wuchs nur 900 Kilometer vom Südpol entfernt ein Regenwald",
+        "url": "https://www.scinexx.de/news/geowissen/vor-90-millionen-jahren-wuchs-nur-900-kilometer-vom-suedpol-entfernt-ein-regenwald",
+        "text": "Nadelbäume und Baumfarne gediehen trotz gut vier Monaten Polarnacht",
+        "news_datum": "2026-12-28"
+      },
+      "last_attempt": "2026-12-29",
+      "error": "classification:unknown"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/in-der-milchstrasse-koennten-35-ausserirdische-zivilisationen-funksignale-senden",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "In der Milchstraße könnten 35 außerirdische Zivilisationen Funksignale senden",
+        "url": "https://www.scinexx.de/news/kosmos/in-der-milchstrasse-koennten-35-ausserirdische-zivilisationen-funksignale-senden",
+        "text": "Selbst die nächste Zivilisation könnte Tausende Lichtjahre von der Erde entfernt sein",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/in-der-milchstrasse-koennten-35-ausserirdische-zivilisationen-funksignale-senden",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt hypothetische außerirdische Zivilisationen. Keine Relevanz für Paläontologie oder Fossilienforschung."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/linsen-sollen-quantenzustaende-mit-mehr-als-10-000-photonen-erzeugen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Linsen sollen Quantenzustände mit mehr als 10.000 Photonen erzeugen",
+        "url": "https://www.scinexx.de/news/physik/linsen-sollen-quantenzustaende-mit-mehr-als-10-000-photonen-erzeugen",
+        "text": "Der Kerr-Effekt dient dabei als Stellschraube, um Anteile der Quantenwelle gezielt zu verschieben",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/linsen-sollen-quantenzustaende-mit-mehr-als-10-000-photonen-erzeugen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physikalisches Experiment zur Quantenmechanik. Keine Relevanz für Fossilienforschung."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/news/eine-urtuemliche-galaxie-mit-sternentstehung/2359347",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Sternentstehung: Eine urtümliche Galaxie mit intensiver Sternentstehung",
+        "url": "https://www.spektrum.de/news/eine-urtuemliche-galaxie-mit-sternentstehung/2359347",
+        "text": "Eine Galaxie, die sehr arm an Elementen schwerer als Wasserstoff und Helium ist, könnte die Anfänge der Sternentstehung im jungen Universum im Detail beleuchten.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/eine-urtuemliche-galaxie-mit-sternentstehung/2359347",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Galaxienforschung. Kein Bezug zur Paläontologie."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/news/hautatmung-nacktmulle-sind-noch-seltsamer-als-gedacht/2360569",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Diese Säugetiere atmen wie Frösche: Nacktmulle sind noch seltsamer als gedacht",
+        "url": "https://www.spektrum.de/news/hautatmung-nacktmulle-sind-noch-seltsamer-als-gedacht/2360569",
+        "text": "Nacktmulle sind schon lange für ihre außergewöhnlichen Fähigkeiten bekannt. Nun zeigt eine Studie, dass die skurrilen Nagetiere auch über ihre Haut atmen.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/hautatmung-nacktmulle-sind-noch-seltsamer-als-gedacht/2360569",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von Nacktmullen, modernen Säugetieren. Säugetiere und moderne Tiere sind ausgeschlossen."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/news/silvesterboeller-wie-oft-das-feuerwerk-ins-auge-geht/2302763",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Feuerwerk: Wie oft die Böller ins Auge gehen",
+        "url": "https://www.spektrum.de/news/silvesterboeller-wie-oft-das-feuerwerk-ins-auge-geht/2302763",
+        "text": "Verbrennungen, Amputationen, schwere Augenverletzungen: die typischen Folgen einer Silvesternacht. Wer besonders gefährdet ist – und wie andere Länder ihre Bürger schützen.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/silvesterboeller-wie-oft-das-feuerwerk-ins-auge-geht/2302763",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinischer/sicherheitstechnischer Artikel über Silvesterfeuerwerk. Keine Relevanz für Paläontologie."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/video/doktor-whatson-wird-skifahren-aussterben/2360523",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wird Skifahren aussterben?",
+        "url": "https://www.spektrum.de/video/doktor-whatson-wird-skifahren-aussterben/2360523",
+        "text": "Ob Skifahren wirklich schlecht fürs Klima ist, erklärt das Video von »Doktor Whatson«.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/doktor-whatson-wird-skifahren-aussterben/2360523",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Video über Klimaauswirkungen von Skifahren. Keine Relevanz für Fossilienforschung."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/news/planetenlauf-im-januar-2027/2346965",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Planetenlauf im Januar 2027: Venus zeigt sich von ihrer besten Seite",
+        "url": "https://www.spektrum.de/news/planetenlauf-im-januar-2027/2346965",
+        "text": "Merkur kehrt an den Abendhimmel zurück, während Venus den Höhepunkt ihrer Morgensichtbarkeit erreicht. Im Mittelpunkt des Interesses stehen weiterhin auch Jupiter und seine Monde.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/planetenlauf-im-januar-2027/2346965",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomischer Überblick für Januar 2027. Keine Relevanz für Paläontologie."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-flaeche/2340228",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie lässt sich die Fläche des Außenquadrats berechnen?",
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-flaeche/2340228",
+        "text": "Wie lässt sich die Fläche des Außenquadrats berechnen?",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-gross-ist-die-flaeche/2340228",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel zur Geometrie. Keine Relevanz für Fossilienforschung."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/news/fraktal-das-geheimnis-des-mathematischen-dodekaederschaums/2359842",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Verblüffendes Geometrie-Experiment: Das Geheimnis des Dodekaederschaums",
+        "url": "https://www.spektrum.de/news/fraktal-das-geheimnis-des-mathematischen-dodekaederschaums/2359842",
+        "text": "Ein Dodekaeder lässt sich so zerlegen, dass daraus ein außergewöhnliches Fraktal entsteht. Seine Zwischenräume sind unendlich kompliziert und haben dennoch das Volumen null.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/fraktal-das-geheimnis-des-mathematischen-dodekaederschaums/2359842",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik und Fraktale. Keine Relevanz für Paläontologie."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-raum-und-zeit/2360507",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hinter dem Ereignishorizont tauschen Raum und Zeit die Plätze",
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-raum-und-zeit/2360507",
+        "text": "Was geschieht eigentlich mit Raum und Zeit, wenn man dem Ereignishorizont eines Schwarzen Lochs immer näher kommt? Darum geht es im Video von »Urknall, Weltall und das Leben«.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-raum-und-zeit/2360507",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Video über Schwarze Löcher und Relativitätstheorie. Keine Relevanz für Fossilienforschung."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/hoergang-wenn-junge-krebspatienten-erwachsen-werden/2360504",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wenn junge Krebspatienten erwachsen werden",
+        "url": "https://www.spektrum.de/podcast/hoergang-wenn-junge-krebspatienten-erwachsen-werden/2360504",
+        "text": "Wie der Wechsel von der Kinder- in die Erwachsenenmedizin gelingt und warum eine kontinuierliche Nachsorge nach Hirntumoren so wichtig ist. 🎙️",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/hoergang-wenn-junge-krebspatienten-erwachsen-werden/2360504",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinischer Podcast über Krebspatienten. Keine Relevanz für Paläontologie."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/news/arithmetic-tensor-geometry-ki-entwickelt-neue-mathematik/2360526",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Hat KI neue Mathematik entdeckt?: KI löst Mathe-Rätsel mit einer Theorie, die niemand versteht",
+        "url": "https://www.spektrum.de/news/arithmetic-tensor-geometry-ki-entwickelt-neue-mathematik/2360526",
+        "text": "Eine von KI entwickelte Theorie taucht plötzlich in Beweisen zu einigen der größten Probleme der Zahlentheorie auf. Was steckt hinter der rätselhaften »Arithmetic Tensor Geometry«?",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/arithmetic-tensor-geometry-ki-entwickelt-neue-mathematik/2360526",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "KI-entwickelte mathematische Theorie ohne Bezug zu Paläontologie, Dinosauriern, fossilen Vögeln, Flugsauriern oder Meeresreptilien."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://www.spektrum.de/news/rilke-und-die-naturwissenschaft-der-moderne-dichter-neu-gelesen/2324321",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "100. Todestag Rainer Maria Rilke: Rilke und die Naturwissenschaften – eine überraschende Nähe",
+        "url": "https://www.spektrum.de/news/rilke-und-die-naturwissenschaft-der-moderne-dichter-neu-gelesen/2324321",
+        "text": "Am 29. Dezember 1926 starb Rainer Maria Rilke. Zeit für eine Revision von Vorurteilen: Rilke war kein Esoteriker. Er interessierte sich lebhaft für die Wissenschaft seiner Zeit.",
+        "news_datum": "2026-12-28"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/rilke-und-die-naturwissenschaft-der-moderne-dichter-neu-gelesen/2324321",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Literaturgeschichte und Dichterbiographie ohne paläontologischen Bezug zu Dinosauriern oder verwandten Themen."
+      },
+      "last_attempt": "2026-12-29"
+    },
+    {
+      "url": "https://doi.org/10.30848/pjb2027-6(3)",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-29",
+      "candidate": {
+        "quelle": "Pakistan Journal of Botany",
+        "titel": "The palaeobotanical systematics of the extinct plants, chemical signatures of the plant foliages and the possible dinosaur-plant interactions in the Kerman coal mines, southeastern Iran",
+        "url": "https://doi.org/10.30848/pjb2027-6(3)",
+        "doi": "10.30848/pjb2027-6(3)",
+        "news_datum": "2026-12-23",
+        "study_datum": "2026-12-23",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "ready": 0,
-    "excluded": 13,
-    "pending": 24
+    "excluded": 19,
+    "pending": 26
   },
-  "last_successful_review": "2026-12-28"
+  "last_successful_review": "2026-12-29"
 }
