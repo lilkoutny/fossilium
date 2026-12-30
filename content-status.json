@@ -1,9 +1,32 @@
 {
   "version": 1,
-  "updated": "2026-12-29T13:18:57.899121+00:00",
+  "updated": "2026-12-30T12:31:54.483610+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "eeee037a9a1b98d550d6fa8ba17b8f8b",
+      "url": "https://doi.org/10.1017/jpa.2026.10254",
+      "title": "Zahnspuren auf Hadrosaurier-Jochbeinen aus der Oberkreide Albertas",
+      "state": "blocked",
+      "stage": "scoring",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-30T12:31:54.481630+00:00",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1017/jpa.2026.10254"
+        },
+        {
+          "url": "https://doi.org/10.5061/dryad.fqz612k6x"
+        },
+        {
+          "url": "https://dx.doi.org/10.1371/journal.pone.0102457"
+        }
+      ],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "63b222534bd0eb9f0a17604522458ba6",
       "url": "https://phys.org/news/2026-10-isle-wight-fossil-europe-clawed.html",
@@ -869,19 +892,6 @@
       "stage": "research",
       "reason": "",
       "updated": "2026-12-01T21:29:54.935219+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "eeee037a9a1b98d550d6fa8ba17b8f8b",
-      "url": "https://doi.org/10.1017/jpa.2026.10254",
-      "title": "Zahnspuren auf Hadrosaurier-Jochbeinen aus der Oberkreide Albertas",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-12-01T21:29:54.932467+00:00",
       "sources": [],
       "score": null,
       "script": null,
