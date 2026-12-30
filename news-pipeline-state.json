@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 78,
+      "attempts": 79,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-29",
+      "last_attempt": "2026-12-30",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 70,
+      "attempts": 71,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-29",
+      "last_attempt": "2026-12-30",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 51,
+      "attempts": 52,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-29",
+      "last_attempt": "2026-12-30",
       "error": "article:HTTPError"
     },
     {
@@ -13188,7 +13188,8 @@
         "study_period": "2026-11",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-30"
     },
     {
       "url": "https://doi.org/10.4103/neurol-india.neurol-india-d-26-00199",
@@ -13205,7 +13206,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-29"
+      "last_source_check": "2026-12-30"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13220,7 +13221,8 @@
         "study_period": "2026-11",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-30"
     },
     {
       "url": "https://doi.org/10.1016/j.cretres.2026.106522",
@@ -13236,7 +13238,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-29"
+      "last_source_check": "2026-12-30"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -13283,7 +13285,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-29"
+      "last_source_check": "2026-12-30"
     },
     {
       "url": "https://doi.org/10.1111/pala.70096",
@@ -13375,7 +13377,8 @@
         "study_period": "2026-11",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-30"
     },
     {
       "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
@@ -16109,7 +16112,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 19,
+      "attempts": 20,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16124,7 +16127,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-29",
+      "last_attempt": "2026-12-30",
       "error": "article:HTTPError"
     },
     {
@@ -17144,7 +17147,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 15,
+      "attempts": 16,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17159,7 +17162,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-29",
+      "last_attempt": "2026-12-30",
       "error": "article:HTTPError"
     },
     {
@@ -17476,7 +17479,8 @@
         "study_datum": "2026-12-15",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-30"
     },
     {
       "url": "https://doi.org/10.1038/s42003-026-11373-8",
@@ -17515,7 +17519,8 @@
         "study_datum": "2026-12-15",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-30"
     },
     {
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
@@ -21533,7 +21538,7 @@
     {
       "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "scinexx",
@@ -21542,7 +21547,7 @@
         "text": "Quecksilberspuren in urzeitlichen Seesedimenten deuten auf großflächigen Vulkanismus hin",
         "news_datum": "2026-12-25"
       },
-      "last_attempt": "2026-12-29",
+      "last_attempt": "2026-12-30",
       "error": "classification:unknown"
     },
     {
@@ -21648,7 +21653,7 @@
     {
       "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -21657,7 +21662,7 @@
         "text": "Das Jahr bot viele bemerkenswerte wissenschaftliche Entdeckungen und Entwicklungen. Hier präsentiert die »Spektrum«-Redaktion ihre Favoriten.",
         "news_datum": "2026-12-26"
       },
-      "last_attempt": "2026-12-29",
+      "last_attempt": "2026-12-30",
       "error": "classification:unknown"
     },
     {
@@ -22398,8 +22403,8 @@
     },
     {
       "url": "https://www.scinexx.de/news/geowissen/vor-90-millionen-jahren-wuchs-nur-900-kilometer-vom-suedpol-entfernt-ein-regenwald",
-      "status": "pending",
-      "attempts": 1,
+      "status": "excluded",
+      "attempts": 2,
       "first_seen": "2026-12-29",
       "candidate": {
         "quelle": "scinexx",
@@ -22408,8 +22413,13 @@
         "text": "Nadelbäume und Baumfarne gediehen trotz gut vier Monaten Polarnacht",
         "news_datum": "2026-12-28"
       },
-      "last_attempt": "2026-12-29",
-      "error": "classification:unknown"
+      "last_attempt": "2026-12-30",
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/vor-90-millionen-jahren-wuchs-nur-900-kilometer-vom-suedpol-entfernt-ein-regenwald",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt Paläobotanik und Klimageographie der Kreidezeit. Nadelbäume und Baumfarne sind Pflanzen, nicht die zentralen Fossiliengruppen der Fossilium-Policy. Dinosaurier nur durch zeitliche Kontextualisierung erwähnt."
+      }
     },
     {
       "url": "https://www.scinexx.de/news/kosmos/in-der-milchstrasse-koennten-35-ausserirdische-zivilisationen-funksignale-senden",
@@ -22686,13 +22696,334 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "status": "ready",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Velociraptor was hiding three new dinosaur species in plain sight",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+        "text": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Behandelt Velociraptor-Diversität mit neuer Klassifizierungsmethode. Dromaeosaurier sind Dinosaurier; deren Evolution und Artenvielfalt sind zentrales Thema."
+      },
+      "last_attempt": "2026-12-30",
+      "publication": "/publikationen/vier-statt-einer-neue-analyse-trennt-velociraptor-arten-in-der-go-3f4912bf1a/"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Carbon clues: How we can improve our knowledge of extinct mammal diets",
+        "url": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+        "text": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive because its clues are invisible to the naked eye: At the molecular level, scientists can determine what a fossil herbivore ate. All you need are teeth that a museum curator is willing to let you turn into powder (oh, and lots of expensive scientific instruments).",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Fokus auf ausgestorbene Säugetiere und deren Ernährung durch Kohlenstoff-Isotopenanalyse. Säugetiere fallen explizit unter ausgeschlossene Gruppen der Policy."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/weisser-zwerg-verschlingt-ein-objekt-das-43-mal-so-massereich-ist-wie-jupiter",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Weißer Zwerg verschlingt ein Objekt, das 43-mal so massereich ist wie Jupiter",
+        "url": "https://www.scinexx.de/news/kosmos/weisser-zwerg-verschlingt-ein-objekt-das-43-mal-so-massereich-ist-wie-jupiter",
+        "text": "Das ungleiche Paar im Sternbild Schwan ist rund 353 Lichtjahre von der Erde entfernt",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/weisser-zwerg-verschlingt-ein-objekt-das-43-mal-so-massereich-ist-wie-jupiter",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomische Ereignis mit weißem Zwerg. Keine Relevanz für Paläontologie oder fossile Organismen."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/hohe-wolken-ueber-den-tropen-steigen-mit-der-erderwaermung-auf",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Hohe Wolken über den Tropen steigen mit der Erderwärmung auf",
+        "url": "https://www.scinexx.de/news/geowissen/hohe-wolken-ueber-den-tropen-steigen-mit-der-erderwaermung-auf",
+        "text": "Bei einem Grad mehr am Boden lag der Schwerpunkt der Wolken im Mittel 187 Meter höher",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/hohe-wolken-ueber-den-tropen-steigen-mit-der-erderwaermung-auf",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Klimatologie und Meteorologie der Gegenwart. Keine Verbindung zu fossilen Organismengruppen."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.scinexx.de/news/medizin/wirkstoff-gegen-radioaktive-metalle-erstmals-am-menschen-erprobt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wirkstoff gegen radioaktive Metalle erstmals am Menschen erprobt",
+        "url": "https://www.scinexx.de/news/medizin/wirkstoff-gegen-radioaktive-metalle-erstmals-am-menschen-erprobt",
+        "text": "HOPO 14-1 soll Plutonium und Uran binden, damit der Körper sie leichter ausscheiden kann",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/medizin/wirkstoff-gegen-radioaktive-metalle-erstmals-am-menschen-erprobt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinische Forschung zu Radionuklid-Behandlung. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/der-bromalit-wurde-zum-fossil-des-jahres-2027-gekuert",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Der Bromalit wurde zum Fossil des Jahres 2027 gekürt",
+        "url": "https://www.scinexx.de/news/biowissen/der-bromalit-wurde-zum-fossil-des-jahres-2027-gekuert",
+        "text": "Versteinerter Kot und Speiballen verraten, was ausgestorbene Tiere fraßen",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/der-bromalit-wurde-zum-fossil-des-jahres-2027-gekuert",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Bromalit (versteinerter Kot) als Fossil des Jahres. Während die Quelle fossile Materialien erwähnt, zeigt die Beschreibung allgemeine Fossilien ohne spezifische Fokussierung auf zentrale Fossilium-Gruppen (Dinosaurier, Meeresreptilien, Pterosaurier, frühe Vögel)."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.scinexx.de/news/psychologie/warum-verlieren-wir-zwischen-weihnachten-und-silvester-leicht-den-ueberblick-ueber-die-wochentage",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Warum verlieren wir zwischen Weihnachten und Silvester leicht den Überblick über die Wochentage?",
+        "url": "https://www.scinexx.de/news/psychologie/warum-verlieren-wir-zwischen-weihnachten-und-silvester-leicht-den-ueberblick-ueber-die-wochentage",
+        "text": "Ohne feste Termine zählen wir womöglich eher die Tage bis Silvester",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/psychologie/warum-verlieren-wir-zwischen-weihnachten-und-silvester-leicht-den-ueberblick-ueber-die-wochentage",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologische Studie zur Zeitwahrnehmung. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.scinexx.de/news/energie/gezielt-angeordnete-partikel-machen-feststoffbatterien-leistungsfaehiger",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Gezielt angeordnete Partikel machen Feststoffbatterien leistungsfähiger",
+        "url": "https://www.scinexx.de/news/energie/gezielt-angeordnete-partikel-machen-feststoffbatterien-leistungsfaehiger",
+        "text": "Drei Korngrößen halten in der dicht gepackten Kathode die Wege für Lithiumionen frei",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/energie/gezielt-angeordnete-partikel-machen-feststoffbatterien-leistungsfaehiger",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Materialwissenschaftliche Forschung zu Feststoffbatterien. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.scinexx.de/news/technik/schimmelpilz-produziert-auf-maisabfaellen-wertvolle-industriechemikalien",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Schimmelpilz produziert auf Maisabfällen wertvolle Industriechemikalien",
+        "url": "https://www.scinexx.de/news/technik/schimmelpilz-produziert-auf-maisabfaellen-wertvolle-industriechemikalien",
+        "text": "Das Xylan in den Ernteresten dient dem schwarzen Schimmelpilz Aspergillus niger als Nahrung",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/technik/schimmelpilz-produziert-auf-maisabfaellen-wertvolle-industriechemikalien",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Biotechnologie mit modernem Schimmelpilz. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/himmelsereignisse-im-jahr-2027/2331748",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Planeten, Meteore und Finsternisse im Überblick: Die astronomischen Highlights des Jahres 2027",
+        "url": "https://www.spektrum.de/news/himmelsereignisse-im-jahr-2027/2331748",
+        "text": "Das Jahr 2027 hält sehenswerte Himmelsereignisse bereit, darunter eine Sonnenfinsternis, eine Mondfinsternis und Begegnungen von Planeten. Ein Ausblick auf die Highlights.",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/himmelsereignisse-im-jahr-2027/2331748",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomische Vorhersage für 2027. Keine paläontologische oder fossile Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/boellern-was-eine-handchirurgin-an-silvester-erlebt/2302725",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Böller-Verletzungen: Was eine Handchirurgin in der Silvesternacht erlebt",
+        "url": "https://www.spektrum.de/news/boellern-was-eine-handchirurgin-an-silvester-erlebt/2302725",
+        "text": "An Silvester herrscht für Handchirurgen Hochbetrieb. Viele Handverletzungen sind selbst verschuldet, erklärt eine Ärztin. Besonders häufig betroffen sei vor allem eine Gruppe.",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/boellern-was-eine-handchirurgin-an-silvester-erlebt/2302725",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Medizinischer Erfahrungsbericht zu Silvester-Verletzungen. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/psychotherapie-hoffnungslosigkeit-als-warnsignal-erkennen/2355392",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Therapieforschung: Mit der Hoffnung schwindet der Behandlungserfolg",
+        "url": "https://www.spektrum.de/news/psychotherapie-hoffnungslosigkeit-als-warnsignal-erkennen/2355392",
+        "text": "Wer nicht mehr daran glaubt, dass es besser wird, dem hilft eine Psychotherapie tatsächlich weniger. Eine bessere Kommunikation seitens der Therapeuten könnte helfen.",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/psychotherapie-hoffnungslosigkeit-als-warnsignal-erkennen/2355392",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychotherapieforschung zur Behandlungswirksamkeit. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-muss-das-sechseck-zerschnitten-werden/2340122",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie muss das Sechseck zerschnitten werden, um ein Rechteck zu bilden?",
+        "url": "https://www.spektrum.de/raetsel/wie-muss-das-sechseck-zerschnitten-werden/2340122",
+        "text": "Wie kann das Sechseck so in zwei Teile zerschnitten werden, dass diese anschließend zu einem Rechteck zusammengesetzt werden können?",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-muss-das-sechseck-zerschnitten-werden/2340122",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel zur Geometrie. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/science-not-fiction-schwerkraft-auf-knopfdruck/2307309",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Science not Fiction: Schwerkraft auf Knopfdruck",
+        "url": "https://www.spektrum.de/kolumne/science-not-fiction-schwerkraft-auf-knopfdruck/2307309",
+        "text": "In Filmen laufen Menschen gemütlich durchs Raumschiff, anstatt zu schweben. Die Theorie erlaubt’s. Doch die Frage ist eher: Wie übersteht der Mensch Jahre in der Schwerelosigkeit?",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/science-not-fiction-schwerkraft-auf-knopfdruck/2307309",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Science-Fiction-Kolumne zur Schwerkraft im Weltall. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/mission-energiewende-ein-rueckblick-aufs-klimajahr-2026/2360612",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Ein Rückblick aufs Klimajahr 2026",
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-ein-rueckblick-aufs-klimajahr-2026/2360612",
+        "text": "2026 war ein Jahr der Superlative: Temperaturrekorde, großflächige Waldbrände und ein El Niño, für den Forschende die Begriffe ausgehen, um zu beschreiben, was da auf uns zukommt. 🎙️",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/mission-energiewende-ein-rueckblick-aufs-klimajahr-2026/2360612",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Klimapodcast zu Klimawandel 2026. Keine spezifische paläontologische oder fossile Relevanz."
+      },
+      "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://www.spektrum.de/news/beobachtungstipps-sternschnuppen-januar-2027/2343131",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-30",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Meteore im Januar 2027: Die Quadrantiden eröffnen das neue Jahr!",
+        "url": "https://www.spektrum.de/news/beobachtungstipps-sternschnuppen-januar-2027/2343131",
+        "text": "Mit den Quadrantiden erreicht gleich zu Jahresbeginn ein ergiebiger Meteorstrom sein Maximum. Am Januarhimmel begleitet wird er von schwächeren Strömen sowie der Anthelionquelle.",
+        "news_datum": "2026-12-29"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/beobachtungstipps-sternschnuppen-januar-2027/2343131",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomische Beobachtungstipps für Meteore. Keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-30"
     }
   ],
   "last_run": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "ready": 0,
-    "excluded": 19,
-    "pending": 26
+    "excluded": 16,
+    "pending": 25
   },
-  "last_successful_review": "2026-12-29"
+  "last_successful_review": "2026-12-30"
 }
