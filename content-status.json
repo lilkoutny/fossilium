@@ -1,9 +1,29 @@
 {
   "version": 1,
-  "updated": "2026-12-30T12:31:54.483610+00:00",
+  "updated": "2026-12-31T12:52:35.602072+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "12ccb1f446e5f1336e99c63e2a8559b5",
+      "url": "https://doi.org/10.5710/peapa.30.07.2026.583",
+      "title": "Knochengewebe als Fenster in die Biologie der Sauropodomorphen",
+      "state": "blocked",
+      "stage": "scoring",
+      "reason": "api_not_enabled",
+      "updated": "2026-12-31T12:52:35.598639+00:00",
+      "sources": [
+        {
+          "url": "https://doi.org/10.5710/PEAPA.30.07.2026.583"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41559-018-0599-y"
+        }
+      ],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "eeee037a9a1b98d550d6fa8ba17b8f8b",
       "url": "https://doi.org/10.1017/jpa.2026.10254",
@@ -880,19 +900,6 @@
           "url": "http://dx.doi.org/10.3389/fevo.2026.1895247"
         }
       ],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "12ccb1f446e5f1336e99c63e2a8559b5",
-      "url": "https://doi.org/10.5710/peapa.30.07.2026.583",
-      "title": "Knochengewebe als Fenster in die Biologie der Sauropodomorphen",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-12-01T21:29:54.935219+00:00",
-      "sources": [],
       "score": null,
       "script": null,
       "review": null
