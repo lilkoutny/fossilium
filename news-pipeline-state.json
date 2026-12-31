@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 79,
+      "attempts": 80,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-30",
+      "last_attempt": "2026-12-31",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 71,
+      "attempts": 72,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-30",
+      "last_attempt": "2026-12-31",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 52,
+      "attempts": 53,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-30",
+      "last_attempt": "2026-12-31",
       "error": "article:HTTPError"
     },
     {
@@ -12627,7 +12627,8 @@
         "study_datum": "2026-12-01",
         "journal_metadata": true
       },
-      "error": "deferred:journal_abstract_unavailable"
+      "error": "deferred:journal_abstract_unavailable",
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://doi.org/10.1007/s12549-026-00736-y",
@@ -13189,7 +13190,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-30"
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://doi.org/10.4103/neurol-india.neurol-india-d-26-00199",
@@ -13206,7 +13207,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-30"
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13222,7 +13223,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-30"
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://doi.org/10.1016/j.cretres.2026.106522",
@@ -13238,7 +13239,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-30"
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -13285,7 +13286,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-30"
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://doi.org/10.1111/pala.70096",
@@ -13378,7 +13379,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-30"
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
@@ -16112,7 +16113,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 20,
+      "attempts": 21,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16127,7 +16128,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-30",
+      "last_attempt": "2026-12-31",
       "error": "article:HTTPError"
     },
     {
@@ -17147,7 +17148,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 16,
+      "attempts": 17,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17162,7 +17163,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-30",
+      "last_attempt": "2026-12-31",
       "error": "article:HTTPError"
     },
     {
@@ -17480,7 +17481,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-30"
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://doi.org/10.1038/s42003-026-11373-8",
@@ -17520,7 +17521,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-30"
+      "last_source_check": "2026-12-31"
     },
     {
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
@@ -21538,7 +21539,7 @@
     {
       "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
       "status": "pending",
-      "attempts": 5,
+      "attempts": 6,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "scinexx",
@@ -21547,7 +21548,7 @@
         "text": "Quecksilberspuren in urzeitlichen Seesedimenten deuten auf großflächigen Vulkanismus hin",
         "news_datum": "2026-12-25"
       },
-      "last_attempt": "2026-12-30",
+      "last_attempt": "2026-12-31",
       "error": "classification:unknown"
     },
     {
@@ -21652,8 +21653,8 @@
     },
     {
       "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
-      "status": "pending",
-      "attempts": 5,
+      "status": "excluded",
+      "attempts": 6,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -21662,8 +21663,13 @@
         "text": "Das Jahr bot viele bemerkenswerte wissenschaftliche Entdeckungen und Entwicklungen. Hier präsentiert die »Spektrum«-Redaktion ihre Favoriten.",
         "news_datum": "2026-12-26"
       },
-      "last_attempt": "2026-12-30",
-      "error": "classification:unknown"
+      "last_attempt": "2026-12-31",
+      "decision": {
+        "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeiner Jahresrückblick ohne spezifischen Fokus auf Dinosaurier, Flugsaurier oder fossile Meeresreptilien. Zu vage und unspezifisch für Fossilium-Kriterien."
+      }
     },
     {
       "url": "https://www.spektrum.de/video/outtakes-2026-urknall-weltall-und-das-leben-uwudl-team/2360384",
@@ -23017,13 +23023,429 @@
         "reason": "Astronomische Beobachtungstipps für Meteore. Keine paläontologische Relevanz."
       },
       "last_attempt": "2026-12-30"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
+        "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+        "text": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt ausgestorbenes Säugetier (Caprin) aus Südafrika. Säugetiere fallen nicht in Fossilium-Kategorie, auch wenn fossil."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Phys.org",
+        "titel": "How fights over mates may have given walruses their tusks",
+        "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+        "text": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots long after most other carnivores' teeth stopped growing.",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt Walrossevolution und Neotherium mirum (ausgestorbenes Raubtier/Meeressäugetier). Nicht Teil der relevanten Taxa: Dinosaurier, frühe Vögel, Flugsaurier oder Meeresreptilien."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/cern-hat-indizien-fuer-neue-familie-von-tetraquarks-entdeckt",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "CERN hat Indizien für neue Familie von Tetraquarks entdeckt",
+        "url": "https://www.scinexx.de/news/physik/cern-hat-indizien-fuer-neue-familie-von-tetraquarks-entdeckt",
+        "text": "Alle drei Teilchen bestehen aus je zwei Charm-Quarks und zwei Charm-Antiquarks",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/cern-hat-indizien-fuer-neue-familie-von-tetraquarks-entdeckt",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Teilchenphysik, keine Verbindung zu Paläontologie oder Fossilien."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.scinexx.de/news/technik/132-jahre-alter-beton-kann-neue-risse-noch-immer-selbst-abdichten",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "132 Jahre alter Beton kann neue Risse noch immer selbst abdichten",
+        "url": "https://www.scinexx.de/news/technik/132-jahre-alter-beton-kann-neue-risse-noch-immer-selbst-abdichten",
+        "text": "Nach 28 Tagen war der feinste Riss an der Oberfläche um 94 Prozent schmaler",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/technik/132-jahre-alter-beton-kann-neue-risse-noch-immer-selbst-abdichten",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Materialwissenschaft, keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/wurde-erstmals-strom-aus-der-erdrotation-gewonnen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wurde erstmals Strom aus der Erdrotation gewonnen?",
+        "url": "https://www.scinexx.de/news/physik/wurde-erstmals-strom-aus-der-erdrotation-gewonnen",
+        "text": "Am stärksten war das Signal, wenn das Rohr in Nord-Süd-Richtung lag",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/wurde-erstmals-strom-aus-der-erdrotation-gewonnen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physik/Energietechnik, keine Verbindung zu Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/unter-dem-eis-von-europa-und-enceladus-koennen-vulkane-wachsen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Unter dem Eis von Europa und Enceladus können Vulkane wachsen",
+        "url": "https://www.scinexx.de/news/kosmos/unter-dem-eis-von-europa-und-enceladus-koennen-vulkane-wachsen",
+        "text": "Schwerkraft und Wasserdruck könnten die Form der Vulkane auf beiden Eismonden prägen",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/unter-dem-eis-von-europa-und-enceladus-koennen-vulkane-wachsen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Planetologie, keine paläontologische oder fossile Relevanz."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/regenwaelder-mit-vielen-elefanten-speichern-mehr-kohlenstoff",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Regenwälder mit vielen Elefanten speichern mehr Kohlenstoff",
+        "url": "https://www.scinexx.de/news/biowissen/regenwaelder-mit-vielen-elefanten-speichern-mehr-kohlenstoff",
+        "text": "Entscheidend könnte sein, wie weit Waldelefanten die Samen großer Bäume tragen",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/regenwaelder-mit-vielen-elefanten-speichern-mehr-kohlenstoff",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Ökologie mit rezenten Tieren, keine fossilen oder ausgestorbenen Arten im Fokus."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/quantenphysik-soll-das-faelschen-elektronischer-geldscheine-verhindern",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Quantenphysik soll das Fälschen elektronischer Geldscheine verhindern",
+        "url": "https://www.scinexx.de/news/physik/quantenphysik-soll-das-faelschen-elektronischer-geldscheine-verhindern",
+        "text": "Einzelne Lichtteilchen könnten die Quanteninformation einer Banknote speichern",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/quantenphysik-soll-das-faelschen-elektronischer-geldscheine-verhindern",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Quantenphysik und Sicherheitstechnologie, keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/quasare-koennen-die-geburt-neuer-sterne-in-ihren-galaxien-bremsen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Quasare können die Geburt neuer Sterne in ihren Galaxien bremsen",
+        "url": "https://www.scinexx.de/news/kosmos/quasare-koennen-die-geburt-neuer-sterne-in-ihren-galaxien-bremsen",
+        "text": "Strahlung und Materieströme der Quasare können Staub vertreiben",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/quasare-koennen-die-geburt-neuer-sterne-in-ihren-galaxien-bremsen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie/Astrophysik, keine Verbindung zu Fossilium."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/news/supernova-ueberrest-was-ist-los-im-quallennebel/2337418",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Supernova-Überrest: Was ist los im Quallennebel?",
+        "url": "https://www.spektrum.de/news/supernova-ueberrest-was-ist-los-im-quallennebel/2337418",
+        "text": "Erst zum zweiten Mal gelang es, einen Schnellläuferstern mit einem Supernova-Überrest in Verbindung zu bringen. In IC 443 weisen zwei Objekte zum urspünglichen Explosionsort.",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/supernova-ueberrest-was-ist-los-im-quallennebel/2337418",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie, keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-die-katastrophe-am-tay/2360732",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Die Katastrophe am Tay",
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-die-katastrophe-am-tay/2360732",
+        "text": "In dieser Folge des Podcasts »Geschichten aus der Geschichte« geht es um eine Geschichte über eine Eisenbahnbrücke, einen Sturm und drei Hexen. 🎙️",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-die-katastrophe-am-tay/2360732",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Geschichtspodcast über Eisenbahnbrücke, keine paläontologische oder fossile Relevanz."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/wtf-talk-jahresrueckblick-2026/2360730",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Jahresrückblick 2026",
+        "url": "https://www.spektrum.de/podcast/wtf-talk-jahresrueckblick-2026/2360730",
+        "text": "Die Hosts vom Podcast »WTF Talk« blicken auf das Jahr 2026 zurück. 🎙️",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/wtf-talk-jahresrueckblick-2026/2360730",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeiner Jahresrückblickpodcast ohne spezifische Fokussierung auf Fossilium-Themen."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/news/silvesterboeller-wenn-voegel-tot-vom-himmel-fallen/2222328",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Silvesterböller: Ausnahmezustand für Tiere",
+        "url": "https://www.spektrum.de/news/silvesterboeller-wenn-voegel-tot-vom-himmel-fallen/2222328",
+        "text": "Fachleute dokumentieren die Folgen von Silvester-Feuerwerken für Tiere: Vögel fliehen in Massen, Haus- und Nutztiere leiden unter Stress. Der Ruf nach Verboten wird lauter.",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/silvesterboeller-wenn-voegel-tot-vom-himmel-fallen/2222328",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Behandelt moderne Vögel und Tierschutz, nicht fossile oder ausgestorbene Arten."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/news/sternbedeckungen-durch-den-mond-im-januar-2027/2346966",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Beobachtungstipp: Sternbedeckungen durch den Mond im Januar 2027",
+        "url": "https://www.spektrum.de/news/sternbedeckungen-durch-den-mond-im-januar-2027/2346966",
+        "text": "Am 12. Januar herrschen nahezu ideale Bedingungen für die Beobachtung einer streifenden Sternbedeckung – aber nur in einem schmalen Streifen Deutschlands.",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/sternbedeckungen-durch-den-mond-im-januar-2027/2346966",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie/Beobachtungstipp, keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/news/astrobiologie-was-braucht-ein-organismus-um-am-mars-zu-ueberleben/2360752",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Astrobiologie: Was bräuchte ein Organismus, um auf dem Mars zu überleben?",
+        "url": "https://www.spektrum.de/news/astrobiologie-was-braucht-ein-organismus-um-am-mars-zu-ueberleben/2360752",
+        "text": "Forscher schlagen eine Handvoll Charakteristika vor, die es Mikroben erlauben könnten, in der widrigen Umgebung des roten Planeten zu leben.",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/astrobiologie-was-braucht-ein-organismus-um-am-mars-zu-ueberleben/2360752",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astrobiologie, keine Verbindung zu Fossilium-Schwerpunkten."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/der-wievielte-teil-der-viertelkreise-wird-abgedeckt/2340112",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Der wievielte Teil der Viertelkreise wird abgedeckt?",
+        "url": "https://www.spektrum.de/raetsel/der-wievielte-teil-der-viertelkreise-wird-abgedeckt/2340112",
+        "text": "Der wievielte Teil der gelben Viertelkreise wird von dem roten und dem grünen Viertelkreis verdeckt?",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/der-wievielte-teil-der-viertelkreise-wird-abgedeckt/2340112",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel, keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/katherine-johnson-und-die-reise-ins-all/2360718",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Katherine Johnson und die Reise ins All",
+        "url": "https://www.spektrum.de/podcast/katherine-johnson-und-die-reise-ins-all/2360718",
+        "text": "Katherine Johnson ist neugierig, willensstark und eine brillante Mathematikerin. Mit diesen Eigenschaften trug sie maßgeblich zum erfolgreichen Raumfahrtprogramm der NASA bei. 🎙️",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/katherine-johnson-und-die-reise-ins-all/2360718",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Biografischer Podcast über Mathematikerin, keine Verbindung zu Fossilium."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/news/raetsel-um-primzahlen-was-die-zahl-2027-besonders-macht/2360555",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Primzahljahr 2027: Smalltalk-Rettung für die Silvesterparty",
+        "url": "https://www.spektrum.de/news/raetsel-um-primzahlen-was-die-zahl-2027-besonders-macht/2360555",
+        "text": "Ihnen gehen vor Mitternacht die Gesprächsthemen aus? Wie wäre es mit ein paar spannenden Fakten zur Zahl 2027? Sie ist prim, sicher, regulär – und steckt voller ungelöster Rätsel.",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/raetsel-um-primzahlen-was-die-zahl-2027-besonders-macht/2360555",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematik/Zahlentheorie, keine paläontologische Relevanz."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/news/beobachtungstipp-kometen-im-januar-2027/2346963",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kometen im Januar 2027: Der Enckesche Komet nähert sich einem Kugelsternhaufen",
+        "url": "https://www.spektrum.de/news/beobachtungstipp-kometen-im-januar-2027/2346963",
+        "text": "2P/Encke legt im Januar stark an Helligkeit zu. Seine Bahn führt ihn in einigen Grad Abstand am Kugelsternhaufen Messier 2 vorbei, ein lohnendes Fotomotiv!",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/beobachtungstipp-kometen-im-januar-2027/2346963",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Kometen haben keinen Bezug zu Dinosauriern, frühen Vögeln, Flugsauriern oder ausgestorbenen Meeresreptilien. Das zentrale Thema ist Himmelsmechanik."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://www.spektrum.de/news/orientierung-computerspiel-offenbart-navigationsnetzwerk-im-gehirn/2360628",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Räumliche Orientierung: Computerspiel offenbart Navigationsnetzwerk im Gehirn",
+        "url": "https://www.spektrum.de/news/orientierung-computerspiel-offenbart-navigationsnetzwerk-im-gehirn/2360628",
+        "text": "Zahlreiche Hirnregionen helfen uns, den richtigen Weg zu finden. Mithilfe eines Computerspiels hat ein Forschungsteam dieses Netzwerk umfassend vermessen.",
+        "news_datum": "2026-12-30"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/orientierung-computerspiel-offenbart-navigationsnetzwerk-im-gehirn/2360628",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Neurowissenschaftliche Forschung zur modernen Gehirnfunktion und Navigation hat keinen Bezug zu den relevanten paläontologischen Themen. Allgemeine Biologie ist ausgeschlossen."
+      },
+      "last_attempt": "2026-12-31"
+    },
+    {
+      "url": "https://doi.org/10.1038/s43247-026-04096-5",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2026-12-31",
+      "candidate": {
+        "quelle": "Communications Earth &amp; Environment",
+        "titel": "A revised early Jurassic to Albian chronology for dinosaur evolution in tropical Asia",
+        "url": "https://doi.org/10.1038/s43247-026-04096-5",
+        "doi": "10.1038/s43247-026-04096-5",
+        "news_datum": "2026-12-30",
+        "study_datum": "2026-12-30",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "ready": 0,
-    "excluded": 16,
+    "excluded": 21,
     "pending": 25
   },
-  "last_successful_review": "2026-12-30"
+  "last_successful_review": "2026-12-31"
 }
