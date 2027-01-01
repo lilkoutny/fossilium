@@ -1,6 +1,19 @@
 {
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "meldungen": [
+    {
+      "titel": "Quecksilberspuren im Jurasee belegen Ferrar-Vulkanismus als Auslöser der Umweltkrise vor 183 Millionen Jahren",
+      "zusammenfassung": "Ablagerungen eines urzeitlichen Süßwassersees im chinesischen Sichuan-Becken liefern neue Hinweise auf den Ursprung einer globalen Umweltkrise im frühen Jura. Eine dort nachgewiesene Quecksilberanreicherung lässt sich laut einer aktuellen Studie größtenteils auf atmosphärische Einträge zurückführen, die auf großflächigen Vulkanismus hindeuten. Die Befunde verdeutlichen zugleich, wie komplex die Erhaltung solcher Spuren in alten Sedimenten ist.",
+      "quelle": "scinexx",
+      "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
+      "datum": "2027-01-01",
+      "erstmals_angezeigt": "2027-01-01",
+      "news_datum": "2026-12-25",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "relevanz_begruendung": "Die Studie behandelt den Toarcian Oceanic Anoxic Event (T-OAE) im frühen Jura vor 183 Millionen Jahren, eine globale Umweltkrise während der Dinosaurierära. Dies fällt unter die Forschung zum Dinosaurier-Aussterben und zu Umweltveränderungen während der Dinosaurierzeit, was zentral für das Verständnis der Dinosaurier-Evolution und ihrer ökologischen Bedingungen ist.",
+      "publikation": "/publikationen/quecksilberspuren-im-jurasee-belegen-ferrar-vulkanismus-als-ausl-6fc6556c5a/"
+    },
     {
       "titel": "Sauerstoffmangel im Trias-Jura-Übergang: Was Schwefelisotope über das Massenaussterben verraten",
       "zusammenfassung": "Vor rund 201,5 Millionen Jahren verschwanden an der Grenze zwischen Trias und Jura zahlreiche Meeresorganismen. Schwefelisotopenmessungen aus drei verschiedenen Meeresregionen liefern nun Hinweise darauf, dass sich innerhalb von rund 50.000 Jahren großräumig sauerstoffarme Zonen im Meer ausbreiteten. Ob Sauerstoffmangel allein das Massenaussterben verursachte, lässt sich aus den Daten jedoch nicht ableiten.",

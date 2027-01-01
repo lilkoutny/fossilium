@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 80,
+      "attempts": 81,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2026-12-31",
+      "last_attempt": "2027-01-01",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 72,
+      "attempts": 73,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2026-12-31",
+      "last_attempt": "2027-01-01",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 53,
+      "attempts": 54,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2026-12-31",
+      "last_attempt": "2027-01-01",
       "error": "article:HTTPError"
     },
     {
@@ -12628,7 +12628,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://doi.org/10.1007/s12549-026-00736-y",
@@ -13190,7 +13190,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://doi.org/10.4103/neurol-india.neurol-india-d-26-00199",
@@ -13207,7 +13207,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13223,7 +13223,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://doi.org/10.1016/j.cretres.2026.106522",
@@ -13239,7 +13239,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -13286,7 +13286,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://doi.org/10.1111/pala.70096",
@@ -13379,7 +13379,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
@@ -16113,7 +16113,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 21,
+      "attempts": 22,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16128,7 +16128,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2026-12-31",
+      "last_attempt": "2027-01-01",
       "error": "article:HTTPError"
     },
     {
@@ -17148,7 +17148,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 17,
+      "attempts": 18,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17163,7 +17163,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2026-12-31",
+      "last_attempt": "2027-01-01",
       "error": "article:HTTPError"
     },
     {
@@ -17481,7 +17481,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://doi.org/10.1038/s42003-026-11373-8",
@@ -17521,7 +17521,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2026-12-31"
+      "last_source_check": "2027-01-01"
     },
     {
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
@@ -21538,8 +21538,8 @@
     },
     {
       "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
-      "status": "pending",
-      "attempts": 6,
+      "status": "ready",
+      "attempts": 7,
       "first_seen": "2026-12-26",
       "candidate": {
         "quelle": "scinexx",
@@ -21548,8 +21548,14 @@
         "text": "Quecksilberspuren in urzeitlichen Seesedimenten deuten auf großflächigen Vulkanismus hin",
         "news_datum": "2026-12-25"
       },
-      "last_attempt": "2026-12-31",
-      "error": "classification:unknown"
+      "last_attempt": "2027-01-01",
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
+        "relevant": true,
+        "category": "dinosaur",
+        "reason": "Die Studie behandelt den Toarcian Oceanic Anoxic Event (T-OAE) im frühen Jura vor 183 Millionen Jahren, eine globale Umweltkrise während der Dinosaurierära. Dies fällt unter die Forschung zum Dinosaurier-Aussterben und zu Umweltveränderungen während der Dinosaurierzeit, was zentral für das Verständnis der Dinosaurier-Evolution und ihrer ökologischen Bedingungen ist."
+      },
+      "publication": "/publikationen/quecksilberspuren-im-jurasee-belegen-ferrar-vulkanismus-als-ausl-6fc6556c5a/"
     },
     {
       "url": "https://www.scinexx.de/news/kosmos/weltraumstrahlung-koennte-die-besatzung-von-generationenschiffen-gefaehrden",
@@ -23439,13 +23445,378 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "ScienceDaily",
+        "titel": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+        "text": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Befasst sich ausschließlich mit Krokodilen in Australien über 50 Millionen Jahre; Allgemeine Geschichte von Krokodilen ohne direkten Dinosaurierbezug ist ausgeschlossen."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/indische-urzeitschlange-koennte-laenger-als-ein-t-rex-gewesen-sein",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Indische Urzeitschlange könnte länger als ein T. rex gewesen sein",
+        "url": "https://www.scinexx.de/news/biowissen/indische-urzeitschlange-koennte-laenger-als-ein-t-rex-gewesen-sein",
+        "text": "Die Riesenschlange lebte vor rund 47 Millionen Jahren und war wohl bis zu 15 Meter lang",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/indische-urzeitschlange-koennte-laenger-als-ein-t-rex-gewesen-sein",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt von einer fossilen Schlange vor 47 Millionen Jahren; Schlangen gehören zu den ausgeschlossenen Taxa, der Größenvergleich mit T. rex ist nur beiläufig."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/wo-steckt-die-fehlende-materie-des-universums",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wo steckt die „fehlende“ Materie des Universums?",
+        "url": "https://www.scinexx.de/news/kosmos/wo-steckt-die-fehlende-materie-des-universums",
+        "text": "Rund 76 Prozent der gewöhnlichen Materie befinden sich als dünnes Gas zwischen Galaxien",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/wo-steckt-die-fehlende-materie-des-universums",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kosmologie und Astrophysik; kein Bezug zu Dinosauriern oder verwandten Themen."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/mikroplastik-koennte-in-wolken-das-wetter-beeinflussen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Mikroplastik könnte in Wolken das Wetter beeinflussen",
+        "url": "https://www.scinexx.de/news/geowissen/mikroplastik-koennte-in-wolken-das-wetter-beeinflussen",
+        "text": "Vier verbreitete Kunststoffe können als Eiskeime in Wassertröpfchen wirken",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/mikroplastik-koennte-in-wolken-das-wetter-beeinflussen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne Umweltwissenschaft über Mikroplastik; kein Bezug zur Paläontologie oder Dinosauriern."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/frosch-ist-nach-kurzer-behandlung-ein-amputiertes-bein-nachgewachsen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Frosch ist nach kurzer Behandlung ein amputiertes Bein nachgewachsen",
+        "url": "https://www.scinexx.de/news/biowissen/frosch-ist-nach-kurzer-behandlung-ein-amputiertes-bein-nachgewachsen",
+        "text": "Fünf Wirkstoffe regen über 18 Monate die Bildung von Knochen, Blutgefäßen und Nerven an",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/frosch-ist-nach-kurzer-behandlung-ein-amputiertes-bein-nachgewachsen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Moderne biologische Forschung an Fröschen (Amphibien); Amphibien sind ausgeschlossen."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/riesentank-untersucht-ob-protonen-von-selbst-zerfallen-koennen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Riesentank untersucht, ob Protonen von selbst zerfallen können",
+        "url": "https://www.scinexx.de/news/physik/riesentank-untersucht-ob-protonen-von-selbst-zerfallen-koennen",
+        "text": "Das Standardmodell hält das Proton für stabil, viele andere Theorien sagen seinen Zerfall voraus",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/riesentank-untersucht-ob-protonen-von-selbst-zerfallen-koennen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Elementarteilchenphysik; kein Bezug zu Fossilien oder Paläontologie."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/sauerstoffmangel-hat-das-erste-massenaussterben-ausgeloest",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Sauerstoffmangel hat das erste Massenaussterben ausgelöst",
+        "url": "https://www.scinexx.de/news/biowissen/sauerstoffmangel-hat-das-erste-massenaussterben-ausgeloest",
+        "text": "Vor rund 550 Millionen Jahren verschwanden 80 Prozent der erfassten Gattungen aus dem Fossilbericht",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/sauerstoffmangel-hat-das-erste-massenaussterben-ausgeloest",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Handelt vom Ordovizium vor 550 Millionen Jahren; chronologisch vor Dinosauriern und behandelt nicht die Dinosaurier selbst."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/im-tiefen-erdmantel-koennen-reste-des-protoplaneten-theia-liegen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Im tiefen Erdmantel können Reste des Protoplaneten Theia liegen",
+        "url": "https://www.scinexx.de/news/geowissen/im-tiefen-erdmantel-koennen-reste-des-protoplaneten-theia-liegen",
+        "text": "Zwei kontinentgroße Gesteinszonen liegen unter Afrika und dem Pazifik",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/im-tiefen-erdmantel-koennen-reste-des-protoplaneten-theia-liegen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Geologie und Erdgeschichte ohne Bezug zu Dinosauriern oder Fossilien."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.spektrum.de/news/aktuelles-am-himmel-januar-2027/2349570",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Aktuelles am Himmel im Januar 2027: Astronomische Winterfreuden",
+        "url": "https://www.spektrum.de/news/aktuelles-am-himmel-januar-2027/2349570",
+        "text": "Im Januar sind helle Planeten und Deep-Sky-Objekte sind attraktive Ziele. Hinzu kommt einer der schönsten Meteorströme des Jahres.",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/aktuelles-am-himmel-januar-2027/2349570",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und aktuelle Himmelsereignisse; kein Bezug zur Paläontologie."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Erde in Sonnennähe: Eine Supersonne macht noch keinen Sommer",
+        "url": "https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257",
+        "text": "Am 3. Januar 2027 erreicht die Erde ihr Perihel. Trotz Sonnennähe bleibt es auf der Nordhalbkugel winterlich – entscheidend für die Jahreszeiten ist die Achsenneigung der Erde.",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Planetarische Dynamik und Jahreszeiten; kein Bezug zu Fossilien oder Dinosauriern."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.spektrum.de/video/14-monate-antarktis-was-die-sauberste-luft-verraet-helene-hoffmann/2360793",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "14 Monate Antarktis: Was die sauberste Luft verrät (Helene Hoffmann -",
+        "url": "https://www.spektrum.de/video/14-monate-antarktis-was-die-sauberste-luft-verraet-helene-hoffmann/2360793",
+        "text": "Eis, wilde Natur und Abenteuer – genau das hatte sich Physikerin Helene Hofmann von ihrer Doktorarbeit in der Glaziologie erhofft. Stattdessen verbrachte sie un",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/14-monate-antarktis-was-die-sauberste-luft-verraet-helene-hoffmann/2360793",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Glaziologie und moderne Atmosphärenwissenschaft; kein paläontologischer Bezug."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.spektrum.de/video/jahresrueckblick-2026-projekte-einnahmen-ausgaben-wie-gehts-wei/2360787",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Jahresrückblick 2026 • Projekte • Einnahmen • Ausgaben • Wie gehts wei",
+        "url": "https://www.spektrum.de/video/jahresrueckblick-2026-projekte-einnahmen-ausgaben-wie-gehts-wei/2360787",
+        "text": "Kennzahlen, Einnahmen, Ausgaben, Interna und persönliche Worte zu Urknall, Weltall und das Leben (UWudL). Josef M. Gaßner gibt einen Rückblick auf das Jahr 2026",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/video/jahresrueckblick-2026-projekte-einnahmen-ausgaben-wie-gehts-wei/2360787",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Persönlicher Jahresrückblick eines YouTube-Kanals; kein wissenschaftlicher Inhalt zum Thema Dinosaurier."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/schlichting-girlanden-aus-schnee/2351600",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Schlichting!: Girlanden aus Schnee",
+        "url": "https://www.spektrum.de/kolumne/schlichting-girlanden-aus-schnee/2351600",
+        "text": "Manchmal, wenn Schnee auf einem Ast liegen bleibt, entwickelt die Schicht infolge von Sintervorgängen einen erstaunlichen Zusammenhalt. Ein Wulst kann durchhängen wie ein Seil.",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/schlichting-girlanden-aus-schnee/2351600",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Physikalische Phänomene bei Schnee; kein paläontologischer oder biologischer Bezug."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-laesst-sich-hier-eine-spiegelsymmetrische-figur-bilden/2340107",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie lässt sich hier eine spiegelsymmetrische Figur bilden?",
+        "url": "https://www.spektrum.de/raetsel/wie-laesst-sich-hier-eine-spiegelsymmetrische-figur-bilden/2340107",
+        "text": "Wie kann eine spiegelsymmetrische Figur aus drei verschiedenen Pentominos entstehen?",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-laesst-sich-hier-eine-spiegelsymmetrische-figur-bilden/2340107",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel; kein Bezug zu Fossilien oder Naturwissenschaften."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/spinal-tap-phaenomen-im-check-sterben-schlagzeuger-frueher/2360783",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "„Spinal Tap“-Phänomen im Check: Sterben Schlagzeuger früher?",
+        "url": "https://www.spektrum.de/podcast/spinal-tap-phaenomen-im-check-sterben-schlagzeuger-frueher/2360783",
+        "text": "Sterben Schlagzeuger früher als ihre Bandkollegen und -kolleginnen? Eine neue wissenschaftliche Untersuchung hat den Mythos aus der Kult-Mockumentary »This is Spinal Tap« empirisch überprüft. 🎙️",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/spinal-tap-phaenomen-im-check-sterben-schlagzeuger-frueher/2360783",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kulturwissenschaft und Musik; kein paläontologischer Bezug."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://www.spektrum.de/news/kleinplaneten-im-januar-2027-erdbahnkreuzer-besucht-kastor/2343749",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Kleinplaneten im Januar 2027: Erdbahnkreuzer besucht Kastor",
+        "url": "https://www.spektrum.de/news/kleinplaneten-im-januar-2027-erdbahnkreuzer-besucht-kastor/2343749",
+        "text": "Der erdnahe Asteroid 1993 EA zieht im Januar dicht an Kastor in den Zwillingen vorbei. Gleichzeitig wandert Euterpe gemeinsam mit Jupiter durch den Löwen.",
+        "news_datum": "2026-12-31"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/kleinplaneten-im-januar-2027-erdbahnkreuzer-besucht-kastor/2343749",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Kleinplaneten; kein Bezug zur Paläontologie."
+      },
+      "last_attempt": "2027-01-01"
+    },
+    {
+      "url": "https://doi.org/10.1353/bcc.2027.a1010612",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Bulletin of the Center for Children's Books",
+        "titel": "Do Not Pet the Dinosaur by Skylar Hogan (review)",
+        "url": "https://doi.org/10.1353/bcc.2027.a1010612",
+        "doi": "10.1353/bcc.2027.a1010612",
+        "study_period": "2027-01",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.culher.2026.10.021",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Journal of Cultural Heritage",
+        "titel": "Conservation of dinosaur footprints in carbonate deposits: the case study of the Sezze ichnosite in evaluating heritage solutions",
+        "url": "https://doi.org/10.1016/j.culher.2026.10.021",
+        "doi": "10.1016/j.culher.2026.10.021",
+        "study_period": "2027-01",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cretres.2026.106478",
+      "status": "pending",
+      "attempts": 0,
+      "first_seen": "2027-01-01",
+      "candidate": {
+        "quelle": "Cretaceous Research",
+        "titel": "A redescription of the holotype skull of the ornithischian dinosaur Gasparinisaura cincosaltensis (Dryosauridae, Dysalotosaurinae clade nov.) and phylogenetic implications",
+        "url": "https://doi.org/10.1016/j.cretres.2026.106478",
+        "doi": "10.1016/j.cretres.2026.106478",
+        "study_period": "2027-01",
+        "journal_metadata": true
+      },
+      "error": "deferred:journal_abstract_unavailable"
     }
   ],
   "last_run": {
-    "date": "2026-12-31",
-    "ready": 0,
-    "excluded": 21,
-    "pending": 25
+    "date": "2027-01-01",
+    "ready": 1,
+    "excluded": 16,
+    "pending": 27
   },
-  "last_successful_review": "2026-12-31"
+  "last_successful_review": "2027-01-01"
 }

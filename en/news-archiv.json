@@ -1,6 +1,18 @@
 {
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "meldungen": [
+    {
+      "quelle": "scinexx",
+      "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus",
+      "datum": "2027-01-01",
+      "news_datum": "2026-12-25",
+      "erstmals_angezeigt": "2027-01-01",
+      "relevant": true,
+      "relevanz_kategorie": "dinosaur",
+      "publikation": "/en/publikationen/quecksilberspuren-im-jurasee-belegen-ferrar-vulkanismus-als-ausl-6fc6556c5a/",
+      "titel": "Mercury traces in a Jurassic lake support Ferrar volcanism as the trigger of an environmental crisis 183 million years ago",
+      "zusammenfassung": "Sediments from an ancient freshwater lake in China's Sichuan Basin provide new evidence for the origin of a global environmental crisis in the Early Jurassic. A mercury enrichment identified there can largely be attributed to atmospheric input, which, according to a recent study, points to large-scale volcanism. The findings also illustrate how complex the preservation of such traces in ancient sediments can be."
+    },
     {
       "quelle": "scinexx",
       "url": "https://www.scinexx.de/news/geowissen/sauerstoffmangel-hat-zum-massenaussterben-vor-200-millionen-jahren-beigetragen",
