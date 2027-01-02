@@ -1,9 +1,22 @@
 {
   "version": 1,
-  "updated": "2027-01-01T13:23:40.864708+00:00",
+  "updated": "2027-01-02T11:55:10.326588+00:00",
   "mode": "research_script",
   "automatic_video": false,
   "jobs": [
+    {
+      "id": "c2b854f17bf6cc19518fff15ca7ef5df",
+      "url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
+      "title": "Fleischreißen wie Adler: Experiment zeigt, wie Theropoden fraßen",
+      "state": "blocked",
+      "stage": "research",
+      "reason": "source_access_denied",
+      "updated": "2027-01-02T11:55:10.323587+00:00",
+      "sources": [],
+      "score": null,
+      "script": null,
+      "review": null
+    },
     {
       "id": "06c161ac8d6feb2ddefa4a0422cf7526",
       "url": "https://www.sciencedaily.com/releases/2026/11/261112230502.htm",
@@ -899,19 +912,6 @@
       "stage": "research",
       "reason": "",
       "updated": "2026-12-01T21:36:23.100301+00:00",
-      "sources": [],
-      "score": null,
-      "script": null,
-      "review": null
-    },
-    {
-      "id": "c2b854f17bf6cc19518fff15ca7ef5df",
-      "url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
-      "title": "Fleischreißen wie Adler: Experiment zeigt, wie Theropoden fraßen",
-      "state": "queued",
-      "stage": "research",
-      "reason": "",
-      "updated": "2026-12-01T21:36:23.097237+00:00",
       "sources": [],
       "score": null,
       "script": null,
