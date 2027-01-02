@@ -828,7 +828,7 @@
         "news_datum": "2026-11-02"
       },
       "status": "pending",
-      "attempts": 81,
+      "attempts": 82,
       "first_seen": "2026-11-03",
       "decision": {
         "url": "https://www.spektrum.de/news/dinosaurierknochen-enthaelt-noch-blut/2352350",
@@ -836,7 +836,7 @@
         "category": "dinosaur",
         "reason": "Zentrale Thematik: Chemische Analyse von versteinerten Strukturen in Dinosaurierknochen, möglicherweise erhaltene Blutspuren – direkter Fokus auf Dinosaurierforschung."
       },
-      "last_attempt": "2027-01-01",
+      "last_attempt": "2027-01-02",
       "error": "article:HTTPError"
     },
     {
@@ -1649,7 +1649,7 @@
         "news_datum": "2026-11-04"
       },
       "status": "pending",
-      "attempts": 73,
+      "attempts": 74,
       "first_seen": "2026-11-05",
       "decision": {
         "url": "https://www.spektrum.de/news/vogelfossil-wann-wurden-eulen-nachtaktiv/2352672",
@@ -1657,7 +1657,7 @@
         "category": "early_bird",
         "reason": "Fossiler Vogel aus der Grube Messel (47 Millionen Jahre alt) mit direktem Bezug zur Evolution früher Vögel und ihrer Ökologie. Das zentrale Thema ist die Evolutionsgeschichte eines fossilen Vogels."
       },
-      "last_attempt": "2027-01-01",
+      "last_attempt": "2027-01-02",
       "error": "article:HTTPError"
     },
     {
@@ -8332,7 +8332,7 @@
         "news_datum": "2026-11-23"
       },
       "status": "pending",
-      "attempts": 54,
+      "attempts": 55,
       "first_seen": "2026-11-23",
       "decision": {
         "url": "https://www.spektrum.de/news/voegel-die-ueberlebenden-dinosaurier/2319520",
@@ -8340,7 +8340,7 @@
         "category": "early_bird",
         "reason": "Artikel behandelt die Evolution von Vögeln aus Dinosauriern und deren Überstehen des Asteroideneinschlags - direkte Behandlung der Dinosaurier-Vogel-Evolution als zentrales Thema."
       },
-      "last_attempt": "2027-01-01",
+      "last_attempt": "2027-01-02",
       "error": "article:HTTPError"
     },
     {
@@ -12628,7 +12628,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://doi.org/10.1007/s12549-026-00736-y",
@@ -13190,7 +13190,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://doi.org/10.4103/neurol-india.neurol-india-d-26-00199",
@@ -13207,7 +13207,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://doi.org/10.1016/j.jecp.2026.106582",
@@ -13223,7 +13223,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://doi.org/10.1016/j.cretres.2026.106522",
@@ -13239,7 +13239,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://doi.org/10.1016/j.palwor.2026.201158",
@@ -13286,7 +13286,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://doi.org/10.1111/pala.70096",
@@ -13379,7 +13379,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
@@ -16113,7 +16113,7 @@
     {
       "url": "https://www.spektrum.de/news/palaeontologie-spinosaurier-bekaempften-sich-bis-aufs-blut/2358608",
       "status": "pending",
-      "attempts": 22,
+      "attempts": 23,
       "first_seen": "2026-12-11",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -16128,7 +16128,7 @@
         "category": "dinosaur",
         "reason": "Spinosaurier sind Dinosaurier; der Artikel behandelt ihr Verhalten und Kampfverhalten als zentrales paläontologisches Thema."
       },
-      "last_attempt": "2027-01-01",
+      "last_attempt": "2027-01-02",
       "error": "article:HTTPError"
     },
     {
@@ -17148,7 +17148,7 @@
     {
       "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
       "status": "pending",
-      "attempts": 18,
+      "attempts": 19,
       "first_seen": "2026-12-16",
       "candidate": {
         "quelle": "Spektrum der Wissenschaft",
@@ -17163,7 +17163,7 @@
         "category": "early_bird",
         "reason": "Die Meldung behandelt die Evolution von Raubdinosauriern zu Vögeln mit Fokus auf Vorderextremitäten/Flügelentwicklung - direkter Dinosaurier-Vogel-Evolutionsbezug."
       },
-      "last_attempt": "2027-01-01",
+      "last_attempt": "2027-01-02",
       "error": "article:HTTPError"
     },
     {
@@ -17481,7 +17481,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://doi.org/10.1038/s42003-026-11373-8",
@@ -17521,7 +17521,7 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable",
-      "last_source_check": "2027-01-01"
+      "last_source_check": "2027-01-02"
     },
     {
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
@@ -23810,13 +23810,273 @@
         "journal_metadata": true
       },
       "error": "deferred:journal_abstract_unavailable"
+    },
+    {
+      "url": "https://www.scinexx.de/news/geowissen/meeresspiegel-steigt-dauerhaft-auch-wenn-die-erderwaermung-gestoppt-wird",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Meeresspiegel steigt dauerhaft, auch wenn die Erderwärmung gestoppt wird",
+        "url": "https://www.scinexx.de/news/geowissen/meeresspiegel-steigt-dauerhaft-auch-wenn-die-erderwaermung-gestoppt-wird",
+        "text": "Eine vorübergehende Überschreitung der 1,5-Grad-Grenze hat jahrhundertelange Folgen",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/geowissen/meeresspiegel-steigt-dauerhaft-auch-wenn-die-erderwaermung-gestoppt-wird",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Geowissenschaftlicher Artikel zum Meeresspiegel und Klimawandel ohne Bezug zu Dinosauriern, Flugsauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.scinexx.de/news/biowissen/frosch-nutzt-fleischfressende-pflanze-als-kinderstube",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Frosch nutzt fleischfressende Pflanze als Kinderstube",
+        "url": "https://www.scinexx.de/news/biowissen/frosch-nutzt-fleischfressende-pflanze-als-kinderstube",
+        "text": "Die Kaulquappen ernähren sich ausschließlich von ihrem Dottervorrat",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/biowissen/frosch-nutzt-fleischfressende-pflanze-als-kinderstube",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Biologie moderner Amphibien (Frösche), ausdrücklich ausgeschlossen nach Policy."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/leben-auf-dem-mars-kann-ohne-fliessendes-wasser-auskommen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Leben auf dem Mars kann ohne fließendes Wasser auskommen",
+        "url": "https://www.scinexx.de/news/kosmos/leben-auf-dem-mars-kann-ohne-fliessendes-wasser-auskommen",
+        "text": "Chlorid- und chloratreiche Mikroumgebungen könnten geeignete Lebensräume bieten",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/leben-auf-dem-mars-kann-ohne-fliessendes-wasser-auskommen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astrobiologie und hypothetisches Leben auf dem Mars, kein Bezug zu Paläontologie oder fossilen Reptilien."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.scinexx.de/news/archaeologie/neandertaler-holten-muscheln-fuer-ihre-werkzeuge-wohl-auch-vom-meeresboden",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Neandertaler holten Muscheln für ihre Werkzeuge wohl auch vom Meeresboden",
+        "url": "https://www.scinexx.de/news/archaeologie/neandertaler-holten-muscheln-fuer-ihre-werkzeuge-wohl-auch-vom-meeresboden",
+        "text": "Vor rund 90.000 Jahren entstanden an Italiens Küste scharfe Werkzeuge aus Venusmuscheln",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/archaeologie/neandertaler-holten-muscheln-fuer-ihre-werkzeuge-wohl-auch-vom-meeresboden",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Archäologie und Werkzeugnutzung durch Neandertaler, kein Bezug zu Dinosauriern oder ausgestorbenen Meeresreptilien."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/wird-die-dunkle-materie-durch-eine-fuenfte-kraft-beeinflusst",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Wird die Dunkle Materie durch eine „fünfte Kraft“ beeinflusst?",
+        "url": "https://www.scinexx.de/news/kosmos/wird-die-dunkle-materie-durch-eine-fuenfte-kraft-beeinflusst",
+        "text": "Galaxienbewegungen sprechen dafür, dass Dunkle Materie ähnlich fällt wie gewöhnliche Materie",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/wird-die-dunkle-materie-durch-eine-fuenfte-kraft-beeinflusst",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Kosmologie und Astrophysik, kein Bezug zu fossilen Organismen oder Paläontologie."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.scinexx.de/news/kosmos/schwarzes-loch-koennte-ausserirdischen-als-energiequelle-dienen",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Schwarzes Loch könnte Außerirdischen als Energiequelle dienen",
+        "url": "https://www.scinexx.de/news/kosmos/schwarzes-loch-koennte-ausserirdischen-als-energiequelle-dienen",
+        "text": "Der 1971 vorhergesagte Zel’dovich-Effekt wurde erstmals direkt nachgewiesen",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/kosmos/schwarzes-loch-koennte-ausserirdischen-als-energiequelle-dienen",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Theoretische Astrophysik und Schwarze Löcher, vollständig außerhalb paläontologischer Themen."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.scinexx.de/news/physik/kann-gravitation-ohne-masse-existieren",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "scinexx",
+        "titel": "Kann Gravitation ohne Masse existieren?",
+        "url": "https://www.scinexx.de/news/physik/kann-gravitation-ohne-masse-existieren",
+        "text": "Ein mathematisches Modell beschreibt die Anziehung durch Schalen mit null Gesamtmasse",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.scinexx.de/news/physik/kann-gravitation-ohne-masse-existieren",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Theoretische Physik und Gravitation, kein Bezug zu Fossilien oder Evolution."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.spektrum.de/kolumne/psychische-gesundheit-die-risiken-von-selbstdiagnosen/2352676",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Vorsicht, Denkfalle! : Sind psychische Probleme ansteckend?",
+        "url": "https://www.spektrum.de/kolumne/psychische-gesundheit-die-risiken-von-selbstdiagnosen/2352676",
+        "text": "Seelische Nöte offen anzusprechen, ist wichtig. Doch der Trend zur Selbstdiagnose hat auch unerwünschte Nebenwirkungen, erklärt unser Psychologiekolumnist.",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/kolumne/psychische-gesundheit-die-risiken-von-selbstdiagnosen/2352676",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Psychologie und Gesundheitswesen, völlig außerhalb paläontologischer und biologischer Themen."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.spektrum.de/raetsel/wie-viele-muenzen-kann-die-box-enthalten/2356465",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Wie viele Münzen kann die Box enthalten?",
+        "url": "https://www.spektrum.de/raetsel/wie-viele-muenzen-kann-die-box-enthalten/2356465",
+        "text": "Wie viele 1- und 2-Euro-Münzen können sich in der Box befinden?",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/raetsel/wie-viele-muenzen-kann-die-box-enthalten/2356465",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Mathematisches Rätsel, kein wissenschaftlicher Inhalt bezüglich Fossilien oder Naturgeschichte."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/gw150914-und-der-beginn-einer-neuen-art-der-astronomie/2360884",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "GW150914 und der Beginn einer neuen Art der Astronomie",
+        "url": "https://www.spektrum.de/podcast/gw150914-und-der-beginn-einer-neuen-art-der-astronomie/2360884",
+        "text": "2015 wurde die erste Gravitationswelle nachgewiesen und eine neue Ära der Astronomie hat begonnen. Wie das abgelaufen ist, erfahrt ihr in der neuen Folge der Sternengeschichten.  🎙️",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/gw150914-und-der-beginn-einer-neuen-art-der-astronomie/2360884",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Gravitationswellen, kein Bezug zu Paläontologie oder fossilen Organismen."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/der-nerdige-jahresrueckblick-2026-teil-2/2360882",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Der nerdige Jahresrückblick 2026 Teil 2",
+        "url": "https://www.spektrum.de/podcast/der-nerdige-jahresrueckblick-2026-teil-2/2360882",
+        "text": "Das Podcast-Jahr 2027 startet im Nerdbüro direkt nach dem Jahreswechsel mit Teil 2 des nerdig-wissenschaftlichen Rückblicks auf die vergangenen 12 Monate. Dazu gehören natürlich auch die weniger frohlockenden Themen wie Hitzewellen, Klimakrise und vor allem das regionale Wetterphänomen El Niño. Schnell wie die dadurch beeinflussten Wirbelwinde hat Jens auch seine neue Kolumne bei Spektrum-MINT an den Start gebracht, in der er über spannende Science-Fiction-Themen schreibt. Die erste Ausgabe davon ist schon da und im nächsten Jahr werden weitere folgen. Neben einigen schweren Themen, auf die unsere Nerds zurückblicken, besprechen Jens und Christian in dieser Folge fast schon traditionell auch wieder alles Wissenswerte zu den Ig-Nobelpreisen. Und natürlich darf in einem Jahresrückblick auch das meist besprochene Spiel nicht fehlen, GTA VI, auf das die Nerds ebenfalls einen kritischen physikalischen Blick werfen. Von invasiven Krebsarten bis zur nächsten Sonnenfinsternis ist diese erste Lieblingsfolge 2027 wieder pickepackevoll mit nerdigen Fakten. Da sollte für alle was dabei sein – egal ob Geographie- oder Film-Nerd. Quellen: Eu 🎙️",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/der-nerdige-jahresrueckblick-2026-teil-2/2360882",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Allgemeiner Jahresrückblick mit diversen Themen (Klima, Film, Nobelpreise); keine zentrale Behandlung paläontologischer Inhalte."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.spektrum.de/podcast/stoffwechsel-wann-ist-die-beste-zeit-zu-essen/2360880",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Stoffwechsel: Wann ist die beste Zeit zu essen?",
+        "url": "https://www.spektrum.de/podcast/stoffwechsel-wann-ist-die-beste-zeit-zu-essen/2360880",
+        "text": "Viele Menschen essen entgegen ihrer inneren Uhr. Doch vielleicht beginnt gesunde Ernährung nicht nur auf dem Teller, sondern auch mit einem Blick auf die Zeit, zu der wir essen. 🎙️",
+        "news_datum": "2027-01-02"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/podcast/stoffwechsel-wann-ist-die-beste-zeit-zu-essen/2360880",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Ernährung und Stoffwechsel moderner Menschen, kein Bezug zu fossilen Organismen."
+      },
+      "last_attempt": "2027-01-02"
+    },
+    {
+      "url": "https://www.spektrum.de/news/nachthimmel-der-blick-zum-mond-daempft-das-ego/2360735",
+      "status": "excluded",
+      "attempts": 1,
+      "first_seen": "2027-01-02",
+      "candidate": {
+        "quelle": "Spektrum der Wissenschaft",
+        "titel": "Himmelsbeobachtung: Der Blick zum Mond dämpft das Ego",
+        "url": "https://www.spektrum.de/news/nachthimmel-der-blick-zum-mond-daempft-das-ego/2360735",
+        "text": "Die Sterne am Firmament zu betrachten, weckt das Gefühl, klein und unwichtig zu sein. Eine ähnliche Wirkung hat auch der Mond.",
+        "news_datum": "2027-01-01"
+      },
+      "decision": {
+        "url": "https://www.spektrum.de/news/nachthimmel-der-blick-zum-mond-daempft-das-ego/2360735",
+        "relevant": false,
+        "category": "excluded",
+        "reason": "Astronomie und Psychologie der Himmelsbeobachtung, kein Bezug zu Dinosauriern oder Paläontologie."
+      },
+      "last_attempt": "2027-01-02"
     }
   ],
   "last_run": {
-    "date": "2027-01-01",
-    "ready": 1,
-    "excluded": 16,
+    "date": "2027-01-02",
+    "ready": 0,
+    "excluded": 13,
     "pending": 27
   },
-  "last_successful_review": "2027-01-01"
+  "last_successful_review": "2027-01-02"
 }
